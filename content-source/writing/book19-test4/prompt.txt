@@ -1,0 +1,28 @@
+剑桥雅思 19 (A类) — Test 4 — WRITING
+来源：剑19（A类）.pdf 第97–98页（PDF页码），OCR + 人工比对校对
+
+============================================================
+WRITING TASK 1
+You should spend about 20 minutes on this task.
+
+The charts below give information on the location and types of dance classes young people in a town in Australia are currently attending.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+
+[图片：两张图表 —— 左图 "Location of dance classes" 饼图（Private studios 48% / School halls (after-school) 24% / Community halls & other 18% / College-based studios 10%）；右图 "Types of dance classes (by age group)" 横向条形图，按 Under 11 / 11–16 两个年龄段对比 Ballet/Tap/Modern 等舞蹈类型的学生人数(0–700)。原图见同目录 task1-charts.png，导入时需要把这张图作为 WritingPrompt 的配图展示给学生。]
+
+============================================================
+WRITING TASK 2
+You should spend about 40 minutes on this task.
+
+Write about the following topic:
+
+In many countries nowadays, consumers can go to a supermarket and buy food produced all over the world.
+
+Do you think this is a positive or negative development?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.

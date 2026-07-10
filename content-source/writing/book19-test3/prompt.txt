@@ -1,0 +1,28 @@
+剑桥雅思 19 (A类) — Test 3 — WRITING
+来源：剑19（A类）.pdf 第76–77页（PDF页码），OCR + 人工比对校对
+
+============================================================
+WRITING TASK 1
+You should spend about 20 minutes on this task.
+
+The diagram below shows how a biofuel called ethanol is produced.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+
+[图片：Biofuel production: how ethanol is made —— 流程图，展示从植物生长（吸收阳光+二氧化碳）到添加微生物(Microbes added)发酵产出乙醇燃料的完整流程。原图见同目录 task1-diagram.png，导入时需要把这张图作为 WritingPrompt 的配图展示给学生。]
+
+============================================================
+WRITING TASK 2
+You should spend about 40 minutes on this task.
+
+Write about the following topic:
+
+It is important for everyone, including young people, to save money for their future.
+
+To what extent do you agree or disagree with this statement?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.

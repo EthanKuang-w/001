@@ -1,0 +1,28 @@
+剑桥雅思 19 (A类) — Test 2 — WRITING
+来源：剑19（A类）.pdf 第53–54页（PDF页码），OCR + 人工比对校对
+
+============================================================
+WRITING TASK 1
+You should spend about 20 minutes on this task.
+
+The plans below show a harbour in 2000 and how it looks today.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+
+[图片：Porth Harbour (in 2000) 与 Porth Harbour (today) 两张平面示意图，标注了 public beach / showers & toilets / car park / fishing boats / marina (private yachts) / passenger ferries / cafés & shops 等设施位置变化。原图见同目录 task1-diagram.png，导入时需要把这张图作为 WritingPrompt 的配图展示给学生。]
+
+============================================================
+WRITING TASK 2
+You should spend about 40 minutes on this task.
+
+Write about the following topic:
+
+The working week should be shorter and workers should have a longer weekend.
+
+Do you agree or disagree?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
