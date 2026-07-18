@@ -12,7 +12,16 @@ import { useDailyVocabulary } from "./useDailyVocabulary";
 export function TypingPractice() {
   const [mode, setMode] = useState<TrainingMode | null>(null);
   const markDoneToday = useAppStore((state) => state.markDoneToday);
-  const { dateKey, hydrated, words, meaningWords, progress, recordAttempt, restartMode } = useDailyVocabulary();
+  const {
+    dateKey,
+    hydrated,
+    words,
+    meaningWords,
+    progress,
+    savePendingAttempt,
+    advancePendingAttempt,
+    restartMode,
+  } = useDailyVocabulary();
 
   useEffect(() => {
     if (progress.dictation.completed && progress.meaning.completed) markDoneToday("typing");
@@ -99,23 +108,27 @@ export function TypingPractice() {
   if (mode === "dictation") {
     return (
       <DictationExercise
-        key={word.id}
+        key={`${dateKey}:${word.id}`}
         word={word}
         index={modeProgress.index}
         total={modeWords.length}
-        onComplete={(given, correct) => recordAttempt("dictation", { wordId: word.id, word: word.word, given, expected: word.word, correct }, modeWords.length)}
+        pendingAttempt={modeProgress.pendingAttempt}
+        onSubmit={(given, correct) => savePendingAttempt("dictation", { wordId: word.id, word: word.word, given, expected: word.word, correct })}
+        onContinue={() => advancePendingAttempt("dictation", modeWords.length)}
       />
     );
   }
 
   return (
     <MeaningExercise
-      key={word.id}
+      key={`${dateKey}:${word.id}`}
       word={word}
       words={meaningWords}
       index={modeProgress.index}
       total={modeWords.length}
-      onComplete={(given, correct) => recordAttempt("meaning", { wordId: word.id, word: word.word, given, expected: word.gloss, correct }, modeWords.length)}
+      pendingAttempt={modeProgress.pendingAttempt}
+      onSubmit={(given, correct) => savePendingAttempt("meaning", { wordId: word.id, word: word.word, given, expected: word.gloss, correct })}
+      onContinue={() => advancePendingAttempt("meaning", modeWords.length)}
     />
   );
 }

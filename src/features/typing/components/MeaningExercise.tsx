@@ -1,24 +1,40 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { SessionTopBar } from "@/components/SessionTopBar";
 import { getMeaningChoices } from "../daily-vocabulary";
-import type { VocabularyEntry } from "../types";
+import type { VocabularyAttempt, VocabularyEntry } from "../types";
 
 type Props = {
   word: VocabularyEntry;
   words: VocabularyEntry[];
   index: number;
   total: number;
-  onComplete: (given: string, correct: boolean) => void;
+  pendingAttempt?: VocabularyAttempt;
+  onSubmit: (given: string, correct: boolean) => void;
+  onContinue: () => void;
 };
 
-export function MeaningExercise({ word, words, index, total, onComplete }: Props) {
-  const [selected, setSelected] = useState<string | null>(null);
-  const [submitted, setSubmitted] = useState(false);
+export function MeaningExercise({ word, words, index, total, pendingAttempt, onSubmit, onContinue }: Props) {
+  const continuingRef = useRef(false);
+  const [selected, setSelected] = useState<string | null>(pendingAttempt?.given ?? null);
+  const [submitted, setSubmitted] = useState(Boolean(pendingAttempt));
   const choices = getMeaningChoices(word, words);
-  const correct = selected === word.gloss;
+  const correct = pendingAttempt?.correct ?? selected === word.gloss;
   const progressPct = Math.round(((index + (submitted ? 1 : 0)) / total) * 100);
+
+  function submit() {
+    if (!selected || submitted) return;
+    const isCorrect = selected === word.gloss;
+    setSubmitted(true);
+    onSubmit(selected, isCorrect);
+  }
+
+  function continueOnce() {
+    if (!submitted || continuingRef.current) return;
+    continuingRef.current = true;
+    onContinue();
+  }
 
   return (
     <div className="max-w-[580px] mx-auto">
@@ -56,7 +72,7 @@ export function MeaningExercise({ word, words, index, total, onComplete }: Props
       </div>
 
       <button
-        onClick={() => (submitted ? onComplete(selected ?? "", correct) : setSubmitted(true))}
+        onClick={submitted ? continueOnce : submit}
         disabled={!selected}
         className="mt-5 w-full rounded-2xl bg-ink py-4 text-base font-black text-white shadow-elevated disabled:cursor-not-allowed disabled:opacity-35"
       >

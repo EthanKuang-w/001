@@ -20,6 +20,7 @@ export type ModeProgress = {
   index: number;
   attempts: VocabularyAttempt[];
   completed: boolean;
+  pendingAttempt?: VocabularyAttempt;
 };
 
 export type DailyVocabularyProgress = {

@@ -38,6 +38,13 @@ export function getLocalDateKey(date = new Date()) {
   return `${year}-${month}-${day}`;
 }
 
+export function millisecondsUntilNextLocalDay(date = new Date()) {
+  const nextMidnight = new Date(date);
+  nextMidnight.setDate(nextMidnight.getDate() + 1);
+  nextMidnight.setHours(0, 0, 0, 0);
+  return Math.max(1, nextMidnight.getTime() - date.getTime());
+}
+
 export function getDailyVocabulary(dateKey: string) {
   const hard = seededShuffle(
     vocabulary.filter((entry) => entry.tier === 2),

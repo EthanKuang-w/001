@@ -3,50 +3,47 @@
 import { useEffect, useRef, useState } from "react";
 import { SessionTopBar } from "@/components/SessionTopBar";
 import { isSpellingCorrect } from "../daily-vocabulary";
-import type { VocabularyEntry } from "../types";
+import type { VocabularyAttempt, VocabularyEntry } from "../types";
+import { useSystemSpeech } from "../useSystemSpeech";
 
 type Props = {
   word: VocabularyEntry;
   index: number;
   total: number;
-  onComplete: (given: string, correct: boolean) => void;
+  pendingAttempt?: VocabularyAttempt;
+  onSubmit: (given: string, correct: boolean) => void;
+  onContinue: () => void;
 };
 
-function speak(word: string, rate: number) {
-  if (!("speechSynthesis" in window)) return false;
-  window.speechSynthesis.cancel();
-  const utterance = new SpeechSynthesisUtterance(word);
-  const voices = window.speechSynthesis.getVoices();
-  utterance.voice =
-    voices.find((voice) => voice.lang.toLowerCase() === "en-gb") ??
-    voices.find((voice) => voice.lang.toLowerCase().startsWith("en")) ??
-    null;
-  utterance.lang = utterance.voice?.lang ?? "en-GB";
-  utterance.rate = rate;
-  window.speechSynthesis.speak(utterance);
-  return true;
-}
-
-export function DictationExercise({ word, index, total, onComplete }: Props) {
+export function DictationExercise({ word, index, total, pendingAttempt, onSubmit, onContinue }: Props) {
   const inputRef = useRef<HTMLInputElement>(null);
-  const [input, setInput] = useState("");
-  const [submitted, setSubmitted] = useState(false);
-  const [speechAvailable, setSpeechAvailable] = useState(true);
-  const correct = submitted && isSpellingCorrect(input, word.word);
+  const continuingRef = useRef(false);
+  const [input, setInput] = useState(pendingAttempt?.given ?? "");
+  const [submitted, setSubmitted] = useState(Boolean(pendingAttempt));
+  const { supported, isSpeaking, error: speechError, speak, stop } = useSystemSpeech();
+  const correct = pendingAttempt?.correct ?? (submitted && isSpellingCorrect(input, word.word));
   const progressPct = Math.round(((index + (submitted ? 1 : 0)) / total) * 100);
 
   useEffect(() => {
     inputRef.current?.focus();
-    const timer = window.setTimeout(() => setSpeechAvailable(speak(word.word, 0.82)), 350);
-    return () => {
-      window.clearTimeout(timer);
-      window.speechSynthesis?.cancel();
-    };
-  }, [word.word]);
+    if (pendingAttempt) return;
+    const timer = window.setTimeout(() => speak(word.word, 0.82), 350);
+    return () => window.clearTimeout(timer);
+  }, [pendingAttempt, speak, word.word]);
+
+  useEffect(() => stop, [stop]);
 
   function submit() {
     if (!input.trim() || submitted) return;
+    const isCorrect = isSpellingCorrect(input, word.word);
     setSubmitted(true);
+    onSubmit(input, isCorrect);
+  }
+
+  function continueOnce() {
+    if (!submitted || continuingRef.current) return;
+    continuingRef.current = true;
+    onContinue();
   }
 
   return (
@@ -58,17 +55,18 @@ export function DictationExercise({ word, index, total, onComplete }: Props) {
         <h1 className="mt-5 text-2xl font-black text-ink">Listen and spell the word</h1>
         <p className="mt-2 text-sm font-bold text-muted1">The word is hidden. Replay it as often as you need.</p>
         <div className="mt-5 flex justify-center gap-2.5">
-          <button onClick={() => setSpeechAvailable(speak(word.word, 0.82))} className="rounded-xl bg-blue px-4 py-2.5 text-sm font-black text-white">▶ Play</button>
-          <button onClick={() => setSpeechAvailable(speak(word.word, 0.62))} className="rounded-xl border-2 border-border1 px-4 py-2.5 text-sm font-black text-ink">🐢 Slow</button>
+          <button onClick={() => speak(word.word, 0.82)} disabled={!supported} className="rounded-xl bg-blue px-4 py-2.5 text-sm font-black text-white disabled:opacity-40">{isSpeaking ? "■ Replay ×2" : "▶ Play ×2"}</button>
+          <button onClick={() => speak(word.word, 0.62)} disabled={!supported} className="rounded-xl border-2 border-border1 px-4 py-2.5 text-sm font-black text-ink disabled:opacity-40">🐢 Slow ×2</button>
         </div>
-        {!speechAvailable && <p className="mt-3 text-sm font-bold text-red">No English system voice is available in this browser.</p>}
+        {speechError && <p className="mt-3 text-sm font-bold text-red">{speechError}</p>}
 
         <input
           ref={inputRef}
           value={input}
           onChange={(event) => setInput(event.target.value)}
           onKeyDown={(event) => {
-            if (event.key === "Enter") submitted ? onComplete(input, correct) : submit();
+            if (event.key !== "Enter" || event.repeat) return;
+            submitted ? continueOnce() : submit();
           }}
           disabled={submitted}
           autoComplete="off"
@@ -88,7 +86,7 @@ export function DictationExercise({ word, index, total, onComplete }: Props) {
       </div>
 
       <button
-        onClick={() => (submitted ? onComplete(input, correct) : submit())}
+        onClick={submitted ? continueOnce : submit}
         disabled={!submitted && !input.trim()}
         className="mt-5 w-full rounded-2xl bg-ink py-4 text-base font-black text-white shadow-elevated disabled:cursor-not-allowed disabled:opacity-35"
       >
