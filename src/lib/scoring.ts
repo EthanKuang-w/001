@@ -1,5 +1,5 @@
 // Pure scoring/XP rules, kept separate from UI so they can move server-side
-// unchanged once the real backend exists (see BACKEND_PLAN.md section 4).
+// unchanged if persistence or a remote scoring service is added later.
 // No hearts/streak logic here on purpose — both were dropped from scope.
 
 export const XP_PER_KNOWN_VOCAB = 10;

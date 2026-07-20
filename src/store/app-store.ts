@@ -3,17 +3,12 @@
 // Cross-cutting app state, ported from the single-class state object in the
 // design prototype (IELTS Study App.dc.html) into a small Zustand store.
 //
-// IMPORTANT: this is in-memory only and resets on page reload, exactly like
-// the original prototype. The README explicitly flags this as a known gap —
-// see BACKEND_PLAN.md for the real persistence layer (accounts + DB) that
-// should eventually replace this store's internals. The action names here
-// are written so that swapping the body of each action for an API call
-// later is a small, local change — components should not need to change.
+// This cross-feature state is in-memory and resets on page reload. Reading
+// vocabulary persistence is intentionally separate and uses localStorage.
 
 import { create } from "zustand";
 import {
   DEFAULT_WEEKLY_SCHEDULE,
-  INITIAL_TOPICS_DATA,
   TEACHER_MESSAGES,
 } from "@/data/content";
 import type {
@@ -21,8 +16,6 @@ import type {
   PracticeSkill,
   SkillKey,
   TeacherMessage,
-  TopicMastery,
-  VocabCard,
 } from "@/types";
 
 type ScoringTab = "listening" | "reading" | "writing" | "speaking";
@@ -37,8 +30,6 @@ interface CompletedTests {
 interface AppState {
   dailyXP: number;
   dailyGoal: number;
-  topicsData: TopicMastery[];
-  globalVocabMissed: VocabCard[];
   weeklySchedule: SkillKey[];
   targetBand: number;
   scoringTab: ScoringTab;
@@ -49,9 +40,6 @@ interface AppState {
 
   addXP: (amount: number) => void;
   markDoneToday: (skill: PracticeSkill) => void;
-
-  addVocabMissed: (card: VocabCard) => void;
-  removeVocabMissed: (word: string) => void;
 
   cycleScheduleDay: (dayIdx: number) => void;
   adjustTargetBand: (delta: number) => void;
@@ -71,8 +59,6 @@ interface AppState {
 export const useAppStore = create<AppState>((set, get) => ({
   dailyXP: 40,
   dailyGoal: 100,
-  topicsData: INITIAL_TOPICS_DATA,
-  globalVocabMissed: [],
   weeklySchedule: [...DEFAULT_WEEKLY_SCHEDULE],
   targetBand: 7.0,
   scoringTab: "listening",
@@ -93,16 +79,6 @@ export const useAppStore = create<AppState>((set, get) => ({
 
   markDoneToday: (skill) =>
     set((s) => ({ doneToday: { ...s.doneToday, [skill]: true } })),
-
-  addVocabMissed: (card) =>
-    set((s) =>
-      s.globalVocabMissed.some((c) => c.word === card.word)
-        ? s
-        : { globalVocabMissed: [...s.globalVocabMissed, card] }
-    ),
-
-  removeVocabMissed: (word) =>
-    set((s) => ({ globalVocabMissed: s.globalVocabMissed.filter((c) => c.word !== word) })),
 
   cycleScheduleDay: (dayIdx) =>
     set((s) => {

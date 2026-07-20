@@ -1,6 +1,6 @@
 ---
 name: ielts-content-import
-description: Extract a Cambridge IELTS book (scanned PDF + audio files) into the IELTS Study App's content-source/ staging convention, ready for later database import. Use this whenever the user wants to organize, 整理, import, or 导入 a 剑桥雅思/Cambridge IELTS book (剑4-剑21 or similar), asks to process real exam content ("真题"), mentions a book number like "剑19" alongside PDF/audio files, or wants listening/reading/writing/speaking test content turned into the project's content-source folder structure. Trigger even if the user only gives a book number and a folder path without spelling out every step — this skill already knows the page-mapping, OCR, and verification workflow.
+description: Extract a Cambridge IELTS book (scanned PDF + audio files) into the IELTS Study App's content-source/ staging convention, ready for later runtime-data import. Use this whenever the user wants to organize, 整理, import, or 导入 a 剑桥雅思/Cambridge IELTS book (剑4-剑21 or similar), asks to process real exam content ("真题"), mentions a book number like "剑19" alongside PDF/audio files, or wants listening/reading/writing/speaking test content turned into the project's content-source folder structure. Trigger even if the user only gives a book number and a folder path without spelling out every step — this skill already knows the page-mapping, OCR, and verification workflow.
 ---
 
 # IELTS book content import (PDF + audio → content-source/)
@@ -8,7 +8,7 @@ description: Extract a Cambridge IELTS book (scanned PDF + audio files) into the
 ## What this is for
 
 The IELTS Study App project keeps a staging folder, `content-source/`, that holds raw
-exam material before it becomes real rows in the database (see that folder's own
+exam material before it becomes runtime JSON and public assets (see that folder's own
 `README.md` for the on-disk convention — read it first, since the convention may have
 evolved since this skill was written). This skill is the *process* for turning one
 Cambridge IELTS book's scanned PDF and audio files into that convention, one Test at a
@@ -134,12 +134,10 @@ unambiguously, keep multiple-choice options and matching-question option banks
 written out in full (letter + text), and note "IN EITHER ORDER" groupings in answer
 keys exactly as the book states them (e.g. `21&22  B, D  (IN EITHER ORDER)`).
 
-Don't try to force this content to fit the current database schema (`schema.prisma`).
-That schema may not yet have fields for multiple-choice options, multi-answer
-questions, or prompt images — this staging content's job is to capture the book
-faithfully; schema gaps are a separate problem to solve at actual-import time. If you
-notice the real content doesn't fit the schema (e.g. no field to store MCQ options),
-say so, but don't let it stop you from writing the content-source files.
+Don't force this content directly into the current runtime JSON shape. Multiple-choice
+options, multi-answer questions, and prompt images may need a dedicated importer —
+this staging content's job is to capture the book faithfully. Runtime transformation
+is a separate problem to solve at actual-import time.
 
 ## Step 7: Deliver and verify
 

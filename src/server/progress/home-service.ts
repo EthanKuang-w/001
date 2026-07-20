@@ -1,4 +1,4 @@
-import { DEFAULT_WEEKLY_SCHEDULE, INITIAL_TOPICS_DATA, TEACHER_MESSAGES, WEEKLY_SESSIONS_MOCK } from "@/data/content";
+import { DEFAULT_WEEKLY_SCHEDULE, TEACHER_MESSAGES, WEEKLY_SESSIONS_MOCK } from "@/data/content";
 import { getDaysUntilExam, getExamDateLabel, getScheduleTodayIndex } from "@/lib/date";
 
 function getGreetingLabel(date = new Date()): string {
@@ -27,11 +27,9 @@ export async function getHomeSummary() {
     todayIdx: getScheduleTodayIndex(),
     tasksCompletedToday,
     weeklySessions: WEEKLY_SESSIONS_MOCK + (tasksCompletedToday > 0 ? 1 : 0),
-    topicsData: INITIAL_TOPICS_DATA,
     weeklySchedule: DEFAULT_WEEKLY_SCHEDULE,
     messages: TEACHER_MESSAGES,
     needExplainItems: [],
-    globalVocabMissed: [],
     doneToday,
   };
 }

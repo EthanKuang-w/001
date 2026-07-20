@@ -2,9 +2,8 @@
 // (IELTS Study App.dc.html). Per the handoff README this copy text
 // (including Chinese UI strings) is intentional and final, not placeholder.
 //
-// This is example/seed content only — see BACKEND_PLAN.md for how the
-// real Cambridge 1-21 question bank should eventually replace this file
-// via a real content database instead of a hardcoded module.
+// This is example/seed content only. Runtime-ready Cambridge content should
+// replace these constants through a dedicated local-data import pipeline.
 
 import type {
   CategoryDrill,
@@ -12,29 +11,7 @@ import type {
   ScoringInfoEntry,
   SkillKey,
   TeacherMessage,
-  TopicMastery,
-  TypingWord,
-  VocabCard,
 } from "@/types";
-
-export const VOCAB_CARDS: VocabCard[] = [
-  { word: "Excavate", topic: "Archaeology", tagBg: "#f1e9ff", tagColor: "#8b5cf6", chinese: "挖掘；发掘", example: "Archaeologists excavated the site for over a decade before uncovering the tomb." },
-  { word: "Artifact", topic: "Archaeology", tagBg: "#f1e9ff", tagColor: "#8b5cf6", chinese: "人工制品；文物", example: "The museum displayed artifacts recovered from the ancient shipwreck." },
-  { word: "Sediment", topic: "Geology", tagBg: "#fff3e0", tagColor: "#f59e0b", chinese: "沉积物", example: "Layers of sediment reveal the region's geological history." },
-  { word: "Erosion", topic: "Geology", tagBg: "#fff3e0", tagColor: "#f59e0b", chinese: "侵蚀；腐蚀", example: "Coastal erosion has reshaped the cliffs over the past century." },
-  { word: "Habitat", topic: "Ecology", tagBg: "#e8f9e6", tagColor: "#22c55e", chinese: "栖息地", example: "Deforestation destroys the natural habitat of many species." },
-  { word: "Biodiversity", topic: "Ecology", tagBg: "#e8f9e6", tagColor: "#22c55e", chinese: "生物多样性", example: "The rainforest supports an extraordinary level of biodiversity." },
-  { word: "Cognition", topic: "Psychology", tagBg: "#e8f0ff", tagColor: "#3b82f6", chinese: "认知", example: "The study examined how sleep deprivation affects cognition." },
-  { word: "Perception", topic: "Psychology", tagBg: "#e8f0ff", tagColor: "#3b82f6", chinese: "感知；知觉", example: "Cultural background can shape a person's perception of time." },
-];
-
-export const TYPING_WORDS: TypingWord[] = [
-  { chinese: "挖掘；发掘（考古）", answer: "excavate" },
-  { chinese: "沉积物", answer: "sediment" },
-  { chinese: "栖息地", answer: "habitat" },
-  { chinese: "生物多样性", answer: "biodiversity" },
-  { chinese: "感知；知觉", answer: "perception" },
-];
 
 export const LISTENING_ANSWERS: Record<number, string> = {
   1: "northern",
@@ -84,9 +61,7 @@ export const SPEAKING_PART2_CARD = {
 };
 export const SPEAKING_PART3_Q = "Do you think traditional skills are becoming less important nowadays?";
 
-// AI feedback is fully mocked in the prototype and stays mocked here —
-// see BACKEND_PLAN.md section 5 for the pluggable ScoringProvider design
-// that will replace this once a real speech-scoring integration exists.
+// AI feedback is mocked and isolated behind the server scoring provider.
 export const SPEAKING_FEEDBACK_MOCK = {
   band: 6.5,
   subscores: [
@@ -104,7 +79,6 @@ export const SPEAKING_FEEDBACK_MOCK = {
 
 export const EXAM_DATE_STR = "2026-09-13";
 
-export const WEEKLY_XP_HISTORY_MOCK = [35, 60, 20, 75, 40, 55];
 export const WEEKLY_SESSIONS_MOCK = 8;
 
 export const SCHEDULE_META: Record<SkillKey, { icon: string; label: string }> = {
@@ -116,7 +90,6 @@ export const SCHEDULE_META: Record<SkillKey, { icon: string; label: string }> = 
   speaking: { icon: "🎤", label: "口语" },
   rest: { icon: "💤", label: "休息" },
 };
-export const SCHEDULE_ORDER: SkillKey[] = ["vocab", "typing", "listening", "reading", "writing", "speaking", "rest"];
 export const DEFAULT_WEEKLY_SCHEDULE: SkillKey[] = ["listening", "reading", "vocab", "writing", "speaking", "typing", "rest"];
 export const WEEKDAY_LABELS_CN = ["一", "二", "三", "四", "五", "六", "日"];
 
@@ -166,13 +139,6 @@ export const SCORING_INFO: Record<"listening" | "reading" | "writing" | "speakin
     tip: "整体流利度不错，但重复用词较多，尝试使用更丰富的从句结构会更有帮助。",
   },
 };
-
-export const INITIAL_TOPICS_DATA: TopicMastery[] = [
-  { name: "Archaeology", mastery: 72, color: "#8b5cf6" },
-  { name: "Geology", mastery: 45, color: "#f59e0b" },
-  { name: "Ecology", mastery: 88, color: "#22c55e" },
-  { name: "Psychology", mastery: 60, color: "#3b82f6" },
-];
 
 export const LISTENING_CATEGORIES: CategoryDrill[] = [
   { title: "信息定位 / 细节捕捉型", subtitle: "定位关键词，捕捉具体信息", accent: "#3b82f6" },

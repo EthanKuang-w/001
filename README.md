@@ -1,72 +1,68 @@
-# IELTS Prep — frontend (Next.js)
+# IELTS Study App
 
-This is the real, runnable frontend for the IELTS study app, ported from the
-design handoff prototype (`IELTS Study App.dc.html` / `README.md` in the
-parent `design_handoff_ielts_study_app` folder) into React/TypeScript per
-that handoff's instructions. The prototype file itself is **not** used at
-runtime — this is a from-scratch native implementation of the same screens,
-copy, design tokens, and interactions.
+一个基于 Next.js 14、React、TypeScript 和 Tailwind CSS 的模块化 IELTS 学习应用。
 
-## Running it locally
+当前版本采用本地优先架构：课程内容来自仓库内的静态数据，阅读词汇进度自动保存在浏览器 `localStorage`，不依赖数据库或账号系统。
 
-This project was written in a cloud sandbox that could not reach the npm
-registry, so dependencies have **not** been installed or verified here.
-Run these commands on your own machine:
+## 本地开发与验证
 
-```bash
+```powershell
 npm install
 npm run dev
 ```
 
-Then open http://localhost:3000.
+打开 http://localhost:3000。提交前可运行：
 
-## What's implemented
-
-All 9 routes / 16 screens from the design handoff:
-
-- `/` — Home
-- `/vocabulary` — flashcards (add `?mode=review` to study the missed-word deck)
-- `/typing` — spelling practice
-- `/listening` — book/test picker → exercise → results
-- `/reading` — book/test picker → IELTS-style exam UI → results
-- `/writing` — book/test picker → essay practice → results
-- `/speaking` — part/topic picker → recording + mock AI feedback
-- `/messages` — teacher messages / assignment submission / help-request flags
-- `/scoring` — target band + gap analysis
-- `/progress` — weekly schedule + topic mastery
-
-Content (vocab words, listening/reading/writing/speaking prompts, teacher
-messages) lives in `src/data/content.ts`, copied verbatim from the
-prototype. It is example/seed content only — see `BACKEND_PLAN.md` (in the
-parent folder) for how the real Cambridge 1-21 question bank should
-eventually replace it.
-
-## What's intentionally still a stub
-
-- **No backend / no persistence.** All state lives in a Zustand store
-  (`src/store/app-store.ts`) that resets on page reload — exactly like the
-  original prototype. This is the biggest thing left to do; see
-  `BACKEND_PLAN.md` for the planned data model and API surface.
-- **Speaking AI feedback is mocked** (`SPEAKING_FEEDBACK_MOCK` in
-  `src/data/content.ts`), labeled in the UI as "示例反馈 · API 待接入".
-- **Hearts and streaks were dropped from scope** per product decision —
-  they do not exist anywhere in this codebase (not just hidden in the UI).
-
-## Project layout
-
-```
-src/
-  app/                 Next.js App Router pages (one folder per route)
-  components/          Shared UI: Sidebar, RingChart, ResultsPanel, pickers...
-  data/content.ts       All seed content ported from the design handoff
-  lib/date.ts           Date/countdown helpers
-  lib/scoring.ts        Pure XP calculation rules (kept backend-portable)
-  store/app-store.ts    Cross-cutting in-memory app state (Zustand)
-  types.ts             Shared TypeScript types
+```powershell
+npm run typecheck
+npm test
+npm run build
 ```
 
-## Design tokens
+## 主要功能
 
-Colors, radii, shadows and the Nunito font from the handoff are wired into
-`tailwind.config.ts` — use the custom Tailwind classes there (`bg-ink`,
-`text-muted1`, `shadow-card`, etc.) rather than hardcoding new hex values.
+- `/`：首页与真实阅读词汇进度
+- `/vocabulary`：20 天阅读词汇辨认，每天 3 个阅读单元
+- `/typing`：每日单词听写与困难词义练习
+- `/listening`、`/reading`、`/writing`、`/speaking`：四项技能练习
+- `/messages`、`/scoring`、`/progress`：消息、评分和学习统计
+
+## 数据与持久化
+
+阅读词汇数据位于 `public/content/reading-vocabulary/`。学习位置、学生输入和“不认识”记录保存在当前浏览器的以下键中：
+
+```text
+ielts-reading-vocabulary-progress-v1
+ielts-reading-vocabulary-responses-v1
+```
+
+刷新、关闭浏览器或重启电脑后仍可恢复；不同设备之间不会自动同步。其他尚未持久化的演示功能使用 Zustand 或模拟 API 状态。
+
+## Windows 便携版
+
+```powershell
+npm run build
+powershell -ExecutionPolicy Bypass -File scripts/build-portable-release.ps1
+```
+
+输出位于 `release/IELTS-Study-App/`。只需复制这个文件夹；使用者双击 `Open-IELTS-App.cmd` 即可打开，不需要安装 Node.js 或数据库。`Close-IELTS-App.cmd` 用于关闭后台服务。
+
+## 项目结构
+
+```text
+src/app/          Next.js 路由薄入口
+src/features/     各学习功能的组件和状态逻辑
+src/components/   共享界面组件
+src/data/         演示内容与公共常量
+src/lib/          日期、评分等纯函数
+src/server/       Next.js API 使用的模拟服务
+public/content/   运行时读取的本地课程数据
+content-source/   原始 PDF、音频和题目素材，不参与运行
+scripts/          内容导入和便携版构建脚本
+```
+
+## 当前边界
+
+- 没有数据库、账号登录或跨设备同步。
+- 口语反馈目前是模拟评分。
+- `content-source/` 是原始材料存档，不会被运行中的应用读取。

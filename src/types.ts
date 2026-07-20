@@ -13,20 +13,6 @@ export type SkillKey =
 
 export type PracticeSkill = Exclude<SkillKey, "rest">;
 
-export interface VocabCard {
-  word: string;
-  topic: string;
-  tagBg: string;
-  tagColor: string;
-  chinese: string;
-  example: string;
-}
-
-export interface TypingWord {
-  chinese: string;
-  answer: string;
-}
-
 export interface ReadingQuestion {
   num: number;
   text: string;
@@ -80,12 +66,6 @@ export interface ScoringInfoEntry {
   dimensions?: ScoringDimension[];
   estimate: number;
   tip: string;
-}
-
-export interface TopicMastery {
-  name: string;
-  mastery: number;
-  color: string;
 }
 
 export interface ResultsContext {

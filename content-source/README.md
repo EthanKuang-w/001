@@ -1,12 +1,11 @@
 # content-source/
 
-Raw material you hand me before it becomes real rows in the database —
-Word/PDF docs with original questions + answer keys, listening audio, etc.
+Raw material used during content preparation — Word/PDF documents with
+original questions, answer keys, listening audio, and related assets.
 This folder is NOT read by the running app at runtime; it's just the
-staging area / paper trail for content ingestion. Once a set is imported,
-the actual data lives in Postgres (via prisma/seed.ts or a dedicated
-import script), and the runtime-servable audio copy lives under
-`public/audio/...` instead (see below).
+staging area and paper trail for content ingestion. Runtime-ready content
+must be generated into `public/content/...` or `public/audio/...` by a
+dedicated import script.
 
 ## Convention
 
@@ -35,10 +34,6 @@ whatever you have into the matching subfolder and tell me it's there.
 
 ## What happens after you drop files in here
 
-I read whatever's in the matching subfolder, map it onto the existing
-Prisma tables (`Test` / `ListeningQuestion` / `ReadingPassage` /
-`ReadingQuestion` / `WritingPrompt`), and for listening also copy the mp3
-into `public/audio/listening/book{N}-test{M}.mp3` so the Next.js app can
-actually serve and play it (`Test.audioUrl` gets set to that path). None of
-this requires you to do anything beyond dropping files in the right folder
-and telling me the book/test number.
+An import step reads the matching source folder, converts the material into
+the app's runtime JSON/assets, and places playable audio under `public/audio/`.
+The source files remain here only for verification and future re-imports.
