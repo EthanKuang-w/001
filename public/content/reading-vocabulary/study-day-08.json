@@ -1,0 +1,1406 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  8,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-22",
+                           "originalDay":  22,
+                           "title":  "语言交流",
+                           "category":  "语言",
+                           "chineseArticle":  [
+                                                  "语言是人类交流的基石。代词（pronoun）指代事物，动词（verb）描述动作，形容词（adjective）修饰特征，副词（adverb）限定程度——这些词与介词（preposition）、连词（conjunction）共同搭建起表达的框架，而复数（plural）形式让表述更精准。",
+                                                  "人们通过沟通（communicate）交换想法：有时是轻松的讨论（discussion），有时是激烈的辩论（debate）。辩论中，观点（contention）碰撞，有争议的（debatable）话题常引发深入思考。评论（comment）与评注（commentary）则像灯塔，帮人看清事件本质；协商（negotiate）则是解决分歧的智慧，让不同立场找到平衡。",
+                                                  "信息传播离不开媒体。记者（journalist）奔波采集素材，编辑（editor）打磨内容，打字员 （typist）精准录入，出版社（press）将文稿付梓出版（publish）。出版物（publication）不仅是文字的载体，更是思想的桥梁，传单（leaflet）、讲义（handout）则是轻便的传播工具，让信息触达更多人。",
+                                                  "传播者各有角色：评论员（commentator）解析热点，倡导者（exponent）推动理念，播音员（announcer）传递资讯，通信者（correspondent）带回远方故事。他们的工作让信息得以散布（disseminate），也让人们能预见（foresee）趋势、预期（anticipate）变化，而期待 （expectation）则驱动着更多人参与（participate）其中。",
+                                                  "交流不止于严肃议题。娱乐（entertain）与消遣（pastime）也是沟通的方式：闲聊（gossip）拉近距离，娱乐活动（entertainment）带来欢乐，休闲（recreation）让人放松，这些都让交流更富温度。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Language is the cornerstone of human communication. Pronouns refer to things, verbs describe actions, adjectives modify features, and adverbs limit degrees — these words, together with prepositions and conjunctions, build the framework of expression, while plural forms make statements more precise.",
+                                                  "People exchange ideas through communication: sometimes it\u0027s a relaxed discussion, sometimes a fierce debate. In debates, contentions collide, and debatable topics often trigger in-depth thinking. Comments and commentaries are like lighthouses, helping people see the essence of events; negotiation is the wisdom to resolve differences, allowing different positions to find balance.",
+                                                  "Information dissemination is inseparable from the media. Journalists rush to collect materials, editors polish the content, typists input accurately, and presses publish the manuscripts. Publications are not only carriers of words but also bridges of ideas. Leaflets and handouts are portable communication tools, allowing information to reach more people.",
+                                                  "Communicators have different roles: commentators analyze hot topics, exponents promote ideas, announcers deliver information, and correspondents bring back stories from afar. Their work enables information to be disseminated, and also allows people to foresee trends, anticipate changes, while expectations drive more people to participate.",
+                                                  "Communication is not limited to serious issues. Entertainment and pastime are also ways of communication: gossip draws people closer, entertainment brings joy, and recreation makes people relax — all these make communication more warm."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-22-001-plural",
+                                                  "canonicalWord":  "plural",
+                                                  "word":  "plural",
+                                                  "phonetic":  "ˈplʊərəl",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 复数；复数的",
+                                                  "meanings":  [
+                                                                   "复数",
+                                                                   "复数的"
+                                                               ],
+                                                  "englishContext":  "Pronouns refer to things, verbs describe actions, adjectives modify features, and adverbs limit degrees — these words, together with prepositions and conjunctions, build the framework of expression, while plural forms make statements more precise.",
+                                                  "chineseContext":  "语言是人类交流的基石。代词（pronoun）指代事物，动词（verb）描述动作，形容词（adjective）修饰特征，副词（adverb）限定程度——这些词与介词（preposition）、连词（conjunction）共同搭建起表达的框架，而复数（plural）形式让表述更精准。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-002-pronoun",
+                                                  "canonicalWord":  "pronoun",
+                                                  "word":  "pronoun",
+                                                  "phonetic":  "ˈprəʊnaʊn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 代词",
+                                                  "meanings":  [
+                                                                   "代词"
+                                                               ],
+                                                  "englishContext":  "Pronouns refer to things, verbs describe actions, adjectives modify features, and adverbs limit degrees — these words, together with prepositions and conjunctions, build the framework of expression, while plural forms make statements more precise.",
+                                                  "chineseContext":  "语言是人类交流的基石。代词（pronoun）指代事物，动词（verb）描述动作，形容词（adjective）修饰特征，副词（adverb）限定程度——这些词与介词（preposition）、连词（conjunction）共同搭建起表达的框架，而复数（plural）形式让表述更精准。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-003-verb",
+                                                  "canonicalWord":  "verb",
+                                                  "word":  "verb",
+                                                  "phonetic":  "vɜː b",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 动词",
+                                                  "meanings":  [
+                                                                   "动词"
+                                                               ],
+                                                  "englishContext":  "Pronouns refer to things, verbs describe actions, adjectives modify features, and adverbs limit degrees — these words, together with prepositions and conjunctions, build the framework of expression, while plural forms make statements more precise.",
+                                                  "chineseContext":  "语言是人类交流的基石。代词（pronoun）指代事物，动词（verb）描述动作，形容词（adjective）修饰特征，副词（adverb）限定程度——这些词与介词（preposition）、连词（conjunction）共同搭建起表达的框架，而复数（plural）形式让表述更精准。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-004-adjective",
+                                                  "canonicalWord":  "adjective",
+                                                  "word":  "adjective",
+                                                  "phonetic":  "ˈædʒɪktɪv",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 形容词",
+                                                  "meanings":  [
+                                                                   "形容词"
+                                                               ],
+                                                  "englishContext":  "Pronouns refer to things, verbs describe actions, adjectives modify features, and adverbs limit degrees — these words, together with prepositions and conjunctions, build the framework of expression, while plural forms make statements more precise.",
+                                                  "chineseContext":  "语言是人类交流的基石。代词（pronoun）指代事物，动词（verb）描述动作，形容词（adjective）修饰特征，副词（adverb）限定程度——这些词与介词（preposition）、连词（conjunction）共同搭建起表达的框架，而复数（plural）形式让表述更精准。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-005-adverb",
+                                                  "canonicalWord":  "adverb",
+                                                  "word":  "adverb",
+                                                  "phonetic":  "ˈædvɜː b",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 副词",
+                                                  "meanings":  [
+                                                                   "副词"
+                                                               ],
+                                                  "englishContext":  "Pronouns refer to things, verbs describe actions, adjectives modify features, and adverbs limit degrees — these words, together with prepositions and conjunctions, build the framework of expression, while plural forms make statements more precise.",
+                                                  "chineseContext":  "语言是人类交流的基石。代词（pronoun）指代事物，动词（verb）描述动作，形容词（adjective）修饰特征，副词（adverb）限定程度——这些词与介词（preposition）、连词（conjunction）共同搭建起表达的框架，而复数（plural）形式让表述更精准。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-006-preposition",
+                                                  "canonicalWord":  "preposition",
+                                                  "word":  "preposition",
+                                                  "phonetic":  "ˌprepəˈzɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 介词",
+                                                  "meanings":  [
+                                                                   "介词"
+                                                               ],
+                                                  "englishContext":  "Pronouns refer to things, verbs describe actions, adjectives modify features, and adverbs limit degrees — these words, together with prepositions and conjunctions, build the framework of expression, while plural forms make statements more precise.",
+                                                  "chineseContext":  "语言是人类交流的基石。代词（pronoun）指代事物，动词（verb）描述动作，形容词（adjective）修饰特征，副词（adverb）限定程度——这些词与介词（preposition）、连词（conjunction）共同搭建起表达的框架，而复数（plural）形式让表述更精准。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-007-conjunction",
+                                                  "canonicalWord":  "conjunction",
+                                                  "word":  "conjunction",
+                                                  "phonetic":  "kənˈdʒʌŋkʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 连词",
+                                                  "meanings":  [
+                                                                   "连词"
+                                                               ],
+                                                  "englishContext":  "Pronouns refer to things, verbs describe actions, adjectives modify features, and adverbs limit degrees — these words, together with prepositions and conjunctions, build the framework of expression, while plural forms make statements more precise.",
+                                                  "chineseContext":  "语言是人类交流的基石。代词（pronoun）指代事物，动词（verb）描述动作，形容词（adjective）修饰特征，副词（adverb）限定程度——这些词与介词（preposition）、连词（conjunction）共同搭建起表达的框架，而复数（plural）形式让表述更精准。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-008-communicate",
+                                                  "canonicalWord":  "communicate",
+                                                  "word":  "communicate",
+                                                  "phonetic":  "kəˈmjuː nɪkeɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 沟通，交流",
+                                                  "meanings":  [
+                                                                   "沟通，交流"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "人们通过沟通（communicate）交换想法：有时是轻松的讨论（discussion），有时是激烈的辩论（debate）。辩论中，观点（contention）碰撞，有争议的（debatable）话题常引发深入思考。评论（comment）与评注（commentary）则像灯塔，帮人看清事件本质；协商（negotiate）则是解决分歧的智慧，让不同立场找到平衡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-009-discussion",
+                                                  "canonicalWord":  "discussion",
+                                                  "word":  "discussion",
+                                                  "phonetic":  "dɪˈskʌʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 讨论",
+                                                  "meanings":  [
+                                                                   "讨论"
+                                                               ],
+                                                  "englishContext":  "People exchange ideas through communication: sometimes it\u0027s a relaxed discussion, sometimes a fierce debate.",
+                                                  "chineseContext":  "人们通过沟通（communicate）交换想法：有时是轻松的讨论（discussion），有时是激烈的辩论（debate）。辩论中，观点（contention）碰撞，有争议的（debatable）话题常引发深入思考。评论（comment）与评注（commentary）则像灯塔，帮人看清事件本质；协商（negotiate）则是解决分歧的智慧，让不同立场找到平衡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-010-debate",
+                                                  "canonicalWord":  "debate",
+                                                  "word":  "debate",
+                                                  "phonetic":  "dɪˈbeɪt",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 辩论",
+                                                  "meanings":  [
+                                                                   "辩论"
+                                                               ],
+                                                  "englishContext":  "People exchange ideas through communication: sometimes it\u0027s a relaxed discussion, sometimes a fierce debate.",
+                                                  "chineseContext":  "人们通过沟通（communicate）交换想法：有时是轻松的讨论（discussion），有时是激烈的辩论（debate）。辩论中，观点（contention）碰撞，有争议的（debatable）话题常引发深入思考。评论（comment）与评注（commentary）则像灯塔，帮人看清事件本质；协商（negotiate）则是解决分歧的智慧，让不同立场找到平衡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-011-contention",
+                                                  "canonicalWord":  "contention",
+                                                  "word":  "contention",
+                                                  "phonetic":  "kənˈtenʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 争论；观点",
+                                                  "meanings":  [
+                                                                   "争论",
+                                                                   "观点"
+                                                               ],
+                                                  "englishContext":  "In debates, contentions collide, and debatable topics often trigger in-depth thinking.",
+                                                  "chineseContext":  "人们通过沟通（communicate）交换想法：有时是轻松的讨论（discussion），有时是激烈的辩论（debate）。辩论中，观点（contention）碰撞，有争议的（debatable）话题常引发深入思考。评论（comment）与评注（commentary）则像灯塔，帮人看清事件本质；协商（negotiate）则是解决分歧的智慧，让不同立场找到平衡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-012-debatable",
+                                                  "canonicalWord":  "debatable",
+                                                  "word":  "debatable",
+                                                  "phonetic":  "dɪˈbeɪtəbl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 有争议的",
+                                                  "meanings":  [
+                                                                   "有争议的"
+                                                               ],
+                                                  "englishContext":  "In debates, contentions collide, and debatable topics often trigger in-depth thinking.",
+                                                  "chineseContext":  "人们通过沟通（communicate）交换想法：有时是轻松的讨论（discussion），有时是激烈的辩论（debate）。辩论中，观点（contention）碰撞，有争议的（debatable）话题常引发深入思考。评论（comment）与评注（commentary）则像灯塔，帮人看清事件本质；协商（negotiate）则是解决分歧的智慧，让不同立场找到平衡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-013-commentary",
+                                                  "canonicalWord":  "commentary",
+                                                  "word":  "commentary",
+                                                  "phonetic":  "ˈkɒməntri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 评论，评注",
+                                                  "meanings":  [
+                                                                   "评论，评注"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "人们通过沟通（communicate）交换想法：有时是轻松的讨论（discussion），有时是激烈的辩论（debate）。辩论中，观点（contention）碰撞，有争议的（debatable）话题常引发深入思考。评论（comment）与评注（commentary）则像灯塔，帮人看清事件本质；协商（negotiate）则是解决分歧的智慧，让不同立场找到平衡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-014-comment",
+                                                  "canonicalWord":  "comment",
+                                                  "word":  "comment",
+                                                  "phonetic":  "ˈkɒment",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 意见；发表意见",
+                                                  "meanings":  [
+                                                                   "意见",
+                                                                   "发表意见"
+                                                               ],
+                                                  "englishContext":  "Comments and commentaries are like lighthouses, helping people see the essence of events; negotiation is the wisdom to resolve differences, allowing different positions to find balance.",
+                                                  "chineseContext":  "人们通过沟通（communicate）交换想法：有时是轻松的讨论（discussion），有时是激烈的辩论（debate）。辩论中，观点（contention）碰撞，有争议的（debatable）话题常引发深入思考。评论（comment）与评注（commentary）则像灯塔，帮人看清事件本质；协商（negotiate）则是解决分歧的智慧，让不同立场找到平衡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-015-negotiate",
+                                                  "canonicalWord":  "negotiate",
+                                                  "word":  "negotiate",
+                                                  "phonetic":  "nɪˈɡəʊʃieɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 协商",
+                                                  "meanings":  [
+                                                                   "协商"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "人们通过沟通（communicate）交换想法：有时是轻松的讨论（discussion），有时是激烈的辩论（debate）。辩论中，观点（contention）碰撞，有争议的（debatable）话题常引发深入思考。评论（comment）与评注（commentary）则像灯塔，帮人看清事件本质；协商（negotiate）则是解决分歧的智慧，让不同立场找到平衡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-016-press",
+                                                  "canonicalWord":  "press",
+                                                  "word":  "press",
+                                                  "phonetic":  "pres",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 新闻界；出版社",
+                                                  "meanings":  [
+                                                                   "新闻界",
+                                                                   "出版社"
+                                                               ],
+                                                  "englishContext":  "Pronouns refer to things, verbs describe actions, adjectives modify features, and adverbs limit degrees — these words, together with prepositions and conjunctions, build the framework of expression, while plural forms make statements more precise.",
+                                                  "chineseContext":  "信息传播离不开媒体。记者（journalist）奔波采集素材，编辑（editor）打磨内容，打字员 （typist）精准录入，出版社（press）将文稿付梓出版（publish）。出版物（publication）不仅是文字的载体，更是思想的桥梁，传单（leaflet）、讲义（handout）则是轻便的传播工具，让信息触达更多人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-017-journalist",
+                                                  "canonicalWord":  "journalist",
+                                                  "word":  "journalist",
+                                                  "phonetic":  "ˈdʒɜː nəlɪst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 记者",
+                                                  "meanings":  [
+                                                                   "记者"
+                                                               ],
+                                                  "englishContext":  "Journalists rush to collect materials, editors polish the content, typists input accurately, and presses publish the manuscripts.",
+                                                  "chineseContext":  "信息传播离不开媒体。记者（journalist）奔波采集素材，编辑（editor）打磨内容，打字员 （typist）精准录入，出版社（press）将文稿付梓出版（publish）。出版物（publication）不仅是文字的载体，更是思想的桥梁，传单（leaflet）、讲义（handout）则是轻便的传播工具，让信息触达更多人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-018-editor",
+                                                  "canonicalWord":  "editor",
+                                                  "word":  "editor",
+                                                  "phonetic":  "ˈedɪtə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 编辑",
+                                                  "meanings":  [
+                                                                   "编辑"
+                                                               ],
+                                                  "englishContext":  "Journalists rush to collect materials, editors polish the content, typists input accurately, and presses publish the manuscripts.",
+                                                  "chineseContext":  "信息传播离不开媒体。记者（journalist）奔波采集素材，编辑（editor）打磨内容，打字员 （typist）精准录入，出版社（press）将文稿付梓出版（publish）。出版物（publication）不仅是文字的载体，更是思想的桥梁，传单（leaflet）、讲义（handout）则是轻便的传播工具，让信息触达更多人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-019-typist",
+                                                  "canonicalWord":  "typist",
+                                                  "word":  "typist",
+                                                  "phonetic":  "ˈtaɪpɪst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 打字员",
+                                                  "meanings":  [
+                                                                   "打字员"
+                                                               ],
+                                                  "englishContext":  "Journalists rush to collect materials, editors polish the content, typists input accurately, and presses publish the manuscripts.",
+                                                  "chineseContext":  "信息传播离不开媒体。记者（journalist）奔波采集素材，编辑（editor）打磨内容，打字员 （typist）精准录入，出版社（press）将文稿付梓出版（publish）。出版物（publication）不仅是文字的载体，更是思想的桥梁，传单（leaflet）、讲义（handout）则是轻便的传播工具，让信息触达更多人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-020-publish",
+                                                  "canonicalWord":  "publish",
+                                                  "word":  "publish",
+                                                  "phonetic":  "ˈpʌblɪʃ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 出版",
+                                                  "meanings":  [
+                                                                   "出版"
+                                                               ],
+                                                  "englishContext":  "Journalists rush to collect materials, editors polish the content, typists input accurately, and presses publish the manuscripts.",
+                                                  "chineseContext":  "信息传播离不开媒体。记者（journalist）奔波采集素材，编辑（editor）打磨内容，打字员 （typist）精准录入，出版社（press）将文稿付梓出版（publish）。出版物（publication）不仅是文字的载体，更是思想的桥梁，传单（leaflet）、讲义（handout）则是轻便的传播工具，让信息触达更多人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-021-publication",
+                                                  "canonicalWord":  "publication",
+                                                  "word":  "publication",
+                                                  "phonetic":  "ˌpʌblɪˈkeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 出版物；出版",
+                                                  "meanings":  [
+                                                                   "出版物",
+                                                                   "出版"
+                                                               ],
+                                                  "englishContext":  "Publications are not only carriers of words but also bridges of ideas.",
+                                                  "chineseContext":  "信息传播离不开媒体。记者（journalist）奔波采集素材，编辑（editor）打磨内容，打字员 （typist）精准录入，出版社（press）将文稿付梓出版（publish）。出版物（publication）不仅是文字的载体，更是思想的桥梁，传单（leaflet）、讲义（handout）则是轻便的传播工具，让信息触达更多人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-022-leaflet",
+                                                  "canonicalWord":  "leaflet",
+                                                  "word":  "leaflet",
+                                                  "phonetic":  "ˈliː flət",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 传单；散发传单",
+                                                  "meanings":  [
+                                                                   "传单",
+                                                                   "散发传单"
+                                                               ],
+                                                  "englishContext":  "Leaflets and handouts are portable communication tools, allowing information to reach more people.",
+                                                  "chineseContext":  "信息传播离不开媒体。记者（journalist）奔波采集素材，编辑（editor）打磨内容，打字员 （typist）精准录入，出版社（press）将文稿付梓出版（publish）。出版物（publication）不仅是文字的载体，更是思想的桥梁，传单（leaflet）、讲义（handout）则是轻便的传播工具，让信息触达更多人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-023-handout",
+                                                  "canonicalWord":  "handout",
+                                                  "word":  "handout",
+                                                  "phonetic":  "ˈhændaʊt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 传单；讲义",
+                                                  "meanings":  [
+                                                                   "传单",
+                                                                   "讲义"
+                                                               ],
+                                                  "englishContext":  "Leaflets and handouts are portable communication tools, allowing information to reach more people.",
+                                                  "chineseContext":  "信息传播离不开媒体。记者（journalist）奔波采集素材，编辑（editor）打磨内容，打字员 （typist）精准录入，出版社（press）将文稿付梓出版（publish）。出版物（publication）不仅是文字的载体，更是思想的桥梁，传单（leaflet）、讲义（handout）则是轻便的传播工具，让信息触达更多人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-024-commentator",
+                                                  "canonicalWord":  "commentator",
+                                                  "word":  "commentator",
+                                                  "phonetic":  "ˈkɒmənteɪtə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 评论员",
+                                                  "meanings":  [
+                                                                   "评论员"
+                                                               ],
+                                                  "englishContext":  "Communicators have different roles: commentators analyze hot topics, exponents promote ideas, announcers deliver information, and correspondents bring back stories from afar.",
+                                                  "chineseContext":  "传播者各有角色：评论员（commentator）解析热点，倡导者（exponent）推动理念，播音员（announcer）传递资讯，通信者（correspondent）带回远方故事。他们的工作让信息得以散布（disseminate），也让人们能预见（foresee）趋势、预期（anticipate）变化，而期待 （expectation）则驱动着更多人参与（participate）其中。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-025-exponent",
+                                                  "canonicalWord":  "exponent",
+                                                  "word":  "exponent",
+                                                  "phonetic":  "ɪkˈspəʊnənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 倡导者，阐述者",
+                                                  "meanings":  [
+                                                                   "倡导者，阐述者"
+                                                               ],
+                                                  "englishContext":  "Communicators have different roles: commentators analyze hot topics, exponents promote ideas, announcers deliver information, and correspondents bring back stories from afar.",
+                                                  "chineseContext":  "传播者各有角色：评论员（commentator）解析热点，倡导者（exponent）推动理念，播音员（announcer）传递资讯，通信者（correspondent）带回远方故事。他们的工作让信息得以散布（disseminate），也让人们能预见（foresee）趋势、预期（anticipate）变化，而期待 （expectation）则驱动着更多人参与（participate）其中。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-026-announcer",
+                                                  "canonicalWord":  "announcer",
+                                                  "word":  "announcer",
+                                                  "phonetic":  "əˈnaʊnsə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 播音员",
+                                                  "meanings":  [
+                                                                   "播音员"
+                                                               ],
+                                                  "englishContext":  "Communicators have different roles: commentators analyze hot topics, exponents promote ideas, announcers deliver information, and correspondents bring back stories from afar.",
+                                                  "chineseContext":  "传播者各有角色：评论员（commentator）解析热点，倡导者（exponent）推动理念，播音员（announcer）传递资讯，通信者（correspondent）带回远方故事。他们的工作让信息得以散布（disseminate），也让人们能预见（foresee）趋势、预期（anticipate）变化，而期待 （expectation）则驱动着更多人参与（participate）其中。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-027-correspondent",
+                                                  "canonicalWord":  "correspondent",
+                                                  "word":  "correspondent",
+                                                  "phonetic":  "ˌkɒrəˈ spɒndənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 通信者；记者",
+                                                  "meanings":  [
+                                                                   "通信者",
+                                                                   "记者"
+                                                               ],
+                                                  "englishContext":  "Communicators have different roles: commentators analyze hot topics, exponents promote ideas, announcers deliver information, and correspondents bring back stories from afar.",
+                                                  "chineseContext":  "传播者各有角色：评论员（commentator）解析热点，倡导者（exponent）推动理念，播音员（announcer）传递资讯，通信者（correspondent）带回远方故事。他们的工作让信息得以散布（disseminate），也让人们能预见（foresee）趋势、预期（anticipate）变化，而期待 （expectation）则驱动着更多人参与（participate）其中。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-028-disseminate",
+                                                  "canonicalWord":  "disseminate",
+                                                  "word":  "disseminate",
+                                                  "phonetic":  "dɪˈsemɪneɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 散布，传播",
+                                                  "meanings":  [
+                                                                   "散布，传播"
+                                                               ],
+                                                  "englishContext":  "Their work enables information to be disseminated, and also allows people to foresee trends, anticipate changes, while expectations drive more people to participate.",
+                                                  "chineseContext":  "传播者各有角色：评论员（commentator）解析热点，倡导者（exponent）推动理念，播音员（announcer）传递资讯，通信者（correspondent）带回远方故事。他们的工作让信息得以散布（disseminate），也让人们能预见（foresee）趋势、预期（anticipate）变化，而期待 （expectation）则驱动着更多人参与（participate）其中。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-029-foresee",
+                                                  "canonicalWord":  "foresee",
+                                                  "word":  "foresee",
+                                                  "phonetic":  "fɔː ˈsiː",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 预见",
+                                                  "meanings":  [
+                                                                   "预见"
+                                                               ],
+                                                  "englishContext":  "Their work enables information to be disseminated, and also allows people to foresee trends, anticipate changes, while expectations drive more people to participate.",
+                                                  "chineseContext":  "传播者各有角色：评论员（commentator）解析热点，倡导者（exponent）推动理念，播音员（announcer）传递资讯，通信者（correspondent）带回远方故事。他们的工作让信息得以散布（disseminate），也让人们能预见（foresee）趋势、预期（anticipate）变化，而期待 （expectation）则驱动着更多人参与（participate）其中。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-030-anticipate",
+                                                  "canonicalWord":  "anticipate",
+                                                  "word":  "anticipate",
+                                                  "phonetic":  "ænˈtɪsɪpeɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 预期",
+                                                  "meanings":  [
+                                                                   "预期"
+                                                               ],
+                                                  "englishContext":  "Their work enables information to be disseminated, and also allows people to foresee trends, anticipate changes, while expectations drive more people to participate.",
+                                                  "chineseContext":  "传播者各有角色：评论员（commentator）解析热点，倡导者（exponent）推动理念，播音员（announcer）传递资讯，通信者（correspondent）带回远方故事。他们的工作让信息得以散布（disseminate），也让人们能预见（foresee）趋势、预期（anticipate）变化，而期待 （expectation）则驱动着更多人参与（participate）其中。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-031-expect",
+                                                  "canonicalWord":  "expect",
+                                                  "word":  "expect",
+                                                  "phonetic":  "ɪkˈspekt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 预料",
+                                                  "meanings":  [
+                                                                   "预料"
+                                                               ],
+                                                  "englishContext":  "Their work enables information to be disseminated, and also allows people to foresee trends, anticipate changes, while expectations drive more people to participate.",
+                                                  "chineseContext":  "传播者各有角色：评论员（commentator）解析热点，倡导者（exponent）推动理念，播音员（announcer）传递资讯，通信者（correspondent）带回远方故事。他们的工作让信息得以散布（disseminate），也让人们能预见（foresee）趋势、预期（anticipate）变化，而期待 （expectation）则驱动着更多人参与（participate）其中。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-032-participate",
+                                                  "canonicalWord":  "participate",
+                                                  "word":  "participate",
+                                                  "phonetic":  "pɑː ˈtɪsɪpeɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 参与",
+                                                  "meanings":  [
+                                                                   "参与"
+                                                               ],
+                                                  "englishContext":  "Their work enables information to be disseminated, and also allows people to foresee trends, anticipate changes, while expectations drive more people to participate.",
+                                                  "chineseContext":  "传播者各有角色：评论员（commentator）解析热点，倡导者（exponent）推动理念，播音员（announcer）传递资讯，通信者（correspondent）带回远方故事。他们的工作让信息得以散布（disseminate），也让人们能预见（foresee）趋势、预期（anticipate）变化，而期待 （expectation）则驱动着更多人参与（participate）其中。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-033-entertain",
+                                                  "canonicalWord":  "entertain",
+                                                  "word":  "entertain",
+                                                  "phonetic":  "ˌentəˈteɪn",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 娱乐；招待",
+                                                  "meanings":  [
+                                                                   "娱乐",
+                                                                   "招待"
+                                                               ],
+                                                  "englishContext":  "Entertainment and pastime are also ways of communication: gossip draws people closer, entertainment brings joy, and recreation makes people relax — all these make communication more warm.",
+                                                  "chineseContext":  "交流不止于严肃议题。娱乐（entertain）与消遣（pastime）也是沟通的方式：闲聊（gossip）拉近距离，娱乐活动（entertainment）带来欢乐，休闲（recreation）让人放松，这些都让交流更富温度。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-034-pastime",
+                                                  "canonicalWord":  "pastime",
+                                                  "word":  "pastime",
+                                                  "phonetic":  "ˈpɑː staɪm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 消遣",
+                                                  "meanings":  [
+                                                                   "消遣"
+                                                               ],
+                                                  "englishContext":  "Entertainment and pastime are also ways of communication: gossip draws people closer, entertainment brings joy, and recreation makes people relax — all these make communication more warm.",
+                                                  "chineseContext":  "交流不止于严肃议题。娱乐（entertain）与消遣（pastime）也是沟通的方式：闲聊（gossip）拉近距离，娱乐活动（entertainment）带来欢乐，休闲（recreation）让人放松，这些都让交流更富温度。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-035-recreation",
+                                                  "canonicalWord":  "recreation",
+                                                  "word":  "recreation",
+                                                  "phonetic":  "ˌrekriˈeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 休闲，娱乐",
+                                                  "meanings":  [
+                                                                   "休闲，娱乐"
+                                                               ],
+                                                  "englishContext":  "Entertainment and pastime are also ways of communication: gossip draws people closer, entertainment brings joy, and recreation makes people relax — all these make communication more warm.",
+                                                  "chineseContext":  "交流不止于严肃议题。娱乐（entertain）与消遣（pastime）也是沟通的方式：闲聊（gossip）拉近距离，娱乐活动（entertainment）带来欢乐，休闲（recreation）让人放松，这些都让交流更富温度。"
+                                              },
+                                              {
+                                                  "id":  "source-day-22-036-gossip",
+                                                  "canonicalWord":  "gossip",
+                                                  "word":  "gossip",
+                                                  "phonetic":  "ˈɡɒsɪp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 闲聊；流言蜚语",
+                                                  "meanings":  [
+                                                                   "闲聊",
+                                                                   "流言蜚语"
+                                                               ],
+                                                  "englishContext":  "Entertainment and pastime are also ways of communication: gossip draws people closer, entertainment brings joy, and recreation makes people relax — all these make communication more warm.",
+                                                  "chineseContext":  "交流不止于严肃议题。娱乐（entertain）与消遣（pastime）也是沟通的方式：闲聊（gossip）拉近距离，娱乐活动（entertainment）带来欢乐，休闲（recreation）让人放松，这些都让交流更富温度。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-23",
+                           "originalDay":  23,
+                           "title":  "多元艺术",
+                           "category":  "娱乐",
+                           "chineseArticle":  [
+                                                  "艺术是人类精神的镜子，折射出万千姿态。从戏剧的跌宕到音乐的流淌，从画笔的勾勒到雕塑的凝固，每一种形式都藏着独特的美。",
+                                                  "戏剧（drama）的世界充满张力。演员们在舞台（stage）上诠释着不同角色（role），从喜剧（comedy）的轻松到悲剧（tragedy）的沉重，每一幕场景（scene）都经过反复排练（rehearsal）。他们模仿（imitate）生活的细节，甚至戏仿（mimic）经典桥段，用富有戏剧性的（dramatic）表演（perform）打动观众。马戏团（circus）则是另一种热闹的舞台，小丑模拟（simulate）夸张的表情，杂技演员展现惊人技艺，为人们带来别样欢乐。",
+                                                  "音乐是流动的诗。交响乐团（orchestra）奏响交响乐（symphony），小提琴（violin）的悠扬、大提琴（cello）的厚重、小号（trumpet）的嘹亮交织成动人旋律。音乐会（concert）上，独奏（solo）者用乐器诉说情感，抒情的（lyric）曲调（tune）伴着节奏（rhythm）起伏，让听众沉浸其中。芭蕾舞（ballet）与歌剧（opera）更是视听的盛宴（feast），舞者的身姿与歌手的唱腔，共同编织出梦幻的艺术图景。",
+                                                  "视觉艺术定格瞬间的美。美术馆（gallery）里，展览（exhibition）着各式作品：肖像（portrait）画细腻描绘人物神态，素描（sketch）用简单线条勾勒轮廓，雕塑（sculpture）经工匠（craftsman）精心雕琢（carve），展现立体之美。摄影师用镜头捕捉光影，画家则用色彩描绘（depict）世界，每一件作品都凝结着创作者的审美（aesthetic）与匠心（craft）。",
+                                                  "艺术从不孤绝。人们通过艺术达成共识（consensus），即便偶有关于作品的传闻（rumour），也难掩其传递的力量。无论是动画片（animation）的童真，还是音乐剧（musical）的活力，艺术始终以多元的姿态，丰富着生活的肌理。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Art is a mirror of the human spirit, reflecting thousands of gestures. From the ups and downs of drama to the flow of music, from the outline of a paintbrush to the solidification of sculpture, each form holds a unique beauty.",
+                                                  "The world of drama is full of tension. Actors interpret different roles on the stage, from the lightness of comedy to the heaviness of tragedy. Every scene is repeatedly rehearsed. They imitate the details of life, even mimic classic plots, and move the audience with dramatic performances. The circus is another lively stage, where clowns simulate exaggerated expressions and acrobats show amazing skills, bringing people different kinds of joy.",
+                                                  "Music is a flowing poem. Orchestras play symphonies, with the melodiousness of violins, the depth of cellos, and the loudness of trumpets interweaving into touching melodies. At concerts, soloists express emotions through their instruments, and lyrical tunes rise and fall with rhythm, immersing the audience. Ballet and opera are even more audio-visual feasts; the postures of dancers and the singing of singers together weave a dreamlike artistic picture.",
+                                                  "Visual art freezes the beauty of moments. In galleries, various works are on exhibition: portrait paintings depict characters\u0027 expressions delicately, sketches outline contours with simple lines, and sculptures are carefully carved by craftsmen to show three-dimensional beauty. Photographers capture light and shadow with their lenses, while painters depict the world with colors. Every work condenses the creator\u0027s aesthetic and craftsmanship.",
+                                                  "Art is never isolated. People reach a consensus through art, and even if there are occasional rumours about works, they cannot hide the power they convey. Whether it is the innocence of animation or the vitality of musicals, art has always enriched the texture of life with diverse forms."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-23-001-rumour",
+                                                  "canonicalWord":  "rumour",
+                                                  "word":  "rumour",
+                                                  "phonetic":  "ˈ ru ː mə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 谣言， 传闻 （=rumor）",
+                                                  "meanings":  [
+                                                                   "谣言， 传闻 （=rumor）"
+                                                               ],
+                                                  "englishContext":  "People reach a consensus through art, and even if there are occasional rumours about works, they cannot hide the power they convey.",
+                                                  "chineseContext":  "艺术从不孤绝。人们通过艺术达成共识（consensus），即便偶有关于作品的传闻（rumour），也难掩其传递的力量。无论是动画片（animation）的童真，还是音乐剧（musical）的活力，艺术始终以多元的姿态，丰富着生活的肌理。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-002-consensus",
+                                                  "canonicalWord":  "consensus",
+                                                  "word":  "consensus",
+                                                  "phonetic":  "kənˈsensəs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 共识，一致的意见",
+                                                  "meanings":  [
+                                                                   "共识，一致的意见"
+                                                               ],
+                                                  "englishContext":  "People reach a consensus through art, and even if there are occasional rumours about works, they cannot hide the power they convey.",
+                                                  "chineseContext":  "艺术从不孤绝。人们通过艺术达成共识（consensus），即便偶有关于作品的传闻（rumour），也难掩其传递的力量。无论是动画片（animation）的童真，还是音乐剧（musical）的活力，艺术始终以多元的姿态，丰富着生活的肌理。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-003-feast",
+                                                  "canonicalWord":  "feast",
+                                                  "word":  "feast",
+                                                  "phonetic":  "fiː st",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 盛宴；（宗教）节日",
+                                                  "meanings":  [
+                                                                   "盛宴",
+                                                                   "（宗教）节日"
+                                                               ],
+                                                  "englishContext":  "Ballet and opera are even more audio-visual feasts; the postures of dancers and the singing of singers together weave a dreamlike artistic picture.",
+                                                  "chineseContext":  "音乐是流动的诗。交响乐团（orchestra）奏响交响乐（symphony），小提琴（violin）的悠扬、大提琴（cello）的厚重、小号（trumpet）的嘹亮交织成动人旋律。音乐会（concert）上，独奏（solo）者用乐器诉说情感，抒情的（lyric）曲调（tune）伴着节奏（rhythm）起伏，让听众沉浸其中。芭蕾舞（ballet）与歌剧（opera）更是视听的盛宴（feast），舞者的身姿与歌手的唱腔，共同编织出梦幻的艺术图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-004-programme",
+                                                  "canonicalWord":  "programme",
+                                                  "word":  "programme",
+                                                  "phonetic":  "ˈprəʊɡræm",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 节目；计划；为……设定程序",
+                                                  "meanings":  [
+                                                                   "节目",
+                                                                   "计划",
+                                                                   "为……设定程序"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-23-005-rehearsal",
+                                                  "canonicalWord":  "rehearsal",
+                                                  "word":  "rehearsal",
+                                                  "phonetic":  "rɪˈhɜː sl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 排练",
+                                                  "meanings":  [
+                                                                   "排练"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "戏剧（drama）的世界充满张力。演员们在舞台（stage）上诠释着不同角色（role），从喜剧（comedy）的轻松到悲剧（tragedy）的沉重，每一幕场景（scene）都经过反复排练（rehearsal）。他们模仿（imitate）生活的细节，甚至戏仿（mimic）经典桥段，用富有戏剧性的（dramatic）表演（perform）打动观众。马戏团（circus）则是另一种热闹的舞台，小丑模拟（simulate）夸张的表情，杂技演员展现惊人技艺，为人们带来别样欢乐。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-006-perform",
+                                                  "canonicalWord":  "perform",
+                                                  "word":  "perform",
+                                                  "phonetic":  "pəˈfɔː m",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 表演，演出",
+                                                  "meanings":  [
+                                                                   "表演，演出"
+                                                               ],
+                                                  "englishContext":  "They imitate the details of life, even mimic classic plots, and move the audience with dramatic performances.",
+                                                  "chineseContext":  "戏剧（drama）的世界充满张力。演员们在舞台（stage）上诠释着不同角色（role），从喜剧（comedy）的轻松到悲剧（tragedy）的沉重，每一幕场景（scene）都经过反复排练（rehearsal）。他们模仿（imitate）生活的细节，甚至戏仿（mimic）经典桥段，用富有戏剧性的（dramatic）表演（perform）打动观众。马戏团（circus）则是另一种热闹的舞台，小丑模拟（simulate）夸张的表情，杂技演员展现惊人技艺，为人们带来别样欢乐。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-007-imitate",
+                                                  "canonicalWord":  "imitate",
+                                                  "word":  "imitate",
+                                                  "phonetic":  "ˈɪmɪteɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 模仿，效仿",
+                                                  "meanings":  [
+                                                                   "模仿，效仿"
+                                                               ],
+                                                  "englishContext":  "They imitate the details of life, even mimic classic plots, and move the audience with dramatic performances.",
+                                                  "chineseContext":  "戏剧（drama）的世界充满张力。演员们在舞台（stage）上诠释着不同角色（role），从喜剧（comedy）的轻松到悲剧（tragedy）的沉重，每一幕场景（scene）都经过反复排练（rehearsal）。他们模仿（imitate）生活的细节，甚至戏仿（mimic）经典桥段，用富有戏剧性的（dramatic）表演（perform）打动观众。马戏团（circus）则是另一种热闹的舞台，小丑模拟（simulate）夸张的表情，杂技演员展现惊人技艺，为人们带来别样欢乐。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-008-mimic",
+                                                  "canonicalWord":  "mimic",
+                                                  "word":  "mimic",
+                                                  "phonetic":  "ˈmɪmɪk",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 模仿；戏仿",
+                                                  "meanings":  [
+                                                                   "模仿",
+                                                                   "戏仿"
+                                                               ],
+                                                  "englishContext":  "They imitate the details of life, even mimic classic plots, and move the audience with dramatic performances.",
+                                                  "chineseContext":  "戏剧（drama）的世界充满张力。演员们在舞台（stage）上诠释着不同角色（role），从喜剧（comedy）的轻松到悲剧（tragedy）的沉重，每一幕场景（scene）都经过反复排练（rehearsal）。他们模仿（imitate）生活的细节，甚至戏仿（mimic）经典桥段，用富有戏剧性的（dramatic）表演（perform）打动观众。马戏团（circus）则是另一种热闹的舞台，小丑模拟（simulate）夸张的表情，杂技演员展现惊人技艺，为人们带来别样欢乐。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-009-simulate",
+                                                  "canonicalWord":  "simulate",
+                                                  "word":  "simulate",
+                                                  "phonetic":  "ˈsɪmjuleɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 模拟；假装",
+                                                  "meanings":  [
+                                                                   "模拟",
+                                                                   "假装"
+                                                               ],
+                                                  "englishContext":  "The circus is another lively stage, where clowns simulate exaggerated expressions and acrobats show amazing skills, bringing people different kinds of joy.",
+                                                  "chineseContext":  "戏剧（drama）的世界充满张力。演员们在舞台（stage）上诠释着不同角色（role），从喜剧（comedy）的轻松到悲剧（tragedy）的沉重，每一幕场景（scene）都经过反复排练（rehearsal）。他们模仿（imitate）生活的细节，甚至戏仿（mimic）经典桥段，用富有戏剧性的（dramatic）表演（perform）打动观众。马戏团（circus）则是另一种热闹的舞台，小丑模拟（simulate）夸张的表情，杂技演员展现惊人技艺，为人们带来别样欢乐。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-010-circus",
+                                                  "canonicalWord":  "circus",
+                                                  "word":  "circus",
+                                                  "phonetic":  "ˈsɜː kəs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 马戏团；圆形广场",
+                                                  "meanings":  [
+                                                                   "马戏团",
+                                                                   "圆形广场"
+                                                               ],
+                                                  "englishContext":  "The circus is another lively stage, where clowns simulate exaggerated expressions and acrobats show amazing skills, bringing people different kinds of joy.",
+                                                  "chineseContext":  "戏剧（drama）的世界充满张力。演员们在舞台（stage）上诠释着不同角色（role），从喜剧（comedy）的轻松到悲剧（tragedy）的沉重，每一幕场景（scene）都经过反复排练（rehearsal）。他们模仿（imitate）生活的细节，甚至戏仿（mimic）经典桥段，用富有戏剧性的（dramatic）表演（perform）打动观众。马戏团（circus）则是另一种热闹的舞台，小丑模拟（simulate）夸张的表情，杂技演员展现惊人技艺，为人们带来别样欢乐。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-011-drama",
+                                                  "canonicalWord":  "drama",
+                                                  "word":  "drama",
+                                                  "phonetic":  "ˈdrɑː mə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 戏，剧；戏剧艺术",
+                                                  "meanings":  [
+                                                                   "戏，剧",
+                                                                   "戏剧艺术"
+                                                               ],
+                                                  "englishContext":  "From the ups and downs of drama to the flow of music, from the outline of a paintbrush to the solidification of sculpture, each form holds a unique beauty.",
+                                                  "chineseContext":  "戏剧（drama）的世界充满张力。演员们在舞台（stage）上诠释着不同角色（role），从喜剧（comedy）的轻松到悲剧（tragedy）的沉重，每一幕场景（scene）都经过反复排练（rehearsal）。他们模仿（imitate）生活的细节，甚至戏仿（mimic）经典桥段，用富有戏剧性的（dramatic）表演（perform）打动观众。马戏团（circus）则是另一种热闹的舞台，小丑模拟（simulate）夸张的表情，杂技演员展现惊人技艺，为人们带来别样欢乐。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-012-dramatic",
+                                                  "canonicalWord":  "dramatic",
+                                                  "word":  "dramatic",
+                                                  "phonetic":  "drəˈmætɪk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 戏剧性的",
+                                                  "meanings":  [
+                                                                   "戏剧性的"
+                                                               ],
+                                                  "englishContext":  "They imitate the details of life, even mimic classic plots, and move the audience with dramatic performances.",
+                                                  "chineseContext":  "戏剧（drama）的世界充满张力。演员们在舞台（stage）上诠释着不同角色（role），从喜剧（comedy）的轻松到悲剧（tragedy）的沉重，每一幕场景（scene）都经过反复排练（rehearsal）。他们模仿（imitate）生活的细节，甚至戏仿（mimic）经典桥段，用富有戏剧性的（dramatic）表演（perform）打动观众。马戏团（circus）则是另一种热闹的舞台，小丑模拟（simulate）夸张的表情，杂技演员展现惊人技艺，为人们带来别样欢乐。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-013-concert",
+                                                  "canonicalWord":  "concert",
+                                                  "word":  "concert",
+                                                  "phonetic":  "ˈkɒnsət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 音乐会",
+                                                  "meanings":  [
+                                                                   "音乐会"
+                                                               ],
+                                                  "englishContext":  "At concerts, soloists express emotions through their instruments, and lyrical tunes rise and fall with rhythm, immersing the audience.",
+                                                  "chineseContext":  "音乐是流动的诗。交响乐团（orchestra）奏响交响乐（symphony），小提琴（violin）的悠扬、大提琴（cello）的厚重、小号（trumpet）的嘹亮交织成动人旋律。音乐会（concert）上，独奏（solo）者用乐器诉说情感，抒情的（lyric）曲调（tune）伴着节奏（rhythm）起伏，让听众沉浸其中。芭蕾舞（ballet）与歌剧（opera）更是视听的盛宴（feast），舞者的身姿与歌手的唱腔，共同编织出梦幻的艺术图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-014-symphony",
+                                                  "canonicalWord":  "symphony",
+                                                  "word":  "symphony",
+                                                  "phonetic":  "ˈsɪmfəni",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 交响乐",
+                                                  "meanings":  [
+                                                                   "交响乐"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "音乐是流动的诗。交响乐团（orchestra）奏响交响乐（symphony），小提琴（violin）的悠扬、大提琴（cello）的厚重、小号（trumpet）的嘹亮交织成动人旋律。音乐会（concert）上，独奏（solo）者用乐器诉说情感，抒情的（lyric）曲调（tune）伴着节奏（rhythm）起伏，让听众沉浸其中。芭蕾舞（ballet）与歌剧（opera）更是视听的盛宴（feast），舞者的身姿与歌手的唱腔，共同编织出梦幻的艺术图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-015-orchestra",
+                                                  "canonicalWord":  "orchestra",
+                                                  "word":  "orchestra",
+                                                  "phonetic":  "ˈɔː kɪstrə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 管弦乐队",
+                                                  "meanings":  [
+                                                                   "管弦乐队"
+                                                               ],
+                                                  "englishContext":  "Orchestras play symphonies, with the melodiousness of violins, the depth of cellos, and the loudness of trumpets interweaving into touching melodies.",
+                                                  "chineseContext":  "音乐是流动的诗。交响乐团（orchestra）奏响交响乐（symphony），小提琴（violin）的悠扬、大提琴（cello）的厚重、小号（trumpet）的嘹亮交织成动人旋律。音乐会（concert）上，独奏（solo）者用乐器诉说情感，抒情的（lyric）曲调（tune）伴着节奏（rhythm）起伏，让听众沉浸其中。芭蕾舞（ballet）与歌剧（opera）更是视听的盛宴（feast），舞者的身姿与歌手的唱腔，共同编织出梦幻的艺术图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-016-ballet",
+                                                  "canonicalWord":  "ballet",
+                                                  "word":  "ballet",
+                                                  "phonetic":  "ˈbæleɪ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 芭蕾舞；芭蕾舞剧",
+                                                  "meanings":  [
+                                                                   "芭蕾舞",
+                                                                   "芭蕾舞剧"
+                                                               ],
+                                                  "englishContext":  "Ballet and opera are even more audio-visual feasts; the postures of dancers and the singing of singers together weave a dreamlike artistic picture.",
+                                                  "chineseContext":  "音乐是流动的诗。交响乐团（orchestra）奏响交响乐（symphony），小提琴（violin）的悠扬、大提琴（cello）的厚重、小号（trumpet）的嘹亮交织成动人旋律。音乐会（concert）上，独奏（solo）者用乐器诉说情感，抒情的（lyric）曲调（tune）伴着节奏（rhythm）起伏，让听众沉浸其中。芭蕾舞（ballet）与歌剧（opera）更是视听的盛宴（feast），舞者的身姿与歌手的唱腔，共同编织出梦幻的艺术图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-017-opera",
+                                                  "canonicalWord":  "opera",
+                                                  "word":  "opera",
+                                                  "phonetic":  "ˈɒprə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 歌剧",
+                                                  "meanings":  [
+                                                                   "歌剧"
+                                                               ],
+                                                  "englishContext":  "Ballet and opera are even more audio-visual feasts; the postures of dancers and the singing of singers together weave a dreamlike artistic picture.",
+                                                  "chineseContext":  "音乐是流动的诗。交响乐团（orchestra）奏响交响乐（symphony），小提琴（violin）的悠扬、大提琴（cello）的厚重、小号（trumpet）的嘹亮交织成动人旋律。音乐会（concert）上，独奏（solo）者用乐器诉说情感，抒情的（lyric）曲调（tune）伴着节奏（rhythm）起伏，让听众沉浸其中。芭蕾舞（ballet）与歌剧（opera）更是视听的盛宴（feast），舞者的身姿与歌手的唱腔，共同编织出梦幻的艺术图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-018-comedy",
+                                                  "canonicalWord":  "comedy",
+                                                  "word":  "comedy",
+                                                  "phonetic":  "ˈkɒmədi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 喜剧",
+                                                  "meanings":  [
+                                                                   "喜剧"
+                                                               ],
+                                                  "englishContext":  "Actors interpret different roles on the stage, from the lightness of comedy to the heaviness of tragedy.",
+                                                  "chineseContext":  "戏剧（drama）的世界充满张力。演员们在舞台（stage）上诠释着不同角色（role），从喜剧（comedy）的轻松到悲剧（tragedy）的沉重，每一幕场景（scene）都经过反复排练（rehearsal）。他们模仿（imitate）生活的细节，甚至戏仿（mimic）经典桥段，用富有戏剧性的（dramatic）表演（perform）打动观众。马戏团（circus）则是另一种热闹的舞台，小丑模拟（simulate）夸张的表情，杂技演员展现惊人技艺，为人们带来别样欢乐。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-019-tragedy",
+                                                  "canonicalWord":  "tragedy",
+                                                  "word":  "tragedy",
+                                                  "phonetic":  "ˈtrædʒədi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 悲剧；悲惨的事",
+                                                  "meanings":  [
+                                                                   "悲剧",
+                                                                   "悲惨的事"
+                                                               ],
+                                                  "englishContext":  "Actors interpret different roles on the stage, from the lightness of comedy to the heaviness of tragedy.",
+                                                  "chineseContext":  "戏剧（drama）的世界充满张力。演员们在舞台（stage）上诠释着不同角色（role），从喜剧（comedy）的轻松到悲剧（tragedy）的沉重，每一幕场景（scene）都经过反复排练（rehearsal）。他们模仿（imitate）生活的细节，甚至戏仿（mimic）经典桥段，用富有戏剧性的（dramatic）表演（perform）打动观众。马戏团（circus）则是另一种热闹的舞台，小丑模拟（simulate）夸张的表情，杂技演员展现惊人技艺，为人们带来别样欢乐。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-020-animation",
+                                                  "canonicalWord":  "animation",
+                                                  "word":  "animation",
+                                                  "phonetic":  "ˌænɪˈmeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 动画片，生气",
+                                                  "meanings":  [
+                                                                   "动画片，生气"
+                                                               ],
+                                                  "englishContext":  "Whether it is the innocence of animation or the vitality of musicals, art has always enriched the texture of life with diverse forms.",
+                                                  "chineseContext":  "艺术从不孤绝。人们通过艺术达成共识（consensus），即便偶有关于作品的传闻（rumour），也难掩其传递的力量。无论是动画片（animation）的童真，还是音乐剧（musical）的活力，艺术始终以多元的姿态，丰富着生活的肌理。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-021-artistic",
+                                                  "canonicalWord":  "artistic",
+                                                  "word":  "artistic",
+                                                  "phonetic":  "ɑː ˈtɪstɪk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 艺术的",
+                                                  "meanings":  [
+                                                                   "艺术的"
+                                                               ],
+                                                  "englishContext":  "Ballet and opera are even more audio-visual feasts; the postures of dancers and the singing of singers together weave a dreamlike artistic picture.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-23-022-craftsman",
+                                                  "canonicalWord":  "craftsman",
+                                                  "word":  "craftsman",
+                                                  "phonetic":  "ˈkrɑː ftsmən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 工匠，工艺师",
+                                                  "meanings":  [
+                                                                   "工匠，工艺师"
+                                                               ],
+                                                  "englishContext":  "Every work condenses the creator\u0027s aesthetic and craftsmanship.",
+                                                  "chineseContext":  "视觉艺术定格瞬间的美。美术馆（gallery）里，展览（exhibition）着各式作品：肖像（portrait）画细腻描绘人物神态，素描（sketch）用简单线条勾勒轮廓，雕塑（sculpture）经工匠（craftsman）精心雕琢（carve），展现立体之美。摄影师用镜头捕捉光影，画家则用色彩描绘（depict）世界，每一件作品都凝结着创作者的审美（aesthetic）与匠心（craft）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-023-craft",
+                                                  "canonicalWord":  "craft",
+                                                  "word":  "craft",
+                                                  "phonetic":  "krɑː ft",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 工艺；精心制作",
+                                                  "meanings":  [
+                                                                   "工艺",
+                                                                   "精心制作"
+                                                               ],
+                                                  "englishContext":  "In galleries, various works are on exhibition: portrait paintings depict characters\u0027 expressions delicately, sketches outline contours with simple lines, and sculptures are carefully carved by craftsmen to show three-dimensional beauty.",
+                                                  "chineseContext":  "视觉艺术定格瞬间的美。美术馆（gallery）里，展览（exhibition）着各式作品：肖像（portrait）画细腻描绘人物神态，素描（sketch）用简单线条勾勒轮廓，雕塑（sculpture）经工匠（craftsman）精心雕琢（carve），展现立体之美。摄影师用镜头捕捉光影，画家则用色彩描绘（depict）世界，每一件作品都凝结着创作者的审美（aesthetic）与匠心（craft）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-024-role",
+                                                  "canonicalWord":  "role",
+                                                  "word":  "role",
+                                                  "phonetic":  "rəʊl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 角色；作用",
+                                                  "meanings":  [
+                                                                   "角色",
+                                                                   "作用"
+                                                               ],
+                                                  "englishContext":  "Actors interpret different roles on the stage, from the lightness of comedy to the heaviness of tragedy.",
+                                                  "chineseContext":  "戏剧（drama）的世界充满张力。演员们在舞台（stage）上诠释着不同角色（role），从喜剧（comedy）的轻松到悲剧（tragedy）的沉重，每一幕场景（scene）都经过反复排练（rehearsal）。他们模仿（imitate）生活的细节，甚至戏仿（mimic）经典桥段，用富有戏剧性的（dramatic）表演（perform）打动观众。马戏团（circus）则是另一种热闹的舞台，小丑模拟（simulate）夸张的表情，杂技演员展现惊人技艺，为人们带来别样欢乐。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-025-scene",
+                                                  "canonicalWord":  "scene",
+                                                  "word":  "scene",
+                                                  "phonetic":  "siː n",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 景色；（戏剧的）场面",
+                                                  "meanings":  [
+                                                                   "景色",
+                                                                   "（戏剧的）场面"
+                                                               ],
+                                                  "englishContext":  "Every scene is repeatedly rehearsed.",
+                                                  "chineseContext":  "戏剧（drama）的世界充满张力。演员们在舞台（stage）上诠释着不同角色（role），从喜剧（comedy）的轻松到悲剧（tragedy）的沉重，每一幕场景（scene）都经过反复排练（rehearsal）。他们模仿（imitate）生活的细节，甚至戏仿（mimic）经典桥段，用富有戏剧性的（dramatic）表演（perform）打动观众。马戏团（circus）则是另一种热闹的舞台，小丑模拟（simulate）夸张的表情，杂技演员展现惊人技艺，为人们带来别样欢乐。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-026-stage",
+                                                  "canonicalWord":  "stage",
+                                                  "word":  "stage",
+                                                  "phonetic":  "steɪdʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 舞台；阶段",
+                                                  "meanings":  [
+                                                                   "舞台",
+                                                                   "阶段"
+                                                               ],
+                                                  "englishContext":  "Actors interpret different roles on the stage, from the lightness of comedy to the heaviness of tragedy.",
+                                                  "chineseContext":  "戏剧（drama）的世界充满张力。演员们在舞台（stage）上诠释着不同角色（role），从喜剧（comedy）的轻松到悲剧（tragedy）的沉重，每一幕场景（scene）都经过反复排练（rehearsal）。他们模仿（imitate）生活的细节，甚至戏仿（mimic）经典桥段，用富有戏剧性的（dramatic）表演（perform）打动观众。马戏团（circus）则是另一种热闹的舞台，小丑模拟（simulate）夸张的表情，杂技演员展现惊人技艺，为人们带来别样欢乐。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-027-gallery",
+                                                  "canonicalWord":  "gallery",
+                                                  "word":  "gallery",
+                                                  "phonetic":  "ˈɡæləri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 美术馆",
+                                                  "meanings":  [
+                                                                   "美术馆"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "视觉艺术定格瞬间的美。美术馆（gallery）里，展览（exhibition）着各式作品：肖像（portrait）画细腻描绘人物神态，素描（sketch）用简单线条勾勒轮廓，雕塑（sculpture）经工匠（craftsman）精心雕琢（carve），展现立体之美。摄影师用镜头捕捉光影，画家则用色彩描绘（depict）世界，每一件作品都凝结着创作者的审美（aesthetic）与匠心（craft）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-028-exhibition",
+                                                  "canonicalWord":  "exhibition",
+                                                  "word":  "exhibition",
+                                                  "phonetic":  "ˌeksɪˈbɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 展览",
+                                                  "meanings":  [
+                                                                   "展览"
+                                                               ],
+                                                  "englishContext":  "In galleries, various works are on exhibition: portrait paintings depict characters\u0027 expressions delicately, sketches outline contours with simple lines, and sculptures are carefully carved by craftsmen to show three-dimensional beauty.",
+                                                  "chineseContext":  "视觉艺术定格瞬间的美。美术馆（gallery）里，展览（exhibition）着各式作品：肖像（portrait）画细腻描绘人物神态，素描（sketch）用简单线条勾勒轮廓，雕塑（sculpture）经工匠（craftsman）精心雕琢（carve），展现立体之美。摄影师用镜头捕捉光影，画家则用色彩描绘（depict）世界，每一件作品都凝结着创作者的审美（aesthetic）与匠心（craft）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-029-sculpture",
+                                                  "canonicalWord":  "sculpture",
+                                                  "word":  "sculpture",
+                                                  "phonetic":  "ˈskʌlptʃə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 雕塑",
+                                                  "meanings":  [
+                                                                   "雕塑"
+                                                               ],
+                                                  "englishContext":  "From the ups and downs of drama to the flow of music, from the outline of a paintbrush to the solidification of sculpture, each form holds a unique beauty.",
+                                                  "chineseContext":  "视觉艺术定格瞬间的美。美术馆（gallery）里，展览（exhibition）着各式作品：肖像（portrait）画细腻描绘人物神态，素描（sketch）用简单线条勾勒轮廓，雕塑（sculpture）经工匠（craftsman）精心雕琢（carve），展现立体之美。摄影师用镜头捕捉光影，画家则用色彩描绘（depict）世界，每一件作品都凝结着创作者的审美（aesthetic）与匠心（craft）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-030-draw",
+                                                  "canonicalWord":  "draw",
+                                                  "word":  "draw",
+                                                  "phonetic":  "drɔː",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 画；拉；拔出",
+                                                  "meanings":  [
+                                                                   "画",
+                                                                   "拉",
+                                                                   "拔出"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-23-031-portrait",
+                                                  "canonicalWord":  "portrait",
+                                                  "word":  "portrait",
+                                                  "phonetic":  "ˈpɔː treɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 肖像，半身画像",
+                                                  "meanings":  [
+                                                                   "肖像，半身画像"
+                                                               ],
+                                                  "englishContext":  "In galleries, various works are on exhibition: portrait paintings depict characters\u0027 expressions delicately, sketches outline contours with simple lines, and sculptures are carefully carved by craftsmen to show three-dimensional beauty.",
+                                                  "chineseContext":  "视觉艺术定格瞬间的美。美术馆（gallery）里，展览（exhibition）着各式作品：肖像（portrait）画细腻描绘人物神态，素描（sketch）用简单线条勾勒轮廓，雕塑（sculpture）经工匠（craftsman）精心雕琢（carve），展现立体之美。摄影师用镜头捕捉光影，画家则用色彩描绘（depict）世界，每一件作品都凝结着创作者的审美（aesthetic）与匠心（craft）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-23-032-violin",
+                                                  "canonicalWord":  "violin",
+                                                  "word":  "violin",
+                                                  "phonetic":  "ˌvaɪəˈlɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小提琴",
+                                                  "meanings":  [
+                                                                   "小提琴"
+                                                               ],
+                                                  "englishContext":  "Orchestras play symphonies, with the melodiousness of violins, the depth of cellos, and the loudness of trumpets interweaving into touching melodies.",
+                                                  "chineseContext":  "音乐是流动的诗。交响乐团（orchestra）奏响交响乐（symphony），小提琴（violin）的悠扬、大提琴（cello）的厚重、小号（trumpet）的嘹亮交织成动人旋律。音乐会（concert）上，独奏（solo）者用乐器诉说情感，抒情的（lyric）曲调（tune）伴着节奏（rhythm）起伏，让听众沉浸其中。芭蕾舞（ballet）与歌剧（opera）更是视听的盛宴（feast），舞者的身姿与歌手的唱腔，共同编织出梦幻的艺术图景。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-24",
+                           "originalDay":  24,
+                           "title":  "运动",
+                           "category":  "运动",
+                           "chineseArticle":  [
+                                                  "运动是生命的律动，从激烈的竞技到轻松的休闲，每一种形式都藏着活力与快乐。",
+                                                  "竞技的舞台从不缺精彩。锦标 （tournament）在体育场（stadium）拉开帷幕，运动员（athlete）们奋力竞争（compete），为荣誉而战。观众（spectator）的欢呼震耳欲聋，志愿者（volunteer）忙碌地维持秩序，赞助商（sponsor）的支持让事更完善。最终，冠军（champion）的诞生总能点燃全场——或许是足球（soccer）场上一脚精准的射门（kick），或许是网球（tennis） 中一记有力的投掷（throw），又或是排球（volleyball）网前一次精彩的跳跃（jump）。",
+                                                  "运动不止于竞技。羽毛球（badminton）在室内（indoor）球场轻盈飞舞，国际象棋（chess）在桌前上演无声的博弈；户外（outdoor）的世界更广阔：滑雪（ski）者在雪坡上滑行（glide），滑冰（skate）者在冰面跳跃（leap），骑自行车（bicycle）的人享受骑行（cycling）的自由。这些运动都是很好的锻炼（exercise），让人们保持精力充沛（energetic）、活力满满（vigorous）。",
+                                                  "身体的律动藏着智慧。前伸展（stretch）能减少拉伤，运动中的肢体活动（movement）协调着力量与平衡。有人喜欢跳水（dive）的果敢，有人偏爱蹦跳（bounce）的轻快，而露营（camp）、野餐（picnic）、狩猎（hunt）等户外活动，更是将运动与自然相融，让人们在奔跑与探索中感受生活的美好。",
+                                                  "运动从不孤绝。它让素不相识的人因欢呼而共鸣，让平凡的人因坚持而知名（well-known），更让每个人在汗水里收获健康与快乐。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Sports are the rhythm of life. From intense competitions to relaxed leisure activities, every form contains vitality and joy.",
+                                                  "The stage of competitive sports is never short of excitement. Tournaments kick off in stadiums, where athletes compete hard, fighting for honor. The cheers of spectators are deafening, volunteers are busy maintaining order, and the support of sponsors makes the events more complete. In the end, the birth of the champion always ignites the whole venue — perhaps a precise kick on the soccer field, a powerful throw in a tennis match, or a wonderful jump at the volleyball net.",
+                                                  "Sports are not limited to competitions. Badminton flutters lightly in indoor courts, and chess plays a silent game at the table; the outdoor world is broader: skiers glide down snow slopes, skaters leap on the ice, and people on bicycles enjoy the freedom of cycling. These sports are all good exercises, keeping people energetic and vigorous.",
+                                                  "The rhythm of the body holds wisdom. Stretching before a game can reduce strains, and body movements during sports coordinate strength and balance. Some people like the boldness of diving, others prefer the lightness of bouncing. Outdoor activities such as camping, picnics, and hunting integrate sports with nature, allowing people to feel the beauty of life in running and exploring.",
+                                                  "Sports are never isolated. They make strangers resonate with cheers, make ordinary people well-known for their persistence, and let everyone gain health and happiness in sweat."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-24-001-competition",
+                                                  "canonicalWord":  "competition",
+                                                  "word":  "competition",
+                                                  "phonetic":  "ˌkɒmpəˈtɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 竞争；比",
+                                                  "meanings":  [
+                                                                   "竞争",
+                                                                   "比"
+                                                               ],
+                                                  "englishContext":  "From intense competitions to relaxed leisure activities, every form contains vitality and joy.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-24-002-compete",
+                                                  "canonicalWord":  "compete",
+                                                  "word":  "compete",
+                                                  "phonetic":  "kəm ˈ pi ːt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 竞争 ； competition n. 竞争",
+                                                  "meanings":  [
+                                                                   "竞争",
+                                                                   "competition n. 竞争"
+                                                               ],
+                                                  "englishContext":  "Tournaments kick off in stadiums, where athletes compete hard, fighting for honor.",
+                                                  "chineseContext":  "竞技的舞台从不缺精彩。锦标 （tournament）在体育场（stadium）拉开帷幕，运动员（athlete）们奋力竞争（compete），为荣誉而战。观众（spectator）的欢呼震耳欲聋，志愿者（volunteer）忙碌地维持秩序，赞助商（sponsor）的支持让事更完善。最终，冠军（champion）的诞生总能点燃全场——或许是足球（soccer）场上一脚精准的射门（kick），或许是网球（tennis） 中一记有力的投掷（throw），又或是排球（volleyball）网前一次精彩的跳跃（jump）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-003-tournament",
+                                                  "canonicalWord":  "tournament",
+                                                  "word":  "tournament",
+                                                  "phonetic":  "ˈtʊənəmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 锦标，联",
+                                                  "meanings":  [
+                                                                   "锦标，联"
+                                                               ],
+                                                  "englishContext":  "Tournaments kick off in stadiums, where athletes compete hard, fighting for honor.",
+                                                  "chineseContext":  "竞技的舞台从不缺精彩。锦标 （tournament）在体育场（stadium）拉开帷幕，运动员（athlete）们奋力竞争（compete），为荣誉而战。观众（spectator）的欢呼震耳欲聋，志愿者（volunteer）忙碌地维持秩序，赞助商（sponsor）的支持让事更完善。最终，冠军（champion）的诞生总能点燃全场——或许是足球（soccer）场上一脚精准的射门（kick），或许是网球（tennis） 中一记有力的投掷（throw），又或是排球（volleyball）网前一次精彩的跳跃（jump）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-004-sponsor",
+                                                  "canonicalWord":  "sponsor",
+                                                  "word":  "sponsor",
+                                                  "phonetic":  "ˈspɒnsə(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 赞助商；赞助",
+                                                  "meanings":  [
+                                                                   "赞助商",
+                                                                   "赞助"
+                                                               ],
+                                                  "englishContext":  "The cheers of spectators are deafening, volunteers are busy maintaining order, and the support of sponsors makes the events more complete.",
+                                                  "chineseContext":  "竞技的舞台从不缺精彩。锦标 （tournament）在体育场（stadium）拉开帷幕，运动员（athlete）们奋力竞争（compete），为荣誉而战。观众（spectator）的欢呼震耳欲聋，志愿者（volunteer）忙碌地维持秩序，赞助商（sponsor）的支持让事更完善。最终，冠军（champion）的诞生总能点燃全场——或许是足球（soccer）场上一脚精准的射门（kick），或许是网球（tennis） 中一记有力的投掷（throw），又或是排球（volleyball）网前一次精彩的跳跃（jump）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-005-sponsorship",
+                                                  "canonicalWord":  "sponsorship",
+                                                  "word":  "sponsorship",
+                                                  "phonetic":  "ˈspɒnsəʃɪp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 资助",
+                                                  "meanings":  [
+                                                                   "资助"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-24-006-athlete",
+                                                  "canonicalWord":  "athlete",
+                                                  "word":  "athlete",
+                                                  "phonetic":  "ˈæθliː t",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 运动员",
+                                                  "meanings":  [
+                                                                   "运动员"
+                                                               ],
+                                                  "englishContext":  "Tournaments kick off in stadiums, where athletes compete hard, fighting for honor.",
+                                                  "chineseContext":  "竞技的舞台从不缺精彩。锦标 （tournament）在体育场（stadium）拉开帷幕，运动员（athlete）们奋力竞争（compete），为荣誉而战。观众（spectator）的欢呼震耳欲聋，志愿者（volunteer）忙碌地维持秩序，赞助商（sponsor）的支持让事更完善。最终，冠军（champion）的诞生总能点燃全场——或许是足球（soccer）场上一脚精准的射门（kick），或许是网球（tennis） 中一记有力的投掷（throw），又或是排球（volleyball）网前一次精彩的跳跃（jump）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-007-athletics",
+                                                  "canonicalWord":  "athletics",
+                                                  "word":  "athletics",
+                                                  "phonetic":  "æθˈletɪks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 体育运动；田径运动",
+                                                  "meanings":  [
+                                                                   "体育运动",
+                                                                   "田径运动"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-24-008-champion",
+                                                  "canonicalWord":  "champion",
+                                                  "word":  "champion",
+                                                  "phonetic":  "ˈtʃæmpiən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 冠军；v. 拥护",
+                                                  "meanings":  [
+                                                                   "冠军",
+                                                                   "v. 拥护"
+                                                               ],
+                                                  "englishContext":  "In the end, the birth of the champion always ignites the whole venue — perhaps a precise kick on the soccer field, a powerful throw in a tennis match, or a wonderful jump at the volleyball net.",
+                                                  "chineseContext":  "竞技的舞台从不缺精彩。锦标 （tournament）在体育场（stadium）拉开帷幕，运动员（athlete）们奋力竞争（compete），为荣誉而战。观众（spectator）的欢呼震耳欲聋，志愿者（volunteer）忙碌地维持秩序，赞助商（sponsor）的支持让事更完善。最终，冠军（champion）的诞生总能点燃全场——或许是足球（soccer）场上一脚精准的射门（kick），或许是网球（tennis） 中一记有力的投掷（throw），又或是排球（volleyball）网前一次精彩的跳跃（jump）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-009-spectator",
+                                                  "canonicalWord":  "spectator",
+                                                  "word":  "spectator",
+                                                  "phonetic":  "spekˈteɪtə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 观众",
+                                                  "meanings":  [
+                                                                   "观众"
+                                                               ],
+                                                  "englishContext":  "The cheers of spectators are deafening, volunteers are busy maintaining order, and the support of sponsors makes the events more complete.",
+                                                  "chineseContext":  "竞技的舞台从不缺精彩。锦标 （tournament）在体育场（stadium）拉开帷幕，运动员（athlete）们奋力竞争（compete），为荣誉而战。观众（spectator）的欢呼震耳欲聋，志愿者（volunteer）忙碌地维持秩序，赞助商（sponsor）的支持让事更完善。最终，冠军（champion）的诞生总能点燃全场——或许是足球（soccer）场上一脚精准的射门（kick），或许是网球（tennis） 中一记有力的投掷（throw），又或是排球（volleyball）网前一次精彩的跳跃（jump）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-010-volunteer",
+                                                  "canonicalWord":  "volunteer",
+                                                  "word":  "volunteer",
+                                                  "phonetic":  "ˌvɒlənˈtɪə(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 志愿者；自愿做",
+                                                  "meanings":  [
+                                                                   "志愿者",
+                                                                   "自愿做"
+                                                               ],
+                                                  "englishContext":  "The cheers of spectators are deafening, volunteers are busy maintaining order, and the support of sponsors makes the events more complete.",
+                                                  "chineseContext":  "竞技的舞台从不缺精彩。锦标 （tournament）在体育场（stadium）拉开帷幕，运动员（athlete）们奋力竞争（compete），为荣誉而战。观众（spectator）的欢呼震耳欲聋，志愿者（volunteer）忙碌地维持秩序，赞助商（sponsor）的支持让事更完善。最终，冠军（champion）的诞生总能点燃全场——或许是足球（soccer）场上一脚精准的射门（kick），或许是网球（tennis） 中一记有力的投掷（throw），又或是排球（volleyball）网前一次精彩的跳跃（jump）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-011-fame",
+                                                  "canonicalWord":  "fame",
+                                                  "word":  "fame",
+                                                  "phonetic":  "feɪm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 名声",
+                                                  "meanings":  [
+                                                                   "名声"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-24-012-well-known",
+                                                  "canonicalWord":  "well-known",
+                                                  "word":  "well-known",
+                                                  "phonetic":  "ˌwel ˈnəʊn",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 众所周知的",
+                                                  "meanings":  [
+                                                                   "众所周知的"
+                                                               ],
+                                                  "englishContext":  "They make strangers resonate with cheers, make ordinary people well-known for their persistence, and let everyone gain health and happiness in sweat.",
+                                                  "chineseContext":  "运动从不孤绝。它让素不相识的人因欢呼而共鸣，让平凡的人因坚持而知名（well-known），更让每个人在汗水里收获健康与快乐。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-013-energetic",
+                                                  "canonicalWord":  "energetic",
+                                                  "word":  "energetic",
+                                                  "phonetic":  "ˌenəˈdʒetɪk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 充满活力的",
+                                                  "meanings":  [
+                                                                   "充满活力的"
+                                                               ],
+                                                  "englishContext":  "These sports are all good exercises, keeping people energetic and vigorous.",
+                                                  "chineseContext":  "运动不止于竞技。羽毛球（badminton）在室内（indoor）球场轻盈飞舞，国际象棋（chess）在桌前上演无声的博弈；户外（outdoor）的世界更广阔：滑雪（ski）者在雪坡上滑行（glide），滑冰（skate）者在冰面跳跃（leap），骑自行车（bicycle）的人享受骑行（cycling）的自由。这些运动都是很好的锻炼（exercise），让人们保持精力充沛（energetic）、活力满满（vigorous）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-014-vigorous",
+                                                  "canonicalWord":  "vigorous",
+                                                  "word":  "vigorous",
+                                                  "phonetic":  "ˈvɪɡərəs",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 精力充沛的",
+                                                  "meanings":  [
+                                                                   "精力充沛的"
+                                                               ],
+                                                  "englishContext":  "These sports are all good exercises, keeping people energetic and vigorous.",
+                                                  "chineseContext":  "运动不止于竞技。羽毛球（badminton）在室内（indoor）球场轻盈飞舞，国际象棋（chess）在桌前上演无声的博弈；户外（outdoor）的世界更广阔：滑雪（ski）者在雪坡上滑行（glide），滑冰（skate）者在冰面跳跃（leap），骑自行车（bicycle）的人享受骑行（cycling）的自由。这些运动都是很好的锻炼（exercise），让人们保持精力充沛（energetic）、活力满满（vigorous）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-015-stadium",
+                                                  "canonicalWord":  "stadium",
+                                                  "word":  "stadium",
+                                                  "phonetic":  "ˈsteɪdiəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 体育场",
+                                                  "meanings":  [
+                                                                   "体育场"
+                                                               ],
+                                                  "englishContext":  "Tournaments kick off in stadiums, where athletes compete hard, fighting for honor.",
+                                                  "chineseContext":  "竞技的舞台从不缺精彩。锦标 （tournament）在体育场（stadium）拉开帷幕，运动员（athlete）们奋力竞争（compete），为荣誉而战。观众（spectator）的欢呼震耳欲聋，志愿者（volunteer）忙碌地维持秩序，赞助商（sponsor）的支持让事更完善。最终，冠军（champion）的诞生总能点燃全场——或许是足球（soccer）场上一脚精准的射门（kick），或许是网球（tennis） 中一记有力的投掷（throw），又或是排球（volleyball）网前一次精彩的跳跃（jump）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-016-exercise",
+                                                  "canonicalWord":  "exercise",
+                                                  "word":  "exercise",
+                                                  "phonetic":  "ˈeksəsaɪz",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 运动；锻炼",
+                                                  "meanings":  [
+                                                                   "运动",
+                                                                   "锻炼"
+                                                               ],
+                                                  "englishContext":  "These sports are all good exercises, keeping people energetic and vigorous.",
+                                                  "chineseContext":  "运动不止于竞技。羽毛球（badminton）在室内（indoor）球场轻盈飞舞，国际象棋（chess）在桌前上演无声的博弈；户外（outdoor）的世界更广阔：滑雪（ski）者在雪坡上滑行（glide），滑冰（skate）者在冰面跳跃（leap），骑自行车（bicycle）的人享受骑行（cycling）的自由。这些运动都是很好的锻炼（exercise），让人们保持精力充沛（energetic）、活力满满（vigorous）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-017-indoor",
+                                                  "canonicalWord":  "indoor",
+                                                  "word":  "indoor",
+                                                  "phonetic":  "ˈɪndɔː (r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 室内的",
+                                                  "meanings":  [
+                                                                   "室内的"
+                                                               ],
+                                                  "englishContext":  "Badminton flutters lightly in indoor courts, and chess plays a silent game at the table; the outdoor world is broader: skiers glide down snow slopes, skaters leap on the ice, and people on bicycles enjoy the freedom of cycling.",
+                                                  "chineseContext":  "运动不止于竞技。羽毛球（badminton）在室内（indoor）球场轻盈飞舞，国际象棋（chess）在桌前上演无声的博弈；户外（outdoor）的世界更广阔：滑雪（ski）者在雪坡上滑行（glide），滑冰（skate）者在冰面跳跃（leap），骑自行车（bicycle）的人享受骑行（cycling）的自由。这些运动都是很好的锻炼（exercise），让人们保持精力充沛（energetic）、活力满满（vigorous）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-018-outdoor",
+                                                  "canonicalWord":  "outdoor",
+                                                  "word":  "outdoor",
+                                                  "phonetic":  "ˈaʊtdɔː (r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 户外的",
+                                                  "meanings":  [
+                                                                   "户外的"
+                                                               ],
+                                                  "englishContext":  "Badminton flutters lightly in indoor courts, and chess plays a silent game at the table; the outdoor world is broader: skiers glide down snow slopes, skaters leap on the ice, and people on bicycles enjoy the freedom of cycling.",
+                                                  "chineseContext":  "运动不止于竞技。羽毛球（badminton）在室内（indoor）球场轻盈飞舞，国际象棋（chess）在桌前上演无声的博弈；户外（outdoor）的世界更广阔：滑雪（ski）者在雪坡上滑行（glide），滑冰（skate）者在冰面跳跃（leap），骑自行车（bicycle）的人享受骑行（cycling）的自由。这些运动都是很好的锻炼（exercise），让人们保持精力充沛（energetic）、活力满满（vigorous）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-019-motion",
+                                                  "canonicalWord":  "motion",
+                                                  "word":  "motion",
+                                                  "phonetic":  "ˈməʊʃn",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 做动作，示意",
+                                                  "meanings":  [
+                                                                   "做动作，示意"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-24-020-movement",
+                                                  "canonicalWord":  "movement",
+                                                  "word":  "movement",
+                                                  "phonetic":  "ˈmuː vmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 活动；移动",
+                                                  "meanings":  [
+                                                                   "活动",
+                                                                   "移动"
+                                                               ],
+                                                  "englishContext":  "Stretching before a game can reduce strains, and body movements during sports coordinate strength and balance.",
+                                                  "chineseContext":  "身体的律动藏着智慧。前伸展（stretch）能减少拉伤，运动中的肢体活动（movement）协调着力量与平衡。有人喜欢跳水（dive）的果敢，有人偏爱蹦跳（bounce）的轻快，而露营（camp）、野餐（picnic）、狩猎（hunt）等户外活动，更是将运动与自然相融，让人们在奔跑与探索中感受生活的美好。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-021-soccer",
+                                                  "canonicalWord":  "soccer",
+                                                  "word":  "soccer",
+                                                  "phonetic":  "ˈsɒkə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 英式足球",
+                                                  "meanings":  [
+                                                                   "英式足球"
+                                                               ],
+                                                  "englishContext":  "In the end, the birth of the champion always ignites the whole venue — perhaps a precise kick on the soccer field, a powerful throw in a tennis match, or a wonderful jump at the volleyball net.",
+                                                  "chineseContext":  "竞技的舞台从不缺精彩。锦标 （tournament）在体育场（stadium）拉开帷幕，运动员（athlete）们奋力竞争（compete），为荣誉而战。观众（spectator）的欢呼震耳欲聋，志愿者（volunteer）忙碌地维持秩序，赞助商（sponsor）的支持让事更完善。最终，冠军（champion）的诞生总能点燃全场——或许是足球（soccer）场上一脚精准的射门（kick），或许是网球（tennis） 中一记有力的投掷（throw），又或是排球（volleyball）网前一次精彩的跳跃（jump）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-022-tennis",
+                                                  "canonicalWord":  "tennis",
+                                                  "word":  "tennis",
+                                                  "phonetic":  "ˈtenɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 网球",
+                                                  "meanings":  [
+                                                                   "网球"
+                                                               ],
+                                                  "englishContext":  "In the end, the birth of the champion always ignites the whole venue — perhaps a precise kick on the soccer field, a powerful throw in a tennis match, or a wonderful jump at the volleyball net.",
+                                                  "chineseContext":  "竞技的舞台从不缺精彩。锦标 （tournament）在体育场（stadium）拉开帷幕，运动员（athlete）们奋力竞争（compete），为荣誉而战。观众（spectator）的欢呼震耳欲聋，志愿者（volunteer）忙碌地维持秩序，赞助商（sponsor）的支持让事更完善。最终，冠军（champion）的诞生总能点燃全场——或许是足球（soccer）场上一脚精准的射门（kick），或许是网球（tennis） 中一记有力的投掷（throw），又或是排球（volleyball）网前一次精彩的跳跃（jump）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-023-volleyball",
+                                                  "canonicalWord":  "volleyball",
+                                                  "word":  "volleyball",
+                                                  "phonetic":  "ˈvɒlibɔː l",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 排球",
+                                                  "meanings":  [
+                                                                   "排球"
+                                                               ],
+                                                  "englishContext":  "In the end, the birth of the champion always ignites the whole venue — perhaps a precise kick on the soccer field, a powerful throw in a tennis match, or a wonderful jump at the volleyball net.",
+                                                  "chineseContext":  "竞技的舞台从不缺精彩。锦标 （tournament）在体育场（stadium）拉开帷幕，运动员（athlete）们奋力竞争（compete），为荣誉而战。观众（spectator）的欢呼震耳欲聋，志愿者（volunteer）忙碌地维持秩序，赞助商（sponsor）的支持让事更完善。最终，冠军（champion）的诞生总能点燃全场——或许是足球（soccer）场上一脚精准的射门（kick），或许是网球（tennis） 中一记有力的投掷（throw），又或是排球（volleyball）网前一次精彩的跳跃（jump）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-024-badminton",
+                                                  "canonicalWord":  "badminton",
+                                                  "word":  "badminton",
+                                                  "phonetic":  "ˈbædmɪntən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 羽毛球",
+                                                  "meanings":  [
+                                                                   "羽毛球"
+                                                               ],
+                                                  "englishContext":  "Badminton flutters lightly in indoor courts, and chess plays a silent game at the table; the outdoor world is broader: skiers glide down snow slopes, skaters leap on the ice, and people on bicycles enjoy the freedom of cycling.",
+                                                  "chineseContext":  "运动不止于竞技。羽毛球（badminton）在室内（indoor）球场轻盈飞舞，国际象棋（chess）在桌前上演无声的博弈；户外（outdoor）的世界更广阔：滑雪（ski）者在雪坡上滑行（glide），滑冰（skate）者在冰面跳跃（leap），骑自行车（bicycle）的人享受骑行（cycling）的自由。这些运动都是很好的锻炼（exercise），让人们保持精力充沛（energetic）、活力满满（vigorous）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-025-chess",
+                                                  "canonicalWord":  "chess",
+                                                  "word":  "chess",
+                                                  "phonetic":  "tʃes",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 国际象棋",
+                                                  "meanings":  [
+                                                                   "国际象棋"
+                                                               ],
+                                                  "englishContext":  "Badminton flutters lightly in indoor courts, and chess plays a silent game at the table; the outdoor world is broader: skiers glide down snow slopes, skaters leap on the ice, and people on bicycles enjoy the freedom of cycling.",
+                                                  "chineseContext":  "运动不止于竞技。羽毛球（badminton）在室内（indoor）球场轻盈飞舞，国际象棋（chess）在桌前上演无声的博弈；户外（outdoor）的世界更广阔：滑雪（ski）者在雪坡上滑行（glide），滑冰（skate）者在冰面跳跃（leap），骑自行车（bicycle）的人享受骑行（cycling）的自由。这些运动都是很好的锻炼（exercise），让人们保持精力充沛（energetic）、活力满满（vigorous）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-026-kick",
+                                                  "canonicalWord":  "kick",
+                                                  "word":  "kick",
+                                                  "phonetic":  "kɪk",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 踢",
+                                                  "meanings":  [
+                                                                   "踢"
+                                                               ],
+                                                  "englishContext":  "Tournaments kick off in stadiums, where athletes compete hard, fighting for honor.",
+                                                  "chineseContext":  "竞技的舞台从不缺精彩。锦标 （tournament）在体育场（stadium）拉开帷幕，运动员（athlete）们奋力竞争（compete），为荣誉而战。观众（spectator）的欢呼震耳欲聋，志愿者（volunteer）忙碌地维持秩序，赞助商（sponsor）的支持让事更完善。最终，冠军（champion）的诞生总能点燃全场——或许是足球（soccer）场上一脚精准的射门（kick），或许是网球（tennis） 中一记有力的投掷（throw），又或是排球（volleyball）网前一次精彩的跳跃（jump）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-027-throw",
+                                                  "canonicalWord":  "throw",
+                                                  "word":  "throw",
+                                                  "phonetic":  "θrəʊ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 投，掷，扔",
+                                                  "meanings":  [
+                                                                   "投，掷，扔"
+                                                               ],
+                                                  "englishContext":  "In the end, the birth of the champion always ignites the whole venue — perhaps a precise kick on the soccer field, a powerful throw in a tennis match, or a wonderful jump at the volleyball net.",
+                                                  "chineseContext":  "竞技的舞台从不缺精彩。锦标 （tournament）在体育场（stadium）拉开帷幕，运动员（athlete）们奋力竞争（compete），为荣誉而战。观众（spectator）的欢呼震耳欲聋，志愿者（volunteer）忙碌地维持秩序，赞助商（sponsor）的支持让事更完善。最终，冠军（champion）的诞生总能点燃全场——或许是足球（soccer）场上一脚精准的射门（kick），或许是网球（tennis） 中一记有力的投掷（throw），又或是排球（volleyball）网前一次精彩的跳跃（jump）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-028-jump",
+                                                  "canonicalWord":  "jump",
+                                                  "word":  "jump",
+                                                  "phonetic":  "dʒʌmp",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 跳，跃",
+                                                  "meanings":  [
+                                                                   "跳，跃"
+                                                               ],
+                                                  "englishContext":  "In the end, the birth of the champion always ignites the whole venue — perhaps a precise kick on the soccer field, a powerful throw in a tennis match, or a wonderful jump at the volleyball net.",
+                                                  "chineseContext":  "竞技的舞台从不缺精彩。锦标 （tournament）在体育场（stadium）拉开帷幕，运动员（athlete）们奋力竞争（compete），为荣誉而战。观众（spectator）的欢呼震耳欲聋，志愿者（volunteer）忙碌地维持秩序，赞助商（sponsor）的支持让事更完善。最终，冠军（champion）的诞生总能点燃全场——或许是足球（soccer）场上一脚精准的射门（kick），或许是网球（tennis） 中一记有力的投掷（throw），又或是排球（volleyball）网前一次精彩的跳跃（jump）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-029-leap",
+                                                  "canonicalWord":  "leap",
+                                                  "word":  "leap",
+                                                  "phonetic":  "liː p",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 跳跃",
+                                                  "meanings":  [
+                                                                   "跳跃"
+                                                               ],
+                                                  "englishContext":  "Badminton flutters lightly in indoor courts, and chess plays a silent game at the table; the outdoor world is broader: skiers glide down snow slopes, skaters leap on the ice, and people on bicycles enjoy the freedom of cycling.",
+                                                  "chineseContext":  "运动不止于竞技。羽毛球（badminton）在室内（indoor）球场轻盈飞舞，国际象棋（chess）在桌前上演无声的博弈；户外（outdoor）的世界更广阔：滑雪（ski）者在雪坡上滑行（glide），滑冰（skate）者在冰面跳跃（leap），骑自行车（bicycle）的人享受骑行（cycling）的自由。这些运动都是很好的锻炼（exercise），让人们保持精力充沛（energetic）、活力满满（vigorous）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-030-skate",
+                                                  "canonicalWord":  "skate",
+                                                  "word":  "skate",
+                                                  "phonetic":  "skeɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 滑冰",
+                                                  "meanings":  [
+                                                                   "滑冰"
+                                                               ],
+                                                  "englishContext":  "Badminton flutters lightly in indoor courts, and chess plays a silent game at the table; the outdoor world is broader: skiers glide down snow slopes, skaters leap on the ice, and people on bicycles enjoy the freedom of cycling.",
+                                                  "chineseContext":  "运动不止于竞技。羽毛球（badminton）在室内（indoor）球场轻盈飞舞，国际象棋（chess）在桌前上演无声的博弈；户外（outdoor）的世界更广阔：滑雪（ski）者在雪坡上滑行（glide），滑冰（skate）者在冰面跳跃（leap），骑自行车（bicycle）的人享受骑行（cycling）的自由。这些运动都是很好的锻炼（exercise），让人们保持精力充沛（energetic）、活力满满（vigorous）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-031-ski",
+                                                  "canonicalWord":  "ski",
+                                                  "word":  "ski",
+                                                  "phonetic":  "skiː",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 滑雪；滑雪板",
+                                                  "meanings":  [
+                                                                   "滑雪",
+                                                                   "滑雪板"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "运动不止于竞技。羽毛球（badminton）在室内（indoor）球场轻盈飞舞，国际象棋（chess）在桌前上演无声的博弈；户外（outdoor）的世界更广阔：滑雪（ski）者在雪坡上滑行（glide），滑冰（skate）者在冰面跳跃（leap），骑自行车（bicycle）的人享受骑行（cycling）的自由。这些运动都是很好的锻炼（exercise），让人们保持精力充沛（energetic）、活力满满（vigorous）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-24-032-bicycle",
+                                                  "canonicalWord":  "bicycle",
+                                                  "word":  "bicycle",
+                                                  "phonetic":  "ˈbaɪsɪkl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 自行车",
+                                                  "meanings":  [
+                                                                   "自行车"
+                                                               ],
+                                                  "englishContext":  "Badminton flutters lightly in indoor courts, and chess plays a silent game at the table; the outdoor world is broader: skiers glide down snow slopes, skaters leap on the ice, and people on bicycles enjoy the freedom of cycling.",
+                                                  "chineseContext":  "运动不止于竞技。羽毛球（badminton）在室内（indoor）球场轻盈飞舞，国际象棋（chess）在桌前上演无声的博弈；户外（outdoor）的世界更广阔：滑雪（ski）者在雪坡上滑行（glide），滑冰（skate）者在冰面跳跃（leap），骑自行车（bicycle）的人享受骑行（cycling）的自由。这些运动都是很好的锻炼（exercise），让人们保持精力充沛（energetic）、活力满满（vigorous）。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

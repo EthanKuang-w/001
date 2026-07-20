@@ -1,0 +1,1520 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  13,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-37",
+                           "originalDay":  37,
+                           "title":  "水陆通邮",
+                           "category":  "交通",
+                           "chineseArticle":  [
+                                                  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。",
+                                                  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。",
+                                                  "从船头到站台，从桨声到铁轨响，水陆与邮路，悄悄连起了世界的每个角落。"
+                                              ],
+                           "englishArticle":  [
+                                                  "In the morning light at the dock, sailors are pulling up the anchor. The propeller of the steamer starts to turn. Passengers on the deck line up to embark. The bow of the liner lifts slightly, and the waves at the stern drift away—thus a sail begins. On the water, rafts float along the canal; people in canoes hold oars; ferries carry goods back and forth, like diligent carriers. The turbines at the bottom of the ship work silently, pushing the large vessel forward.",
+                                                  "In the post office, postmen are sorting items. Stamps are stuck in the corner of envelopes. After calculating the postage, small packets and large parcels need to be carefully packed and bound with ropes. These things will be swiftly delivered through the transit system, and even if there is an occasional delay, they will arrive as soon as possible.",
+                                                  "From the bow of the ship to the platform, from the sound of oars to the clatter of rails, waterways, land routes, and postal routes quietly connect every corner of the world."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-37-001-dock",
+                                                  "canonicalWord":  "dock",
+                                                  "word":  "dock",
+                                                  "phonetic":  "dɒk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 码头，船坞",
+                                                  "meanings":  [
+                                                                   "码头，船坞"
+                                                               ],
+                                                  "englishContext":  "In the morning light at the dock, sailors are pulling up the anchor.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-002-anchor",
+                                                  "canonicalWord":  "anchor",
+                                                  "word":  "anchor",
+                                                  "phonetic":  "ˈæŋkər",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 锚",
+                                                  "meanings":  [
+                                                                   "锚"
+                                                               ],
+                                                  "englishContext":  "In the morning light at the dock, sailors are pulling up the anchor.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-003-sailor",
+                                                  "canonicalWord":  "sailor",
+                                                  "word":  "sailor",
+                                                  "phonetic":  "ˈseɪlər",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 海员，水手",
+                                                  "meanings":  [
+                                                                   "海员，水手"
+                                                               ],
+                                                  "englishContext":  "In the morning light at the dock, sailors are pulling up the anchor.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-004-steamer",
+                                                  "canonicalWord":  "steamer",
+                                                  "word":  "steamer",
+                                                  "phonetic":  "ˈstiː mə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 轮船，汽船",
+                                                  "meanings":  [
+                                                                   "轮船，汽船"
+                                                               ],
+                                                  "englishContext":  "The propeller of the steamer starts to turn.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-005-propeller",
+                                                  "canonicalWord":  "propeller",
+                                                  "word":  "propeller",
+                                                  "phonetic":  "prəˈpelər",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 螺旋桨，推进器",
+                                                  "meanings":  [
+                                                                   "螺旋桨，推进器"
+                                                               ],
+                                                  "englishContext":  "The propeller of the steamer starts to turn.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-006-deck",
+                                                  "canonicalWord":  "deck",
+                                                  "word":  "deck",
+                                                  "phonetic":  "dek",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 甲板",
+                                                  "meanings":  [
+                                                                   "甲板"
+                                                               ],
+                                                  "englishContext":  "Passengers on the deck line up to embark.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-007-embark",
+                                                  "canonicalWord":  "embark",
+                                                  "word":  "embark",
+                                                  "phonetic":  "ɪmˈbɑː k",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 上船（或飞机等）；开始做",
+                                                  "meanings":  [
+                                                                   "上船（或飞机等）",
+                                                                   "开始做"
+                                                               ],
+                                                  "englishContext":  "Passengers on the deck line up to embark.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-008-bow",
+                                                  "canonicalWord":  "bow",
+                                                  "word":  "bow",
+                                                  "phonetic":  "baʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 船头；v. 鞠躬",
+                                                  "meanings":  [
+                                                                   "船头",
+                                                                   "v. 鞠躬"
+                                                               ],
+                                                  "englishContext":  "The bow of the liner lifts slightly, and the waves at the stern drift away—thus a sail begins.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-009-stern",
+                                                  "canonicalWord":  "stern",
+                                                  "word":  "stern",
+                                                  "phonetic":  "stɜː n",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 船尾",
+                                                  "meanings":  [
+                                                                   "船尾"
+                                                               ],
+                                                  "englishContext":  "The bow of the liner lifts slightly, and the waves at the stern drift away—thus a sail begins.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-010-liner",
+                                                  "canonicalWord":  "liner",
+                                                  "word":  "liner",
+                                                  "phonetic":  "ˈlaɪnər",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 邮轮，客轮",
+                                                  "meanings":  [
+                                                                   "邮轮，客轮"
+                                                               ],
+                                                  "englishContext":  "The bow of the liner lifts slightly, and the waves at the stern drift away—thus a sail begins.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-011-sail",
+                                                  "canonicalWord":  "sail",
+                                                  "word":  "sail",
+                                                  "phonetic":  "seɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 航行；驾驶",
+                                                  "meanings":  [
+                                                                   "航行",
+                                                                   "驾驶"
+                                                               ],
+                                                  "englishContext":  "The bow of the liner lifts slightly, and the waves at the stern drift away—thus a sail begins.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-012-vessel",
+                                                  "canonicalWord":  "vessel",
+                                                  "word":  "vessel",
+                                                  "phonetic":  "ˈvesl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大船，舰；容器，器皿",
+                                                  "meanings":  [
+                                                                   "大船，舰",
+                                                                   "容器，器皿"
+                                                               ],
+                                                  "englishContext":  "The turbines at the bottom of the ship work silently, pushing the large vessel forward.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-013-raft",
+                                                  "canonicalWord":  "raft",
+                                                  "word":  "raft",
+                                                  "phonetic":  "rɑː ft",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 木筏，木排",
+                                                  "meanings":  [
+                                                                   "木筏，木排"
+                                                               ],
+                                                  "englishContext":  "On the water, rafts float along the canal; people in canoes hold oars; ferries carry goods back and forth, like diligent carriers.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-014-canal",
+                                                  "canonicalWord":  "canal",
+                                                  "word":  "canal",
+                                                  "phonetic":  "kəˈnæl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 运河，人体内输送食物管",
+                                                  "meanings":  [
+                                                                   "运河，人体内输送食物管"
+                                                               ],
+                                                  "englishContext":  "On the water, rafts float along the canal; people in canoes hold oars; ferries carry goods back and forth, like diligent carriers.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-015-canoe",
+                                                  "canonicalWord":  "canoe",
+                                                  "word":  "canoe",
+                                                  "phonetic":  "kəˈnuː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 皮划艇/独木舟；v.划独木舟",
+                                                  "meanings":  [
+                                                                   "皮划艇/独木舟",
+                                                                   "v.划独木舟"
+                                                               ],
+                                                  "englishContext":  "On the water, rafts float along the canal; people in canoes hold oars; ferries carry goods back and forth, like diligent carriers.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-016-oar",
+                                                  "canonicalWord":  "oar",
+                                                  "word":  "oar",
+                                                  "phonetic":  "ɔː (r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 桨；v. 用桨划（船）",
+                                                  "meanings":  [
+                                                                   "桨",
+                                                                   "v. 用桨划（船）"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-017-ferry",
+                                                  "canonicalWord":  "ferry",
+                                                  "word":  "ferry",
+                                                  "phonetic":  "ˈferi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 渡船；v. 渡运",
+                                                  "meanings":  [
+                                                                   "渡船",
+                                                                   "v. 渡运"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-018-carrier",
+                                                  "canonicalWord":  "carrier",
+                                                  "word":  "carrier",
+                                                  "phonetic":  "ˈkæriə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 航空母舰；运输工具",
+                                                  "meanings":  [
+                                                                   "航空母舰",
+                                                                   "运输工具"
+                                                               ],
+                                                  "englishContext":  "On the water, rafts float along the canal; people in canoes hold oars; ferries carry goods back and forth, like diligent carriers.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-019-turbine",
+                                                  "canonicalWord":  "turbine",
+                                                  "word":  "turbine",
+                                                  "phonetic":  "ˈtɜː baɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 涡轮机",
+                                                  "meanings":  [
+                                                                   "涡轮机"
+                                                               ],
+                                                  "englishContext":  "The turbines at the bottom of the ship work silently, pushing the large vessel forward.",
+                                                  "chineseContext":  "码头（dock）的晨光里，水手（sailor）正拉起锚（anchor）。汽船（steamer）的螺旋桨（propeller）开始转动，甲板（deck）上的乘客排队登船（embark），邮轮（liner）的船头（bow）微微抬起，船尾（stern）的浪花渐远，一段航行（sail）就此开始。水面上，木筏（raft）顺着运河（canal）漂，划独木舟（canoe）的人握着桨（oar），渡船（ferry）载着货物往返，像个勤恳的运输者（carrier）。船底的涡轮机（turbine）默默发力，推动着大船（vessel）向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-020-railway",
+                                                  "canonicalWord":  "railway",
+                                                  "word":  "railway",
+                                                  "phonetic":  "ˈreɪlweɪ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. ［英］铁路，铁路系统",
+                                                  "meanings":  [
+                                                                   "［英］铁路，铁路系统"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-021-locomotive",
+                                                  "canonicalWord":  "locomotive",
+                                                  "word":  "locomotive",
+                                                  "phonetic":  "ˌləʊkəˈməʊtɪv",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 火车头，机车",
+                                                  "meanings":  [
+                                                                   "火车头，机车"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-022-rail",
+                                                  "canonicalWord":  "rail",
+                                                  "word":  "rail",
+                                                  "phonetic":  "reɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 栏杆，铁路路轨",
+                                                  "meanings":  [
+                                                                   "栏杆，铁路路轨"
+                                                               ],
+                                                  "englishContext":  "From the bow of the ship to the platform, from the sound of oars to the clatter of rails, waterways, land routes, and postal routes quietly connect every corner of the world.",
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-023-railroad",
+                                                  "canonicalWord":  "railroad",
+                                                  "word":  "railroad",
+                                                  "phonetic":  "ˈreɪlrəʊd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 铁路，铁路公司",
+                                                  "meanings":  [
+                                                                   "铁路，铁路公司"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-024-subway",
+                                                  "canonicalWord":  "subway",
+                                                  "word":  "subway",
+                                                  "phonetic":  "ˈsʌbweɪ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. ［英］地下通道； ［美］地铁",
+                                                  "meanings":  [
+                                                                   "［英］地下通道",
+                                                                   "［美］地铁"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-025-tunnel",
+                                                  "canonicalWord":  "tunnel",
+                                                  "word":  "tunnel",
+                                                  "phonetic":  "ˈtʌnl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 隧道，地道",
+                                                  "meanings":  [
+                                                                   "隧道，地道"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-026-underground",
+                                                  "canonicalWord":  "underground",
+                                                  "word":  "underground",
+                                                  "phonetic":  "ˌʌndəˈɡraʊnd",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 地下/秘密的；n. ［英］地铁",
+                                                  "meanings":  [
+                                                                   "地下/秘密的",
+                                                                   "n. ［英］地铁"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-027-depart",
+                                                  "canonicalWord":  "depart",
+                                                  "word":  "depart",
+                                                  "phonetic":  "dɪˈpɑː t",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 离开，启程",
+                                                  "meanings":  [
+                                                                   "离开，启程"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-028-arrive",
+                                                  "canonicalWord":  "arrive",
+                                                  "word":  "arrive",
+                                                  "phonetic":  "əˈraɪv",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 到达；取得成功",
+                                                  "meanings":  [
+                                                                   "到达",
+                                                                   "取得成功"
+                                                               ],
+                                                  "englishContext":  "These things will be swiftly delivered through the transit system, and even if there is an occasional delay, they will arrive as soon as possible.",
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-029-destination",
+                                                  "canonicalWord":  "destination",
+                                                  "word":  "destination",
+                                                  "phonetic":  "ˌdestɪˈneɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 目的地，终点",
+                                                  "meanings":  [
+                                                                   "目的地，终点"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-030-post",
+                                                  "canonicalWord":  "post",
+                                                  "word":  "post",
+                                                  "phonetic":  "pəʊst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 邮件/职位；postman n. 邮递员",
+                                                  "meanings":  [
+                                                                   "邮件/职位",
+                                                                   "postman n. 邮递员"
+                                                               ],
+                                                  "englishContext":  "In the post office, postmen are sorting items.",
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-031-postman",
+                                                  "canonicalWord":  "postman",
+                                                  "word":  "postman",
+                                                  "phonetic":  "ˈpəʊstmən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 邮递员",
+                                                  "meanings":  [
+                                                                   "邮递员"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-032-stamp",
+                                                  "canonicalWord":  "stamp",
+                                                  "word":  "stamp",
+                                                  "phonetic":  "stæmp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 邮票/印章；v. 在…上贴邮票/盖（章）",
+                                                  "meanings":  [
+                                                                   "邮票/印章",
+                                                                   "v. 在…上贴邮票/盖（章）"
+                                                               ],
+                                                  "englishContext":  "Stamps are stuck in the corner of envelopes.",
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-033-postage",
+                                                  "canonicalWord":  "postage",
+                                                  "word":  "postage",
+                                                  "phonetic":  "ˈpəʊstɪdʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 邮费，邮资",
+                                                  "meanings":  [
+                                                                   "邮费，邮资"
+                                                               ],
+                                                  "englishContext":  "After calculating the postage, small packets and large parcels need to be carefully packed and bound with ropes.",
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-034-envelope",
+                                                  "canonicalWord":  "envelope",
+                                                  "word":  "envelope",
+                                                  "phonetic":  "ˈenvələʊp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 信封",
+                                                  "meanings":  [
+                                                                   "信封"
+                                                               ],
+                                                  "englishContext":  "Stamps are stuck in the corner of envelopes.",
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-035-packet",
+                                                  "canonicalWord":  "packet",
+                                                  "word":  "packet",
+                                                  "phonetic":  "ˈpækɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. ［英］包装盒/小件包裹",
+                                                  "meanings":  [
+                                                                   "［英］包装盒/小件包裹"
+                                                               ],
+                                                  "englishContext":  "After calculating the postage, small packets and large parcels need to be carefully packed and bound with ropes.",
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-036-parcel",
+                                                  "canonicalWord":  "parcel",
+                                                  "word":  "parcel",
+                                                  "phonetic":  "ˈpɑː sl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 打包/包；(土地的)一块/包裹",
+                                                  "meanings":  [
+                                                                   "打包/包",
+                                                                   "(土地的)一块/包裹"
+                                                               ],
+                                                  "englishContext":  "After calculating the postage, small packets and large parcels need to be carefully packed and bound with ropes.",
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-037-pack",
+                                                  "canonicalWord":  "pack",
+                                                  "word":  "pack",
+                                                  "phonetic":  "pæk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 包/背包；v. 打点（行装）",
+                                                  "meanings":  [
+                                                                   "包/背包",
+                                                                   "v. 打点（行装）"
+                                                               ],
+                                                  "englishContext":  "After calculating the postage, small packets and large parcels need to be carefully packed and bound with ropes.",
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-038-bind",
+                                                  "canonicalWord":  "bind",
+                                                  "word":  "bind",
+                                                  "phonetic":  "baɪnd",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 捆绑；bind up 包扎",
+                                                  "meanings":  [
+                                                                   "捆绑",
+                                                                   "bind up 包扎"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-039-transit",
+                                                  "canonicalWord":  "transit",
+                                                  "word":  "transit",
+                                                  "phonetic":  "ˈ trænsɪt",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 通过/运送；运输/通行/过境/中转",
+                                                  "meanings":  [
+                                                                   "通过/运送",
+                                                                   "运输/通行/过境/中转"
+                                                               ],
+                                                  "englishContext":  "These things will be swiftly delivered through the transit system, and even if there is an occasional delay, they will arrive as soon as possible.",
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-040-swift",
+                                                  "canonicalWord":  "swift",
+                                                  "word":  "swift",
+                                                  "phonetic":  "swɪft",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 迅速的，敏捷的",
+                                                  "meanings":  [
+                                                                   "迅速的，敏捷的"
+                                                               ],
+                                                  "englishContext":  "These things will be swiftly delivered through the transit system, and even if there is an occasional delay, they will arrive as soon as possible.",
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-041-deliver",
+                                                  "canonicalWord":  "deliver",
+                                                  "word":  "deliver",
+                                                  "phonetic":  "dɪ ˈ lɪvə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 传送 / 递送 ； delivery n. 递送/交付",
+                                                  "meanings":  [
+                                                                   "传送 / 递送",
+                                                                   "delivery n. 递送/交付"
+                                                               ],
+                                                  "englishContext":  "These things will be swiftly delivered through the transit system, and even if there is an occasional delay, they will arrive as soon as possible.",
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              },
+                                              {
+                                                  "id":  "source-day-37-042-delay",
+                                                  "canonicalWord":  "delay",
+                                                  "word":  "delay",
+                                                  "phonetic":  "dɪˈleɪ",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 耽搁/延期；v. 使耽搁 /使延期",
+                                                  "meanings":  [
+                                                                   "耽搁/延期",
+                                                                   "v. 使耽搁 /使延期"
+                                                               ],
+                                                  "englishContext":  "These things will be swiftly delivered through the transit system, and even if there is an occasional delay, they will arrive as soon as possible.",
+                                                  "chineseContext":  "陆地上的声响同样热闹。铁路（railway）上，火车头（locomotive）沿铁轨（rail）飞驰，这在美洲叫铁路（railroad）。要去城区？地铁（subway）在隧道（tunnel）里穿梭，伦敦人更习惯叫它地下铁（underground）。出发（depart）前，人们总会确认目的地（destination）；抵达（arrive）时，不少人手里捏着信封（envelope），那是要寄的邮件（post）。 The sounds on land are equally lively. On the railway, locomotives speed along the rails, which is called railroad in America. Want to go downtown? The subway 穿梭 es through tunnels; Londoners are more used to calling it the underground. Before departing, people always confirm their destination; when arriving, many hold envelopes in their hands—those are the post to be sent. 邮局里，邮递员（postman）正分拣物件。邮票（stamp）贴在信封角落，算好邮费（postage），小件包裹（packet）和大包（parcel）要仔细打包（pack），用绳子捆（bind）好。这些东西会通过运输（transit）系统，被迅速（swift）递送（deliver），即便偶有延误（delay），也会尽快送到。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-38",
+                           "originalDay":  38,
+                           "title":  "政体与治理",
+                           "category":  "政治",
+                           "chineseArticle":  [
+                                                  "一个共和国（republic）的运转，离不开清晰的制度框架。作为共和政体（republican）的核心，政府（government）承担着治理（govern）社会的责任，其权威（authority）源于制度而非个人。从统治体制（regime）的设计到具体政策（policy）的制定，政治（politics）的齿轮始终围绕公共利益转动，而政治家（politician）的职责，便是在这一过程中平衡各方需求。",
+                                                  "意识形态为治理提供方向。社会主义（socialism）强调集体与公平，社会主义者（socialist）致力于构建更平等的社会；民主（democracy）则注重民众参与，民主的（democratic）制度鼓励每个公民发声。革命（revolution）往往生新的秩序，革命者（revolutionary）带着对变革的渴望，推动社会走出旧模式；而改革（reform）则是渐进的调整，在稳定中优化既有的运行机制。",
+                                                  "国家机器的运转需要多元机构支撑。议会（parliament）是立法的核心场所，参议院（senate）则常扮演审慎决策的角色；总统（president）统领全局，总理（premier）负责具体行政，部长（minister）分管各领域事务，共同构成治理的层级体系（hierarchy）。地方层面，市政的（municipal）管理关乎民生，从街道规划到公共服务，处处体现治理的细节。",
+                                                  "国际交往中，双边的（bilateral）合作不可或缺。国家间的协议（agreement）需通过会议 （conference）协商达成，代表团（delegation）带着使命穿梭于各国，在国际舞台（arena）上维护本国利益。而横幅（banner）上的标语，往往凝聚着共同的目标，成为集体行动的精神符号。",
+                                                  "从制度设计到实践落地，治理的本质是让社会在有序中发展，让每个个体都能在公共 （communal）生活中感受到公平与效率。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The operation of a republic cannot do without a clear institutional framework. As the core of a republican system, the government bears the responsibility of governing society, and its authority stems from the system rather than individuals. From the design of the regime to the formulation of specific policies, the gears of politics always turn around public interests, and the duty of politicians is to balance the needs of all parties in this process.",
+                                                  "Ideology provides direction for governance. Socialism emphasizes collectivity and fairness, and socialists are committed to building a more equal society; democracy focuses on public participation, and democratic systems encourage every citizen to speak out. Revolutions often give birth to new orders, and revolutionaries, with a desire for change, push society out of old patterns; while reform is a gradual adjustment, optimizing the existing operating mechanism in stability.",
+                                                  "The operation of the state apparatus requires the support of multiple institutions. Parliament is the core venue for legislation, and the senate often plays the role of prudent decision-making; the president oversees the overall situation, the premier is responsible for specific administration, and ministers are in charge of affairs in various fields, together forming a hierarchical system of governance. At the local level, municipal management is related to people\u0027s livelihood, and the details of governance are reflected everywhere from street planning to public services.",
+                                                  "In international exchanges, bilateral cooperation is indispensable. Agreements between countries need to be reached through conference negotiations. Delegations travel between countries with missions, safeguarding their own national interests on the international arena. The slogans on banners often embody common goals and become spiritual symbols of collective actions.",
+                                                  "From institutional design to practical implementation, the essence of governance is to allow society to develop in order, and to let every individual feel fairness and efficiency in communal life."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-38-001-republic",
+                                                  "canonicalWord":  "republic",
+                                                  "word":  "republic",
+                                                  "phonetic":  "rɪˈpʌblɪk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 共和国，共和政体",
+                                                  "meanings":  [
+                                                                   "共和国，共和政体"
+                                                               ],
+                                                  "englishContext":  "The operation of a republic cannot do without a clear institutional framework.",
+                                                  "chineseContext":  "一个共和国（republic）的运转，离不开清晰的制度框架。作为共和政体（republican）的核心，政府（government）承担着治理（govern）社会的责任，其权威（authority）源于制度而非个人。从统治体制（regime）的设计到具体政策（policy）的制定，政治（politics）的齿轮始终围绕公共利益转动，而政治家（politician）的职责，便是在这一过程中平衡各方需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-002-republican",
+                                                  "canonicalWord":  "republican",
+                                                  "word":  "republican",
+                                                  "phonetic":  "rɪˈpʌblɪkən",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 共和国的",
+                                                  "meanings":  [
+                                                                   "共和国的"
+                                                               ],
+                                                  "englishContext":  "As the core of a republican system, the government bears the responsibility of governing society, and its authority stems from the system rather than individuals.",
+                                                  "chineseContext":  "一个共和国（republic）的运转，离不开清晰的制度框架。作为共和政体（republican）的核心，政府（government）承担着治理（govern）社会的责任，其权威（authority）源于制度而非个人。从统治体制（regime）的设计到具体政策（policy）的制定，政治（politics）的齿轮始终围绕公共利益转动，而政治家（politician）的职责，便是在这一过程中平衡各方需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-003-socialism",
+                                                  "canonicalWord":  "socialism",
+                                                  "word":  "socialism",
+                                                  "phonetic":  "ˈsəʊʃəlɪzəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 社会主义",
+                                                  "meanings":  [
+                                                                   "社会主义"
+                                                               ],
+                                                  "englishContext":  "Socialism emphasizes collectivity and fairness, and socialists are committed to building a more equal society; democracy focuses on public participation, and democratic systems encourage every citizen to speak out.",
+                                                  "chineseContext":  "意识形态为治理提供方向。社会主义（socialism）强调集体与公平，社会主义者（socialist）致力于构建更平等的社会；民主（democracy）则注重民众参与，民主的（democratic）制度鼓励每个公民发声。革命（revolution）往往生新的秩序，革命者（revolutionary）带着对变革的渴望，推动社会走出旧模式；而改革（reform）则是渐进的调整，在稳定中优化既有的运行机制。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-004-socialist",
+                                                  "canonicalWord":  "socialist",
+                                                  "word":  "socialist",
+                                                  "phonetic":  "ˈsəʊʃəlɪst",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 社会主义的",
+                                                  "meanings":  [
+                                                                   "社会主义的"
+                                                               ],
+                                                  "englishContext":  "Socialism emphasizes collectivity and fairness, and socialists are committed to building a more equal society; democracy focuses on public participation, and democratic systems encourage every citizen to speak out.",
+                                                  "chineseContext":  "意识形态为治理提供方向。社会主义（socialism）强调集体与公平，社会主义者（socialist）致力于构建更平等的社会；民主（democracy）则注重民众参与，民主的（democratic）制度鼓励每个公民发声。革命（revolution）往往生新的秩序，革命者（revolutionary）带着对变革的渴望，推动社会走出旧模式；而改革（reform）则是渐进的调整，在稳定中优化既有的运行机制。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-005-communism",
+                                                  "canonicalWord":  "communism",
+                                                  "word":  "communism",
+                                                  "phonetic":  "ˈkɒmjunɪzəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 共产主义",
+                                                  "meanings":  [
+                                                                   "共产主义"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-38-006-communist",
+                                                  "canonicalWord":  "communist",
+                                                  "word":  "communist",
+                                                  "phonetic":  "ˈkɒmjunɪst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 共产主义者",
+                                                  "meanings":  [
+                                                                   "共产主义者"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-38-007-regime",
+                                                  "canonicalWord":  "regime",
+                                                  "word":  "regime",
+                                                  "phonetic":  "reɪˈʒiː m",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 统治制度/政权/管理体制",
+                                                  "meanings":  [
+                                                                   "统治制度/政权/管理体制"
+                                                               ],
+                                                  "englishContext":  "From the design of the regime to the formulation of specific policies, the gears of politics always turn around public interests, and the duty of politicians is to balance the needs of all parties in this process.",
+                                                  "chineseContext":  "一个共和国（republic）的运转，离不开清晰的制度框架。作为共和政体（republican）的核心，政府（government）承担着治理（govern）社会的责任，其权威（authority）源于制度而非个人。从统治体制（regime）的设计到具体政策（policy）的制定，政治（politics）的齿轮始终围绕公共利益转动，而政治家（politician）的职责，便是在这一过程中平衡各方需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-008-government",
+                                                  "canonicalWord":  "government",
+                                                  "word":  "government",
+                                                  "phonetic":  "ˈɡʌvənmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 政府/ 政体/统治",
+                                                  "meanings":  [
+                                                                   "政府/ 政体/统治"
+                                                               ],
+                                                  "englishContext":  "As the core of a republican system, the government bears the responsibility of governing society, and its authority stems from the system rather than individuals.",
+                                                  "chineseContext":  "一个共和国（republic）的运转，离不开清晰的制度框架。作为共和政体（republican）的核心，政府（government）承担着治理（govern）社会的责任，其权威（authority）源于制度而非个人。从统治体制（regime）的设计到具体政策（policy）的制定，政治（politics）的齿轮始终围绕公共利益转动，而政治家（politician）的职责，便是在这一过程中平衡各方需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-009-govern",
+                                                  "canonicalWord":  "govern",
+                                                  "word":  "govern",
+                                                  "phonetic":  "ˈɡʌvən",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 统治/治理/支配",
+                                                  "meanings":  [
+                                                                   "统治/治理/支配"
+                                                               ],
+                                                  "englishContext":  "As the core of a republican system, the government bears the responsibility of governing society, and its authority stems from the system rather than individuals.",
+                                                  "chineseContext":  "一个共和国（republic）的运转，离不开清晰的制度框架。作为共和政体（republican）的核心，政府（government）承担着治理（govern）社会的责任，其权威（authority）源于制度而非个人。从统治体制（regime）的设计到具体政策（policy）的制定，政治（politics）的齿轮始终围绕公共利益转动，而政治家（politician）的职责，便是在这一过程中平衡各方需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-010-authority",
+                                                  "canonicalWord":  "authority",
+                                                  "word":  "authority",
+                                                  "phonetic":  "ɔː ˈθɒrəti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 权力/权威人士/管理机构",
+                                                  "meanings":  [
+                                                                   "权力/权威人士/管理机构"
+                                                               ],
+                                                  "englishContext":  "As the core of a republican system, the government bears the responsibility of governing society, and its authority stems from the system rather than individuals.",
+                                                  "chineseContext":  "一个共和国（republic）的运转，离不开清晰的制度框架。作为共和政体（republican）的核心，政府（government）承担着治理（govern）社会的责任，其权威（authority）源于制度而非个人。从统治体制（regime）的设计到具体政策（policy）的制定，政治（politics）的齿轮始终围绕公共利益转动，而政治家（politician）的职责，便是在这一过程中平衡各方需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-011-political",
+                                                  "canonicalWord":  "political",
+                                                  "word":  "political",
+                                                  "phonetic":  "pəˈlɪtɪkl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 政治/政党的",
+                                                  "meanings":  [
+                                                                   "政治/政党的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-38-012-policy",
+                                                  "canonicalWord":  "policy",
+                                                  "word":  "policy",
+                                                  "phonetic":  "ˈpɒləsi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 政策",
+                                                  "meanings":  [
+                                                                   "政策"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "一个共和国（republic）的运转，离不开清晰的制度框架。作为共和政体（republican）的核心，政府（government）承担着治理（govern）社会的责任，其权威（authority）源于制度而非个人。从统治体制（regime）的设计到具体政策（policy）的制定，政治（politics）的齿轮始终围绕公共利益转动，而政治家（politician）的职责，便是在这一过程中平衡各方需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-013-politics",
+                                                  "canonicalWord":  "politics",
+                                                  "word":  "politics",
+                                                  "phonetic":  "ˈpɒlətɪks",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 政治/政见；从事政治活动",
+                                                  "meanings":  [
+                                                                   "政治/政见",
+                                                                   "从事政治活动"
+                                                               ],
+                                                  "englishContext":  "From the design of the regime to the formulation of specific policies, the gears of politics always turn around public interests, and the duty of politicians is to balance the needs of all parties in this process.",
+                                                  "chineseContext":  "一个共和国（republic）的运转，离不开清晰的制度框架。作为共和政体（republican）的核心，政府（government）承担着治理（govern）社会的责任，其权威（authority）源于制度而非个人。从统治体制（regime）的设计到具体政策（policy）的制定，政治（politics）的齿轮始终围绕公共利益转动，而政治家（politician）的职责，便是在这一过程中平衡各方需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-014-politician",
+                                                  "canonicalWord":  "politician",
+                                                  "word":  "politician",
+                                                  "phonetic":  "ˌpɒləˈtɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 政治家",
+                                                  "meanings":  [
+                                                                   "政治家"
+                                                               ],
+                                                  "englishContext":  "From the design of the regime to the formulation of specific policies, the gears of politics always turn around public interests, and the duty of politicians is to balance the needs of all parties in this process.",
+                                                  "chineseContext":  "一个共和国（republic）的运转，离不开清晰的制度框架。作为共和政体（republican）的核心，政府（government）承担着治理（govern）社会的责任，其权威（authority）源于制度而非个人。从统治体制（regime）的设计到具体政策（policy）的制定，政治（politics）的齿轮始终围绕公共利益转动，而政治家（politician）的职责，便是在这一过程中平衡各方需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-015-democracy",
+                                                  "canonicalWord":  "democracy",
+                                                  "word":  "democracy",
+                                                  "phonetic":  "dɪˈmɒkrəsi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 民主/制度/民主国家",
+                                                  "meanings":  [
+                                                                   "民主/制度/民主国家"
+                                                               ],
+                                                  "englishContext":  "Socialism emphasizes collectivity and fairness, and socialists are committed to building a more equal society; democracy focuses on public participation, and democratic systems encourage every citizen to speak out.",
+                                                  "chineseContext":  "意识形态为治理提供方向。社会主义（socialism）强调集体与公平，社会主义者（socialist）致力于构建更平等的社会；民主（democracy）则注重民众参与，民主的（democratic）制度鼓励每个公民发声。革命（revolution）往往生新的秩序，革命者（revolutionary）带着对变革的渴望，推动社会走出旧模式；而改革（reform）则是渐进的调整，在稳定中优化既有的运行机制。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-016-democratic",
+                                                  "canonicalWord":  "democratic",
+                                                  "word":  "democratic",
+                                                  "phonetic":  "ˌdeməˈkrætɪk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 民主的",
+                                                  "meanings":  [
+                                                                   "民主的"
+                                                               ],
+                                                  "englishContext":  "Socialism emphasizes collectivity and fairness, and socialists are committed to building a more equal society; democracy focuses on public participation, and democratic systems encourage every citizen to speak out.",
+                                                  "chineseContext":  "意识形态为治理提供方向。社会主义（socialism）强调集体与公平，社会主义者（socialist）致力于构建更平等的社会；民主（democracy）则注重民众参与，民主的（democratic）制度鼓励每个公民发声。革命（revolution）往往生新的秩序，革命者（revolutionary）带着对变革的渴望，推动社会走出旧模式；而改革（reform）则是渐进的调整，在稳定中优化既有的运行机制。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-017-revolution",
+                                                  "canonicalWord":  "revolution",
+                                                  "word":  "revolution",
+                                                  "phonetic":  "ˌrevəˈluː ʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 革命，巨大变化",
+                                                  "meanings":  [
+                                                                   "革命，巨大变化"
+                                                               ],
+                                                  "englishContext":  "Revolutions often give birth to new orders, and revolutionaries, with a desire for change, push society out of old patterns; while reform is a gradual adjustment, optimizing the existing operating mechanism in stability.",
+                                                  "chineseContext":  "意识形态为治理提供方向。社会主义（socialism）强调集体与公平，社会主义者（socialist）致力于构建更平等的社会；民主（democracy）则注重民众参与，民主的（democratic）制度鼓励每个公民发声。革命（revolution）往往生新的秩序，革命者（revolutionary）带着对变革的渴望，推动社会走出旧模式；而改革（reform）则是渐进的调整，在稳定中优化既有的运行机制。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-018-revolutionary",
+                                                  "canonicalWord":  "revolutionary",
+                                                  "word":  "revolutionary",
+                                                  "phonetic":  "ˌ revəˈ lu ː ʃənəri",
+                                                  "partOfSpeech":  "adj/n.",
+                                                  "definition":  "adj/n. 革命的；革命者",
+                                                  "meanings":  [
+                                                                   "革命的",
+                                                                   "革命者"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "意识形态为治理提供方向。社会主义（socialism）强调集体与公平，社会主义者（socialist）致力于构建更平等的社会；民主（democracy）则注重民众参与，民主的（democratic）制度鼓励每个公民发声。革命（revolution）往往生新的秩序，革命者（revolutionary）带着对变革的渴望，推动社会走出旧模式；而改革（reform）则是渐进的调整，在稳定中优化既有的运行机制。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-019-reform",
+                                                  "canonicalWord":  "reform",
+                                                  "word":  "reform",
+                                                  "phonetic":  "rɪˈfɔː m",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 改革/良",
+                                                  "meanings":  [
+                                                                   "改革/良"
+                                                               ],
+                                                  "englishContext":  "Revolutions often give birth to new orders, and revolutionaries, with a desire for change, push society out of old patterns; while reform is a gradual adjustment, optimizing the existing operating mechanism in stability.",
+                                                  "chineseContext":  "意识形态为治理提供方向。社会主义（socialism）强调集体与公平，社会主义者（socialist）致力于构建更平等的社会；民主（democracy）则注重民众参与，民主的（democratic）制度鼓励每个公民发声。革命（revolution）往往生新的秩序，革命者（revolutionary）带着对变革的渴望，推动社会走出旧模式；而改革（reform）则是渐进的调整，在稳定中优化既有的运行机制。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-020-president",
+                                                  "canonicalWord":  "president",
+                                                  "word":  "president",
+                                                  "phonetic":  "ˈprezɪdənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 总统/校长/董事长",
+                                                  "meanings":  [
+                                                                   "总统/校长/董事长"
+                                                               ],
+                                                  "englishContext":  "Parliament is the core venue for legislation, and the senate often plays the role of prudent decision-making; the president oversees the overall situation, the premier is responsible for specific administration, and ministers are in charge of affairs in various fields, together forming a hierarchical system of governance.",
+                                                  "chineseContext":  "国家机器的运转需要多元机构支撑。议会（parliament）是立法的核心场所，参议院（senate）则常扮演审慎决策的角色；总统（president）统领全局，总理（premier）负责具体行政，部长（minister）分管各领域事务，共同构成治理的层级体系（hierarchy）。地方层面，市政的（municipal）管理关乎民生，从街道规划到公共服务，处处体现治理的细节。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-021-premier",
+                                                  "canonicalWord":  "premier",
+                                                  "word":  "premier",
+                                                  "phonetic":  "ˈpremiə(r)",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 总理/首相；首要/第一的",
+                                                  "meanings":  [
+                                                                   "总理/首相",
+                                                                   "首要/第一的"
+                                                               ],
+                                                  "englishContext":  "Parliament is the core venue for legislation, and the senate often plays the role of prudent decision-making; the president oversees the overall situation, the premier is responsible for specific administration, and ministers are in charge of affairs in various fields, together forming a hierarchical system of governance.",
+                                                  "chineseContext":  "国家机器的运转需要多元机构支撑。议会（parliament）是立法的核心场所，参议院（senate）则常扮演审慎决策的角色；总统（president）统领全局，总理（premier）负责具体行政，部长（minister）分管各领域事务，共同构成治理的层级体系（hierarchy）。地方层面，市政的（municipal）管理关乎民生，从街道规划到公共服务，处处体现治理的细节。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-022-minister",
+                                                  "canonicalWord":  "minister",
+                                                  "word":  "minister",
+                                                  "phonetic":  "ˈmɪnɪstə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 部长/大臣/公使",
+                                                  "meanings":  [
+                                                                   "部长/大臣/公使"
+                                                               ],
+                                                  "englishContext":  "Parliament is the core venue for legislation, and the senate often plays the role of prudent decision-making; the president oversees the overall situation, the premier is responsible for specific administration, and ministers are in charge of affairs in various fields, together forming a hierarchical system of governance.",
+                                                  "chineseContext":  "国家机器的运转需要多元机构支撑。议会（parliament）是立法的核心场所，参议院（senate）则常扮演审慎决策的角色；总统（president）统领全局，总理（premier）负责具体行政，部长（minister）分管各领域事务，共同构成治理的层级体系（hierarchy）。地方层面，市政的（municipal）管理关乎民生，从街道规划到公共服务，处处体现治理的细节。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-023-parliament",
+                                                  "canonicalWord":  "parliament",
+                                                  "word":  "parliament",
+                                                  "phonetic":  "ˈpɑː ləmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 议会，国会",
+                                                  "meanings":  [
+                                                                   "议会，国会"
+                                                               ],
+                                                  "englishContext":  "Parliament is the core venue for legislation, and the senate often plays the role of prudent decision-making; the president oversees the overall situation, the premier is responsible for specific administration, and ministers are in charge of affairs in various fields, together forming a hierarchical system of governance.",
+                                                  "chineseContext":  "国家机器的运转需要多元机构支撑。议会（parliament）是立法的核心场所，参议院（senate）则常扮演审慎决策的角色；总统（president）统领全局，总理（premier）负责具体行政，部长（minister）分管各领域事务，共同构成治理的层级体系（hierarchy）。地方层面，市政的（municipal）管理关乎民生，从街道规划到公共服务，处处体现治理的细节。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-024-senate",
+                                                  "canonicalWord":  "senate",
+                                                  "word":  "senate",
+                                                  "phonetic":  "ˈsenət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大学理事会/（美国的）参议院",
+                                                  "meanings":  [
+                                                                   "大学理事会/（美国的）参议院"
+                                                               ],
+                                                  "englishContext":  "Parliament is the core venue for legislation, and the senate often plays the role of prudent decision-making; the president oversees the overall situation, the premier is responsible for specific administration, and ministers are in charge of affairs in various fields, together forming a hierarchical system of governance.",
+                                                  "chineseContext":  "国家机器的运转需要多元机构支撑。议会（parliament）是立法的核心场所，参议院（senate）则常扮演审慎决策的角色；总统（president）统领全局，总理（premier）负责具体行政，部长（minister）分管各领域事务，共同构成治理的层级体系（hierarchy）。地方层面，市政的（municipal）管理关乎民生，从街道规划到公共服务，处处体现治理的细节。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-025-hierarchy",
+                                                  "canonicalWord":  "hierarchy",
+                                                  "word":  "hierarchy",
+                                                  "phonetic":  "ˈhaɪərɑː ki",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 等级制度/统治集团",
+                                                  "meanings":  [
+                                                                   "等级制度/统治集团"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "国家机器的运转需要多元机构支撑。议会（parliament）是立法的核心场所，参议院（senate）则常扮演审慎决策的角色；总统（president）统领全局，总理（premier）负责具体行政，部长（minister）分管各领域事务，共同构成治理的层级体系（hierarchy）。地方层面，市政的（municipal）管理关乎民生，从街道规划到公共服务，处处体现治理的细节。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-026-municipal",
+                                                  "canonicalWord":  "municipal",
+                                                  "word":  "municipal",
+                                                  "phonetic":  "mjuː ˈnɪsɪpl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 市政的/地方政府的",
+                                                  "meanings":  [
+                                                                   "市政的/地方政府的"
+                                                               ],
+                                                  "englishContext":  "At the local level, municipal management is related to people\u0027s livelihood, and the details of governance are reflected everywhere from street planning to public services.",
+                                                  "chineseContext":  "国家机器的运转需要多元机构支撑。议会（parliament）是立法的核心场所，参议院（senate）则常扮演审慎决策的角色；总统（president）统领全局，总理（premier）负责具体行政，部长（minister）分管各领域事务，共同构成治理的层级体系（hierarchy）。地方层面，市政的（municipal）管理关乎民生，从街道规划到公共服务，处处体现治理的细节。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-027-bilateral",
+                                                  "canonicalWord":  "bilateral",
+                                                  "word":  "bilateral",
+                                                  "phonetic":  "ˌbaɪˈlætərəl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 双方/边的",
+                                                  "meanings":  [
+                                                                   "双方/边的"
+                                                               ],
+                                                  "englishContext":  "In international exchanges, bilateral cooperation is indispensable.",
+                                                  "chineseContext":  "国际交往中，双边的（bilateral）合作不可或缺。国家间的协议（agreement）需通过会议 （conference）协商达成，代表团（delegation）带着使命穿梭于各国，在国际舞台（arena）上维护本国利益。而横幅（banner）上的标语，往往凝聚着共同的目标，成为集体行动的精神符号。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-028-agreement",
+                                                  "canonicalWord":  "agreement",
+                                                  "word":  "agreement",
+                                                  "phonetic":  "əˈɡriː mənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 协定/契约",
+                                                  "meanings":  [
+                                                                   "协定/契约"
+                                                               ],
+                                                  "englishContext":  "Agreements between countries need to be reached through conference negotiations.",
+                                                  "chineseContext":  "国际交往中，双边的（bilateral）合作不可或缺。国家间的协议（agreement）需通过会议 （conference）协商达成，代表团（delegation）带着使命穿梭于各国，在国际舞台（arena）上维护本国利益。而横幅（banner）上的标语，往往凝聚着共同的目标，成为集体行动的精神符号。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-029-conference",
+                                                  "canonicalWord":  "conference",
+                                                  "word":  "conference",
+                                                  "phonetic":  "ˈkɒnfərəns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 会议；正式商谈",
+                                                  "meanings":  [
+                                                                   "会议",
+                                                                   "正式商谈"
+                                                               ],
+                                                  "englishContext":  "Agreements between countries need to be reached through conference negotiations.",
+                                                  "chineseContext":  "国际交往中，双边的（bilateral）合作不可或缺。国家间的协议（agreement）需通过会议 （conference）协商达成，代表团（delegation）带着使命穿梭于各国，在国际舞台（arena）上维护本国利益。而横幅（banner）上的标语，往往凝聚着共同的目标，成为集体行动的精神符号。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-030-delegation",
+                                                  "canonicalWord":  "delegation",
+                                                  "word":  "delegation",
+                                                  "phonetic":  "ˌdelɪˈɡeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 代表团/委派",
+                                                  "meanings":  [
+                                                                   "代表团/委派"
+                                                               ],
+                                                  "englishContext":  "Delegations travel between countries with missions, safeguarding their own national interests on the international arena.",
+                                                  "chineseContext":  "国际交往中，双边的（bilateral）合作不可或缺。国家间的协议（agreement）需通过会议 （conference）协商达成，代表团（delegation）带着使命穿梭于各国，在国际舞台（arena）上维护本国利益。而横幅（banner）上的标语，往往凝聚着共同的目标，成为集体行动的精神符号。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-031-arena",
+                                                  "canonicalWord":  "arena",
+                                                  "word":  "arena",
+                                                  "phonetic":  "əˈriː nə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 竞技场/运动场/舞台/活动领域",
+                                                  "meanings":  [
+                                                                   "竞技场/运动场/舞台/活动领域"
+                                                               ],
+                                                  "englishContext":  "Delegations travel between countries with missions, safeguarding their own national interests on the international arena.",
+                                                  "chineseContext":  "国际交往中，双边的（bilateral）合作不可或缺。国家间的协议（agreement）需通过会议 （conference）协商达成，代表团（delegation）带着使命穿梭于各国，在国际舞台（arena）上维护本国利益。而横幅（banner）上的标语，往往凝聚着共同的目标，成为集体行动的精神符号。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-032-banner",
+                                                  "canonicalWord":  "banner",
+                                                  "word":  "banner",
+                                                  "phonetic":  "ˈbænə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 横幅/标语",
+                                                  "meanings":  [
+                                                                   "横幅/标语"
+                                                               ],
+                                                  "englishContext":  "The slogans on banners often embody common goals and become spiritual symbols of collective actions.",
+                                                  "chineseContext":  "国际交往中，双边的（bilateral）合作不可或缺。国家间的协议（agreement）需通过会议 （conference）协商达成，代表团（delegation）带着使命穿梭于各国，在国际舞台（arena）上维护本国利益。而横幅（banner）上的标语，往往凝聚着共同的目标，成为集体行动的精神符号。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-033-communal",
+                                                  "canonicalWord":  "communal",
+                                                  "word":  "communal",
+                                                  "phonetic":  "kəˈmjuː nl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 公共的",
+                                                  "meanings":  [
+                                                                   "公共的"
+                                                               ],
+                                                  "englishContext":  "From institutional design to practical implementation, the essence of governance is to allow society to develop in order, and to let every individual feel fairness and efficiency in communal life.",
+                                                  "chineseContext":  "从制度设计到实践落地，治理的本质是让社会在有序中发展，让每个个体都能在公共 （communal）生活中感受到公平与效率。"
+                                              },
+                                              {
+                                                  "id":  "source-day-38-034-administration",
+                                                  "canonicalWord":  "administration",
+                                                  "word":  "administration",
+                                                  "phonetic":  "ədˌmɪnɪˈstreɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 管理",
+                                                  "meanings":  [
+                                                                   "管理"
+                                                               ],
+                                                  "englishContext":  "Parliament is the core venue for legislation, and the senate often plays the role of prudent decision-making; the president oversees the overall situation, the premier is responsible for specific administration, and ministers are in charge of affairs in various fields, together forming a hierarchical system of governance.",
+                                                  "chineseContext":  null
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-39",
+                           "originalDay":  39,
+                           "title":  "家国与公民",
+                           "category":  "政治",
+                           "chineseArticle":  [
+                                                  "每个国家的运转，都绕不开权力（power）的流动。有些力量会支配（dominate）社会走向，有些则以影响（influence）悄然塑造着生活——这种支配（domination）或许来自制度，或许源于共识。而当一种理念开始主导（predominate）时，它往往会深刻影响（affect）每个普通人的日常。",
+                                                  "国籍（nationality）是身份的底色，却挡不住流动的脚步。有人移居国外（emigrate），有人移入（immigrate）新地，移民（immigrant）的故事里，藏着对更好生活的向往。在联邦（federal）体制下，联盟（federation）既保持整体统一（unite），又给地方留足空间；而世界性的 （worldwide）交流，让“海外（overseas）”与“本土”的边界渐渐模糊。",
+                                                  "自由（liberty）与独立（independence）是永恒的追求。独立的（independent）个体构成社区（community），社区又凝聚成国家。从贫民窟（slum）的挣扎到庇护所（refuge）的安宁，从寻求庇护者（asylum seeker）的期盼到公民权利的保障，社会的温度藏在这些细节里。机构（organisation）与协会（association）像纽带，把分散的力量连起来；而独特的（unique）文化与种族（race）印记，让多元共生成为可能。",
+                                                  "群体的故事里，总有不同的侧影。宗族（clan）的联结、民族（ethnic）的传承，让身份更厚重；机构（institution）的规范、联盟（league）的协作，让秩序更清晰。当每个人都能享有基本权利，当偏好（preference）被尊重，当差异被接纳，社会便会在平衡中稳步向前。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The operation of every country cannot avoid the flow of power. Some forces dominate the direction of society, while others quietly shape life through influence—this domination may come from systems or consensus. And when an idea begins to predominate, it often profoundly affects the daily life of every ordinary person.",
+                                                  "Nationality forms the base of one\u0027s identity, but it cannot stop the steps of movement. Some people emigrate to foreign countries, some immigrate to new places. The stories of immigrants hold the yearning for a better life. Under a federal system, a federation maintains overall unity while leaving sufficient space for local areas; and worldwide exchanges are blurring the boundary between \"overseas\" and \"local\".",
+                                                  "Liberty and independence are eternal pursuits. Independent individuals form communities, and communities unite to form a country. From the struggles in slums to the peace in refuges, from the expectations of asylum seekers to the protection of civil rights, the warmth of society lies in these details. Organisations and associations are like bonds, connecting scattered forces; while unique cultural and racial marks make pluralistic coexistence possible.",
+                                                  "In the stories of groups, there are always different aspects. The ties of clans and the inheritance of ethnic groups make identities more profound; the norms of institutions and the cooperation of leagues make order clearer. When everyone can enjoy basic rights, when preferences are respected, and when differences are accepted, society will move forward steadily in balance."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-39-001-dominate",
+                                                  "canonicalWord":  "dominate",
+                                                  "word":  "dominate",
+                                                  "phonetic":  "ˈdɒmɪneɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 支配/控制/占优势",
+                                                  "meanings":  [
+                                                                   "支配/控制/占优势"
+                                                               ],
+                                                  "englishContext":  "Some forces dominate the direction of society, while others quietly shape life through influence—this domination may come from systems or consensus.",
+                                                  "chineseContext":  "每个国家的运转，都绕不开权力（power）的流动。有些力量会支配（dominate）社会走向，有些则以影响（influence）悄然塑造着生活——这种支配（domination）或许来自制度，或许源于共识。而当一种理念开始主导（predominate）时，它往往会深刻影响（affect）每个普通人的日常。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-002-domination",
+                                                  "canonicalWord":  "domination",
+                                                  "word":  "domination",
+                                                  "phonetic":  "ˌdɒmɪˈneɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 控制",
+                                                  "meanings":  [
+                                                                   "控制"
+                                                               ],
+                                                  "englishContext":  "Some forces dominate the direction of society, while others quietly shape life through influence—this domination may come from systems or consensus.",
+                                                  "chineseContext":  "每个国家的运转，都绕不开权力（power）的流动。有些力量会支配（dominate）社会走向，有些则以影响（influence）悄然塑造着生活——这种支配（domination）或许来自制度，或许源于共识。而当一种理念开始主导（predominate）时，它往往会深刻影响（affect）每个普通人的日常。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-003-predominate",
+                                                  "canonicalWord":  "predominate",
+                                                  "word":  "predominate",
+                                                  "phonetic":  "prɪˈdɒmɪneɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 占主导",
+                                                  "meanings":  [
+                                                                   "占主导"
+                                                               ],
+                                                  "englishContext":  "And when an idea begins to predominate, it often profoundly affects the daily life of every ordinary person.",
+                                                  "chineseContext":  "每个国家的运转，都绕不开权力（power）的流动。有些力量会支配（dominate）社会走向，有些则以影响（influence）悄然塑造着生活——这种支配（domination）或许来自制度，或许源于共识。而当一种理念开始主导（predominate）时，它往往会深刻影响（affect）每个普通人的日常。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-004-power",
+                                                  "canonicalWord":  "power",
+                                                  "word":  "power",
+                                                  "phonetic":  "ˈpaʊə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 能/权力",
+                                                  "meanings":  [
+                                                                   "能/权力"
+                                                               ],
+                                                  "englishContext":  "The operation of every country cannot avoid the flow of power.",
+                                                  "chineseContext":  "每个国家的运转，都绕不开权力（power）的流动。有些力量会支配（dominate）社会走向，有些则以影响（influence）悄然塑造着生活——这种支配（domination）或许来自制度，或许源于共识。而当一种理念开始主导（predominate）时，它往往会深刻影响（affect）每个普通人的日常。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-005-influence",
+                                                  "canonicalWord":  "influence",
+                                                  "word":  "influence",
+                                                  "phonetic":  "ˈɪnfluəns",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 影响/作用/影响",
+                                                  "meanings":  [
+                                                                   "影响/作用/影响"
+                                                               ],
+                                                  "englishContext":  "Some forces dominate the direction of society, while others quietly shape life through influence—this domination may come from systems or consensus.",
+                                                  "chineseContext":  "每个国家的运转，都绕不开权力（power）的流动。有些力量会支配（dominate）社会走向，有些则以影响（influence）悄然塑造着生活——这种支配（domination）或许来自制度，或许源于共识。而当一种理念开始主导（predominate）时，它往往会深刻影响（affect）每个普通人的日常。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-006-affect",
+                                                  "canonicalWord":  "affect",
+                                                  "word":  "affect",
+                                                  "phonetic":  "əˈfekt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 影响/打动/使悲伤",
+                                                  "meanings":  [
+                                                                   "影响/打动/使悲伤"
+                                                               ],
+                                                  "englishContext":  "And when an idea begins to predominate, it often profoundly affects the daily life of every ordinary person.",
+                                                  "chineseContext":  "每个国家的运转，都绕不开权力（power）的流动。有些力量会支配（dominate）社会走向，有些则以影响（influence）悄然塑造着生活——这种支配（domination）或许来自制度，或许源于共识。而当一种理念开始主导（predominate）时，它往往会深刻影响（affect）每个普通人的日常。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-007-nationality",
+                                                  "canonicalWord":  "nationality",
+                                                  "word":  "nationality",
+                                                  "phonetic":  "ˌnæʃəˈnæləti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 国籍",
+                                                  "meanings":  [
+                                                                   "国籍"
+                                                               ],
+                                                  "englishContext":  "Nationality forms the base of one\u0027s identity, but it cannot stop the steps of movement.",
+                                                  "chineseContext":  "国籍（nationality）是身份的底色，却挡不住流动的脚步。有人移居国外（emigrate），有人移入（immigrate）新地，移民（immigrant）的故事里，藏着对更好生活的向往。在联邦（federal）体制下，联盟（federation）既保持整体统一（unite），又给地方留足空间；而世界性的 （worldwide）交流，让“海外（overseas）”与“本土”的边界渐渐模糊。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-008-worldwide",
+                                                  "canonicalWord":  "worldwide",
+                                                  "word":  "worldwide",
+                                                  "phonetic":  "ˌwɜː ldˈwaɪd",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 世界范围的，遍及全球的",
+                                                  "meanings":  [
+                                                                   "世界范围的，遍及全球的"
+                                                               ],
+                                                  "englishContext":  "Under a federal system, a federation maintains overall unity while leaving sufficient space for local areas; and worldwide exchanges are blurring the boundary between \"overseas\" and \"local\".",
+                                                  "chineseContext":  "国籍（nationality）是身份的底色，却挡不住流动的脚步。有人移居国外（emigrate），有人移入（immigrate）新地，移民（immigrant）的故事里，藏着对更好生活的向往。在联邦（federal）体制下，联盟（federation）既保持整体统一（unite），又给地方留足空间；而世界性的 （worldwide）交流，让“海外（overseas）”与“本土”的边界渐渐模糊。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-009-federal",
+                                                  "canonicalWord":  "federal",
+                                                  "word":  "federal",
+                                                  "phonetic":  "ˈfedərəl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 联邦的，联合的",
+                                                  "meanings":  [
+                                                                   "联邦的，联合的"
+                                                               ],
+                                                  "englishContext":  "Under a federal system, a federation maintains overall unity while leaving sufficient space for local areas; and worldwide exchanges are blurring the boundary between \"overseas\" and \"local\".",
+                                                  "chineseContext":  "国籍（nationality）是身份的底色，却挡不住流动的脚步。有人移居国外（emigrate），有人移入（immigrate）新地，移民（immigrant）的故事里，藏着对更好生活的向往。在联邦（federal）体制下，联盟（federation）既保持整体统一（unite），又给地方留足空间；而世界性的 （worldwide）交流，让“海外（overseas）”与“本土”的边界渐渐模糊。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-010-federation",
+                                                  "canonicalWord":  "federation",
+                                                  "word":  "federation",
+                                                  "phonetic":  "ˌfedəˈreɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 联邦制国家，联盟",
+                                                  "meanings":  [
+                                                                   "联邦制国家，联盟"
+                                                               ],
+                                                  "englishContext":  "Under a federal system, a federation maintains overall unity while leaving sufficient space for local areas; and worldwide exchanges are blurring the boundary between \"overseas\" and \"local\".",
+                                                  "chineseContext":  "国籍（nationality）是身份的底色，却挡不住流动的脚步。有人移居国外（emigrate），有人移入（immigrate）新地，移民（immigrant）的故事里，藏着对更好生活的向往。在联邦（federal）体制下，联盟（federation）既保持整体统一（unite），又给地方留足空间；而世界性的 （worldwide）交流，让“海外（overseas）”与“本土”的边界渐渐模糊。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-011-overseas",
+                                                  "canonicalWord":  "overseas",
+                                                  "word":  "overseas",
+                                                  "phonetic":  "ˌəʊvəˈsiː z",
+                                                  "partOfSpeech":  "adj/adv.",
+                                                  "definition":  "adj/adv. 海外/国外的；向海外/在国外",
+                                                  "meanings":  [
+                                                                   "海外/国外的",
+                                                                   "向海外/在国外"
+                                                               ],
+                                                  "englishContext":  "Under a federal system, a federation maintains overall unity while leaving sufficient space for local areas; and worldwide exchanges are blurring the boundary between \"overseas\" and \"local\".",
+                                                  "chineseContext":  "国籍（nationality）是身份的底色，却挡不住流动的脚步。有人移居国外（emigrate），有人移入（immigrate）新地，移民（immigrant）的故事里，藏着对更好生活的向往。在联邦（federal）体制下，联盟（federation）既保持整体统一（unite），又给地方留足空间；而世界性的 （worldwide）交流，让“海外（overseas）”与“本土”的边界渐渐模糊。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-012-emigrate",
+                                                  "canonicalWord":  "emigrate",
+                                                  "word":  "emigrate",
+                                                  "phonetic":  "ˈemɪɡreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 移居国外",
+                                                  "meanings":  [
+                                                                   "移居国外"
+                                                               ],
+                                                  "englishContext":  "Some people emigrate to foreign countries, some immigrate to new places.",
+                                                  "chineseContext":  "国籍（nationality）是身份的底色，却挡不住流动的脚步。有人移居国外（emigrate），有人移入（immigrate）新地，移民（immigrant）的故事里，藏着对更好生活的向往。在联邦（federal）体制下，联盟（federation）既保持整体统一（unite），又给地方留足空间；而世界性的 （worldwide）交流，让“海外（overseas）”与“本土”的边界渐渐模糊。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-013-immigrate",
+                                                  "canonicalWord":  "immigrate",
+                                                  "word":  "immigrate",
+                                                  "phonetic":  "ˈɪmɪɡreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 移居/移入",
+                                                  "meanings":  [
+                                                                   "移居/移入"
+                                                               ],
+                                                  "englishContext":  "Some people emigrate to foreign countries, some immigrate to new places.",
+                                                  "chineseContext":  "国籍（nationality）是身份的底色，却挡不住流动的脚步。有人移居国外（emigrate），有人移入（immigrate）新地，移民（immigrant）的故事里，藏着对更好生活的向往。在联邦（federal）体制下，联盟（federation）既保持整体统一（unite），又给地方留足空间；而世界性的 （worldwide）交流，让“海外（overseas）”与“本土”的边界渐渐模糊。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-014-immigrant",
+                                                  "canonicalWord":  "immigrant",
+                                                  "word":  "immigrant",
+                                                  "phonetic":  "ˈɪmɪɡrənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 移民",
+                                                  "meanings":  [
+                                                                   "移民"
+                                                               ],
+                                                  "englishContext":  "The stories of immigrants hold the yearning for a better life.",
+                                                  "chineseContext":  "国籍（nationality）是身份的底色，却挡不住流动的脚步。有人移居国外（emigrate），有人移入（immigrate）新地，移民（immigrant）的故事里，藏着对更好生活的向往。在联邦（federal）体制下，联盟（federation）既保持整体统一（unite），又给地方留足空间；而世界性的 （worldwide）交流，让“海外（overseas）”与“本土”的边界渐渐模糊。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-015-independence",
+                                                  "canonicalWord":  "independence",
+                                                  "word":  "independence",
+                                                  "phonetic":  "ˌɪndɪˈpendəns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 独立，自立",
+                                                  "meanings":  [
+                                                                   "独立，自立"
+                                                               ],
+                                                  "englishContext":  "Liberty and independence are eternal pursuits.",
+                                                  "chineseContext":  "自由（liberty）与独立（independence）是永恒的追求。独立的（independent）个体构成社区（community），社区又凝聚成国家。从贫民窟（slum）的挣扎到庇护所（refuge）的安宁，从寻求庇护者（asylum seeker）的期盼到公民权利的保障，社会的温度藏在这些细节里。机构（organisation）与协会（association）像纽带，把分散的力量连起来；而独特的（unique）文化与种族（race）印记，让多元共生成为可能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-016-independent",
+                                                  "canonicalWord":  "independent",
+                                                  "word":  "independent",
+                                                  "phonetic":  "ˌɪndɪˈpendənt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 独立的，自主的",
+                                                  "meanings":  [
+                                                                   "独立的，自主的"
+                                                               ],
+                                                  "englishContext":  "Independent individuals form communities, and communities unite to form a country.",
+                                                  "chineseContext":  "自由（liberty）与独立（independence）是永恒的追求。独立的（independent）个体构成社区（community），社区又凝聚成国家。从贫民窟（slum）的挣扎到庇护所（refuge）的安宁，从寻求庇护者（asylum seeker）的期盼到公民权利的保障，社会的温度藏在这些细节里。机构（organisation）与协会（association）像纽带，把分散的力量连起来；而独特的（unique）文化与种族（race）印记，让多元共生成为可能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-017-slum",
+                                                  "canonicalWord":  "slum",
+                                                  "word":  "slum",
+                                                  "phonetic":  "slʌm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 贫民窟",
+                                                  "meanings":  [
+                                                                   "贫民窟"
+                                                               ],
+                                                  "englishContext":  "From the struggles in slums to the peace in refuges, from the expectations of asylum seekers to the protection of civil rights, the warmth of society lies in these details.",
+                                                  "chineseContext":  "自由（liberty）与独立（independence）是永恒的追求。独立的（independent）个体构成社区（community），社区又凝聚成国家。从贫民窟（slum）的挣扎到庇护所（refuge）的安宁，从寻求庇护者（asylum seeker）的期盼到公民权利的保障，社会的温度藏在这些细节里。机构（organisation）与协会（association）像纽带，把分散的力量连起来；而独特的（unique）文化与种族（race）印记，让多元共生成为可能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-018-refuge",
+                                                  "canonicalWord":  "refuge",
+                                                  "word":  "refuge",
+                                                  "phonetic":  "ˈrefjuː dʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 避难/避难所",
+                                                  "meanings":  [
+                                                                   "避难/避难所"
+                                                               ],
+                                                  "englishContext":  "From the struggles in slums to the peace in refuges, from the expectations of asylum seekers to the protection of civil rights, the warmth of society lies in these details.",
+                                                  "chineseContext":  "自由（liberty）与独立（independence）是永恒的追求。独立的（independent）个体构成社区（community），社区又凝聚成国家。从贫民窟（slum）的挣扎到庇护所（refuge）的安宁，从寻求庇护者（asylum seeker）的期盼到公民权利的保障，社会的温度藏在这些细节里。机构（organisation）与协会（association）像纽带，把分散的力量连起来；而独特的（unique）文化与种族（race）印记，让多元共生成为可能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-019-asylum",
+                                                  "canonicalWord":  "asylum",
+                                                  "word":  "asylum",
+                                                  "phonetic":  "əˈsaɪləm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 庇护/精神病院",
+                                                  "meanings":  [
+                                                                   "庇护/精神病院"
+                                                               ],
+                                                  "englishContext":  "From the struggles in slums to the peace in refuges, from the expectations of asylum seekers to the protection of civil rights, the warmth of society lies in these details.",
+                                                  "chineseContext":  "自由（liberty）与独立（independence）是永恒的追求。独立的（independent）个体构成社区（community），社区又凝聚成国家。从贫民窟（slum）的挣扎到庇护所（refuge）的安宁，从寻求庇护者（asylum seeker）的期盼到公民权利的保障，社会的温度藏在这些细节里。机构（organisation）与协会（association）像纽带，把分散的力量连起来；而独特的（unique）文化与种族（race）印记，让多元共生成为可能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-020-population",
+                                                  "canonicalWord":  "population",
+                                                  "word":  "population",
+                                                  "phonetic":  "ˌpɒpjuˈleɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 人口，人口数量",
+                                                  "meanings":  [
+                                                                   "人口，人口数量"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-39-021-ethnic",
+                                                  "canonicalWord":  "ethnic",
+                                                  "word":  "ethnic",
+                                                  "phonetic":  "ˈeθnɪk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 民族/种族的",
+                                                  "meanings":  [
+                                                                   "民族/种族的"
+                                                               ],
+                                                  "englishContext":  "The ties of clans and the inheritance of ethnic groups make identities more profound; the norms of institutions and the cooperation of leagues make order clearer.",
+                                                  "chineseContext":  "群体的故事里，总有不同的侧影。宗族（clan）的联结、民族（ethnic）的传承，让身份更厚重；机构（institution）的规范、联盟（league）的协作，让秩序更清晰。当每个人都能享有基本权利，当偏好（preference）被尊重，当差异被接纳，社会便会在平衡中稳步向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-022-racial",
+                                                  "canonicalWord":  "racial",
+                                                  "word":  "racial",
+                                                  "phonetic":  "ˈreɪʃl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 种族/人种的",
+                                                  "meanings":  [
+                                                                   "种族/人种的"
+                                                               ],
+                                                  "englishContext":  "Organisations and associations are like bonds, connecting scattered forces; while unique cultural and racial marks make pluralistic coexistence possible.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-39-023-race",
+                                                  "canonicalWord":  "race",
+                                                  "word":  "race",
+                                                  "phonetic":  "reɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 人种",
+                                                  "meanings":  [
+                                                                   "人种"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "自由（liberty）与独立（independence）是永恒的追求。独立的（independent）个体构成社区（community），社区又凝聚成国家。从贫民窟（slum）的挣扎到庇护所（refuge）的安宁，从寻求庇护者（asylum seeker）的期盼到公民权利的保障，社会的温度藏在这些细节里。机构（organisation）与协会（association）像纽带，把分散的力量连起来；而独特的（unique）文化与种族（race）印记，让多元共生成为可能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-024-clan",
+                                                  "canonicalWord":  "clan",
+                                                  "word":  "clan",
+                                                  "phonetic":  "klæn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 宗族/帮派",
+                                                  "meanings":  [
+                                                                   "宗族/帮派"
+                                                               ],
+                                                  "englishContext":  "The ties of clans and the inheritance of ethnic groups make identities more profound; the norms of institutions and the cooperation of leagues make order clearer.",
+                                                  "chineseContext":  "群体的故事里，总有不同的侧影。宗族（clan）的联结、民族（ethnic）的传承，让身份更厚重；机构（institution）的规范、联盟（league）的协作，让秩序更清晰。当每个人都能享有基本权利，当偏好（preference）被尊重，当差异被接纳，社会便会在平衡中稳步向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-025-organisation",
+                                                  "canonicalWord":  "organisation",
+                                                  "word":  "organisation",
+                                                  "phonetic":  "ˌɔː ɡənaɪˈzeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 组织/团体/机构",
+                                                  "meanings":  [
+                                                                   "组织/团体/机构"
+                                                               ],
+                                                  "englishContext":  "Organisations and associations are like bonds, connecting scattered forces; while unique cultural and racial marks make pluralistic coexistence possible.",
+                                                  "chineseContext":  "自由（liberty）与独立（independence）是永恒的追求。独立的（independent）个体构成社区（community），社区又凝聚成国家。从贫民窟（slum）的挣扎到庇护所（refuge）的安宁，从寻求庇护者（asylum seeker）的期盼到公民权利的保障，社会的温度藏在这些细节里。机构（organisation）与协会（association）像纽带，把分散的力量连起来；而独特的（unique）文化与种族（race）印记，让多元共生成为可能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-026-association",
+                                                  "canonicalWord":  "association",
+                                                  "word":  "association",
+                                                  "phonetic":  "əˌsəʊsiˈeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 协会，团体，关联",
+                                                  "meanings":  [
+                                                                   "协会，团体，关联"
+                                                               ],
+                                                  "englishContext":  "Organisations and associations are like bonds, connecting scattered forces; while unique cultural and racial marks make pluralistic coexistence possible.",
+                                                  "chineseContext":  "自由（liberty）与独立（independence）是永恒的追求。独立的（independent）个体构成社区（community），社区又凝聚成国家。从贫民窟（slum）的挣扎到庇护所（refuge）的安宁，从寻求庇护者（asylum seeker）的期盼到公民权利的保障，社会的温度藏在这些细节里。机构（organisation）与协会（association）像纽带，把分散的力量连起来；而独特的（unique）文化与种族（race）印记，让多元共生成为可能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-027-union",
+                                                  "canonicalWord":  "union",
+                                                  "word":  "union",
+                                                  "phonetic":  "ˈjuː niən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 联合，联盟，工会",
+                                                  "meanings":  [
+                                                                   "联合，联盟，工会"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-39-028-community",
+                                                  "canonicalWord":  "community",
+                                                  "word":  "community",
+                                                  "phonetic":  "kəˈmjuː nəti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 社区/群体/（生物的）群落",
+                                                  "meanings":  [
+                                                                   "社区/群体/（生物的）群落"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "自由（liberty）与独立（independence）是永恒的追求。独立的（independent）个体构成社区（community），社区又凝聚成国家。从贫民窟（slum）的挣扎到庇护所（refuge）的安宁，从寻求庇护者（asylum seeker）的期盼到公民权利的保障，社会的温度藏在这些细节里。机构（organisation）与协会（association）像纽带，把分散的力量连起来；而独特的（unique）文化与种族（race）印记，让多元共生成为可能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-029-league",
+                                                  "canonicalWord":  "league",
+                                                  "word":  "league",
+                                                  "phonetic":  "liː ɡ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 联/联盟/同盟",
+                                                  "meanings":  [
+                                                                   "联/联盟/同盟"
+                                                               ],
+                                                  "englishContext":  "The ties of clans and the inheritance of ethnic groups make identities more profound; the norms of institutions and the cooperation of leagues make order clearer.",
+                                                  "chineseContext":  "群体的故事里，总有不同的侧影。宗族（clan）的联结、民族（ethnic）的传承，让身份更厚重；机构（institution）的规范、联盟（league）的协作，让秩序更清晰。当每个人都能享有基本权利，当偏好（preference）被尊重，当差异被接纳，社会便会在平衡中稳步向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-030-institution",
+                                                  "canonicalWord":  "institution",
+                                                  "word":  "institution",
+                                                  "phonetic":  "ˌɪnstɪˈtjuː ʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 社会福利 /(大学/银行等)机构",
+                                                  "meanings":  [
+                                                                   "社会福利 /(大学/银行等)机构"
+                                                               ],
+                                                  "englishContext":  "The ties of clans and the inheritance of ethnic groups make identities more profound; the norms of institutions and the cooperation of leagues make order clearer.",
+                                                  "chineseContext":  "群体的故事里，总有不同的侧影。宗族（clan）的联结、民族（ethnic）的传承，让身份更厚重；机构（institution）的规范、联盟（league）的协作，让秩序更清晰。当每个人都能享有基本权利，当偏好（preference）被尊重，当差异被接纳，社会便会在平衡中稳步向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-031-unite",
+                                                  "canonicalWord":  "unite",
+                                                  "word":  "unite",
+                                                  "phonetic":  "juˈnaɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 联合/团结",
+                                                  "meanings":  [
+                                                                   "联合/团结"
+                                                               ],
+                                                  "englishContext":  "Independent individuals form communities, and communities unite to form a country.",
+                                                  "chineseContext":  "国籍（nationality）是身份的底色，却挡不住流动的脚步。有人移居国外（emigrate），有人移入（immigrate）新地，移民（immigrant）的故事里，藏着对更好生活的向往。在联邦（federal）体制下，联盟（federation）既保持整体统一（unite），又给地方留足空间；而世界性的 （worldwide）交流，让“海外（overseas）”与“本土”的边界渐渐模糊。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-032-unique",
+                                                  "canonicalWord":  "unique",
+                                                  "word":  "unique",
+                                                  "phonetic":  "juˈniː k",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 独一无二的，唯一的，独特的",
+                                                  "meanings":  [
+                                                                   "独一无二的，唯一的，独特的"
+                                                               ],
+                                                  "englishContext":  "Organisations and associations are like bonds, connecting scattered forces; while unique cultural and racial marks make pluralistic coexistence possible.",
+                                                  "chineseContext":  "自由（liberty）与独立（independence）是永恒的追求。独立的（independent）个体构成社区（community），社区又凝聚成国家。从贫民窟（slum）的挣扎到庇护所（refuge）的安宁，从寻求庇护者（asylum seeker）的期盼到公民权利的保障，社会的温度藏在这些细节里。机构（organisation）与协会（association）像纽带，把分散的力量连起来；而独特的（unique）文化与种族（race）印记，让多元共生成为可能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-033-liberty",
+                                                  "canonicalWord":  "liberty",
+                                                  "word":  "liberty",
+                                                  "phonetic":  "ˈlɪbəti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 自由",
+                                                  "meanings":  [
+                                                                   "自由"
+                                                               ],
+                                                  "englishContext":  "Liberty and independence are eternal pursuits.",
+                                                  "chineseContext":  "自由（liberty）与独立（independence）是永恒的追求。独立的（independent）个体构成社区（community），社区又凝聚成国家。从贫民窟（slum）的挣扎到庇护所（refuge）的安宁，从寻求庇护者（asylum seeker）的期盼到公民权利的保障，社会的温度藏在这些细节里。机构（organisation）与协会（association）像纽带，把分散的力量连起来；而独特的（unique）文化与种族（race）印记，让多元共生成为可能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-39-034-preference",
+                                                  "canonicalWord":  "preference",
+                                                  "word":  "preference",
+                                                  "phonetic":  "ˈprefrəns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 偏爱，优先权",
+                                                  "meanings":  [
+                                                                   "偏爱，优先权"
+                                                               ],
+                                                  "englishContext":  "When everyone can enjoy basic rights, when preferences are respected, and when differences are accepted, society will move forward steadily in balance.",
+                                                  "chineseContext":  "群体的故事里，总有不同的侧影。宗族（clan）的联结、民族（ethnic）的传承，让身份更厚重；机构（institution）的规范、联盟（league）的协作，让秩序更清晰。当每个人都能享有基本权利，当偏好（preference）被尊重，当差异被接纳，社会便会在平衡中稳步向前。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

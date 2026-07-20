@@ -1,0 +1,1379 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  1,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-01",
+                           "originalDay":  1,
+                           "title":  "地球家园",
+                           "category":  "地理",
+                           "chineseArticle":  [
+                                                  "地球是一个奇妙的家园，它的每一部分都充满了独特的魅力。从地表到深层，岩石圈 （lithosphere）、水圈（hydrosphere）和大气层（atmosphere）相互作用，构成了生命存在的基础。地壳（crust）如同地球的“外衣”，之下是厚厚的地幔（mantle），而中心则是炽热的地核（core）——那里的力量有时会通过火山（volcano）喷发（erupt）释放，滚烫的岩浆（magma）涌出地表，留下壮观又带些危险的痕迹。",
+                                                  "大气层中，氧气（oxygen）和二氧化碳（carbon dioxide）是生命的关键。但人类活动带来的温室效应（greenhouse effect）正在改变它的平衡，厄尔尼诺（El Nino）等现象（phenomenon）也因此变得更频繁，给气候带来许多不确定的变化。水圈里，从微小的水汽到广阔的海洋，滋养着万物，而经度（longitude）和纬度（latitude）的差异，让不同地区的水温、气候大不相同——高海拔（altitude）地区可能覆盖着冰川（glacier），低纬度地带则常有季风（monsoon）掠过。",
+                                                  "自然的力量既壮丽又强大。地震（earthquake）来临时，地震波（seismic wave）会撼动大地；飓风（hurricane）、台风（typhoon）和龙卷风（tornado）带着狂风（gust）与暴雨，可能引发洪水（flooding）；干旱（drought）则让土地干裂，这些灾难（disaster）有时会造成灾难性的（catastrophic）后果，比如海啸（tsunami）席卷海岸，雪崩（avalanche）掩埋山路。不过，并非所有自然变动都是灾难，比如河流冲刷出三角洲（delta），岩石风化形成鹅卵石（pebble），这些都在慢慢塑造着地球的地形（terrain）和风景（landscape）。",
+                                                  "从大陆（continent）上的峭壁（cliff）、洞穴（cave），到地平线（horizon）尽头的草原，地球的每一处都藏着故事。但破坏（destructive）性的人类活动正在威胁这一切：有害气体（fume）和烟雾（smog）污染大气，过度开采矿石（ore）和矿物质（mineral）伤害岩石圈。这些行为不仅危害（jeopardise）着动植物的生存，也让许多物种濒临灭绝",
+                                                  "保护地球，就是保护我们自己。当我们抬头望见清澈的天空，低头踏过坚实的土地，更应记住：这层薄薄的地壳、流动的水圈和包裹一切的大气层，是生命最珍贵的礼物。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The Earth is a wonderful home, and every part of it is full of unique charm. From the surface to the depths, the lithosphere, hydrosphere, and atmosphere interact with each other, forming the basis for the existence of life. The crust is like the Earth\u0027s \"outer coat\"; beneath it lies the thick mantle, and at the center is the hot core—where power sometimes escapes through volcanic eruptions, with boiling magma pouring out onto the surface, leaving spectacular yet somewhat dangerous traces.",
+                                                  "In the atmosphere, oxygen and carbon dioxide are key to life. But the greenhouse effect caused by human activities is changing its balance, and phenomena like El Niño have become more frequent as a result, bringing many uncertain changes to the climate. In the hydrosphere, everything from tiny water vapor to vast oceans nourishes all living things. Differences in longitude and latitude make water temperatures and climates vary greatly across regions—high-altitude areas may be covered with glaciers, while low-latitude zones are often swept by monsoons.",
+                                                  "The power of nature is both magnificent and strong. When an earthquake strikes, seismic waves shake the ground; hurricanes, typhoons, and tornadoes, accompanied by gusts of wind and heavy rain, can cause flooding; droughts dry up the land and crack the soil. These disasters can sometimes have catastrophic consequences, such as tsunamis sweeping across coasts and avalanches burying mountain roads. However, not all natural changes are disasters. For example, rivers carve out deltas, and rocks weather into pebbles—these processes slowly shape the Earth\u0027s terrain and landscape.",
+                                                  "From cliffs and caves on continents to grasslands at the end of the horizon, every corner of the Earth holds stories. But destructive human activities are threatening all of this: harmful fumes and smog pollute the atmosphere, and over-mining of ores and minerals harms the lithosphere. These actions not only jeopardize the survival of plants and animals but also push many species to the brink of being endangered.",
+                                                  "Protecting the Earth means protecting ourselves. When we look up at the clear sky and step on the solid ground, we should remember: this thin crust, the flowing hydrosphere, and the all-encompassing atmosphere are the most precious gifts for life."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-01-001-lithosphere",
+                                                  "canonicalWord":  "lithosphere",
+                                                  "word":  "lithosphere",
+                                                  "phonetic":  "ˈlɪθəsfɪə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 岩石圈",
+                                                  "meanings":  [
+                                                                   "岩石圈"
+                                                               ],
+                                                  "englishContext":  "From the surface to the depths, the lithosphere, hydrosphere, and atmosphere interact with each other, forming the basis for the existence of life.",
+                                                  "chineseContext":  "地球是一个奇妙的家园，它的每一部分都充满了独特的魅力。从地表到深层，岩石圈 （lithosphere）、水圈（hydrosphere）和大气层（atmosphere）相互作用，构成了生命存在的基础。地壳（crust）如同地球的“外衣”，之下是厚厚的地幔（mantle），而中心则是炽热的地核（core）——那里的力量有时会通过火山（volcano）喷发（erupt）释放，滚烫的岩浆（magma）涌出地表，留下壮观又带些危险的痕迹。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-002-hydrosphere",
+                                                  "canonicalWord":  "hydrosphere",
+                                                  "word":  "hydrosphere",
+                                                  "phonetic":  "ˈhaɪdrəsfɪə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 水圈",
+                                                  "meanings":  [
+                                                                   "水圈"
+                                                               ],
+                                                  "englishContext":  "From the surface to the depths, the lithosphere, hydrosphere, and atmosphere interact with each other, forming the basis for the existence of life.",
+                                                  "chineseContext":  "地球是一个奇妙的家园，它的每一部分都充满了独特的魅力。从地表到深层，岩石圈 （lithosphere）、水圈（hydrosphere）和大气层（atmosphere）相互作用，构成了生命存在的基础。地壳（crust）如同地球的“外衣”，之下是厚厚的地幔（mantle），而中心则是炽热的地核（core）——那里的力量有时会通过火山（volcano）喷发（erupt）释放，滚烫的岩浆（magma）涌出地表，留下壮观又带些危险的痕迹。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-003-atmosphere",
+                                                  "canonicalWord":  "atmosphere",
+                                                  "word":  "atmosphere",
+                                                  "phonetic":  "ˈætməsfɪə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大气层",
+                                                  "meanings":  [
+                                                                   "大气层"
+                                                               ],
+                                                  "englishContext":  "From the surface to the depths, the lithosphere, hydrosphere, and atmosphere interact with each other, forming the basis for the existence of life.",
+                                                  "chineseContext":  "地球是一个奇妙的家园，它的每一部分都充满了独特的魅力。从地表到深层，岩石圈 （lithosphere）、水圈（hydrosphere）和大气层（atmosphere）相互作用，构成了生命存在的基础。地壳（crust）如同地球的“外衣”，之下是厚厚的地幔（mantle），而中心则是炽热的地核（core）——那里的力量有时会通过火山（volcano）喷发（erupt）释放，滚烫的岩浆（magma）涌出地表，留下壮观又带些危险的痕迹。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-004-crust",
+                                                  "canonicalWord":  "crust",
+                                                  "word":  "crust",
+                                                  "phonetic":  "krʌst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 地壳",
+                                                  "meanings":  [
+                                                                   "地壳"
+                                                               ],
+                                                  "englishContext":  "The crust is like the Earth\u0027s \"outer coat\"; beneath it lies the thick mantle, and at the center is the hot core—where power sometimes escapes through volcanic eruptions, with boiling magma pouring out onto the surface, leaving spectacular yet somewhat dangerous traces.",
+                                                  "chineseContext":  "地球是一个奇妙的家园，它的每一部分都充满了独特的魅力。从地表到深层，岩石圈 （lithosphere）、水圈（hydrosphere）和大气层（atmosphere）相互作用，构成了生命存在的基础。地壳（crust）如同地球的“外衣”，之下是厚厚的地幔（mantle），而中心则是炽热的地核（core）——那里的力量有时会通过火山（volcano）喷发（erupt）释放，滚烫的岩浆（magma）涌出地表，留下壮观又带些危险的痕迹。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-005-mantle",
+                                                  "canonicalWord":  "mantle",
+                                                  "word":  "mantle",
+                                                  "phonetic":  "ˈmæntl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 地幔",
+                                                  "meanings":  [
+                                                                   "地幔"
+                                                               ],
+                                                  "englishContext":  "The crust is like the Earth\u0027s \"outer coat\"; beneath it lies the thick mantle, and at the center is the hot core—where power sometimes escapes through volcanic eruptions, with boiling magma pouring out onto the surface, leaving spectacular yet somewhat dangerous traces.",
+                                                  "chineseContext":  "地球是一个奇妙的家园，它的每一部分都充满了独特的魅力。从地表到深层，岩石圈 （lithosphere）、水圈（hydrosphere）和大气层（atmosphere）相互作用，构成了生命存在的基础。地壳（crust）如同地球的“外衣”，之下是厚厚的地幔（mantle），而中心则是炽热的地核（core）——那里的力量有时会通过火山（volcano）喷发（erupt）释放，滚烫的岩浆（magma）涌出地表，留下壮观又带些危险的痕迹。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-006-core",
+                                                  "canonicalWord":  "core",
+                                                  "word":  "core",
+                                                  "phonetic":  "kɔː(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 地核",
+                                                  "meanings":  [
+                                                                   "地核"
+                                                               ],
+                                                  "englishContext":  "The crust is like the Earth\u0027s \"outer coat\"; beneath it lies the thick mantle, and at the center is the hot core—where power sometimes escapes through volcanic eruptions, with boiling magma pouring out onto the surface, leaving spectacular yet somewhat dangerous traces.",
+                                                  "chineseContext":  "地球是一个奇妙的家园，它的每一部分都充满了独特的魅力。从地表到深层，岩石圈 （lithosphere）、水圈（hydrosphere）和大气层（atmosphere）相互作用，构成了生命存在的基础。地壳（crust）如同地球的“外衣”，之下是厚厚的地幔（mantle），而中心则是炽热的地核（core）——那里的力量有时会通过火山（volcano）喷发（erupt）释放，滚烫的岩浆（magma）涌出地表，留下壮观又带些危险的痕迹。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-007-volcano",
+                                                  "canonicalWord":  "volcano",
+                                                  "word":  "volcano",
+                                                  "phonetic":  "vɒlˈkeɪnəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 火山",
+                                                  "meanings":  [
+                                                                   "火山"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地球是一个奇妙的家园，它的每一部分都充满了独特的魅力。从地表到深层，岩石圈 （lithosphere）、水圈（hydrosphere）和大气层（atmosphere）相互作用，构成了生命存在的基础。地壳（crust）如同地球的“外衣”，之下是厚厚的地幔（mantle），而中心则是炽热的地核（core）——那里的力量有时会通过火山（volcano）喷发（erupt）释放，滚烫的岩浆（magma）涌出地表，留下壮观又带些危险的痕迹。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-008-erupt",
+                                                  "canonicalWord":  "erupt",
+                                                  "word":  "erupt",
+                                                  "phonetic":  "ɪˈrʌpt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 爆发",
+                                                  "meanings":  [
+                                                                   "爆发"
+                                                               ],
+                                                  "englishContext":  "The crust is like the Earth\u0027s \"outer coat\"; beneath it lies the thick mantle, and at the center is the hot core—where power sometimes escapes through volcanic eruptions, with boiling magma pouring out onto the surface, leaving spectacular yet somewhat dangerous traces.",
+                                                  "chineseContext":  "地球是一个奇妙的家园，它的每一部分都充满了独特的魅力。从地表到深层，岩石圈 （lithosphere）、水圈（hydrosphere）和大气层（atmosphere）相互作用，构成了生命存在的基础。地壳（crust）如同地球的“外衣”，之下是厚厚的地幔（mantle），而中心则是炽热的地核（core）——那里的力量有时会通过火山（volcano）喷发（erupt）释放，滚烫的岩浆（magma）涌出地表，留下壮观又带些危险的痕迹。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-009-magma",
+                                                  "canonicalWord":  "magma",
+                                                  "word":  "magma",
+                                                  "phonetic":  "ˈmæɡmə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 岩浆",
+                                                  "meanings":  [
+                                                                   "岩浆"
+                                                               ],
+                                                  "englishContext":  "The crust is like the Earth\u0027s \"outer coat\"; beneath it lies the thick mantle, and at the center is the hot core—where power sometimes escapes through volcanic eruptions, with boiling magma pouring out onto the surface, leaving spectacular yet somewhat dangerous traces.",
+                                                  "chineseContext":  "地球是一个奇妙的家园，它的每一部分都充满了独特的魅力。从地表到深层，岩石圈 （lithosphere）、水圈（hydrosphere）和大气层（atmosphere）相互作用，构成了生命存在的基础。地壳（crust）如同地球的“外衣”，之下是厚厚的地幔（mantle），而中心则是炽热的地核（core）——那里的力量有时会通过火山（volcano）喷发（erupt）释放，滚烫的岩浆（magma）涌出地表，留下壮观又带些危险的痕迹。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-010-oxygen",
+                                                  "canonicalWord":  "oxygen",
+                                                  "word":  "oxygen",
+                                                  "phonetic":  "ˈɒksɪdʒən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 氧气",
+                                                  "meanings":  [
+                                                                   "氧气"
+                                                               ],
+                                                  "englishContext":  "In the atmosphere, oxygen and carbon dioxide are key to life.",
+                                                  "chineseContext":  "大气层中，氧气（oxygen）和二氧化碳（carbon dioxide）是生命的关键。但人类活动带来的温室效应（greenhouse effect）正在改变它的平衡，厄尔尼诺（El Nino）等现象（phenomenon）也因此变得更频繁，给气候带来许多不确定的变化。水圈里，从微小的水汽到广阔的海洋，滋养着万物，而经度（longitude）和纬度（latitude）的差异，让不同地区的水温、气候大不相同——高海拔（altitude）地区可能覆盖着冰川（glacier），低纬度地带则常有季风（monsoon）掠过。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-011-carbon-dioxide",
+                                                  "canonicalWord":  "carbon dioxide",
+                                                  "word":  "carbon dioxide",
+                                                  "phonetic":  "ˌkɑːbən daɪˈɒksaɪd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 二氧化碳",
+                                                  "meanings":  [
+                                                                   "二氧化碳"
+                                                               ],
+                                                  "englishContext":  "In the atmosphere, oxygen and carbon dioxide are key to life.",
+                                                  "chineseContext":  "大气层中，氧气（oxygen）和二氧化碳（carbon dioxide）是生命的关键。但人类活动带来的温室效应（greenhouse effect）正在改变它的平衡，厄尔尼诺（El Nino）等现象（phenomenon）也因此变得更频繁，给气候带来许多不确定的变化。水圈里，从微小的水汽到广阔的海洋，滋养着万物，而经度（longitude）和纬度（latitude）的差异，让不同地区的水温、气候大不相同——高海拔（altitude）地区可能覆盖着冰川（glacier），低纬度地带则常有季风（monsoon）掠过。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-012-greenhouse-effect",
+                                                  "canonicalWord":  "greenhouse effect",
+                                                  "word":  "greenhouse effect",
+                                                  "phonetic":  "ˌɡriːnhaʊs ɪˈfekt",
+                                                  "partOfSpeech":  "",
+                                                  "definition":  "温室效应",
+                                                  "meanings":  [
+                                                                   "温室效应"
+                                                               ],
+                                                  "englishContext":  "But the greenhouse effect caused by human activities is changing its balance, and phenomena like El Niño have become more frequent as a result, bringing many uncertain changes to the climate.",
+                                                  "chineseContext":  "大气层中，氧气（oxygen）和二氧化碳（carbon dioxide）是生命的关键。但人类活动带来的温室效应（greenhouse effect）正在改变它的平衡，厄尔尼诺（El Nino）等现象（phenomenon）也因此变得更频繁，给气候带来许多不确定的变化。水圈里，从微小的水汽到广阔的海洋，滋养着万物，而经度（longitude）和纬度（latitude）的差异，让不同地区的水温、气候大不相同——高海拔（altitude）地区可能覆盖着冰川（glacier），低纬度地带则常有季风（monsoon）掠过。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-013-el-nino",
+                                                  "canonicalWord":  "el nino",
+                                                  "word":  "El Nino",
+                                                  "phonetic":  "el ˈniːnjəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 厄尔尼诺",
+                                                  "meanings":  [
+                                                                   "厄尔尼诺"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "大气层中，氧气（oxygen）和二氧化碳（carbon dioxide）是生命的关键。但人类活动带来的温室效应（greenhouse effect）正在改变它的平衡，厄尔尼诺（El Nino）等现象（phenomenon）也因此变得更频繁，给气候带来许多不确定的变化。水圈里，从微小的水汽到广阔的海洋，滋养着万物，而经度（longitude）和纬度（latitude）的差异，让不同地区的水温、气候大不相同——高海拔（altitude）地区可能覆盖着冰川（glacier），低纬度地带则常有季风（monsoon）掠过。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-014-longitude",
+                                                  "canonicalWord":  "longitude",
+                                                  "word":  "longitude",
+                                                  "phonetic":  "ˈlɒŋɡɪtjuːd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 经度",
+                                                  "meanings":  [
+                                                                   "经度"
+                                                               ],
+                                                  "englishContext":  "Differences in longitude and latitude make water temperatures and climates vary greatly across regions—high-altitude areas may be covered with glaciers, while low-latitude zones are often swept by monsoons.",
+                                                  "chineseContext":  "大气层中，氧气（oxygen）和二氧化碳（carbon dioxide）是生命的关键。但人类活动带来的温室效应（greenhouse effect）正在改变它的平衡，厄尔尼诺（El Nino）等现象（phenomenon）也因此变得更频繁，给气候带来许多不确定的变化。水圈里，从微小的水汽到广阔的海洋，滋养着万物，而经度（longitude）和纬度（latitude）的差异，让不同地区的水温、气候大不相同——高海拔（altitude）地区可能覆盖着冰川（glacier），低纬度地带则常有季风（monsoon）掠过。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-015-latitude",
+                                                  "canonicalWord":  "latitude",
+                                                  "word":  "latitude",
+                                                  "phonetic":  "ˈlætɪtjuːd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 纬度",
+                                                  "meanings":  [
+                                                                   "纬度"
+                                                               ],
+                                                  "englishContext":  "Differences in longitude and latitude make water temperatures and climates vary greatly across regions—high-altitude areas may be covered with glaciers, while low-latitude zones are often swept by monsoons.",
+                                                  "chineseContext":  "大气层中，氧气（oxygen）和二氧化碳（carbon dioxide）是生命的关键。但人类活动带来的温室效应（greenhouse effect）正在改变它的平衡，厄尔尼诺（El Nino）等现象（phenomenon）也因此变得更频繁，给气候带来许多不确定的变化。水圈里，从微小的水汽到广阔的海洋，滋养着万物，而经度（longitude）和纬度（latitude）的差异，让不同地区的水温、气候大不相同——高海拔（altitude）地区可能覆盖着冰川（glacier），低纬度地带则常有季风（monsoon）掠过。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-016-altitude",
+                                                  "canonicalWord":  "altitude",
+                                                  "word":  "altitude",
+                                                  "phonetic":  "ˈæltɪtjuːd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 海拔",
+                                                  "meanings":  [
+                                                                   "海拔"
+                                                               ],
+                                                  "englishContext":  "Differences in longitude and latitude make water temperatures and climates vary greatly across regions—high-altitude areas may be covered with glaciers, while low-latitude zones are often swept by monsoons.",
+                                                  "chineseContext":  "大气层中，氧气（oxygen）和二氧化碳（carbon dioxide）是生命的关键。但人类活动带来的温室效应（greenhouse effect）正在改变它的平衡，厄尔尼诺（El Nino）等现象（phenomenon）也因此变得更频繁，给气候带来许多不确定的变化。水圈里，从微小的水汽到广阔的海洋，滋养着万物，而经度（longitude）和纬度（latitude）的差异，让不同地区的水温、气候大不相同——高海拔（altitude）地区可能覆盖着冰川（glacier），低纬度地带则常有季风（monsoon）掠过。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-017-earthquake",
+                                                  "canonicalWord":  "earthquake",
+                                                  "word":  "earthquake",
+                                                  "phonetic":  "ˈɜːθkweɪk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 地震",
+                                                  "meanings":  [
+                                                                   "地震"
+                                                               ],
+                                                  "englishContext":  "When an earthquake strikes, seismic waves shake the ground; hurricanes, typhoons, and tornadoes, accompanied by gusts of wind and heavy rain, can cause flooding; droughts dry up the land and crack the soil.",
+                                                  "chineseContext":  "自然的力量既壮丽又强大。地震（earthquake）来临时，地震波（seismic wave）会撼动大地；飓风（hurricane）、台风（typhoon）和龙卷风（tornado）带着狂风（gust）与暴雨，可能引发洪水（flooding）；干旱（drought）则让土地干裂，这些灾难（disaster）有时会造成灾难性的（catastrophic）后果，比如海啸（tsunami）席卷海岸，雪崩（avalanche）掩埋山路。不过，并非所有自然变动都是灾难，比如河流冲刷出三角洲（delta），岩石风化形成鹅卵石（pebble），这些都在慢慢塑造着地球的地形（terrain）和风景（landscape）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-018-seismic-wave",
+                                                  "canonicalWord":  "seismic wave",
+                                                  "word":  "seismic wave",
+                                                  "phonetic":  "ˈsaɪzmɪk weɪv",
+                                                  "partOfSpeech":  "",
+                                                  "definition":  "地震波",
+                                                  "meanings":  [
+                                                                   "地震波"
+                                                               ],
+                                                  "englishContext":  "When an earthquake strikes, seismic waves shake the ground; hurricanes, typhoons, and tornadoes, accompanied by gusts of wind and heavy rain, can cause flooding; droughts dry up the land and crack the soil.",
+                                                  "chineseContext":  "自然的力量既壮丽又强大。地震（earthquake）来临时，地震波（seismic wave）会撼动大地；飓风（hurricane）、台风（typhoon）和龙卷风（tornado）带着狂风（gust）与暴雨，可能引发洪水（flooding）；干旱（drought）则让土地干裂，这些灾难（disaster）有时会造成灾难性的（catastrophic）后果，比如海啸（tsunami）席卷海岸，雪崩（avalanche）掩埋山路。不过，并非所有自然变动都是灾难，比如河流冲刷出三角洲（delta），岩石风化形成鹅卵石（pebble），这些都在慢慢塑造着地球的地形（terrain）和风景（landscape）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-019-hurricane",
+                                                  "canonicalWord":  "hurricane",
+                                                  "word":  "hurricane",
+                                                  "phonetic":  "ˈhʌrɪkən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 飓风",
+                                                  "meanings":  [
+                                                                   "飓风"
+                                                               ],
+                                                  "englishContext":  "When an earthquake strikes, seismic waves shake the ground; hurricanes, typhoons, and tornadoes, accompanied by gusts of wind and heavy rain, can cause flooding; droughts dry up the land and crack the soil.",
+                                                  "chineseContext":  "自然的力量既壮丽又强大。地震（earthquake）来临时，地震波（seismic wave）会撼动大地；飓风（hurricane）、台风（typhoon）和龙卷风（tornado）带着狂风（gust）与暴雨，可能引发洪水（flooding）；干旱（drought）则让土地干裂，这些灾难（disaster）有时会造成灾难性的（catastrophic）后果，比如海啸（tsunami）席卷海岸，雪崩（avalanche）掩埋山路。不过，并非所有自然变动都是灾难，比如河流冲刷出三角洲（delta），岩石风化形成鹅卵石（pebble），这些都在慢慢塑造着地球的地形（terrain）和风景（landscape）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-020-typhoon",
+                                                  "canonicalWord":  "typhoon",
+                                                  "word":  "typhoon",
+                                                  "phonetic":  "taɪˈfuːn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 台风",
+                                                  "meanings":  [
+                                                                   "台风"
+                                                               ],
+                                                  "englishContext":  "When an earthquake strikes, seismic waves shake the ground; hurricanes, typhoons, and tornadoes, accompanied by gusts of wind and heavy rain, can cause flooding; droughts dry up the land and crack the soil.",
+                                                  "chineseContext":  "自然的力量既壮丽又强大。地震（earthquake）来临时，地震波（seismic wave）会撼动大地；飓风（hurricane）、台风（typhoon）和龙卷风（tornado）带着狂风（gust）与暴雨，可能引发洪水（flooding）；干旱（drought）则让土地干裂，这些灾难（disaster）有时会造成灾难性的（catastrophic）后果，比如海啸（tsunami）席卷海岸，雪崩（avalanche）掩埋山路。不过，并非所有自然变动都是灾难，比如河流冲刷出三角洲（delta），岩石风化形成鹅卵石（pebble），这些都在慢慢塑造着地球的地形（terrain）和风景（landscape）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-021-tornado",
+                                                  "canonicalWord":  "tornado",
+                                                  "word":  "tornado",
+                                                  "phonetic":  "tɔːˈneɪdəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 龙卷风",
+                                                  "meanings":  [
+                                                                   "龙卷风"
+                                                               ],
+                                                  "englishContext":  "When an earthquake strikes, seismic waves shake the ground; hurricanes, typhoons, and tornadoes, accompanied by gusts of wind and heavy rain, can cause flooding; droughts dry up the land and crack the soil.",
+                                                  "chineseContext":  "自然的力量既壮丽又强大。地震（earthquake）来临时，地震波（seismic wave）会撼动大地；飓风（hurricane）、台风（typhoon）和龙卷风（tornado）带着狂风（gust）与暴雨，可能引发洪水（flooding）；干旱（drought）则让土地干裂，这些灾难（disaster）有时会造成灾难性的（catastrophic）后果，比如海啸（tsunami）席卷海岸，雪崩（avalanche）掩埋山路。不过，并非所有自然变动都是灾难，比如河流冲刷出三角洲（delta），岩石风化形成鹅卵石（pebble），这些都在慢慢塑造着地球的地形（terrain）和风景（landscape）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-022-flood",
+                                                  "canonicalWord":  "flood",
+                                                  "word":  "flood",
+                                                  "phonetic":  "flʌd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 洪水",
+                                                  "meanings":  [
+                                                                   "洪水"
+                                                               ],
+                                                  "englishContext":  "When an earthquake strikes, seismic waves shake the ground; hurricanes, typhoons, and tornadoes, accompanied by gusts of wind and heavy rain, can cause flooding; droughts dry up the land and crack the soil.",
+                                                  "chineseContext":  "自然的力量既壮丽又强大。地震（earthquake）来临时，地震波（seismic wave）会撼动大地；飓风（hurricane）、台风（typhoon）和龙卷风（tornado）带着狂风（gust）与暴雨，可能引发洪水（flooding）；干旱（drought）则让土地干裂，这些灾难（disaster）有时会造成灾难性的（catastrophic）后果，比如海啸（tsunami）席卷海岸，雪崩（avalanche）掩埋山路。不过，并非所有自然变动都是灾难，比如河流冲刷出三角洲（delta），岩石风化形成鹅卵石（pebble），这些都在慢慢塑造着地球的地形（terrain）和风景（landscape）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-023-drought",
+                                                  "canonicalWord":  "drought",
+                                                  "word":  "drought",
+                                                  "phonetic":  "draʊt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 干旱",
+                                                  "meanings":  [
+                                                                   "干旱"
+                                                               ],
+                                                  "englishContext":  "When an earthquake strikes, seismic waves shake the ground; hurricanes, typhoons, and tornadoes, accompanied by gusts of wind and heavy rain, can cause flooding; droughts dry up the land and crack the soil.",
+                                                  "chineseContext":  "自然的力量既壮丽又强大。地震（earthquake）来临时，地震波（seismic wave）会撼动大地；飓风（hurricane）、台风（typhoon）和龙卷风（tornado）带着狂风（gust）与暴雨，可能引发洪水（flooding）；干旱（drought）则让土地干裂，这些灾难（disaster）有时会造成灾难性的（catastrophic）后果，比如海啸（tsunami）席卷海岸，雪崩（avalanche）掩埋山路。不过，并非所有自然变动都是灾难，比如河流冲刷出三角洲（delta），岩石风化形成鹅卵石（pebble），这些都在慢慢塑造着地球的地形（terrain）和风景（landscape）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-024-tsunami",
+                                                  "canonicalWord":  "tsunami",
+                                                  "word":  "tsunami",
+                                                  "phonetic":  "tsuːˈnɑːmi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 海啸",
+                                                  "meanings":  [
+                                                                   "海啸"
+                                                               ],
+                                                  "englishContext":  "These disasters can sometimes have catastrophic consequences, such as tsunamis sweeping across coasts and avalanches burying mountain roads.",
+                                                  "chineseContext":  "自然的力量既壮丽又强大。地震（earthquake）来临时，地震波（seismic wave）会撼动大地；飓风（hurricane）、台风（typhoon）和龙卷风（tornado）带着狂风（gust）与暴雨，可能引发洪水（flooding）；干旱（drought）则让土地干裂，这些灾难（disaster）有时会造成灾难性的（catastrophic）后果，比如海啸（tsunami）席卷海岸，雪崩（avalanche）掩埋山路。不过，并非所有自然变动都是灾难，比如河流冲刷出三角洲（delta），岩石风化形成鹅卵石（pebble），这些都在慢慢塑造着地球的地形（terrain）和风景（landscape）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-025-avalanche",
+                                                  "canonicalWord":  "avalanche",
+                                                  "word":  "avalanche",
+                                                  "phonetic":  "ˈævəlɑːntʃ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 雪崩",
+                                                  "meanings":  [
+                                                                   "雪崩"
+                                                               ],
+                                                  "englishContext":  "These disasters can sometimes have catastrophic consequences, such as tsunamis sweeping across coasts and avalanches burying mountain roads.",
+                                                  "chineseContext":  "自然的力量既壮丽又强大。地震（earthquake）来临时，地震波（seismic wave）会撼动大地；飓风（hurricane）、台风（typhoon）和龙卷风（tornado）带着狂风（gust）与暴雨，可能引发洪水（flooding）；干旱（drought）则让土地干裂，这些灾难（disaster）有时会造成灾难性的（catastrophic）后果，比如海啸（tsunami）席卷海岸，雪崩（avalanche）掩埋山路。不过，并非所有自然变动都是灾难，比如河流冲刷出三角洲（delta），岩石风化形成鹅卵石（pebble），这些都在慢慢塑造着地球的地形（terrain）和风景（landscape）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-026-continent",
+                                                  "canonicalWord":  "continent",
+                                                  "word":  "continent",
+                                                  "phonetic":  "ˈkɒntɪnənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大陆",
+                                                  "meanings":  [
+                                                                   "大陆"
+                                                               ],
+                                                  "englishContext":  "From cliffs and caves on continents to grasslands at the end of the horizon, every corner of the Earth holds stories.",
+                                                  "chineseContext":  "从大陆（continent）上的峭壁（cliff）、洞穴（cave），到地平线（horizon）尽头的草原，地球的每一处都藏着故事。但破坏（destructive）性的人类活动正在威胁这一切：有害气体（fume）和烟雾（smog）污染大气，过度开采矿石（ore）和矿物质（mineral）伤害岩石圈。这些行为不仅危害（jeopardise）着动植物的生存，也让许多物种濒临灭绝"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-027-terrain",
+                                                  "canonicalWord":  "terrain",
+                                                  "word":  "terrain",
+                                                  "phonetic":  "təˈreɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 地形",
+                                                  "meanings":  [
+                                                                   "地形"
+                                                               ],
+                                                  "englishContext":  "For example, rivers carve out deltas, and rocks weather into pebbles—these processes slowly shape the Earth\u0027s terrain and landscape.",
+                                                  "chineseContext":  "自然的力量既壮丽又强大。地震（earthquake）来临时，地震波（seismic wave）会撼动大地；飓风（hurricane）、台风（typhoon）和龙卷风（tornado）带着狂风（gust）与暴雨，可能引发洪水（flooding）；干旱（drought）则让土地干裂，这些灾难（disaster）有时会造成灾难性的（catastrophic）后果，比如海啸（tsunami）席卷海岸，雪崩（avalanche）掩埋山路。不过，并非所有自然变动都是灾难，比如河流冲刷出三角洲（delta），岩石风化形成鹅卵石（pebble），这些都在慢慢塑造着地球的地形（terrain）和风景（landscape）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-028-landscape",
+                                                  "canonicalWord":  "landscape",
+                                                  "word":  "landscape",
+                                                  "phonetic":  "ˈlændskeɪp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 风景",
+                                                  "meanings":  [
+                                                                   "风景"
+                                                               ],
+                                                  "englishContext":  "For example, rivers carve out deltas, and rocks weather into pebbles—these processes slowly shape the Earth\u0027s terrain and landscape.",
+                                                  "chineseContext":  "自然的力量既壮丽又强大。地震（earthquake）来临时，地震波（seismic wave）会撼动大地；飓风（hurricane）、台风（typhoon）和龙卷风（tornado）带着狂风（gust）与暴雨，可能引发洪水（flooding）；干旱（drought）则让土地干裂，这些灾难（disaster）有时会造成灾难性的（catastrophic）后果，比如海啸（tsunami）席卷海岸，雪崩（avalanche）掩埋山路。不过，并非所有自然变动都是灾难，比如河流冲刷出三角洲（delta），岩石风化形成鹅卵石（pebble），这些都在慢慢塑造着地球的地形（terrain）和风景（landscape）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-029-smog",
+                                                  "canonicalWord":  "smog",
+                                                  "word":  "smog",
+                                                  "phonetic":  "smɒɡ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 烟雾",
+                                                  "meanings":  [
+                                                                   "烟雾"
+                                                               ],
+                                                  "englishContext":  "But destructive human activities are threatening all of this: harmful fumes and smog pollute the atmosphere, and over-mining of ores and minerals harms the lithosphere.",
+                                                  "chineseContext":  "从大陆（continent）上的峭壁（cliff）、洞穴（cave），到地平线（horizon）尽头的草原，地球的每一处都藏着故事。但破坏（destructive）性的人类活动正在威胁这一切：有害气体（fume）和烟雾（smog）污染大气，过度开采矿石（ore）和矿物质（mineral）伤害岩石圈。这些行为不仅危害（jeopardise）着动植物的生存，也让许多物种濒临灭绝"
+                                              },
+                                              {
+                                                  "id":  "source-day-01-030-fume",
+                                                  "canonicalWord":  "fume",
+                                                  "word":  "fume",
+                                                  "phonetic":  "fjuːm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 有害气体",
+                                                  "meanings":  [
+                                                                   "有害气体"
+                                                               ],
+                                                  "englishContext":  "But destructive human activities are threatening all of this: harmful fumes and smog pollute the atmosphere, and over-mining of ores and minerals harms the lithosphere.",
+                                                  "chineseContext":  "从大陆（continent）上的峭壁（cliff）、洞穴（cave），到地平线（horizon）尽头的草原，地球的每一处都藏着故事。但破坏（destructive）性的人类活动正在威胁这一切：有害气体（fume）和烟雾（smog）污染大气，过度开采矿石（ore）和矿物质（mineral）伤害岩石圈。这些行为不仅危害（jeopardise）着动植物的生存，也让许多物种濒临灭绝"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-02",
+                           "originalDay":  2,
+                           "title":  "地理与气候",
+                           "category":  "地理",
+                           "chineseArticle":  [
+                                                  "地球作为一个巨大的球体（globe），其表面被多样的地形与气候系统覆盖。赤道（equator）如一条轴线（axis）将地球分为南北半球（hemisphere），北极（arctic）与南极（Antarctic）的极地（polar）地区常年冰封，而赤道附近的热带（tropics）则呈现出截然不同的湿热（humid）景象。",
+                                                  "地形的多样性贯穿全球：平坦的平原（plain）与起伏的高原（plateau）交错分布，沙漠中的绿洲（oasis）像生命的印记点缀其间，陡峭（steep）的山地与狭窄（narrow）的峡谷形成鲜明对比。半岛（peninsula）从大陆（mainland）延伸至海洋（ocean），太平洋（pacific）的平静与大西洋（Atlantic）的壮阔交相辉映，地中海（Mediterranean）的海洋（marine）生态独具特色。海岸（coast）线上，沙滩（beach）与多石（stony）的岸（shore）交替出现，海湾（gulf）为航行（navigation）提供了天然庇护。",
+                                                  "水文系统塑造着地表纹理：小溪（brook）与溪流（stream）从源头（source）流出，有的穿过浅（shallow）滩，有的沿着垂直（vertical）的岩壁流淌，水流在平坦（flat）处变得平缓（smooth），表层（superficial）的冲刷却可能引发侵蚀（erode）。洋流（current）与潮汐（tide）推动着水循环，而水源（source）的变化直接影响着周边环境的湿润（moist）或干旱（arid）。",
+                                                  "气候（climate）的差异定义了生存环境：气象学（meteorology）记录着天气（weather）的瞬息万变，热带（tropical）地区热量（thermal）充足，温和（mild）气候区四季分明，寒冷时的降雪（snowy）会覆盖大地，温暖（warm）的气流则带来生机。湿润（damp）的气候滋养植被，而干旱（arid）地带因缺水显得荒芜，供暖（heating）需求也随气温的温和 （moderate）或严寒而调整。",
+                                                  "然而，人类活动正打破这种平衡。过度开发导致土地退化（degrade），生态持续恶化 （deteriorate），侵蚀（erode）的加剧（aggravate）让绿洲（oasis）面积缩小。好在人们已开始行动：通过升级（upgrade）环保技术、限制（narrow down）污染排放，努力缓和 （moderate）生态压力，守护地球的平行（parallel）纬线与垂直（vertical）岩层共同构成的独特风貌。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The Earth, as a huge globe, has its surface covered with various landforms and climate systems. The equator, like an axis, divides the Earth into the Northern and Southern Hemispheres. The polar regions around the Arctic and Antarctic are frozen all year round, while the tropics near the equator show a completely different hot and humid scene.",
+                                                  "The diversity of landforms runs across the globe: flat plains and rolling plateaus are scattered alternately; oases in deserts dot the landscape like marks of life; steep mountains and narrow canyons form a sharp contrast. Peninsulas stretch from the mainland to the oceans. The calm of the Pacific Ocean and the grandeur of the Atlantic Ocean complement each other, and the marine ecology of the Mediterranean Sea has unique features. On the coastline, beaches and stony shores appear alternately, and gulfs provide natural shelter for navigation.",
+                                                  "The hydrological system shapes the surface texture: Brooks and streams flow from their sources. Some pass through shallow beaches; some flow along vertical rock walls. The water flow becomes smooth in flat areas, but superficial scouring may cause erosion. Ocean currents and tides drive the water cycle, and changes in water sources directly affect whether the surrounding environment is moist or arid.",
+                                                  "Differences in climate define living environments: Meteorology records the ever-changing weather. Tropical areas have plenty of heat; mild climate zones have distinct four seasons. Snowy weather covers the land in cold times, while warm air currents bring life. Damp climates nourish vegetation, while arid areas look barren due to lack of water. Heating needs also adjust with moderate or extremely cold temperatures.",
+                                                  "However, human activities are breaking this balance. Over-development causes land to degrade; the ecology continues to deteriorate. The aggravation of erosion reduces the area of oases. Fortunately, people have started to take action: by upgrading environmental protection technologies, narrowing down pollution emissions, they strive to moderate ecological pressure and protect the unique features of the Earth formed by parallel latitudes and vertical rock layers."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-02-001-globe",
+                                                  "canonicalWord":  "globe",
+                                                  "word":  "globe",
+                                                  "phonetic":  "ɡləʊb",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 球体，地球仪",
+                                                  "meanings":  [
+                                                                   "球体，地球仪"
+                                                               ],
+                                                  "englishContext":  "The Earth, as a huge globe, has its surface covered with various landforms and climate systems.",
+                                                  "chineseContext":  "地球作为一个巨大的球体（globe），其表面被多样的地形与气候系统覆盖。赤道（equator）如一条轴线（axis）将地球分为南北半球（hemisphere），北极（arctic）与南极（Antarctic）的极地（polar）地区常年冰封，而赤道附近的热带（tropics）则呈现出截然不同的湿热（humid）景象。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-002-equator",
+                                                  "canonicalWord":  "equator",
+                                                  "word":  "equator",
+                                                  "phonetic":  "ɪˈkweɪtə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 赤道",
+                                                  "meanings":  [
+                                                                   "赤道"
+                                                               ],
+                                                  "englishContext":  "The equator, like an axis, divides the Earth into the Northern and Southern Hemispheres.",
+                                                  "chineseContext":  "地球作为一个巨大的球体（globe），其表面被多样的地形与气候系统覆盖。赤道（equator）如一条轴线（axis）将地球分为南北半球（hemisphere），北极（arctic）与南极（Antarctic）的极地（polar）地区常年冰封，而赤道附近的热带（tropics）则呈现出截然不同的湿热（humid）景象。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-003-hemisphere",
+                                                  "canonicalWord":  "hemisphere",
+                                                  "word":  "hemisphere",
+                                                  "phonetic":  "ˈhemɪsfɪə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 半球",
+                                                  "meanings":  [
+                                                                   "半球"
+                                                               ],
+                                                  "englishContext":  "The equator, like an axis, divides the Earth into the Northern and Southern Hemispheres.",
+                                                  "chineseContext":  "地球作为一个巨大的球体（globe），其表面被多样的地形与气候系统覆盖。赤道（equator）如一条轴线（axis）将地球分为南北半球（hemisphere），北极（arctic）与南极（Antarctic）的极地（polar）地区常年冰封，而赤道附近的热带（tropics）则呈现出截然不同的湿热（humid）景象。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-004-arctic",
+                                                  "canonicalWord":  "arctic",
+                                                  "word":  "arctic",
+                                                  "phonetic":  "ˈɑːktɪk",
+                                                  "partOfSpeech":  "n/adj",
+                                                  "definition":  "n/adj 北极的；北极地区",
+                                                  "meanings":  [
+                                                                   "北极的",
+                                                                   "北极地区"
+                                                               ],
+                                                  "englishContext":  "The polar regions around the Arctic and Antarctic are frozen all year round, while the tropics near the equator show a completely different hot and humid scene.",
+                                                  "chineseContext":  "地球作为一个巨大的球体（globe），其表面被多样的地形与气候系统覆盖。赤道（equator）如一条轴线（axis）将地球分为南北半球（hemisphere），北极（arctic）与南极（Antarctic）的极地（polar）地区常年冰封，而赤道附近的热带（tropics）则呈现出截然不同的湿热（humid）景象。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-005-antarctic",
+                                                  "canonicalWord":  "antarctic",
+                                                  "word":  "Antarctic",
+                                                  "phonetic":  "ænˈtɑːktɪk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 南极的",
+                                                  "meanings":  [
+                                                                   "南极的"
+                                                               ],
+                                                  "englishContext":  "The polar regions around the Arctic and Antarctic are frozen all year round, while the tropics near the equator show a completely different hot and humid scene.",
+                                                  "chineseContext":  "地球作为一个巨大的球体（globe），其表面被多样的地形与气候系统覆盖。赤道（equator）如一条轴线（axis）将地球分为南北半球（hemisphere），北极（arctic）与南极（Antarctic）的极地（polar）地区常年冰封，而赤道附近的热带（tropics）则呈现出截然不同的湿热（humid）景象。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-006-polar",
+                                                  "canonicalWord":  "polar",
+                                                  "word":  "polar",
+                                                  "phonetic":  "ˈpəʊlə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 极地的；对立的",
+                                                  "meanings":  [
+                                                                   "极地的",
+                                                                   "对立的"
+                                                               ],
+                                                  "englishContext":  "The polar regions around the Arctic and Antarctic are frozen all year round, while the tropics near the equator show a completely different hot and humid scene.",
+                                                  "chineseContext":  "地球作为一个巨大的球体（globe），其表面被多样的地形与气候系统覆盖。赤道（equator）如一条轴线（axis）将地球分为南北半球（hemisphere），北极（arctic）与南极（Antarctic）的极地（polar）地区常年冰封，而赤道附近的热带（tropics）则呈现出截然不同的湿热（humid）景象。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-007-plain",
+                                                  "canonicalWord":  "plain",
+                                                  "word":  "plain",
+                                                  "phonetic":  "pleɪn",
+                                                  "partOfSpeech":  "n/adj",
+                                                  "definition":  "n/adj 平原；简单朴素的",
+                                                  "meanings":  [
+                                                                   "平原",
+                                                                   "简单朴素的"
+                                                               ],
+                                                  "englishContext":  "The diversity of landforms runs across the globe: flat plains and rolling plateaus are scattered alternately; oases in deserts dot the landscape like marks of life; steep mountains and narrow canyons form a sharp contrast.",
+                                                  "chineseContext":  "地形的多样性贯穿全球：平坦的平原（plain）与起伏的高原（plateau）交错分布，沙漠中的绿洲（oasis）像生命的印记点缀其间，陡峭（steep）的山地与狭窄（narrow）的峡谷形成鲜明对比。半岛（peninsula）从大陆（mainland）延伸至海洋（ocean），太平洋（pacific）的平静与大西洋（Atlantic）的壮阔交相辉映，地中海（Mediterranean）的海洋（marine）生态独具特色。海岸（coast）线上，沙滩（beach）与多石（stony）的岸（shore）交替出现，海湾（gulf）为航行（navigation）提供了天然庇护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-008-plateau",
+                                                  "canonicalWord":  "plateau",
+                                                  "word":  "plateau",
+                                                  "phonetic":  "plæˈtəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 高原；高原气候",
+                                                  "meanings":  [
+                                                                   "高原",
+                                                                   "高原气候"
+                                                               ],
+                                                  "englishContext":  "The diversity of landforms runs across the globe: flat plains and rolling plateaus are scattered alternately; oases in deserts dot the landscape like marks of life; steep mountains and narrow canyons form a sharp contrast.",
+                                                  "chineseContext":  "地形的多样性贯穿全球：平坦的平原（plain）与起伏的高原（plateau）交错分布，沙漠中的绿洲（oasis）像生命的印记点缀其间，陡峭（steep）的山地与狭窄（narrow）的峡谷形成鲜明对比。半岛（peninsula）从大陆（mainland）延伸至海洋（ocean），太平洋（pacific）的平静与大西洋（Atlantic）的壮阔交相辉映，地中海（Mediterranean）的海洋（marine）生态独具特色。海岸（coast）线上，沙滩（beach）与多石（stony）的岸（shore）交替出现，海湾（gulf）为航行（navigation）提供了天然庇护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-009-oasis",
+                                                  "canonicalWord":  "oasis",
+                                                  "word":  "oasis",
+                                                  "phonetic":  "əʊˈeɪsɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 绿洲",
+                                                  "meanings":  [
+                                                                   "绿洲"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地形的多样性贯穿全球：平坦的平原（plain）与起伏的高原（plateau）交错分布，沙漠中的绿洲（oasis）像生命的印记点缀其间，陡峭（steep）的山地与狭窄（narrow）的峡谷形成鲜明对比。半岛（peninsula）从大陆（mainland）延伸至海洋（ocean），太平洋（pacific）的平静与大西洋（Atlantic）的壮阔交相辉映，地中海（Mediterranean）的海洋（marine）生态独具特色。海岸（coast）线上，沙滩（beach）与多石（stony）的岸（shore）交替出现，海湾（gulf）为航行（navigation）提供了天然庇护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-010-steep",
+                                                  "canonicalWord":  "steep",
+                                                  "word":  "steep",
+                                                  "phonetic":  "stiːp",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 陡峭的，陡直的",
+                                                  "meanings":  [
+                                                                   "陡峭的，陡直的"
+                                                               ],
+                                                  "englishContext":  "The diversity of landforms runs across the globe: flat plains and rolling plateaus are scattered alternately; oases in deserts dot the landscape like marks of life; steep mountains and narrow canyons form a sharp contrast.",
+                                                  "chineseContext":  "地形的多样性贯穿全球：平坦的平原（plain）与起伏的高原（plateau）交错分布，沙漠中的绿洲（oasis）像生命的印记点缀其间，陡峭（steep）的山地与狭窄（narrow）的峡谷形成鲜明对比。半岛（peninsula）从大陆（mainland）延伸至海洋（ocean），太平洋（pacific）的平静与大西洋（Atlantic）的壮阔交相辉映，地中海（Mediterranean）的海洋（marine）生态独具特色。海岸（coast）线上，沙滩（beach）与多石（stony）的岸（shore）交替出现，海湾（gulf）为航行（navigation）提供了天然庇护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-011-peninsula",
+                                                  "canonicalWord":  "peninsula",
+                                                  "word":  "peninsula",
+                                                  "phonetic":  "pəˈnɪnsjələ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 半岛",
+                                                  "meanings":  [
+                                                                   "半岛"
+                                                               ],
+                                                  "englishContext":  "Peninsulas stretch from the mainland to the oceans.",
+                                                  "chineseContext":  "地形的多样性贯穿全球：平坦的平原（plain）与起伏的高原（plateau）交错分布，沙漠中的绿洲（oasis）像生命的印记点缀其间，陡峭（steep）的山地与狭窄（narrow）的峡谷形成鲜明对比。半岛（peninsula）从大陆（mainland）延伸至海洋（ocean），太平洋（pacific）的平静与大西洋（Atlantic）的壮阔交相辉映，地中海（Mediterranean）的海洋（marine）生态独具特色。海岸（coast）线上，沙滩（beach）与多石（stony）的岸（shore）交替出现，海湾（gulf）为航行（navigation）提供了天然庇护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-012-mainland",
+                                                  "canonicalWord":  "mainland",
+                                                  "word":  "mainland",
+                                                  "phonetic":  "ˈmeɪnlænd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大陆本土",
+                                                  "meanings":  [
+                                                                   "大陆本土"
+                                                               ],
+                                                  "englishContext":  "Peninsulas stretch from the mainland to the oceans.",
+                                                  "chineseContext":  "地形的多样性贯穿全球：平坦的平原（plain）与起伏的高原（plateau）交错分布，沙漠中的绿洲（oasis）像生命的印记点缀其间，陡峭（steep）的山地与狭窄（narrow）的峡谷形成鲜明对比。半岛（peninsula）从大陆（mainland）延伸至海洋（ocean），太平洋（pacific）的平静与大西洋（Atlantic）的壮阔交相辉映，地中海（Mediterranean）的海洋（marine）生态独具特色。海岸（coast）线上，沙滩（beach）与多石（stony）的岸（shore）交替出现，海湾（gulf）为航行（navigation）提供了天然庇护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-013-ocean",
+                                                  "canonicalWord":  "ocean",
+                                                  "word":  "ocean",
+                                                  "phonetic":  "ˈəʊʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 海洋；大量的",
+                                                  "meanings":  [
+                                                                   "海洋",
+                                                                   "大量的"
+                                                               ],
+                                                  "englishContext":  "The calm of the Pacific Ocean and the grandeur of the Atlantic Ocean complement each other, and the marine ecology of the Mediterranean Sea has unique features.",
+                                                  "chineseContext":  "地形的多样性贯穿全球：平坦的平原（plain）与起伏的高原（plateau）交错分布，沙漠中的绿洲（oasis）像生命的印记点缀其间，陡峭（steep）的山地与狭窄（narrow）的峡谷形成鲜明对比。半岛（peninsula）从大陆（mainland）延伸至海洋（ocean），太平洋（pacific）的平静与大西洋（Atlantic）的壮阔交相辉映，地中海（Mediterranean）的海洋（marine）生态独具特色。海岸（coast）线上，沙滩（beach）与多石（stony）的岸（shore）交替出现，海湾（gulf）为航行（navigation）提供了天然庇护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-014-pacific",
+                                                  "canonicalWord":  "pacific",
+                                                  "word":  "pacific",
+                                                  "phonetic":  "pəˈsɪfɪk",
+                                                  "partOfSpeech":  "n/adj",
+                                                  "definition":  "n/adj 太平洋；平静的",
+                                                  "meanings":  [
+                                                                   "太平洋",
+                                                                   "平静的"
+                                                               ],
+                                                  "englishContext":  "The calm of the Pacific Ocean and the grandeur of the Atlantic Ocean complement each other, and the marine ecology of the Mediterranean Sea has unique features.",
+                                                  "chineseContext":  "地形的多样性贯穿全球：平坦的平原（plain）与起伏的高原（plateau）交错分布，沙漠中的绿洲（oasis）像生命的印记点缀其间，陡峭（steep）的山地与狭窄（narrow）的峡谷形成鲜明对比。半岛（peninsula）从大陆（mainland）延伸至海洋（ocean），太平洋（pacific）的平静与大西洋（Atlantic）的壮阔交相辉映，地中海（Mediterranean）的海洋（marine）生态独具特色。海岸（coast）线上，沙滩（beach）与多石（stony）的岸（shore）交替出现，海湾（gulf）为航行（navigation）提供了天然庇护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-015-atlantic",
+                                                  "canonicalWord":  "atlantic",
+                                                  "word":  "Atlantic",
+                                                  "phonetic":  "ətˈlæntɪk",
+                                                  "partOfSpeech":  "n/adj",
+                                                  "definition":  "n/adj 大西洋；大西洋的",
+                                                  "meanings":  [
+                                                                   "大西洋",
+                                                                   "大西洋的"
+                                                               ],
+                                                  "englishContext":  "The calm of the Pacific Ocean and the grandeur of the Atlantic Ocean complement each other, and the marine ecology of the Mediterranean Sea has unique features.",
+                                                  "chineseContext":  "地形的多样性贯穿全球：平坦的平原（plain）与起伏的高原（plateau）交错分布，沙漠中的绿洲（oasis）像生命的印记点缀其间，陡峭（steep）的山地与狭窄（narrow）的峡谷形成鲜明对比。半岛（peninsula）从大陆（mainland）延伸至海洋（ocean），太平洋（pacific）的平静与大西洋（Atlantic）的壮阔交相辉映，地中海（Mediterranean）的海洋（marine）生态独具特色。海岸（coast）线上，沙滩（beach）与多石（stony）的岸（shore）交替出现，海湾（gulf）为航行（navigation）提供了天然庇护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-016-marine",
+                                                  "canonicalWord":  "marine",
+                                                  "word":  "marine",
+                                                  "phonetic":  "məˈriːn",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 海洋的",
+                                                  "meanings":  [
+                                                                   "海洋的"
+                                                               ],
+                                                  "englishContext":  "The calm of the Pacific Ocean and the grandeur of the Atlantic Ocean complement each other, and the marine ecology of the Mediterranean Sea has unique features.",
+                                                  "chineseContext":  "地形的多样性贯穿全球：平坦的平原（plain）与起伏的高原（plateau）交错分布，沙漠中的绿洲（oasis）像生命的印记点缀其间，陡峭（steep）的山地与狭窄（narrow）的峡谷形成鲜明对比。半岛（peninsula）从大陆（mainland）延伸至海洋（ocean），太平洋（pacific）的平静与大西洋（Atlantic）的壮阔交相辉映，地中海（Mediterranean）的海洋（marine）生态独具特色。海岸（coast）线上，沙滩（beach）与多石（stony）的岸（shore）交替出现，海湾（gulf）为航行（navigation）提供了天然庇护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-017-coast",
+                                                  "canonicalWord":  "coast",
+                                                  "word":  "coast",
+                                                  "phonetic":  "kəʊst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 海岸，海滨",
+                                                  "meanings":  [
+                                                                   "海岸，海滨"
+                                                               ],
+                                                  "englishContext":  "On the coastline, beaches and stony shores appear alternately, and gulfs provide natural shelter for navigation.",
+                                                  "chineseContext":  "地形的多样性贯穿全球：平坦的平原（plain）与起伏的高原（plateau）交错分布，沙漠中的绿洲（oasis）像生命的印记点缀其间，陡峭（steep）的山地与狭窄（narrow）的峡谷形成鲜明对比。半岛（peninsula）从大陆（mainland）延伸至海洋（ocean），太平洋（pacific）的平静与大西洋（Atlantic）的壮阔交相辉映，地中海（Mediterranean）的海洋（marine）生态独具特色。海岸（coast）线上，沙滩（beach）与多石（stony）的岸（shore）交替出现，海湾（gulf）为航行（navigation）提供了天然庇护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-018-beach",
+                                                  "canonicalWord":  "beach",
+                                                  "word":  "beach",
+                                                  "phonetic":  "biːtʃ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 海滩",
+                                                  "meanings":  [
+                                                                   "海滩"
+                                                               ],
+                                                  "englishContext":  "On the coastline, beaches and stony shores appear alternately, and gulfs provide natural shelter for navigation.",
+                                                  "chineseContext":  "地形的多样性贯穿全球：平坦的平原（plain）与起伏的高原（plateau）交错分布，沙漠中的绿洲（oasis）像生命的印记点缀其间，陡峭（steep）的山地与狭窄（narrow）的峡谷形成鲜明对比。半岛（peninsula）从大陆（mainland）延伸至海洋（ocean），太平洋（pacific）的平静与大西洋（Atlantic）的壮阔交相辉映，地中海（Mediterranean）的海洋（marine）生态独具特色。海岸（coast）线上，沙滩（beach）与多石（stony）的岸（shore）交替出现，海湾（gulf）为航行（navigation）提供了天然庇护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-019-gulf",
+                                                  "canonicalWord":  "gulf",
+                                                  "word":  "gulf",
+                                                  "phonetic":  "ɡʌlf",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 海湾",
+                                                  "meanings":  [
+                                                                   "海湾"
+                                                               ],
+                                                  "englishContext":  "On the coastline, beaches and stony shores appear alternately, and gulfs provide natural shelter for navigation.",
+                                                  "chineseContext":  "地形的多样性贯穿全球：平坦的平原（plain）与起伏的高原（plateau）交错分布，沙漠中的绿洲（oasis）像生命的印记点缀其间，陡峭（steep）的山地与狭窄（narrow）的峡谷形成鲜明对比。半岛（peninsula）从大陆（mainland）延伸至海洋（ocean），太平洋（pacific）的平静与大西洋（Atlantic）的壮阔交相辉映，地中海（Mediterranean）的海洋（marine）生态独具特色。海岸（coast）线上，沙滩（beach）与多石（stony）的岸（shore）交替出现，海湾（gulf）为航行（navigation）提供了天然庇护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-020-navigation",
+                                                  "canonicalWord":  "navigation",
+                                                  "word":  "navigation",
+                                                  "phonetic":  "ˌnævɪˈɡeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 航行",
+                                                  "meanings":  [
+                                                                   "航行"
+                                                               ],
+                                                  "englishContext":  "On the coastline, beaches and stony shores appear alternately, and gulfs provide natural shelter for navigation.",
+                                                  "chineseContext":  "地形的多样性贯穿全球：平坦的平原（plain）与起伏的高原（plateau）交错分布，沙漠中的绿洲（oasis）像生命的印记点缀其间，陡峭（steep）的山地与狭窄（narrow）的峡谷形成鲜明对比。半岛（peninsula）从大陆（mainland）延伸至海洋（ocean），太平洋（pacific）的平静与大西洋（Atlantic）的壮阔交相辉映，地中海（Mediterranean）的海洋（marine）生态独具特色。海岸（coast）线上，沙滩（beach）与多石（stony）的岸（shore）交替出现，海湾（gulf）为航行（navigation）提供了天然庇护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-021-brook",
+                                                  "canonicalWord":  "brook",
+                                                  "word":  "brook",
+                                                  "phonetic":  "brʊk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小河，溪",
+                                                  "meanings":  [
+                                                                   "小河，溪"
+                                                               ],
+                                                  "englishContext":  "The hydrological system shapes the surface texture: Brooks and streams flow from their sources.",
+                                                  "chineseContext":  "水文系统塑造着地表纹理：小溪（brook）与溪流（stream）从源头（source）流出，有的穿过浅（shallow）滩，有的沿着垂直（vertical）的岩壁流淌，水流在平坦（flat）处变得平缓（smooth），表层（superficial）的冲刷却可能引发侵蚀（erode）。洋流（current）与潮汐（tide）推动着水循环，而水源（source）的变化直接影响着周边环境的湿润（moist）或干旱（arid）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-022-stream",
+                                                  "canonicalWord":  "stream",
+                                                  "word":  "stream",
+                                                  "phonetic":  "striːm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小河，溪",
+                                                  "meanings":  [
+                                                                   "小河，溪"
+                                                               ],
+                                                  "englishContext":  "The hydrological system shapes the surface texture: Brooks and streams flow from their sources.",
+                                                  "chineseContext":  "水文系统塑造着地表纹理：小溪（brook）与溪流（stream）从源头（source）流出，有的穿过浅（shallow）滩，有的沿着垂直（vertical）的岩壁流淌，水流在平坦（flat）处变得平缓（smooth），表层（superficial）的冲刷却可能引发侵蚀（erode）。洋流（current）与潮汐（tide）推动着水循环，而水源（source）的变化直接影响着周边环境的湿润（moist）或干旱（arid）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-023-source",
+                                                  "canonicalWord":  "source",
+                                                  "word":  "source",
+                                                  "phonetic":  "sɔːs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 河源头，根源",
+                                                  "meanings":  [
+                                                                   "河源头，根源"
+                                                               ],
+                                                  "englishContext":  "The hydrological system shapes the surface texture: Brooks and streams flow from their sources.",
+                                                  "chineseContext":  "水文系统塑造着地表纹理：小溪（brook）与溪流（stream）从源头（source）流出，有的穿过浅（shallow）滩，有的沿着垂直（vertical）的岩壁流淌，水流在平坦（flat）处变得平缓（smooth），表层（superficial）的冲刷却可能引发侵蚀（erode）。洋流（current）与潮汐（tide）推动着水循环，而水源（source）的变化直接影响着周边环境的湿润（moist）或干旱（arid）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-024-shallow",
+                                                  "canonicalWord":  "shallow",
+                                                  "word":  "shallow",
+                                                  "phonetic":  "ˈʃæləʊ",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 浅的",
+                                                  "meanings":  [
+                                                                   "浅的"
+                                                               ],
+                                                  "englishContext":  "Some pass through shallow beaches; some flow along vertical rock walls.",
+                                                  "chineseContext":  "水文系统塑造着地表纹理：小溪（brook）与溪流（stream）从源头（source）流出，有的穿过浅（shallow）滩，有的沿着垂直（vertical）的岩壁流淌，水流在平坦（flat）处变得平缓（smooth），表层（superficial）的冲刷却可能引发侵蚀（erode）。洋流（current）与潮汐（tide）推动着水循环，而水源（source）的变化直接影响着周边环境的湿润（moist）或干旱（arid）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-025-current",
+                                                  "canonicalWord":  "current",
+                                                  "word":  "current",
+                                                  "phonetic":  "ˈkʌrənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 水流，气流",
+                                                  "meanings":  [
+                                                                   "水流，气流"
+                                                               ],
+                                                  "englishContext":  "Ocean currents and tides drive the water cycle, and changes in water sources directly affect whether the surrounding environment is moist or arid.",
+                                                  "chineseContext":  "水文系统塑造着地表纹理：小溪（brook）与溪流（stream）从源头（source）流出，有的穿过浅（shallow）滩，有的沿着垂直（vertical）的岩壁流淌，水流在平坦（flat）处变得平缓（smooth），表层（superficial）的冲刷却可能引发侵蚀（erode）。洋流（current）与潮汐（tide）推动着水循环，而水源（source）的变化直接影响着周边环境的湿润（moist）或干旱（arid）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-026-erode",
+                                                  "canonicalWord":  "erode",
+                                                  "word":  "erode",
+                                                  "phonetic":  "ɪˈrəʊd",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 侵蚀，腐蚀",
+                                                  "meanings":  [
+                                                                   "侵蚀，腐蚀"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "水文系统塑造着地表纹理：小溪（brook）与溪流（stream）从源头（source）流出，有的穿过浅（shallow）滩，有的沿着垂直（vertical）的岩壁流淌，水流在平坦（flat）处变得平缓（smooth），表层（superficial）的冲刷却可能引发侵蚀（erode）。洋流（current）与潮汐（tide）推动着水循环，而水源（source）的变化直接影响着周边环境的湿润（moist）或干旱（arid）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-027-climate",
+                                                  "canonicalWord":  "climate",
+                                                  "word":  "climate",
+                                                  "phonetic":  "ˈklaɪmət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 气候",
+                                                  "meanings":  [
+                                                                   "气候"
+                                                               ],
+                                                  "englishContext":  "The Earth, as a huge globe, has its surface covered with various landforms and climate systems.",
+                                                  "chineseContext":  "气候（climate）的差异定义了生存环境：气象学（meteorology）记录着天气（weather）的瞬息万变，热带（tropical）地区热量（thermal）充足，温和（mild）气候区四季分明，寒冷时的降雪（snowy）会覆盖大地，温暖（warm）的气流则带来生机。湿润（damp）的气候滋养植被，而干旱（arid）地带因缺水显得荒芜，供暖（heating）需求也随气温的温和 （moderate）或严寒而调整。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-028-weather",
+                                                  "canonicalWord":  "weather",
+                                                  "word":  "weather",
+                                                  "phonetic":  "ˈweðə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 天气，气象",
+                                                  "meanings":  [
+                                                                   "天气，气象"
+                                                               ],
+                                                  "englishContext":  "Differences in climate define living environments: Meteorology records the ever-changing weather.",
+                                                  "chineseContext":  "气候（climate）的差异定义了生存环境：气象学（meteorology）记录着天气（weather）的瞬息万变，热带（tropical）地区热量（thermal）充足，温和（mild）气候区四季分明，寒冷时的降雪（snowy）会覆盖大地，温暖（warm）的气流则带来生机。湿润（damp）的气候滋养植被，而干旱（arid）地带因缺水显得荒芜，供暖（heating）需求也随气温的温和 （moderate）或严寒而调整。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-029-meteorology",
+                                                  "canonicalWord":  "meteorology",
+                                                  "word":  "meteorology",
+                                                  "phonetic":  "ˌmiːtiəˈrɒlədʒi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 气象学",
+                                                  "meanings":  [
+                                                                   "气象学"
+                                                               ],
+                                                  "englishContext":  "Differences in climate define living environments: Meteorology records the ever-changing weather.",
+                                                  "chineseContext":  "气候（climate）的差异定义了生存环境：气象学（meteorology）记录着天气（weather）的瞬息万变，热带（tropical）地区热量（thermal）充足，温和（mild）气候区四季分明，寒冷时的降雪（snowy）会覆盖大地，温暖（warm）的气流则带来生机。湿润（damp）的气候滋养植被，而干旱（arid）地带因缺水显得荒芜，供暖（heating）需求也随气温的温和 （moderate）或严寒而调整。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-030-tropics",
+                                                  "canonicalWord":  "tropics",
+                                                  "word":  "tropics",
+                                                  "phonetic":  "ˈtrɒpɪks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 热带地区",
+                                                  "meanings":  [
+                                                                   "热带地区"
+                                                               ],
+                                                  "englishContext":  "The polar regions around the Arctic and Antarctic are frozen all year round, while the tropics near the equator show a completely different hot and humid scene.",
+                                                  "chineseContext":  "地球作为一个巨大的球体（globe），其表面被多样的地形与气候系统覆盖。赤道（equator）如一条轴线（axis）将地球分为南北半球（hemisphere），北极（arctic）与南极（Antarctic）的极地（polar）地区常年冰封，而赤道附近的热带（tropics）则呈现出截然不同的湿热（humid）景象。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-031-humid",
+                                                  "canonicalWord":  "humid",
+                                                  "word":  "humid",
+                                                  "phonetic":  "ˈhjuːmɪd",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 湿热的",
+                                                  "meanings":  [
+                                                                   "湿热的"
+                                                               ],
+                                                  "englishContext":  "The polar regions around the Arctic and Antarctic are frozen all year round, while the tropics near the equator show a completely different hot and humid scene.",
+                                                  "chineseContext":  "地球作为一个巨大的球体（globe），其表面被多样的地形与气候系统覆盖。赤道（equator）如一条轴线（axis）将地球分为南北半球（hemisphere），北极（arctic）与南极（Antarctic）的极地（polar）地区常年冰封，而赤道附近的热带（tropics）则呈现出截然不同的湿热（humid）景象。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-032-arid",
+                                                  "canonicalWord":  "arid",
+                                                  "word":  "arid",
+                                                  "phonetic":  "ˈærɪd",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 干燥的，干旱的",
+                                                  "meanings":  [
+                                                                   "干燥的，干旱的"
+                                                               ],
+                                                  "englishContext":  "Ocean currents and tides drive the water cycle, and changes in water sources directly affect whether the surrounding environment is moist or arid.",
+                                                  "chineseContext":  "水文系统塑造着地表纹理：小溪（brook）与溪流（stream）从源头（source）流出，有的穿过浅（shallow）滩，有的沿着垂直（vertical）的岩壁流淌，水流在平坦（flat）处变得平缓（smooth），表层（superficial）的冲刷却可能引发侵蚀（erode）。洋流（current）与潮汐（tide）推动着水循环，而水源（source）的变化直接影响着周边环境的湿润（moist）或干旱（arid）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-033-mild",
+                                                  "canonicalWord":  "mild",
+                                                  "word":  "mild",
+                                                  "phonetic":  "maɪld",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 温和的",
+                                                  "meanings":  [
+                                                                   "温和的"
+                                                               ],
+                                                  "englishContext":  "Tropical areas have plenty of heat; mild climate zones have distinct four seasons.",
+                                                  "chineseContext":  "气候（climate）的差异定义了生存环境：气象学（meteorology）记录着天气（weather）的瞬息万变，热带（tropical）地区热量（thermal）充足，温和（mild）气候区四季分明，寒冷时的降雪（snowy）会覆盖大地，温暖（warm）的气流则带来生机。湿润（damp）的气候滋养植被，而干旱（arid）地带因缺水显得荒芜，供暖（heating）需求也随气温的温和 （moderate）或严寒而调整。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-034-warm",
+                                                  "canonicalWord":  "warm",
+                                                  "word":  "warm",
+                                                  "phonetic":  "wɔːm",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 暖和的",
+                                                  "meanings":  [
+                                                                   "暖和的"
+                                                               ],
+                                                  "englishContext":  "Snowy weather covers the land in cold times, while warm air currents bring life.",
+                                                  "chineseContext":  "气候（climate）的差异定义了生存环境：气象学（meteorology）记录着天气（weather）的瞬息万变，热带（tropical）地区热量（thermal）充足，温和（mild）气候区四季分明，寒冷时的降雪（snowy）会覆盖大地，温暖（warm）的气流则带来生机。湿润（damp）的气候滋养植被，而干旱（arid）地带因缺水显得荒芜，供暖（heating）需求也随气温的温和 （moderate）或严寒而调整。"
+                                              },
+                                              {
+                                                  "id":  "source-day-02-035-moderate",
+                                                  "canonicalWord":  "moderate",
+                                                  "word":  "moderate",
+                                                  "phonetic":  "ˈmɒdərət",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 适中；v. 缓和",
+                                                  "meanings":  [
+                                                                   "适中",
+                                                                   "v. 缓和"
+                                                               ],
+                                                  "englishContext":  "Heating needs also adjust with moderate or extremely cold temperatures.",
+                                                  "chineseContext":  "气候（climate）的差异定义了生存环境：气象学（meteorology）记录着天气（weather）的瞬息万变，热带（tropical）地区热量（thermal）充足，温和（mild）气候区四季分明，寒冷时的降雪（snowy）会覆盖大地，温暖（warm）的气流则带来生机。湿润（damp）的气候滋养植被，而干旱（arid）地带因缺水显得荒芜，供暖（heating）需求也随气温的温和 （moderate）或严寒而调整。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-03",
+                           "originalDay":  3,
+                           "title":  "自然与地表",
+                           "category":  "地理",
+                           "chineseArticle":  [
+                                                  "地球的自然现象与地表形态相互作用，构成了复杂的地理图景。寒冷季节，霜冻（frost）会在地表结出白霜，严寒（frosty）天气里，冰雹（hail）常伴随雷声（thunder）落下；而春暖时，解冻（thaw）让冰雪消融，寒意（chill）渐退，但若气温骤降，水又会结冰（freeze），极寒（frigid）气候下，人们常会因寒冷发抖（shiver），甚至浑身颤抖（tremble）。",
+                                                  "多变的天气中，暴风雨（stormy）常伴随闪电（lightning），倾盆大雨（downpour）过后，降雨量（rainfall）骤增，偶尔还有小雨（sprinkle）洒落，雨后天空可能出现彩虹（rainbow）；阵雨（shower）则来去匆匆，气温（temperature）在摄氏（Celsius）零度上下波动，天气预报（forecast）成了人们出行的重要参考。",
+                                                  "地表形态在漫长岁月中演变：山脉（range）如巨龙蜿蜒，山峰（peak）高耸，登山（mount）者需沿斜坡（slope）攀爬，山腰（hillside）常有溪流冲刷出的痕迹；山脊（ridge）将山谷（valley）分隔，南方（southern）山区的东南（southeast）与西南（southwest）坡向，因光照不同呈现迥异景观，站在高处俯瞰（overlook），能望见群山（mountain）与平原的交界。",
+                                                  "地质作用持续重塑地表：水流携带的沉积物（sediment）在下游堆积，淤泥（silt）常堵塞河道，泥泞（muddy）的河床下藏着粘土（clay）与泥土（dirt）；这些物质随地形起伏迁移，在偏远（remote）的荒凉（desolate）地带，也能找到它们的踪迹。",
+                                                  "人类活动与自然环境交织：乡村（rural）地区保留着更多自然风貌，郊区（suburb）与市郊（outskirts）是城乡过渡带；但污染（pollution）正悄然蔓延，有毒（toxic）物质污染（contaminate）土壤与水源，这种破坏若持续，可能导致不可逆（irreversible）的后果。",
+                                                  "保护自然刻不容缓：从调节异常（abnormal）气候，到减少污染物，唯有尊重自然规律，才能让地表演化与人类生存和谐共存。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The interaction between Earth\u0027s natural phenomena and landforms creates a complex geographical landscape. During cold seasons, frost forms a white layer on the ground. In frosty weather, hail often falls accompanied by thunder. When spring arrives, the thaw melts ice and snow, and the chill gradually fades. However, if the temperature drops suddenly, water will freeze again. In frigid climates, people often shiver or even tremble from the cold.",
+                                                  "In changeable weather, stormy conditions are often accompanied by lightning. After a downpour, rainfall increases sharply, and occasionally there is a sprinkle of light rain. A rainbow may appear in the sky after the rain. Showers come and go quickly, with temperatures fluctuating around zero degrees Celsius, making weather forecasts an important reference for people\u0027s travel.",
+                                                  "Landforms have evolved over long periods of time: mountain ranges wind like giant dragons, with peaks towering high. Mountaineers need to climb along slopes, and hillsides often bear traces of erosion by streams. Ridges separate valleys. In southern mountainous areas, the southeast and southwest slopes present distinct landscapes due to differences in sunlight. Looking down from a high place, one can see the boundary between mountains and plains.",
+                                                  "Geological processes continuously reshape the Earth\u0027s surface: sediments carried by water accumulate downstream. Silt often clogs river channels, and under the muddy riverbed, there is clay and dirt. These substances migrate with the undulation of the terrain, and their traces can be found even in remote and desolate areas.",
+                                                  "Human activities are intertwined with the natural environment: rural areas retain more natural features, while suburbs and outskirts are transition zones between urban and rural areas. However, pollution is quietly spreading. Toxic substances contaminate soil and water sources. If this damage continues, it may lead to irreversible consequences.",
+                                                  "Protecting nature is urgent: from regulating abnormal climates to reducing pollutants, only by respecting the laws of nature can the evolution of the Earth\u0027s surface and human survival coexist harmoniously."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-03-001-frost",
+                                                  "canonicalWord":  "frost",
+                                                  "word":  "frost",
+                                                  "phonetic":  "frɒst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 霜冻；frosty [ˈfrɒsti] adj. 严寒的",
+                                                  "meanings":  [
+                                                                   "霜冻",
+                                                                   "frosty [ˈfrɒsti] adj. 严寒的"
+                                                               ],
+                                                  "englishContext":  "During cold seasons, frost forms a white layer on the ground.",
+                                                  "chineseContext":  "地球的自然现象与地表形态相互作用，构成了复杂的地理图景。寒冷季节，霜冻（frost）会在地表结出白霜，严寒（frosty）天气里，冰雹（hail）常伴随雷声（thunder）落下；而春暖时，解冻（thaw）让冰雪消融，寒意（chill）渐退，但若气温骤降，水又会结冰（freeze），极寒（frigid）气候下，人们常会因寒冷发抖（shiver），甚至浑身颤抖（tremble）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-002-hail",
+                                                  "canonicalWord":  "hail",
+                                                  "word":  "hail",
+                                                  "phonetic":  "heɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 冰雹；v. 下冰雹",
+                                                  "meanings":  [
+                                                                   "冰雹",
+                                                                   "v. 下冰雹"
+                                                               ],
+                                                  "englishContext":  "In frosty weather, hail often falls accompanied by thunder.",
+                                                  "chineseContext":  "地球的自然现象与地表形态相互作用，构成了复杂的地理图景。寒冷季节，霜冻（frost）会在地表结出白霜，严寒（frosty）天气里，冰雹（hail）常伴随雷声（thunder）落下；而春暖时，解冻（thaw）让冰雪消融，寒意（chill）渐退，但若气温骤降，水又会结冰（freeze），极寒（frigid）气候下，人们常会因寒冷发抖（shiver），甚至浑身颤抖（tremble）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-003-thaw",
+                                                  "canonicalWord":  "thaw",
+                                                  "word":  "thaw",
+                                                  "phonetic":  "θɔː",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 解冻，融化",
+                                                  "meanings":  [
+                                                                   "解冻，融化"
+                                                               ],
+                                                  "englishContext":  "When spring arrives, the thaw melts ice and snow, and the chill gradually fades.",
+                                                  "chineseContext":  "地球的自然现象与地表形态相互作用，构成了复杂的地理图景。寒冷季节，霜冻（frost）会在地表结出白霜，严寒（frosty）天气里，冰雹（hail）常伴随雷声（thunder）落下；而春暖时，解冻（thaw）让冰雪消融，寒意（chill）渐退，但若气温骤降，水又会结冰（freeze），极寒（frigid）气候下，人们常会因寒冷发抖（shiver），甚至浑身颤抖（tremble）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-004-chill",
+                                                  "canonicalWord":  "chill",
+                                                  "word":  "chill",
+                                                  "phonetic":  "tʃɪl",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 使变冷；寒冷",
+                                                  "meanings":  [
+                                                                   "使变冷",
+                                                                   "寒冷"
+                                                               ],
+                                                  "englishContext":  "When spring arrives, the thaw melts ice and snow, and the chill gradually fades.",
+                                                  "chineseContext":  "地球的自然现象与地表形态相互作用，构成了复杂的地理图景。寒冷季节，霜冻（frost）会在地表结出白霜，严寒（frosty）天气里，冰雹（hail）常伴随雷声（thunder）落下；而春暖时，解冻（thaw）让冰雪消融，寒意（chill）渐退，但若气温骤降，水又会结冰（freeze），极寒（frigid）气候下，人们常会因寒冷发抖（shiver），甚至浑身颤抖（tremble）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-005-freeze",
+                                                  "canonicalWord":  "freeze",
+                                                  "word":  "freeze",
+                                                  "phonetic":  "friːz",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 结冰；霜冻",
+                                                  "meanings":  [
+                                                                   "结冰",
+                                                                   "霜冻"
+                                                               ],
+                                                  "englishContext":  "However, if the temperature drops suddenly, water will freeze again.",
+                                                  "chineseContext":  "地球的自然现象与地表形态相互作用，构成了复杂的地理图景。寒冷季节，霜冻（frost）会在地表结出白霜，严寒（frosty）天气里，冰雹（hail）常伴随雷声（thunder）落下；而春暖时，解冻（thaw）让冰雪消融，寒意（chill）渐退，但若气温骤降，水又会结冰（freeze），极寒（frigid）气候下，人们常会因寒冷发抖（shiver），甚至浑身颤抖（tremble）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-006-frigid",
+                                                  "canonicalWord":  "frigid",
+                                                  "word":  "frigid",
+                                                  "phonetic":  "ˈfrɪdʒɪd",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 寒冷的",
+                                                  "meanings":  [
+                                                                   "寒冷的"
+                                                               ],
+                                                  "englishContext":  "In frigid climates, people often shiver or even tremble from the cold.",
+                                                  "chineseContext":  "地球的自然现象与地表形态相互作用，构成了复杂的地理图景。寒冷季节，霜冻（frost）会在地表结出白霜，严寒（frosty）天气里，冰雹（hail）常伴随雷声（thunder）落下；而春暖时，解冻（thaw）让冰雪消融，寒意（chill）渐退，但若气温骤降，水又会结冰（freeze），极寒（frigid）气候下，人们常会因寒冷发抖（shiver），甚至浑身颤抖（tremble）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-007-tremble",
+                                                  "canonicalWord":  "tremble",
+                                                  "word":  "tremble",
+                                                  "phonetic":  "ˈtrembl",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 颤抖",
+                                                  "meanings":  [
+                                                                   "颤抖"
+                                                               ],
+                                                  "englishContext":  "In frigid climates, people often shiver or even tremble from the cold.",
+                                                  "chineseContext":  "地球的自然现象与地表形态相互作用，构成了复杂的地理图景。寒冷季节，霜冻（frost）会在地表结出白霜，严寒（frosty）天气里，冰雹（hail）常伴随雷声（thunder）落下；而春暖时，解冻（thaw）让冰雪消融，寒意（chill）渐退，但若气温骤降，水又会结冰（freeze），极寒（frigid）气候下，人们常会因寒冷发抖（shiver），甚至浑身颤抖（tremble）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-008-shiver",
+                                                  "canonicalWord":  "shiver",
+                                                  "word":  "shiver",
+                                                  "phonetic":  "ˈʃɪvə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 哆嗦",
+                                                  "meanings":  [
+                                                                   "哆嗦"
+                                                               ],
+                                                  "englishContext":  "In frigid climates, people often shiver or even tremble from the cold.",
+                                                  "chineseContext":  "地球的自然现象与地表形态相互作用，构成了复杂的地理图景。寒冷季节，霜冻（frost）会在地表结出白霜，严寒（frosty）天气里，冰雹（hail）常伴随雷声（thunder）落下；而春暖时，解冻（thaw）让冰雪消融，寒意（chill）渐退，但若气温骤降，水又会结冰（freeze），极寒（frigid）气候下，人们常会因寒冷发抖（shiver），甚至浑身颤抖（tremble）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-009-thunder",
+                                                  "canonicalWord":  "thunder",
+                                                  "word":  "thunder",
+                                                  "phonetic":  "ˈθʌndə(r)",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 雷声，打雷",
+                                                  "meanings":  [
+                                                                   "雷声，打雷"
+                                                               ],
+                                                  "englishContext":  "In frosty weather, hail often falls accompanied by thunder.",
+                                                  "chineseContext":  "地球的自然现象与地表形态相互作用，构成了复杂的地理图景。寒冷季节，霜冻（frost）会在地表结出白霜，严寒（frosty）天气里，冰雹（hail）常伴随雷声（thunder）落下；而春暖时，解冻（thaw）让冰雪消融，寒意（chill）渐退，但若气温骤降，水又会结冰（freeze），极寒（frigid）气候下，人们常会因寒冷发抖（shiver），甚至浑身颤抖（tremble）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-010-lightning",
+                                                  "canonicalWord":  "lightning",
+                                                  "word":  "lightning",
+                                                  "phonetic":  "ˈlaɪtnɪŋ",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 闪电；闪电般快的",
+                                                  "meanings":  [
+                                                                   "闪电",
+                                                                   "闪电般快的"
+                                                               ],
+                                                  "englishContext":  "In changeable weather, stormy conditions are often accompanied by lightning.",
+                                                  "chineseContext":  "多变的天气中，暴风雨（stormy）常伴随闪电（lightning），倾盆大雨（downpour）过后，降雨量（rainfall）骤增，偶尔还有小雨（sprinkle）洒落，雨后天空可能出现彩虹（rainbow）；阵雨（shower）则来去匆匆，气温（temperature）在摄氏（Celsius）零度上下波动，天气预报（forecast）成了人们出行的重要参考。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-011-stormy",
+                                                  "canonicalWord":  "stormy",
+                                                  "word":  "stormy",
+                                                  "phonetic":  "ˈstɔːmi",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 暴风雨的",
+                                                  "meanings":  [
+                                                                   "暴风雨的"
+                                                               ],
+                                                  "englishContext":  "In changeable weather, stormy conditions are often accompanied by lightning.",
+                                                  "chineseContext":  "多变的天气中，暴风雨（stormy）常伴随闪电（lightning），倾盆大雨（downpour）过后，降雨量（rainfall）骤增，偶尔还有小雨（sprinkle）洒落，雨后天空可能出现彩虹（rainbow）；阵雨（shower）则来去匆匆，气温（temperature）在摄氏（Celsius）零度上下波动，天气预报（forecast）成了人们出行的重要参考。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-012-downpour",
+                                                  "canonicalWord":  "downpour",
+                                                  "word":  "downpour",
+                                                  "phonetic":  "ˈdaʊnpɔː(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 倾盆大雨",
+                                                  "meanings":  [
+                                                                   "倾盆大雨"
+                                                               ],
+                                                  "englishContext":  "After a downpour, rainfall increases sharply, and occasionally there is a sprinkle of light rain.",
+                                                  "chineseContext":  "多变的天气中，暴风雨（stormy）常伴随闪电（lightning），倾盆大雨（downpour）过后，降雨量（rainfall）骤增，偶尔还有小雨（sprinkle）洒落，雨后天空可能出现彩虹（rainbow）；阵雨（shower）则来去匆匆，气温（temperature）在摄氏（Celsius）零度上下波动，天气预报（forecast）成了人们出行的重要参考。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-013-rainfall",
+                                                  "canonicalWord":  "rainfall",
+                                                  "word":  "rainfall",
+                                                  "phonetic":  "ˈreɪnfɔːl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 降雨量",
+                                                  "meanings":  [
+                                                                   "降雨量"
+                                                               ],
+                                                  "englishContext":  "After a downpour, rainfall increases sharply, and occasionally there is a sprinkle of light rain.",
+                                                  "chineseContext":  "多变的天气中，暴风雨（stormy）常伴随闪电（lightning），倾盆大雨（downpour）过后，降雨量（rainfall）骤增，偶尔还有小雨（sprinkle）洒落，雨后天空可能出现彩虹（rainbow）；阵雨（shower）则来去匆匆，气温（temperature）在摄氏（Celsius）零度上下波动，天气预报（forecast）成了人们出行的重要参考。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-014-rainbow",
+                                                  "canonicalWord":  "rainbow",
+                                                  "word":  "rainbow",
+                                                  "phonetic":  "ˈreɪnbəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 彩虹",
+                                                  "meanings":  [
+                                                                   "彩虹"
+                                                               ],
+                                                  "englishContext":  "A rainbow may appear in the sky after the rain.",
+                                                  "chineseContext":  "多变的天气中，暴风雨（stormy）常伴随闪电（lightning），倾盆大雨（downpour）过后，降雨量（rainfall）骤增，偶尔还有小雨（sprinkle）洒落，雨后天空可能出现彩虹（rainbow）；阵雨（shower）则来去匆匆，气温（temperature）在摄氏（Celsius）零度上下波动，天气预报（forecast）成了人们出行的重要参考。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-015-shower",
+                                                  "canonicalWord":  "shower",
+                                                  "word":  "shower",
+                                                  "phonetic":  "ˈʃaʊə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 阵雨",
+                                                  "meanings":  [
+                                                                   "阵雨"
+                                                               ],
+                                                  "englishContext":  "Showers come and go quickly, with temperatures fluctuating around zero degrees Celsius, making weather forecasts an important reference for people\u0027s travel.",
+                                                  "chineseContext":  "多变的天气中，暴风雨（stormy）常伴随闪电（lightning），倾盆大雨（downpour）过后，降雨量（rainfall）骤增，偶尔还有小雨（sprinkle）洒落，雨后天空可能出现彩虹（rainbow）；阵雨（shower）则来去匆匆，气温（temperature）在摄氏（Celsius）零度上下波动，天气预报（forecast）成了人们出行的重要参考。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-016-temperature",
+                                                  "canonicalWord":  "temperature",
+                                                  "word":  "temperature",
+                                                  "phonetic":  "ˈtemprətʃə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 气温，体温",
+                                                  "meanings":  [
+                                                                   "气温，体温"
+                                                               ],
+                                                  "englishContext":  "However, if the temperature drops suddenly, water will freeze again.",
+                                                  "chineseContext":  "多变的天气中，暴风雨（stormy）常伴随闪电（lightning），倾盆大雨（downpour）过后，降雨量（rainfall）骤增，偶尔还有小雨（sprinkle）洒落，雨后天空可能出现彩虹（rainbow）；阵雨（shower）则来去匆匆，气温（temperature）在摄氏（Celsius）零度上下波动，天气预报（forecast）成了人们出行的重要参考。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-017-celsius",
+                                                  "canonicalWord":  "celsius",
+                                                  "word":  "Celsius",
+                                                  "phonetic":  "ˈselsiəs",
+                                                  "partOfSpeech":  "adj/n.",
+                                                  "definition":  "adj/n. 摄氏的；摄氏度",
+                                                  "meanings":  [
+                                                                   "摄氏的",
+                                                                   "摄氏度"
+                                                               ],
+                                                  "englishContext":  "Showers come and go quickly, with temperatures fluctuating around zero degrees Celsius, making weather forecasts an important reference for people\u0027s travel.",
+                                                  "chineseContext":  "多变的天气中，暴风雨（stormy）常伴随闪电（lightning），倾盆大雨（downpour）过后，降雨量（rainfall）骤增，偶尔还有小雨（sprinkle）洒落，雨后天空可能出现彩虹（rainbow）；阵雨（shower）则来去匆匆，气温（temperature）在摄氏（Celsius）零度上下波动，天气预报（forecast）成了人们出行的重要参考。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-018-forecast",
+                                                  "canonicalWord":  "forecast",
+                                                  "word":  "forecast",
+                                                  "phonetic":  "ˈfɔːkɑːst",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 预报",
+                                                  "meanings":  [
+                                                                   "预报"
+                                                               ],
+                                                  "englishContext":  "Showers come and go quickly, with temperatures fluctuating around zero degrees Celsius, making weather forecasts an important reference for people\u0027s travel.",
+                                                  "chineseContext":  "多变的天气中，暴风雨（stormy）常伴随闪电（lightning），倾盆大雨（downpour）过后，降雨量（rainfall）骤增，偶尔还有小雨（sprinkle）洒落，雨后天空可能出现彩虹（rainbow）；阵雨（shower）则来去匆匆，气温（temperature）在摄氏（Celsius）零度上下波动，天气预报（forecast）成了人们出行的重要参考。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-019-mount",
+                                                  "canonicalWord":  "mount",
+                                                  "word":  "mount",
+                                                  "phonetic":  "maʊnt",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 登上；山",
+                                                  "meanings":  [
+                                                                   "登上",
+                                                                   "山"
+                                                               ],
+                                                  "englishContext":  "Landforms have evolved over long periods of time: mountain ranges wind like giant dragons, with peaks towering high.",
+                                                  "chineseContext":  "地表形态在漫长岁月中演变：山脉（range）如巨龙蜿蜒，山峰（peak）高耸，登山（mount）者需沿斜坡（slope）攀爬，山腰（hillside）常有溪流冲刷出的痕迹；山脊（ridge）将山谷（valley）分隔，南方（southern）山区的东南（southeast）与西南（southwest）坡向，因光照不同呈现迥异景观，站在高处俯瞰（overlook），能望见群山（mountain）与平原的交界。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-020-mountain",
+                                                  "canonicalWord":  "mountain",
+                                                  "word":  "mountain",
+                                                  "phonetic":  "ˈmaʊntən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 山，高山",
+                                                  "meanings":  [
+                                                                   "山，高山"
+                                                               ],
+                                                  "englishContext":  "Landforms have evolved over long periods of time: mountain ranges wind like giant dragons, with peaks towering high.",
+                                                  "chineseContext":  "地表形态在漫长岁月中演变：山脉（range）如巨龙蜿蜒，山峰（peak）高耸，登山（mount）者需沿斜坡（slope）攀爬，山腰（hillside）常有溪流冲刷出的痕迹；山脊（ridge）将山谷（valley）分隔，南方（southern）山区的东南（southeast）与西南（southwest）坡向，因光照不同呈现迥异景观，站在高处俯瞰（overlook），能望见群山（mountain）与平原的交界。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-021-range",
+                                                  "canonicalWord":  "range",
+                                                  "word":  "range",
+                                                  "phonetic":  "reɪndʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 山脉；范围",
+                                                  "meanings":  [
+                                                                   "山脉",
+                                                                   "范围"
+                                                               ],
+                                                  "englishContext":  "Landforms have evolved over long periods of time: mountain ranges wind like giant dragons, with peaks towering high.",
+                                                  "chineseContext":  "地表形态在漫长岁月中演变：山脉（range）如巨龙蜿蜒，山峰（peak）高耸，登山（mount）者需沿斜坡（slope）攀爬，山腰（hillside）常有溪流冲刷出的痕迹；山脊（ridge）将山谷（valley）分隔，南方（southern）山区的东南（southeast）与西南（southwest）坡向，因光照不同呈现迥异景观，站在高处俯瞰（overlook），能望见群山（mountain）与平原的交界。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-022-slope",
+                                                  "canonicalWord":  "slope",
+                                                  "word":  "slope",
+                                                  "phonetic":  "sləʊp",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 山坡；倾斜",
+                                                  "meanings":  [
+                                                                   "山坡",
+                                                                   "倾斜"
+                                                               ],
+                                                  "englishContext":  "Mountaineers need to climb along slopes, and hillsides often bear traces of erosion by streams.",
+                                                  "chineseContext":  "地表形态在漫长岁月中演变：山脉（range）如巨龙蜿蜒，山峰（peak）高耸，登山（mount）者需沿斜坡（slope）攀爬，山腰（hillside）常有溪流冲刷出的痕迹；山脊（ridge）将山谷（valley）分隔，南方（southern）山区的东南（southeast）与西南（southwest）坡向，因光照不同呈现迥异景观，站在高处俯瞰（overlook），能望见群山（mountain）与平原的交界。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-023-valley",
+                                                  "canonicalWord":  "valley",
+                                                  "word":  "valley",
+                                                  "phonetic":  "ˈvæli",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 山谷",
+                                                  "meanings":  [
+                                                                   "山谷"
+                                                               ],
+                                                  "englishContext":  "Ridges separate valleys.",
+                                                  "chineseContext":  "地表形态在漫长岁月中演变：山脉（range）如巨龙蜿蜒，山峰（peak）高耸，登山（mount）者需沿斜坡（slope）攀爬，山腰（hillside）常有溪流冲刷出的痕迹；山脊（ridge）将山谷（valley）分隔，南方（southern）山区的东南（southeast）与西南（southwest）坡向，因光照不同呈现迥异景观，站在高处俯瞰（overlook），能望见群山（mountain）与平原的交界。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-024-hillside",
+                                                  "canonicalWord":  "hillside",
+                                                  "word":  "hillside",
+                                                  "phonetic":  "ˈhɪlsaɪd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 山腰",
+                                                  "meanings":  [
+                                                                   "山腰"
+                                                               ],
+                                                  "englishContext":  "Mountaineers need to climb along slopes, and hillsides often bear traces of erosion by streams.",
+                                                  "chineseContext":  "地表形态在漫长岁月中演变：山脉（range）如巨龙蜿蜒，山峰（peak）高耸，登山（mount）者需沿斜坡（slope）攀爬，山腰（hillside）常有溪流冲刷出的痕迹；山脊（ridge）将山谷（valley）分隔，南方（southern）山区的东南（southeast）与西南（southwest）坡向，因光照不同呈现迥异景观，站在高处俯瞰（overlook），能望见群山（mountain）与平原的交界。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-025-overlook",
+                                                  "canonicalWord":  "overlook",
+                                                  "word":  "overlook",
+                                                  "phonetic":  "ˌəʊvəˈlʊk",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 俯瞰，忽视",
+                                                  "meanings":  [
+                                                                   "俯瞰，忽视"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地表形态在漫长岁月中演变：山脉（range）如巨龙蜿蜒，山峰（peak）高耸，登山（mount）者需沿斜坡（slope）攀爬，山腰（hillside）常有溪流冲刷出的痕迹；山脊（ridge）将山谷（valley）分隔，南方（southern）山区的东南（southeast）与西南（southwest）坡向，因光照不同呈现迥异景观，站在高处俯瞰（overlook），能望见群山（mountain）与平原的交界。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-026-southern",
+                                                  "canonicalWord":  "southern",
+                                                  "word":  "southern",
+                                                  "phonetic":  "ˈsʌðən",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 南方的",
+                                                  "meanings":  [
+                                                                   "南方的"
+                                                               ],
+                                                  "englishContext":  "In southern mountainous areas, the southeast and southwest slopes present distinct landscapes due to differences in sunlight.",
+                                                  "chineseContext":  "地表形态在漫长岁月中演变：山脉（range）如巨龙蜿蜒，山峰（peak）高耸，登山（mount）者需沿斜坡（slope）攀爬，山腰（hillside）常有溪流冲刷出的痕迹；山脊（ridge）将山谷（valley）分隔，南方（southern）山区的东南（southeast）与西南（southwest）坡向，因光照不同呈现迥异景观，站在高处俯瞰（overlook），能望见群山（mountain）与平原的交界。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-027-sediment",
+                                                  "canonicalWord":  "sediment",
+                                                  "word":  "sediment",
+                                                  "phonetic":  "ˈsedɪmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 沉积物",
+                                                  "meanings":  [
+                                                                   "沉积物"
+                                                               ],
+                                                  "englishContext":  "Geological processes continuously reshape the Earth\u0027s surface: sediments carried by water accumulate downstream.",
+                                                  "chineseContext":  "地质作用持续重塑地表：水流携带的沉积物（sediment）在下游堆积，淤泥（silt）常堵塞河道，泥泞（muddy）的河床下藏着粘土（clay）与泥土（dirt）；这些物质随地形起伏迁移，在偏远（remote）的荒凉（desolate）地带，也能找到它们的踪迹。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-028-silt",
+                                                  "canonicalWord":  "silt",
+                                                  "word":  "silt",
+                                                  "phonetic":  "sɪlt",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 淤泥；堵塞",
+                                                  "meanings":  [
+                                                                   "淤泥",
+                                                                   "堵塞"
+                                                               ],
+                                                  "englishContext":  "Silt often clogs river channels, and under the muddy riverbed, there is clay and dirt.",
+                                                  "chineseContext":  "地质作用持续重塑地表：水流携带的沉积物（sediment）在下游堆积，淤泥（silt）常堵塞河道，泥泞（muddy）的河床下藏着粘土（clay）与泥土（dirt）；这些物质随地形起伏迁移，在偏远（remote）的荒凉（desolate）地带，也能找到它们的踪迹。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-029-muddy",
+                                                  "canonicalWord":  "muddy",
+                                                  "word":  "muddy",
+                                                  "phonetic":  "ˈmʌdi",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 泥泞的",
+                                                  "meanings":  [
+                                                                   "泥泞的"
+                                                               ],
+                                                  "englishContext":  "Silt often clogs river channels, and under the muddy riverbed, there is clay and dirt.",
+                                                  "chineseContext":  "地质作用持续重塑地表：水流携带的沉积物（sediment）在下游堆积，淤泥（silt）常堵塞河道，泥泞（muddy）的河床下藏着粘土（clay）与泥土（dirt）；这些物质随地形起伏迁移，在偏远（remote）的荒凉（desolate）地带，也能找到它们的踪迹。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-030-clay",
+                                                  "canonicalWord":  "clay",
+                                                  "word":  "clay",
+                                                  "phonetic":  "kleɪ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 粘土",
+                                                  "meanings":  [
+                                                                   "粘土"
+                                                               ],
+                                                  "englishContext":  "Silt often clogs river channels, and under the muddy riverbed, there is clay and dirt.",
+                                                  "chineseContext":  "地质作用持续重塑地表：水流携带的沉积物（sediment）在下游堆积，淤泥（silt）常堵塞河道，泥泞（muddy）的河床下藏着粘土（clay）与泥土（dirt）；这些物质随地形起伏迁移，在偏远（remote）的荒凉（desolate）地带，也能找到它们的踪迹。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-031-rural",
+                                                  "canonicalWord":  "rural",
+                                                  "word":  "rural",
+                                                  "phonetic":  "ˈrʊərəl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 乡村的",
+                                                  "meanings":  [
+                                                                   "乡村的"
+                                                               ],
+                                                  "englishContext":  "Human activities are intertwined with the natural environment: rural areas retain more natural features, while suburbs and outskirts are transition zones between urban and rural areas.",
+                                                  "chineseContext":  "人类活动与自然环境交织：乡村（rural）地区保留着更多自然风貌，郊区（suburb）与市郊（outskirts）是城乡过渡带；但污染（pollution）正悄然蔓延，有毒（toxic）物质污染（contaminate）土壤与水源，这种破坏若持续，可能导致不可逆（irreversible）的后果。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-032-suburb",
+                                                  "canonicalWord":  "suburb",
+                                                  "word":  "suburb",
+                                                  "phonetic":  "ˈsʌbɜːb",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 郊区",
+                                                  "meanings":  [
+                                                                   "郊区"
+                                                               ],
+                                                  "englishContext":  "Human activities are intertwined with the natural environment: rural areas retain more natural features, while suburbs and outskirts are transition zones between urban and rural areas.",
+                                                  "chineseContext":  "人类活动与自然环境交织：乡村（rural）地区保留着更多自然风貌，郊区（suburb）与市郊（outskirts）是城乡过渡带；但污染（pollution）正悄然蔓延，有毒（toxic）物质污染（contaminate）土壤与水源，这种破坏若持续，可能导致不可逆（irreversible）的后果。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-033-remote",
+                                                  "canonicalWord":  "remote",
+                                                  "word":  "remote",
+                                                  "phonetic":  "rɪˈməʊt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 遥远的",
+                                                  "meanings":  [
+                                                                   "遥远的"
+                                                               ],
+                                                  "englishContext":  "These substances migrate with the undulation of the terrain, and their traces can be found even in remote and desolate areas.",
+                                                  "chineseContext":  "地质作用持续重塑地表：水流携带的沉积物（sediment）在下游堆积，淤泥（silt）常堵塞河道，泥泞（muddy）的河床下藏着粘土（clay）与泥土（dirt）；这些物质随地形起伏迁移，在偏远（remote）的荒凉（desolate）地带，也能找到它们的踪迹。"
+                                              },
+                                              {
+                                                  "id":  "source-day-03-034-pollution",
+                                                  "canonicalWord":  "pollution",
+                                                  "word":  "pollution",
+                                                  "phonetic":  "pəˈluːʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 污染35. toxic [ˈtɒksɪk]: adj. 有毒的",
+                                                  "meanings":  [
+                                                                   "污染35. toxic [ˈtɒksɪk]: adj. 有毒的"
+                                                               ],
+                                                  "englishContext":  "However, pollution is quietly spreading.",
+                                                  "chineseContext":  "人类活动与自然环境交织：乡村（rural）地区保留着更多自然风貌，郊区（suburb）与市郊（outskirts）是城乡过渡带；但污染（pollution）正悄然蔓延，有毒（toxic）物质污染（contaminate）土壤与水源，这种破坏若持续，可能导致不可逆（irreversible）的后果。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

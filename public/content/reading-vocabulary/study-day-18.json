@@ -1,0 +1,1339 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  18,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-52",
+                           "originalDay":  52,
+                           "title":  "动作与碰撞",
+                           "category":  "行为",
+                           "chineseArticle":  [
+                                                  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。",
+                                                  "人与物的接触，常牵动情感。旋转（rotate）的摩天轮引人惊叹（amaze），回旋（whirl）的落叶令人怅然。倾斜（tilt）的画框需要扶正，摇晃（shake）的桌椅得加固支撑。有时，某物会突然吸引（attract）目光，让人痴迷（obsess）；有时，刺耳的振动（vibrate）声又会使人烦躁（annoy）。",
+                                                  "人际互动中的“动”更复杂。接触（contact）带来连接（connect），结合（combine）产生默契；但若观点抵触（collide），争执便可能发生。偏见（prejudice）会扭曲（twist）判断，忽视（neglect）会冷却情感，轻蔑（contempt）则像利刃，刺伤人心。而真诚的靠近，能消融隔阂——就像缠绕（twist）的线团终能理顺，疏远的关系也可通过互动重归紧密。",
+                                                  "从物体的碰撞（collide）到情感的共鸣，从细微的擦拭（wipe）到深刻的理解，这些“动”构成了生活的肌理。正是这些或轻或重、或暖或冷的动作，让世界既有秩序，也有温度。",
+                                                  "必背词汇："
+                                              ],
+                           "englishArticle":  [
+                                                  "The interaction between objects is also full of dynamics. Two cars colliding can cause damage, while connecting a circuit can light up the lights; a rope twisting can get knotted, but once untied, it can bond things firmly. The tip of a pen that penetrates paper, the blade that pierces the peel, the key that inserts into the lock hole — these \"intruding\" actions may bring convenience, or they may cause damage by smashing.",
+                                                  "People\u0027s contact with objects often stirs emotions. A rotating Ferris wheel amazes people, and whirling fallen leaves make people feel sad. A tilted picture frame needs to be straightened, and a shaking table or chair must be reinforced. Sometimes, something will suddenly attract attention and make people obsess over it; sometimes, a harsh vibrating sound will annoy people.",
+                                                  "The \"movements\" in interpersonal interactions are more complex. Contact brings connection, and combining creates tacit understanding; but if opinions collide, disputes may arise. Prejudice can twist judgments, neglect can cool emotions, and contempt is like a sharp blade, hurting people\u0027s hearts. However, sincere approaching can melt estrangement—just like a twisted ball of thread can eventually be straightened out, and distant relationships can become close again through interaction.",
+                                                  "From the collision of objects to the resonance of emotions, from the slight wiping to the deep understanding, these \"movements\" form the texture of life. It is these actions, whether light or heavy, warm or cold, that make the world both orderly and warm."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-52-001-mess",
+                                                  "canonicalWord":  "mess",
+                                                  "word":  "mess",
+                                                  "phonetic":  "mes",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 混乱，脏乱；弄乱",
+                                                  "meanings":  [
+                                                                   "混乱，脏乱",
+                                                                   "弄乱"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-002-twist",
+                                                  "canonicalWord":  "twist",
+                                                  "word":  "twist",
+                                                  "phonetic":  "twɪst",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 拧，扭，缠绕",
+                                                  "meanings":  [
+                                                                   "拧，扭，缠绕"
+                                                               ],
+                                                  "englishContext":  "Prejudice can twist judgments, neglect can cool emotions, and contempt is like a sharp blade, hurting people\u0027s hearts.",
+                                                  "chineseContext":  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-003-scatter",
+                                                  "canonicalWord":  "scatter",
+                                                  "word":  "scatter",
+                                                  "phonetic":  "ˈskætə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 撒，（使）散开",
+                                                  "meanings":  [
+                                                                   "撒，（使）散开"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-004-fold",
+                                                  "canonicalWord":  "fold",
+                                                  "word":  "fold",
+                                                  "phonetic":  "fəʊld",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 折叠，对折",
+                                                  "meanings":  [
+                                                                   "折叠，对折"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-005-fasten",
+                                                  "canonicalWord":  "fasten",
+                                                  "word":  "fasten",
+                                                  "phonetic":  "ˈfɑː sn",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 扣牢，系牢",
+                                                  "meanings":  [
+                                                                   "扣牢，系牢"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-006-smash",
+                                                  "canonicalWord":  "smash",
+                                                  "word":  "smash",
+                                                  "phonetic":  "smæʃ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 打碎，猛烈撞击",
+                                                  "meanings":  [
+                                                                   "打碎，猛烈撞击"
+                                                               ],
+                                                  "englishContext":  "The tip of a pen that penetrates paper, the blade that pierces the peel, the key that inserts into the lock hole — these \"intruding\" actions may bring convenience, or they may cause damage by smashing.",
+                                                  "chineseContext":  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-007-scratch",
+                                                  "canonicalWord":  "scratch",
+                                                  "word":  "scratch",
+                                                  "phonetic":  "skrætʃ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 擦破，刮坏",
+                                                  "meanings":  [
+                                                                   "擦破，刮坏"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-52-008-wipe",
+                                                  "canonicalWord":  "wipe",
+                                                  "word":  "wipe",
+                                                  "phonetic":  "waɪp",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 擦，拭",
+                                                  "meanings":  [
+                                                                   "擦，拭"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "从物体的碰撞（collide）到情感的共鸣，从细微的擦拭（wipe）到深刻的理解，这些“动”构成了生活的肌理。正是这些或轻或重、或暖或冷的动作，让世界既有秩序，也有温度。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-009-scrape",
+                                                  "canonicalWord":  "scrape",
+                                                  "word":  "scrape",
+                                                  "phonetic":  "skreɪp",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 刮掉，擦伤",
+                                                  "meanings":  [
+                                                                   "刮掉，擦伤"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-010-polish",
+                                                  "canonicalWord":  "polish",
+                                                  "word":  "polish",
+                                                  "phonetic":  "ˈpɒlɪʃ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 擦光，擦亮",
+                                                  "meanings":  [
+                                                                   "擦光，擦亮"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-011-collide",
+                                                  "canonicalWord":  "collide",
+                                                  "word":  "collide",
+                                                  "phonetic":  "kəˈlaɪd",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 碰撞，抵触",
+                                                  "meanings":  [
+                                                                   "碰撞，抵触"
+                                                               ],
+                                                  "englishContext":  "Contact brings connection, and combining creates tacit understanding; but if opinions collide, disputes may arise.",
+                                                  "chineseContext":  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-012-connect",
+                                                  "canonicalWord":  "connect",
+                                                  "word":  "connect",
+                                                  "phonetic":  "kəˈnekt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 连接，接通",
+                                                  "meanings":  [
+                                                                   "连接，接通"
+                                                               ],
+                                                  "englishContext":  "Two cars colliding can cause damage, while connecting a circuit can light up the lights; a rope twisting can get knotted, but once untied, it can bond things firmly.",
+                                                  "chineseContext":  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-013-combine",
+                                                  "canonicalWord":  "combine",
+                                                  "word":  "combine",
+                                                  "phonetic":  "kəmˈbaɪn",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. （使）联合，结合",
+                                                  "meanings":  [
+                                                                   "（使）联合，结合"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "人际互动中的“动”更复杂。接触（contact）带来连接（connect），结合（combine）产生默契；但若观点抵触（collide），争执便可能发生。偏见（prejudice）会扭曲（twist）判断，忽视（neglect）会冷却情感，轻蔑（contempt）则像利刃，刺伤人心。而真诚的靠近，能消融隔阂——就像缠绕（twist）的线团终能理顺，疏远的关系也可通过互动重归紧密。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-014-bond",
+                                                  "canonicalWord":  "bond",
+                                                  "word":  "bond",
+                                                  "phonetic":  "bɒnd",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 与……黏合",
+                                                  "meanings":  [
+                                                                   "与……黏合"
+                                                               ],
+                                                  "englishContext":  "Two cars colliding can cause damage, while connecting a circuit can light up the lights; a rope twisting can get knotted, but once untied, it can bond things firmly.",
+                                                  "chineseContext":  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-015-penetrate",
+                                                  "canonicalWord":  "penetrate",
+                                                  "word":  "penetrate",
+                                                  "phonetic":  "ˈpenətreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 刺入，穿透",
+                                                  "meanings":  [
+                                                                   "刺入，穿透"
+                                                               ],
+                                                  "englishContext":  "The tip of a pen that penetrates paper, the blade that pierces the peel, the key that inserts into the lock hole — these \"intruding\" actions may bring convenience, or they may cause damage by smashing.",
+                                                  "chineseContext":  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-016-pierce",
+                                                  "canonicalWord":  "pierce",
+                                                  "word":  "pierce",
+                                                  "phonetic":  "pɪəs",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 刺穿，刺破",
+                                                  "meanings":  [
+                                                                   "刺穿，刺破"
+                                                               ],
+                                                  "englishContext":  "The tip of a pen that penetrates paper, the blade that pierces the peel, the key that inserts into the lock hole — these \"intruding\" actions may bring convenience, or they may cause damage by smashing.",
+                                                  "chineseContext":  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-017-insert",
+                                                  "canonicalWord":  "insert",
+                                                  "word":  "insert",
+                                                  "phonetic":  "ɪnˈsɜː t",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 插入，嵌入",
+                                                  "meanings":  [
+                                                                   "插入，嵌入"
+                                                               ],
+                                                  "englishContext":  "The tip of a pen that penetrates paper, the blade that pierces the peel, the key that inserts into the lock hole — these \"intruding\" actions may bring convenience, or they may cause damage by smashing.",
+                                                  "chineseContext":  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-018-rotate",
+                                                  "canonicalWord":  "rotate",
+                                                  "word":  "rotate",
+                                                  "phonetic":  "rəʊˈteɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. （使）旋转",
+                                                  "meanings":  [
+                                                                   "（使）旋转"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "人与物的接触，常牵动情感。旋转（rotate）的摩天轮引人惊叹（amaze），回旋（whirl）的落叶令人怅然。倾斜（tilt）的画框需要扶正，摇晃（shake）的桌椅得加固支撑。有时，某物会突然吸引（attract）目光，让人痴迷（obsess）；有时，刺耳的振动（vibrate）声又会使人烦躁（annoy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-019-whirl",
+                                                  "canonicalWord":  "whirl",
+                                                  "word":  "whirl",
+                                                  "phonetic":  "wɜː l",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. （使）回旋",
+                                                  "meanings":  [
+                                                                   "（使）回旋"
+                                                               ],
+                                                  "englishContext":  "A rotating Ferris wheel amazes people, and whirling fallen leaves make people feel sad.",
+                                                  "chineseContext":  "人与物的接触，常牵动情感。旋转（rotate）的摩天轮引人惊叹（amaze），回旋（whirl）的落叶令人怅然。倾斜（tilt）的画框需要扶正，摇晃（shake）的桌椅得加固支撑。有时，某物会突然吸引（attract）目光，让人痴迷（obsess）；有时，刺耳的振动（vibrate）声又会使人烦躁（annoy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-020-tilt",
+                                                  "canonicalWord":  "tilt",
+                                                  "word":  "tilt",
+                                                  "phonetic":  "tɪlt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 倾斜，（使）歪斜",
+                                                  "meanings":  [
+                                                                   "倾斜，（使）歪斜"
+                                                               ],
+                                                  "englishContext":  "A tilted picture frame needs to be straightened, and a shaking table or chair must be reinforced.",
+                                                  "chineseContext":  "人与物的接触，常牵动情感。旋转（rotate）的摩天轮引人惊叹（amaze），回旋（whirl）的落叶令人怅然。倾斜（tilt）的画框需要扶正，摇晃（shake）的桌椅得加固支撑。有时，某物会突然吸引（attract）目光，让人痴迷（obsess）；有时，刺耳的振动（vibrate）声又会使人烦躁（annoy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-021-shake",
+                                                  "canonicalWord":  "shake",
+                                                  "word":  "shake",
+                                                  "phonetic":  "ʃeɪk",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 摇动，（使）颤动",
+                                                  "meanings":  [
+                                                                   "摇动，（使）颤动"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "人与物的接触，常牵动情感。旋转（rotate）的摩天轮引人惊叹（amaze），回旋（whirl）的落叶令人怅然。倾斜（tilt）的画框需要扶正，摇晃（shake）的桌椅得加固支撑。有时，某物会突然吸引（attract）目光，让人痴迷（obsess）；有时，刺耳的振动（vibrate）声又会使人烦躁（annoy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-022-vibrate",
+                                                  "canonicalWord":  "vibrate",
+                                                  "word":  "vibrate",
+                                                  "phonetic":  "vaɪˈbreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. （使）振动",
+                                                  "meanings":  [
+                                                                   "（使）振动"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "人与物的接触，常牵动情感。旋转（rotate）的摩天轮引人惊叹（amaze），回旋（whirl）的落叶令人怅然。倾斜（tilt）的画框需要扶正，摇晃（shake）的桌椅得加固支撑。有时，某物会突然吸引（attract）目光，让人痴迷（obsess）；有时，刺耳的振动（vibrate）声又会使人烦躁（annoy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-023-attract",
+                                                  "canonicalWord":  "attract",
+                                                  "word":  "attract",
+                                                  "phonetic":  "əˈtrækt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 吸引，引起注意",
+                                                  "meanings":  [
+                                                                   "吸引，引起注意"
+                                                               ],
+                                                  "englishContext":  "Sometimes, something will suddenly attract attention and make people obsess over it; sometimes, a harsh vibrating sound will annoy people.",
+                                                  "chineseContext":  "人与物的接触，常牵动情感。旋转（rotate）的摩天轮引人惊叹（amaze），回旋（whirl）的落叶令人怅然。倾斜（tilt）的画框需要扶正，摇晃（shake）的桌椅得加固支撑。有时，某物会突然吸引（attract）目光，让人痴迷（obsess）；有时，刺耳的振动（vibrate）声又会使人烦躁（annoy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-024-obsess",
+                                                  "canonicalWord":  "obsess",
+                                                  "word":  "obsess",
+                                                  "phonetic":  "əbˈses",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 痴迷，心神不宁",
+                                                  "meanings":  [
+                                                                   "痴迷，心神不宁"
+                                                               ],
+                                                  "englishContext":  "Sometimes, something will suddenly attract attention and make people obsess over it; sometimes, a harsh vibrating sound will annoy people.",
+                                                  "chineseContext":  "人与物的接触，常牵动情感。旋转（rotate）的摩天轮引人惊叹（amaze），回旋（whirl）的落叶令人怅然。倾斜（tilt）的画框需要扶正，摇晃（shake）的桌椅得加固支撑。有时，某物会突然吸引（attract）目光，让人痴迷（obsess）；有时，刺耳的振动（vibrate）声又会使人烦躁（annoy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-025-annoy",
+                                                  "canonicalWord":  "annoy",
+                                                  "word":  "annoy",
+                                                  "phonetic":  "əˈnɔɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使恼怒，打扰",
+                                                  "meanings":  [
+                                                                   "使恼怒，打扰"
+                                                               ],
+                                                  "englishContext":  "Sometimes, something will suddenly attract attention and make people obsess over it; sometimes, a harsh vibrating sound will annoy people.",
+                                                  "chineseContext":  "人与物的接触，常牵动情感。旋转（rotate）的摩天轮引人惊叹（amaze），回旋（whirl）的落叶令人怅然。倾斜（tilt）的画框需要扶正，摇晃（shake）的桌椅得加固支撑。有时，某物会突然吸引（attract）目光，让人痴迷（obsess）；有时，刺耳的振动（vibrate）声又会使人烦躁（annoy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-026-amaze",
+                                                  "canonicalWord":  "amaze",
+                                                  "word":  "amaze",
+                                                  "phonetic":  "əˈmeɪz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使惊奇，使惊愕",
+                                                  "meanings":  [
+                                                                   "使惊奇，使惊愕"
+                                                               ],
+                                                  "englishContext":  "A rotating Ferris wheel amazes people, and whirling fallen leaves make people feel sad.",
+                                                  "chineseContext":  "人与物的接触，常牵动情感。旋转（rotate）的摩天轮引人惊叹（amaze），回旋（whirl）的落叶令人怅然。倾斜（tilt）的画框需要扶正，摇晃（shake）的桌椅得加固支撑。有时，某物会突然吸引（attract）目光，让人痴迷（obsess）；有时，刺耳的振动（vibrate）声又会使人烦躁（annoy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-027-contact",
+                                                  "canonicalWord":  "contact",
+                                                  "word":  "contact",
+                                                  "phonetic":  "ˈkɒntækt",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 接触，联系",
+                                                  "meanings":  [
+                                                                   "接触，联系"
+                                                               ],
+                                                  "englishContext":  "People\u0027s contact with objects often stirs emotions.",
+                                                  "chineseContext":  "人际互动中的“动”更复杂。接触（contact）带来连接（connect），结合（combine）产生默契；但若观点抵触（collide），争执便可能发生。偏见（prejudice）会扭曲（twist）判断，忽视（neglect）会冷却情感，轻蔑（contempt）则像利刃，刺伤人心。而真诚的靠近，能消融隔阂——就像缠绕（twist）的线团终能理顺，疏远的关系也可通过互动重归紧密。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-028-prejudice",
+                                                  "canonicalWord":  "prejudice",
+                                                  "word":  "prejudice",
+                                                  "phonetic":  "ˈpredʒudɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 偏见，成见",
+                                                  "meanings":  [
+                                                                   "偏见，成见"
+                                                               ],
+                                                  "englishContext":  "Prejudice can twist judgments, neglect can cool emotions, and contempt is like a sharp blade, hurting people\u0027s hearts.",
+                                                  "chineseContext":  "人际互动中的“动”更复杂。接触（contact）带来连接（connect），结合（combine）产生默契；但若观点抵触（collide），争执便可能发生。偏见（prejudice）会扭曲（twist）判断，忽视（neglect）会冷却情感，轻蔑（contempt）则像利刃，刺伤人心。而真诚的靠近，能消融隔阂——就像缠绕（twist）的线团终能理顺，疏远的关系也可通过互动重归紧密。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-029-neglect",
+                                                  "canonicalWord":  "neglect",
+                                                  "word":  "neglect",
+                                                  "phonetic":  "nɪˈɡlekt",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 忽视，忽略",
+                                                  "meanings":  [
+                                                                   "忽视，忽略"
+                                                               ],
+                                                  "englishContext":  "Prejudice can twist judgments, neglect can cool emotions, and contempt is like a sharp blade, hurting people\u0027s hearts.",
+                                                  "chineseContext":  "人际互动中的“动”更复杂。接触（contact）带来连接（connect），结合（combine）产生默契；但若观点抵触（collide），争执便可能发生。偏见（prejudice）会扭曲（twist）判断，忽视（neglect）会冷却情感，轻蔑（contempt）则像利刃，刺伤人心。而真诚的靠近，能消融隔阂——就像缠绕（twist）的线团终能理顺，疏远的关系也可通过互动重归紧密。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-030-contempt",
+                                                  "canonicalWord":  "contempt",
+                                                  "word":  "contempt",
+                                                  "phonetic":  "kənˈtempt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 轻视，藐视",
+                                                  "meanings":  [
+                                                                   "轻视，藐视"
+                                                               ],
+                                                  "englishContext":  "Prejudice can twist judgments, neglect can cool emotions, and contempt is like a sharp blade, hurting people\u0027s hearts.",
+                                                  "chineseContext":  "人际互动中的“动”更复杂。接触（contact）带来连接（connect），结合（combine）产生默契；但若观点抵触（collide），争执便可能发生。偏见（prejudice）会扭曲（twist）判断，忽视（neglect）会冷却情感，轻蔑（contempt）则像利刃，刺伤人心。而真诚的靠近，能消融隔阂——就像缠绕（twist）的线团终能理顺，疏远的关系也可通过互动重归紧密。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-031-bond",
+                                                  "canonicalWord":  "bond",
+                                                  "word":  "bond",
+                                                  "phonetic":  "bɒnd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 联结，纽带",
+                                                  "meanings":  [
+                                                                   "联结，纽带"
+                                                               ],
+                                                  "englishContext":  "Two cars colliding can cause damage, while connecting a circuit can light up the lights; a rope twisting can get knotted, but once untied, it can bond things firmly.",
+                                                  "chineseContext":  "世间万物，总在各种动作中展现生机。整理房间时，折叠（fold）衣物、扣牢（fasten）抽屉，能驱散混乱（mess）；若不小心弄乱（mess）物品，散落（scatter）的杂物需一一拾起。拧干（twist）毛巾的水渍，擦亮（polish）蒙尘的桌面，刮掉（scrape）鞋底的泥垢，这些细微动作里，藏着对生活的认真。 All things in the world always show vitality through various actions. When tidying a room, folding clothes and fastening drawers can dispel mess; if things are messed up accidentally, scattered 杂物 need to be picked up one by one. Twisting the water out of a towel, polishing a dusty tabletop, scraping the mud off the soles of shoes—these tiny actions hold earnestness towards life. 物体的互动也充满动态。两辆车碰撞（collide）会造成损伤，而连接（connect）电路能点亮灯光；绳子缠绕（twist）会打结，解开后却能牢固捆绑（bond）物品。穿透（penetrate）纸张的笔尖，刺入（pierce）果皮的刀刃，插入（insert）锁孔的钥匙，这些“闯入”的动作，既可能带来便利，也可能造成破坏（smash）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-52-032-astonish",
+                                                  "canonicalWord":  "astonish",
+                                                  "word":  "astonish",
+                                                  "phonetic":  "əˈstɒnɪʃ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使惊讶，使震惊",
+                                                  "meanings":  [
+                                                                   "使惊讶，使震惊"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-53",
+                           "originalDay":  53,
+                           "title":  "逐梦",
+                           "category":  "行为",
+                           "chineseArticle":  [
+                                                  "每个人心中都藏着渴望（desire），有人向往（yearn）远方，有人有志于（aspire）攀上高峰。这份对梦想的执念，像微光指引方向，却也常遇暗礁。",
+                                                  "诱惑（tempt）是沿途的迷雾。名利的吸引（allure）、安逸的诱饵（bait），总试图引诱（induce）人偏离（deviate）轨道。有人稍不留意，便被世俗的纷扰裹挟，忘了出发时的目标。",
+                                                  "困难更像巨石拦路。未知的恐惧（terrify）、前路的可怕（terrifying），让一些人陷入恐慌 （panic），转身逃避（flee）。阻碍（impede）如藤蔓，试图扼杀（strangle）勇气；质疑如冷风，想冻结前行的脚步。",
+                                                  "但总有人选择直面。他们尝试（attempt）劈开荆棘，努力（strive）挪动巨石，用汗水浇灌努力（effort）的种子。有人被指派（assign）重任，便认真分配（distribute）精力；有人遭遇不公，不寻报复（revenge），只默默积蓄力量。",
+                                                  "途中难免有意外。误解可能将人“定罪”（convict），偏见试图掩盖（conceal）真相，有人用伪装（disguise）保护自己，有人选择干预（intervene）澄清。他们懂得，解开（undo）心结、卸下（detach）包袱，才能轻装前行。",
+                                                  "拒绝（refuse）妥协的人，终会看到曙光。那些曾逆转（reverse）困局的智慧，那些让人心安（reassure）的坚持，终将助他们实现（fulfil）初心。正如攀登者，虽曾被峭壁吓退，却始终在尝试（attempt）中接近顶峰。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Everyone harbors a desire in their heart. Some yearn for distant places, while others aspire to climb to the top. This obsession with dreams is like a faint light guiding the way, yet it often encounters hidden reefs.",
+                                                  "Temptation is the fog along the journey. The allure of fame and fortune, the bait of comfort—they always try to induce people to deviate from their path. Some, if not careful, get swept up in the distractions of the world and forget the goal they set out with.",
+                                                  "Difficulties are more like huge stones blocking the road. The fear of the unknown, the terrifying prospects ahead, make some people fall into panic and turn to flee. Obstacles are like vines, trying to strangle courage; doubts are like cold winds, wanting to freeze the steps forward.",
+                                                  "But there are always people who choose to face them directly. They attempt to cut through thorns, strive to move the boulders, and water the seeds of effort with sweat. Some are assigned important tasks and carefully distribute their energy; some encounter injustice but do not seek revenge, only silently accumulating strength.",
+                                                  "Accidents are inevitable along the way. Misunderstandings may convict people, prejudices try to conceal the truth, some use disguise to protect themselves, and others choose to intervene to clarify. They know that only by undoing their knots and detaching from their burdens can they move forward lightly.",
+                                                  "Those who refuse to compromise will eventually see the dawn. The wisdom that once reversed difficult situations, the persistence that reassures people—these will eventually help them fulfill their original aspirations. Just like climbers, though once deterred by steep cliffs, they keep approaching the summit through constant attempts."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-53-001-desire",
+                                                  "canonicalWord":  "desire",
+                                                  "word":  "desire",
+                                                  "phonetic":  "dɪˈzaɪə(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 愿望，欲望；渴望",
+                                                  "meanings":  [
+                                                                   "愿望，欲望",
+                                                                   "渴望"
+                                                               ],
+                                                  "englishContext":  "Everyone harbors a desire in their heart.",
+                                                  "chineseContext":  "每个人心中都藏着渴望（desire），有人向往（yearn）远方，有人有志于（aspire）攀上高峰。这份对梦想的执念，像微光指引方向，却也常遇暗礁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-002-yearn",
+                                                  "canonicalWord":  "yearn",
+                                                  "word":  "yearn",
+                                                  "phonetic":  "jɜː n",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 渴望，向往",
+                                                  "meanings":  [
+                                                                   "渴望，向往"
+                                                               ],
+                                                  "englishContext":  "Some yearn for distant places, while others aspire to climb to the top.",
+                                                  "chineseContext":  "每个人心中都藏着渴望（desire），有人向往（yearn）远方，有人有志于（aspire）攀上高峰。这份对梦想的执念，像微光指引方向，却也常遇暗礁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-003-aspire",
+                                                  "canonicalWord":  "aspire",
+                                                  "word":  "aspire",
+                                                  "phonetic":  "əˈspaɪə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 有志于，渴望",
+                                                  "meanings":  [
+                                                                   "有志于，渴望"
+                                                               ],
+                                                  "englishContext":  "Some yearn for distant places, while others aspire to climb to the top.",
+                                                  "chineseContext":  "每个人心中都藏着渴望（desire），有人向往（yearn）远方，有人有志于（aspire）攀上高峰。这份对梦想的执念，像微光指引方向，却也常遇暗礁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-004-tempt",
+                                                  "canonicalWord":  "tempt",
+                                                  "word":  "tempt",
+                                                  "phonetic":  "tempt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 引诱，诱惑",
+                                                  "meanings":  [
+                                                                   "引诱，诱惑"
+                                                               ],
+                                                  "englishContext":  "Temptation is the fog along the journey.",
+                                                  "chineseContext":  "诱惑（tempt）是沿途的迷雾。名利的吸引（allure）、安逸的诱饵（bait），总试图引诱（induce）人偏离（deviate）轨道。有人稍不留意，便被世俗的纷扰裹挟，忘了出发时的目标。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-005-allure",
+                                                  "canonicalWord":  "allure",
+                                                  "word":  "allure",
+                                                  "phonetic":  "əˈlʊə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 吸引，引诱",
+                                                  "meanings":  [
+                                                                   "吸引，引诱"
+                                                               ],
+                                                  "englishContext":  "The allure of fame and fortune, the bait of comfort—they always try to induce people to deviate from their path.",
+                                                  "chineseContext":  "诱惑（tempt）是沿途的迷雾。名利的吸引（allure）、安逸的诱饵（bait），总试图引诱（induce）人偏离（deviate）轨道。有人稍不留意，便被世俗的纷扰裹挟，忘了出发时的目标。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-006-bait",
+                                                  "canonicalWord":  "bait",
+                                                  "word":  "bait",
+                                                  "phonetic":  "beɪt",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 使上当；诱饵",
+                                                  "meanings":  [
+                                                                   "使上当",
+                                                                   "诱饵"
+                                                               ],
+                                                  "englishContext":  "The allure of fame and fortune, the bait of comfort—they always try to induce people to deviate from their path.",
+                                                  "chineseContext":  "诱惑（tempt）是沿途的迷雾。名利的吸引（allure）、安逸的诱饵（bait），总试图引诱（induce）人偏离（deviate）轨道。有人稍不留意，便被世俗的纷扰裹挟，忘了出发时的目标。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-007-induce",
+                                                  "canonicalWord":  "induce",
+                                                  "word":  "induce",
+                                                  "phonetic":  "ɪnˈdjuː s",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 引诱，劝说",
+                                                  "meanings":  [
+                                                                   "引诱，劝说"
+                                                               ],
+                                                  "englishContext":  "The allure of fame and fortune, the bait of comfort—they always try to induce people to deviate from their path.",
+                                                  "chineseContext":  "诱惑（tempt）是沿途的迷雾。名利的吸引（allure）、安逸的诱饵（bait），总试图引诱（induce）人偏离（deviate）轨道。有人稍不留意，便被世俗的纷扰裹挟，忘了出发时的目标。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-008-deviate",
+                                                  "canonicalWord":  "deviate",
+                                                  "word":  "deviate",
+                                                  "phonetic":  "ˈdiː vieɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 偏离，背离",
+                                                  "meanings":  [
+                                                                   "偏离，背离"
+                                                               ],
+                                                  "englishContext":  "The allure of fame and fortune, the bait of comfort—they always try to induce people to deviate from their path.",
+                                                  "chineseContext":  "诱惑（tempt）是沿途的迷雾。名利的吸引（allure）、安逸的诱饵（bait），总试图引诱（induce）人偏离（deviate）轨道。有人稍不留意，便被世俗的纷扰裹挟，忘了出发时的目标。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-009-terrify",
+                                                  "canonicalWord":  "terrify",
+                                                  "word":  "terrify",
+                                                  "phonetic":  "ˈterɪfaɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使恐惧",
+                                                  "meanings":  [
+                                                                   "使恐惧"
+                                                               ],
+                                                  "englishContext":  "The fear of the unknown, the terrifying prospects ahead, make some people fall into panic and turn to flee.",
+                                                  "chineseContext":  "困难更像巨石拦路。未知的恐惧（terrify）、前路的可怕（terrifying），让一些人陷入恐慌 （panic），转身逃避（flee）。阻碍（impede）如藤蔓，试图扼杀（strangle）勇气；质疑如冷风，想冻结前行的脚步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-010-terrifying",
+                                                  "canonicalWord":  "terrifying",
+                                                  "word":  "terrifying",
+                                                  "phonetic":  "ˈterɪfaɪɪŋ",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 可怕的",
+                                                  "meanings":  [
+                                                                   "可怕的"
+                                                               ],
+                                                  "englishContext":  "The fear of the unknown, the terrifying prospects ahead, make some people fall into panic and turn to flee.",
+                                                  "chineseContext":  "困难更像巨石拦路。未知的恐惧（terrify）、前路的可怕（terrifying），让一些人陷入恐慌 （panic），转身逃避（flee）。阻碍（impede）如藤蔓，试图扼杀（strangle）勇气；质疑如冷风，想冻结前行的脚步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-011-panic",
+                                                  "canonicalWord":  "panic",
+                                                  "word":  "panic",
+                                                  "phonetic":  "ˈpænɪk",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 惊恐；（使）惊恐",
+                                                  "meanings":  [
+                                                                   "惊恐",
+                                                                   "（使）惊恐"
+                                                               ],
+                                                  "englishContext":  "The fear of the unknown, the terrifying prospects ahead, make some people fall into panic and turn to flee.",
+                                                  "chineseContext":  "困难更像巨石拦路。未知的恐惧（terrify）、前路的可怕（terrifying），让一些人陷入恐慌 （panic），转身逃避（flee）。阻碍（impede）如藤蔓，试图扼杀（strangle）勇气；质疑如冷风，想冻结前行的脚步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-012-flee",
+                                                  "canonicalWord":  "flee",
+                                                  "word":  "flee",
+                                                  "phonetic":  "fliː",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 逃避，逃离",
+                                                  "meanings":  [
+                                                                   "逃避，逃离"
+                                                               ],
+                                                  "englishContext":  "The fear of the unknown, the terrifying prospects ahead, make some people fall into panic and turn to flee.",
+                                                  "chineseContext":  "困难更像巨石拦路。未知的恐惧（terrify）、前路的可怕（terrifying），让一些人陷入恐慌 （panic），转身逃避（flee）。阻碍（impede）如藤蔓，试图扼杀（strangle）勇气；质疑如冷风，想冻结前行的脚步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-013-impede",
+                                                  "canonicalWord":  "impede",
+                                                  "word":  "impede",
+                                                  "phonetic":  "ɪmˈpiː d",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 妨碍，阻止",
+                                                  "meanings":  [
+                                                                   "妨碍，阻止"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "困难更像巨石拦路。未知的恐惧（terrify）、前路的可怕（terrifying），让一些人陷入恐慌 （panic），转身逃避（flee）。阻碍（impede）如藤蔓，试图扼杀（strangle）勇气；质疑如冷风，想冻结前行的脚步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-014-strangle",
+                                                  "canonicalWord":  "strangle",
+                                                  "word":  "strangle",
+                                                  "phonetic":  "ˈstræŋɡl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 扼杀，压制",
+                                                  "meanings":  [
+                                                                   "扼杀，压制"
+                                                               ],
+                                                  "englishContext":  "Obstacles are like vines, trying to strangle courage; doubts are like cold winds, wanting to freeze the steps forward.",
+                                                  "chineseContext":  "困难更像巨石拦路。未知的恐惧（terrify）、前路的可怕（terrifying），让一些人陷入恐慌 （panic），转身逃避（flee）。阻碍（impede）如藤蔓，试图扼杀（strangle）勇气；质疑如冷风，想冻结前行的脚步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-015-attempt",
+                                                  "canonicalWord":  "attempt",
+                                                  "word":  "attempt",
+                                                  "phonetic":  "əˈtempt",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 尝试，企图",
+                                                  "meanings":  [
+                                                                   "尝试，企图"
+                                                               ],
+                                                  "englishContext":  "They attempt to cut through thorns, strive to move the boulders, and water the seeds of effort with sweat.",
+                                                  "chineseContext":  "但总有人选择直面。他们尝试（attempt）劈开荆棘，努力（strive）挪动巨石，用汗水浇灌努力（effort）的种子。有人被指派（assign）重任，便认真分配（distribute）精力；有人遭遇不公，不寻报复（revenge），只默默积蓄力量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-016-strive",
+                                                  "canonicalWord":  "strive",
+                                                  "word":  "strive",
+                                                  "phonetic":  "straɪv",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 努力，奋斗",
+                                                  "meanings":  [
+                                                                   "努力，奋斗"
+                                                               ],
+                                                  "englishContext":  "They attempt to cut through thorns, strive to move the boulders, and water the seeds of effort with sweat.",
+                                                  "chineseContext":  "但总有人选择直面。他们尝试（attempt）劈开荆棘，努力（strive）挪动巨石，用汗水浇灌努力（effort）的种子。有人被指派（assign）重任，便认真分配（distribute）精力；有人遭遇不公，不寻报复（revenge），只默默积蓄力量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-017-effort",
+                                                  "canonicalWord":  "effort",
+                                                  "word":  "effort",
+                                                  "phonetic":  "ˈefət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 努力，努力的成果",
+                                                  "meanings":  [
+                                                                   "努力，努力的成果"
+                                                               ],
+                                                  "englishContext":  "They attempt to cut through thorns, strive to move the boulders, and water the seeds of effort with sweat.",
+                                                  "chineseContext":  "但总有人选择直面。他们尝试（attempt）劈开荆棘，努力（strive）挪动巨石，用汗水浇灌努力（effort）的种子。有人被指派（assign）重任，便认真分配（distribute）精力；有人遭遇不公，不寻报复（revenge），只默默积蓄力量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-018-assign",
+                                                  "canonicalWord":  "assign",
+                                                  "word":  "assign",
+                                                  "phonetic":  "əˈsaɪn",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 分配，指定",
+                                                  "meanings":  [
+                                                                   "分配，指定"
+                                                               ],
+                                                  "englishContext":  "Some are assigned important tasks and carefully distribute their energy; some encounter injustice but do not seek revenge, only silently accumulating strength.",
+                                                  "chineseContext":  "但总有人选择直面。他们尝试（attempt）劈开荆棘，努力（strive）挪动巨石，用汗水浇灌努力（effort）的种子。有人被指派（assign）重任，便认真分配（distribute）精力；有人遭遇不公，不寻报复（revenge），只默默积蓄力量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-019-distribute",
+                                                  "canonicalWord":  "distribute",
+                                                  "word":  "distribute",
+                                                  "phonetic":  "dɪˈstrɪbjuː t",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 分发，分配",
+                                                  "meanings":  [
+                                                                   "分发，分配"
+                                                               ],
+                                                  "englishContext":  "Some are assigned important tasks and carefully distribute their energy; some encounter injustice but do not seek revenge, only silently accumulating strength.",
+                                                  "chineseContext":  "但总有人选择直面。他们尝试（attempt）劈开荆棘，努力（strive）挪动巨石，用汗水浇灌努力（effort）的种子。有人被指派（assign）重任，便认真分配（distribute）精力；有人遭遇不公，不寻报复（revenge），只默默积蓄力量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-020-revenge",
+                                                  "canonicalWord":  "revenge",
+                                                  "word":  "revenge",
+                                                  "phonetic":  "rɪˈvendʒ",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 报仇，复仇",
+                                                  "meanings":  [
+                                                                   "报仇，复仇"
+                                                               ],
+                                                  "englishContext":  "Some are assigned important tasks and carefully distribute their energy; some encounter injustice but do not seek revenge, only silently accumulating strength.",
+                                                  "chineseContext":  "但总有人选择直面。他们尝试（attempt）劈开荆棘，努力（strive）挪动巨石，用汗水浇灌努力（effort）的种子。有人被指派（assign）重任，便认真分配（distribute）精力；有人遭遇不公，不寻报复（revenge），只默默积蓄力量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-021-convict",
+                                                  "canonicalWord":  "convict",
+                                                  "word":  "convict",
+                                                  "phonetic":  "kənˈvɪkt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 定罪，宣判有罪",
+                                                  "meanings":  [
+                                                                   "定罪，宣判有罪"
+                                                               ],
+                                                  "englishContext":  "Misunderstandings may convict people, prejudices try to conceal the truth, some use disguise to protect themselves, and others choose to intervene to clarify.",
+                                                  "chineseContext":  "途中难免有意外。误解可能将人“定罪”（convict），偏见试图掩盖（conceal）真相，有人用伪装（disguise）保护自己，有人选择干预（intervene）澄清。他们懂得，解开（undo）心结、卸下（detach）包袱，才能轻装前行。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-022-conceal",
+                                                  "canonicalWord":  "conceal",
+                                                  "word":  "conceal",
+                                                  "phonetic":  "kənˈsiː l",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 隐藏，掩盖",
+                                                  "meanings":  [
+                                                                   "隐藏，掩盖"
+                                                               ],
+                                                  "englishContext":  "Misunderstandings may convict people, prejudices try to conceal the truth, some use disguise to protect themselves, and others choose to intervene to clarify.",
+                                                  "chineseContext":  "途中难免有意外。误解可能将人“定罪”（convict），偏见试图掩盖（conceal）真相，有人用伪装（disguise）保护自己，有人选择干预（intervene）澄清。他们懂得，解开（undo）心结、卸下（detach）包袱，才能轻装前行。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-023-disguise",
+                                                  "canonicalWord":  "disguise",
+                                                  "word":  "disguise",
+                                                  "phonetic":  "dɪsˈɡaɪz",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 掩饰，伪装",
+                                                  "meanings":  [
+                                                                   "掩饰，伪装"
+                                                               ],
+                                                  "englishContext":  "Misunderstandings may convict people, prejudices try to conceal the truth, some use disguise to protect themselves, and others choose to intervene to clarify.",
+                                                  "chineseContext":  "途中难免有意外。误解可能将人“定罪”（convict），偏见试图掩盖（conceal）真相，有人用伪装（disguise）保护自己，有人选择干预（intervene）澄清。他们懂得，解开（undo）心结、卸下（detach）包袱，才能轻装前行。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-024-intervene",
+                                                  "canonicalWord":  "intervene",
+                                                  "word":  "intervene",
+                                                  "phonetic":  "ˌɪntəˈviː n",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 插话，干涉",
+                                                  "meanings":  [
+                                                                   "插话，干涉"
+                                                               ],
+                                                  "englishContext":  "Misunderstandings may convict people, prejudices try to conceal the truth, some use disguise to protect themselves, and others choose to intervene to clarify.",
+                                                  "chineseContext":  "途中难免有意外。误解可能将人“定罪”（convict），偏见试图掩盖（conceal）真相，有人用伪装（disguise）保护自己，有人选择干预（intervene）澄清。他们懂得，解开（undo）心结、卸下（detach）包袱，才能轻装前行。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-025-undo",
+                                                  "canonicalWord":  "undo",
+                                                  "word":  "undo",
+                                                  "phonetic":  "ʌnˈduː",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 解开，取消",
+                                                  "meanings":  [
+                                                                   "解开，取消"
+                                                               ],
+                                                  "englishContext":  "They know that only by undoing their knots and detaching from their burdens can they move forward lightly.",
+                                                  "chineseContext":  "途中难免有意外。误解可能将人“定罪”（convict），偏见试图掩盖（conceal）真相，有人用伪装（disguise）保护自己，有人选择干预（intervene）澄清。他们懂得，解开（undo）心结、卸下（detach）包袱，才能轻装前行。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-026-detach",
+                                                  "canonicalWord":  "detach",
+                                                  "word":  "detach",
+                                                  "phonetic":  "dɪˈtætʃ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 分开，分离",
+                                                  "meanings":  [
+                                                                   "分开，分离"
+                                                               ],
+                                                  "englishContext":  "They know that only by undoing their knots and detaching from their burdens can they move forward lightly.",
+                                                  "chineseContext":  "途中难免有意外。误解可能将人“定罪”（convict），偏见试图掩盖（conceal）真相，有人用伪装（disguise）保护自己，有人选择干预（intervene）澄清。他们懂得，解开（undo）心结、卸下（detach）包袱，才能轻装前行。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-027-refuse",
+                                                  "canonicalWord":  "refuse",
+                                                  "word":  "refuse",
+                                                  "phonetic":  "rɪˈfjuː z",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 拒绝，回绝",
+                                                  "meanings":  [
+                                                                   "拒绝，回绝"
+                                                               ],
+                                                  "englishContext":  "Those who refuse to compromise will eventually see the dawn.",
+                                                  "chineseContext":  "拒绝（refuse）妥协的人，终会看到曙光。那些曾逆转（reverse）困局的智慧，那些让人心安（reassure）的坚持，终将助他们实现（fulfil）初心。正如攀登者，虽曾被峭壁吓退，却始终在尝试（attempt）中接近顶峰。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-028-reverse",
+                                                  "canonicalWord":  "reverse",
+                                                  "word":  "reverse",
+                                                  "phonetic":  "rɪˈvɜː s",
+                                                  "partOfSpeech":  "v/n/adj.",
+                                                  "definition":  "v/n/adj. 颠倒；相反的",
+                                                  "meanings":  [
+                                                                   "颠倒",
+                                                                   "相反的"
+                                                               ],
+                                                  "englishContext":  "The wisdom that once reversed difficult situations, the persistence that reassures people—these will eventually help them fulfill their original aspirations.",
+                                                  "chineseContext":  "拒绝（refuse）妥协的人，终会看到曙光。那些曾逆转（reverse）困局的智慧，那些让人心安（reassure）的坚持，终将助他们实现（fulfil）初心。正如攀登者，虽曾被峭壁吓退，却始终在尝试（attempt）中接近顶峰。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-029-reassure",
+                                                  "canonicalWord":  "reassure",
+                                                  "word":  "reassure",
+                                                  "phonetic":  "ˌriː əˈʃʊə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使安心，使放心",
+                                                  "meanings":  [
+                                                                   "使安心，使放心"
+                                                               ],
+                                                  "englishContext":  "The wisdom that once reversed difficult situations, the persistence that reassures people—these will eventually help them fulfill their original aspirations.",
+                                                  "chineseContext":  "拒绝（refuse）妥协的人，终会看到曙光。那些曾逆转（reverse）困局的智慧，那些让人心安（reassure）的坚持，终将助他们实现（fulfil）初心。正如攀登者，虽曾被峭壁吓退，却始终在尝试（attempt）中接近顶峰。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-030-fulfil",
+                                                  "canonicalWord":  "fulfil",
+                                                  "word":  "fulfil",
+                                                  "phonetic":  "fʊlˈfɪl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 履行，实现",
+                                                  "meanings":  [
+                                                                   "履行，实现"
+                                                               ],
+                                                  "englishContext":  "The wisdom that once reversed difficult situations, the persistence that reassures people—these will eventually help them fulfill their original aspirations.",
+                                                  "chineseContext":  "拒绝（refuse）妥协的人，终会看到曙光。那些曾逆转（reverse）困局的智慧，那些让人心安（reassure）的坚持，终将助他们实现（fulfil）初心。正如攀登者，虽曾被峭壁吓退，却始终在尝试（attempt）中接近顶峰。"
+                                              },
+                                              {
+                                                  "id":  "source-day-53-031-tackle",
+                                                  "canonicalWord":  "tackle",
+                                                  "word":  "tackle",
+                                                  "phonetic":  "ˈtækl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 处理，解决",
+                                                  "meanings":  [
+                                                                   "处理，解决"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-53-032-cope",
+                                                  "canonicalWord":  "cope",
+                                                  "word":  "cope",
+                                                  "phonetic":  "kəʊp",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 应付，处理",
+                                                  "meanings":  [
+                                                                   "应付，处理"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-54",
+                           "originalDay":  54,
+                           "title":  "暴雨困境",
+                           "category":  "动作",
+                           "chineseArticle":  [
+                                                  "一场暴雨触发（trigger）了意外。老旧管道突然泄漏（leak），污水溢出（spill），顺着裂缝渗出（seep），在地面汇成小流。警报响起时，居民们来不及整理物品，只能听从指挥疏散 （evacuate）。混乱中，有人因慌张碰倒了货架，货物散落，进一步加剧了恐慌。",
+                                                  "救援（rescue）队伍很快抵达，后援（backup）物资也陆续送达。他们先围起壕沟（trench）阻止污水扩散，再设法修复管道。队长一边指挥抽水，一边强调：“此刻不能夸大（exaggerate）困难，但必须正视问题——我们得先遏制（contain）泄漏，再谈恢复。”",
+                                                  "修复过程充满挑战。管道老化的程度被放大（magnify），原本计划两小时完成的焊接，因接口腐蚀不得不延长（prolong）工期。技术人员反复核实（verify）数据，详细说明（specify）每一步操作，终于堵住了漏洞。随后，他们开始补充（replenish）干净水源，供应（supply）生活物资，努力抵消（offset）灾害带来的影响。",
+                                                  "社区里，有人主动提供（render）帮助：老人教大家用沙土临时拦截水流，年轻人则协助登记损失。一位商户坦言：“虽然店铺被淹，损失需要弥补（redeem），但看到大家互相扶持，反而觉得心里踏实。”这种默契，像一束光，冲淡了灾害的阴霾。",
+                                                  "一周后，生活逐渐恢复（restore）。街道被重新清扫，墙面被刷新（update），受损的设施在工人的修缮下慢慢复原。管理方公开道歉，承认未及时更新（update）管道信息是失误，并承诺纠正（rectify）所有隐患。居民们选择原谅（forgive）——比起追究借口（excuse），共同重建更有意义。",
+                                                  "这场意外也让人获得（obtain）了成长。有人学会了在危机中保持冷静，有人懂得了物资储备的重要性。大家不再夸大（amplify）困难，而是专注于解决问题：定期检查管道、储备应急物资、制定疏散预案。这些努力，既弥补了过去的疏漏，也为未来增添了底气。",
+                                                  "日子慢慢回到正轨，但经历过困境的人们更懂得珍惜。他们会在清晨问候（greet）邻里，在节日互相致意（ salute）， 用细微的善意温暖彼此。曾经的狼狈被成长的光芒掩盖 （overshadow），那些在破局中收获的坚韧，正推动（propel）着生活走向新的生机。"
+                                              ],
+                           "englishArticle":  [
+                                                  "A heavy rain triggered an accident. An old pipeline suddenly began to leak; sewage spilled over, seeped through cracks, and formed small streams on the ground. When the alarm sounded, residents had no time to pack their belongings and could only evacuate as instructed. In the chaos, someone knocked over a shelf in a panic, scattering the goods and further fueling the panic.",
+                                                  "Rescue teams arrived quickly, and backup supplies were delivered one after another. They first built a trench to stop the sewage from spreading, then tried to repair the pipeline. While directing the pumping work, the team leader emphasized, \"We must not exaggerate the difficulties at this moment, but we have to face the problem squarely—we need to contain the leak first, then think about recovery.\"",
+                                                  "The repair process was full of challenges. The extent of the pipeline\u0027s aging was magnified. The welding, originally planned to be completed in two hours, had to be prolonged due to corroded joints. Technicians repeatedly verified the data, specified each step of the operation, and finally plugged the leak. Later, they started to replenish clean water sources, supply daily necessities, and strive to offset the impact of the disaster.",
+                                                  "In the community, some people took the initiative to render help: the elderly taught everyone to use sand to temporarily block the flow, while young people helped register losses. A business owner said frankly, \"Although the store was flooded and the losses need to be redeemed, seeing everyone supporting each other makes me feel at ease.\" This tacit understanding, like a beam of light, diluted the haze of the disaster.",
+                                                  "A week later, life gradually began to restore. The streets were cleaned again, the walls were updated, and the damaged facilities were slowly repaired by workers. The management apologized publicly, admitting that failing to update the pipeline information in time was a mistake, and promised to rectify all hidden dangers. The residents chose to forgive — rather than pursue excuses, rebuilding together is more meaningful.",
+                                                  "This accident also allowed people to obtain growth. Some learned to stay calm in a crisis, and others understood the importance of storing supplies. Instead of amplifying difficulties, everyone focused on solving problems: checking pipelines regularly, storing emergency supplies, and making evacuation plans. These efforts not only made up for past oversights but also added confidence for the future.",
+                                                  "Life slowly got back on track, but those who had gone through the hardship cherished it more. They would greet neighbors in the morning, salute each other on festivals, and warm each other with small acts of kindness. The former embarrassment was overshadowed by the light of growth, and the resilience gained in getting through the predicament is propelling life towards new vitality."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-54-001-trigger",
+                                                  "canonicalWord":  "trigger",
+                                                  "word":  "trigger",
+                                                  "phonetic":  "ˈtrɪɡə(r)",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 引发，触发；扳机",
+                                                  "meanings":  [
+                                                                   "引发，触发",
+                                                                   "扳机"
+                                                               ],
+                                                  "englishContext":  "A heavy rain triggered an accident.",
+                                                  "chineseContext":  "一场暴雨触发（trigger）了意外。老旧管道突然泄漏（leak），污水溢出（spill），顺着裂缝渗出（seep），在地面汇成小流。警报响起时，居民们来不及整理物品，只能听从指挥疏散 （evacuate）。混乱中，有人因慌张碰倒了货架，货物散落，进一步加剧了恐慌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-002-leak",
+                                                  "canonicalWord":  "leak",
+                                                  "word":  "leak",
+                                                  "phonetic":  "liː k",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 泄漏；漏洞",
+                                                  "meanings":  [
+                                                                   "泄漏",
+                                                                   "漏洞"
+                                                               ],
+                                                  "englishContext":  "An old pipeline suddenly began to leak; sewage spilled over, seeped through cracks, and formed small streams on the ground.",
+                                                  "chineseContext":  "一场暴雨触发（trigger）了意外。老旧管道突然泄漏（leak），污水溢出（spill），顺着裂缝渗出（seep），在地面汇成小流。警报响起时，居民们来不及整理物品，只能听从指挥疏散 （evacuate）。混乱中，有人因慌张碰倒了货架，货物散落，进一步加剧了恐慌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-003-spill",
+                                                  "canonicalWord":  "spill",
+                                                  "word":  "spill",
+                                                  "phonetic":  "spɪl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 溢出；spill over 溢出",
+                                                  "meanings":  [
+                                                                   "溢出",
+                                                                   "spill over 溢出"
+                                                               ],
+                                                  "englishContext":  "An old pipeline suddenly began to leak; sewage spilled over, seeped through cracks, and formed small streams on the ground.",
+                                                  "chineseContext":  "一场暴雨触发（trigger）了意外。老旧管道突然泄漏（leak），污水溢出（spill），顺着裂缝渗出（seep），在地面汇成小流。警报响起时，居民们来不及整理物品，只能听从指挥疏散 （evacuate）。混乱中，有人因慌张碰倒了货架，货物散落，进一步加剧了恐慌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-004-seep",
+                                                  "canonicalWord":  "seep",
+                                                  "word":  "seep",
+                                                  "phonetic":  "siː p",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 渗出，渗漏",
+                                                  "meanings":  [
+                                                                   "渗出，渗漏"
+                                                               ],
+                                                  "englishContext":  "An old pipeline suddenly began to leak; sewage spilled over, seeped through cracks, and formed small streams on the ground.",
+                                                  "chineseContext":  "一场暴雨触发（trigger）了意外。老旧管道突然泄漏（leak），污水溢出（spill），顺着裂缝渗出（seep），在地面汇成小流。警报响起时，居民们来不及整理物品，只能听从指挥疏散 （evacuate）。混乱中，有人因慌张碰倒了货架，货物散落，进一步加剧了恐慌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-005-evacuate",
+                                                  "canonicalWord":  "evacuate",
+                                                  "word":  "evacuate",
+                                                  "phonetic":  "ɪˈvækjueɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 疏散，撤离",
+                                                  "meanings":  [
+                                                                   "疏散，撤离"
+                                                               ],
+                                                  "englishContext":  "When the alarm sounded, residents had no time to pack their belongings and could only evacuate as instructed.",
+                                                  "chineseContext":  "一场暴雨触发（trigger）了意外。老旧管道突然泄漏（leak），污水溢出（spill），顺着裂缝渗出（seep），在地面汇成小流。警报响起时，居民们来不及整理物品，只能听从指挥疏散 （evacuate）。混乱中，有人因慌张碰倒了货架，货物散落，进一步加剧了恐慌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-006-rescue",
+                                                  "canonicalWord":  "rescue",
+                                                  "word":  "rescue",
+                                                  "phonetic":  "ˈreskjuː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 营救，救援",
+                                                  "meanings":  [
+                                                                   "营救，救援"
+                                                               ],
+                                                  "englishContext":  "Rescue teams arrived quickly, and backup supplies were delivered one after another.",
+                                                  "chineseContext":  "救援（rescue）队伍很快抵达，后援（backup）物资也陆续送达。他们先围起壕沟（trench）阻止污水扩散，再设法修复管道。队长一边指挥抽水，一边强调：“此刻不能夸大（exaggerate）困难，但必须正视问题——我们得先遏制（contain）泄漏，再谈恢复。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-007-backup",
+                                                  "canonicalWord":  "backup",
+                                                  "word":  "backup",
+                                                  "phonetic":  "ˈbækʌp",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 后援，支持；备用的",
+                                                  "meanings":  [
+                                                                   "后援，支持",
+                                                                   "备用的"
+                                                               ],
+                                                  "englishContext":  "Rescue teams arrived quickly, and backup supplies were delivered one after another.",
+                                                  "chineseContext":  "救援（rescue）队伍很快抵达，后援（backup）物资也陆续送达。他们先围起壕沟（trench）阻止污水扩散，再设法修复管道。队长一边指挥抽水，一边强调：“此刻不能夸大（exaggerate）困难，但必须正视问题——我们得先遏制（contain）泄漏，再谈恢复。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-008-trench",
+                                                  "canonicalWord":  "trench",
+                                                  "word":  "trench",
+                                                  "phonetic":  "trentʃ",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 掘沟于；沟，渠",
+                                                  "meanings":  [
+                                                                   "掘沟于",
+                                                                   "沟，渠"
+                                                               ],
+                                                  "englishContext":  "They first built a trench to stop the sewage from spreading, then tried to repair the pipeline.",
+                                                  "chineseContext":  "救援（rescue）队伍很快抵达，后援（backup）物资也陆续送达。他们先围起壕沟（trench）阻止污水扩散，再设法修复管道。队长一边指挥抽水，一边强调：“此刻不能夸大（exaggerate）困难，但必须正视问题——我们得先遏制（contain）泄漏，再谈恢复。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-009-contain",
+                                                  "canonicalWord":  "contain",
+                                                  "word":  "contain",
+                                                  "phonetic":  "kənˈteɪn",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 包含，容纳，抑制",
+                                                  "meanings":  [
+                                                                   "包含，容纳，抑制"
+                                                               ],
+                                                  "englishContext":  "While directing the pumping work, the team leader emphasized, \"We must not exaggerate the difficulties at this moment, but we have to face the problem squarely—we need to contain the leak first, then think about recovery.\"",
+                                                  "chineseContext":  "救援（rescue）队伍很快抵达，后援（backup）物资也陆续送达。他们先围起壕沟（trench）阻止污水扩散，再设法修复管道。队长一边指挥抽水，一边强调：“此刻不能夸大（exaggerate）困难，但必须正视问题——我们得先遏制（contain）泄漏，再谈恢复。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-010-exaggerate",
+                                                  "canonicalWord":  "exaggerate",
+                                                  "word":  "exaggerate",
+                                                  "phonetic":  "ɪɡˈzædʒəreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 夸张，夸大",
+                                                  "meanings":  [
+                                                                   "夸张，夸大"
+                                                               ],
+                                                  "englishContext":  "While directing the pumping work, the team leader emphasized, \"We must not exaggerate the difficulties at this moment, but we have to face the problem squarely—we need to contain the leak first, then think about recovery.\"",
+                                                  "chineseContext":  "救援（rescue）队伍很快抵达，后援（backup）物资也陆续送达。他们先围起壕沟（trench）阻止污水扩散，再设法修复管道。队长一边指挥抽水，一边强调：“此刻不能夸大（exaggerate）困难，但必须正视问题——我们得先遏制（contain）泄漏，再谈恢复。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-011-prolong",
+                                                  "canonicalWord":  "prolong",
+                                                  "word":  "prolong",
+                                                  "phonetic":  "prəˈlɒŋ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 延长",
+                                                  "meanings":  [
+                                                                   "延长"
+                                                               ],
+                                                  "englishContext":  "The welding, originally planned to be completed in two hours, had to be prolonged due to corroded joints.",
+                                                  "chineseContext":  "修复过程充满挑战。管道老化的程度被放大（magnify），原本计划两小时完成的焊接，因接口腐蚀不得不延长（prolong）工期。技术人员反复核实（verify）数据，详细说明（specify）每一步操作，终于堵住了漏洞。随后，他们开始补充（replenish）干净水源，供应（supply）生活物资，努力抵消（offset）灾害带来的影响。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-012-verify",
+                                                  "canonicalWord":  "verify",
+                                                  "word":  "verify",
+                                                  "phonetic":  "ˈverɪfaɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 核实，查清",
+                                                  "meanings":  [
+                                                                   "核实，查清"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "修复过程充满挑战。管道老化的程度被放大（magnify），原本计划两小时完成的焊接，因接口腐蚀不得不延长（prolong）工期。技术人员反复核实（verify）数据，详细说明（specify）每一步操作，终于堵住了漏洞。随后，他们开始补充（replenish）干净水源，供应（supply）生活物资，努力抵消（offset）灾害带来的影响。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-013-specify",
+                                                  "canonicalWord":  "specify",
+                                                  "word":  "specify",
+                                                  "phonetic":  "ˈspesɪfaɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 具体指定，详细说明",
+                                                  "meanings":  [
+                                                                   "具体指定，详细说明"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "修复过程充满挑战。管道老化的程度被放大（magnify），原本计划两小时完成的焊接，因接口腐蚀不得不延长（prolong）工期。技术人员反复核实（verify）数据，详细说明（specify）每一步操作，终于堵住了漏洞。随后，他们开始补充（replenish）干净水源，供应（supply）生活物资，努力抵消（offset）灾害带来的影响。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-014-replenish",
+                                                  "canonicalWord":  "replenish",
+                                                  "word":  "replenish",
+                                                  "phonetic":  "rɪˈplenɪʃ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 重新装满，补充",
+                                                  "meanings":  [
+                                                                   "重新装满，补充"
+                                                               ],
+                                                  "englishContext":  "Later, they started to replenish clean water sources, supply daily necessities, and strive to offset the impact of the disaster.",
+                                                  "chineseContext":  "修复过程充满挑战。管道老化的程度被放大（magnify），原本计划两小时完成的焊接，因接口腐蚀不得不延长（prolong）工期。技术人员反复核实（verify）数据，详细说明（specify）每一步操作，终于堵住了漏洞。随后，他们开始补充（replenish）干净水源，供应（supply）生活物资，努力抵消（offset）灾害带来的影响。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-015-supply",
+                                                  "canonicalWord":  "supply",
+                                                  "word":  "supply",
+                                                  "phonetic":  "səˈplaɪ",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 供给，供应；供应量",
+                                                  "meanings":  [
+                                                                   "供给，供应",
+                                                                   "供应量"
+                                                               ],
+                                                  "englishContext":  "Later, they started to replenish clean water sources, supply daily necessities, and strive to offset the impact of the disaster.",
+                                                  "chineseContext":  "修复过程充满挑战。管道老化的程度被放大（magnify），原本计划两小时完成的焊接，因接口腐蚀不得不延长（prolong）工期。技术人员反复核实（verify）数据，详细说明（specify）每一步操作，终于堵住了漏洞。随后，他们开始补充（replenish）干净水源，供应（supply）生活物资，努力抵消（offset）灾害带来的影响。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-016-offset",
+                                                  "canonicalWord":  "offset",
+                                                  "word":  "offset",
+                                                  "phonetic":  "ˈɒfset",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 补偿，抵消",
+                                                  "meanings":  [
+                                                                   "补偿，抵消"
+                                                               ],
+                                                  "englishContext":  "Later, they started to replenish clean water sources, supply daily necessities, and strive to offset the impact of the disaster.",
+                                                  "chineseContext":  "修复过程充满挑战。管道老化的程度被放大（magnify），原本计划两小时完成的焊接，因接口腐蚀不得不延长（prolong）工期。技术人员反复核实（verify）数据，详细说明（specify）每一步操作，终于堵住了漏洞。随后，他们开始补充（replenish）干净水源，供应（supply）生活物资，努力抵消（offset）灾害带来的影响。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-017-redeem",
+                                                  "canonicalWord":  "redeem",
+                                                  "word":  "redeem",
+                                                  "phonetic":  "rɪˈdiː m",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 赎回，挽回，补偿",
+                                                  "meanings":  [
+                                                                   "赎回，挽回，补偿"
+                                                               ],
+                                                  "englishContext":  "A business owner said frankly, \"Although the store was flooded and the losses need to be redeemed, seeing everyone supporting each other makes me feel at ease.\" This tacit understanding, like a beam of light, diluted the haze of the disaster.",
+                                                  "chineseContext":  "社区里，有人主动提供（render）帮助：老人教大家用沙土临时拦截水流，年轻人则协助登记损失。一位商户坦言：“虽然店铺被淹，损失需要弥补（redeem），但看到大家互相扶持，反而觉得心里踏实。”这种默契，像一束光，冲淡了灾害的阴霾。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-018-render",
+                                                  "canonicalWord":  "render",
+                                                  "word":  "render",
+                                                  "phonetic":  "ˈrendə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 给予，提供，翻译",
+                                                  "meanings":  [
+                                                                   "给予，提供，翻译"
+                                                               ],
+                                                  "englishContext":  "In the community, some people took the initiative to render help: the elderly taught everyone to use sand to temporarily block the flow, while young people helped register losses.",
+                                                  "chineseContext":  "社区里，有人主动提供（render）帮助：老人教大家用沙土临时拦截水流，年轻人则协助登记损失。一位商户坦言：“虽然店铺被淹，损失需要弥补（redeem），但看到大家互相扶持，反而觉得心里踏实。”这种默契，像一束光，冲淡了灾害的阴霾。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-019-restore",
+                                                  "canonicalWord":  "restore",
+                                                  "word":  "restore",
+                                                  "phonetic":  "rɪˈstɔː (r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 恢复，归还，修复",
+                                                  "meanings":  [
+                                                                   "恢复，归还，修复"
+                                                               ],
+                                                  "englishContext":  "A week later, life gradually began to restore.",
+                                                  "chineseContext":  "一周后，生活逐渐恢复（restore）。街道被重新清扫，墙面被刷新（update），受损的设施在工人的修缮下慢慢复原。管理方公开道歉，承认未及时更新（update）管道信息是失误，并承诺纠正（rectify）所有隐患。居民们选择原谅（forgive）——比起追究借口（excuse），共同重建更有意义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-020-update",
+                                                  "canonicalWord":  "update",
+                                                  "word":  "update",
+                                                  "phonetic":  "ˌʌpˈdeɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 更新，使现代化",
+                                                  "meanings":  [
+                                                                   "更新，使现代化"
+                                                               ],
+                                                  "englishContext":  "The management apologized publicly, admitting that failing to update the pipeline information in time was a mistake, and promised to rectify all hidden dangers.",
+                                                  "chineseContext":  "一周后，生活逐渐恢复（restore）。街道被重新清扫，墙面被刷新（update），受损的设施在工人的修缮下慢慢复原。管理方公开道歉，承认未及时更新（update）管道信息是失误，并承诺纠正（rectify）所有隐患。居民们选择原谅（forgive）——比起追究借口（excuse），共同重建更有意义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-021-rectify",
+                                                  "canonicalWord":  "rectify",
+                                                  "word":  "rectify",
+                                                  "phonetic":  "ˈrektɪfaɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 纠正，矫正，改正",
+                                                  "meanings":  [
+                                                                   "纠正，矫正，改正"
+                                                               ],
+                                                  "englishContext":  "The management apologized publicly, admitting that failing to update the pipeline information in time was a mistake, and promised to rectify all hidden dangers.",
+                                                  "chineseContext":  "一周后，生活逐渐恢复（restore）。街道被重新清扫，墙面被刷新（update），受损的设施在工人的修缮下慢慢复原。管理方公开道歉，承认未及时更新（update）管道信息是失误，并承诺纠正（rectify）所有隐患。居民们选择原谅（forgive）——比起追究借口（excuse），共同重建更有意义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-022-excuse",
+                                                  "canonicalWord":  "excuse",
+                                                  "word":  "excuse",
+                                                  "phonetic":  "ɪkˈskjuː s",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 理由，借口；原谅",
+                                                  "meanings":  [
+                                                                   "理由，借口",
+                                                                   "原谅"
+                                                               ],
+                                                  "englishContext":  "The residents chose to forgive — rather than pursue excuses, rebuilding together is more meaningful.",
+                                                  "chineseContext":  "一周后，生活逐渐恢复（restore）。街道被重新清扫，墙面被刷新（update），受损的设施在工人的修缮下慢慢复原。管理方公开道歉，承认未及时更新（update）管道信息是失误，并承诺纠正（rectify）所有隐患。居民们选择原谅（forgive）——比起追究借口（excuse），共同重建更有意义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-023-forgive",
+                                                  "canonicalWord":  "forgive",
+                                                  "word":  "forgive",
+                                                  "phonetic":  "fəˈɡɪv",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 原谅，宽恕",
+                                                  "meanings":  [
+                                                                   "原谅，宽恕"
+                                                               ],
+                                                  "englishContext":  "The residents chose to forgive — rather than pursue excuses, rebuilding together is more meaningful.",
+                                                  "chineseContext":  "一周后，生活逐渐恢复（restore）。街道被重新清扫，墙面被刷新（update），受损的设施在工人的修缮下慢慢复原。管理方公开道歉，承认未及时更新（update）管道信息是失误，并承诺纠正（rectify）所有隐患。居民们选择原谅（forgive）——比起追究借口（excuse），共同重建更有意义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-024-obtain",
+                                                  "canonicalWord":  "obtain",
+                                                  "word":  "obtain",
+                                                  "phonetic":  "əbˈteɪn",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 获得，得到",
+                                                  "meanings":  [
+                                                                   "获得，得到"
+                                                               ],
+                                                  "englishContext":  "This accident also allowed people to obtain growth.",
+                                                  "chineseContext":  "这场意外也让人获得（obtain）了成长。有人学会了在危机中保持冷静，有人懂得了物资储备的重要性。大家不再夸大（amplify）困难，而是专注于解决问题：定期检查管道、储备应急物资、制定疏散预案。这些努力，既弥补了过去的疏漏，也为未来增添了底气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-025-gain",
+                                                  "canonicalWord":  "gain",
+                                                  "word":  "gain",
+                                                  "phonetic":  "ɡeɪn",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 获得，增加；改进",
+                                                  "meanings":  [
+                                                                   "获得，增加",
+                                                                   "改进"
+                                                               ],
+                                                  "englishContext":  "The streets were cleaned again, the walls were updated, and the damaged facilities were slowly repaired by workers.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-54-026-amplify",
+                                                  "canonicalWord":  "amplify",
+                                                  "word":  "amplify",
+                                                  "phonetic":  "ˈæmplɪfaɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 增强，扩大（声音）",
+                                                  "meanings":  [
+                                                                   "增强，扩大（声音）"
+                                                               ],
+                                                  "englishContext":  "Instead of amplifying difficulties, everyone focused on solving problems: checking pipelines regularly, storing emergency supplies, and making evacuation plans.",
+                                                  "chineseContext":  "这场意外也让人获得（obtain）了成长。有人学会了在危机中保持冷静，有人懂得了物资储备的重要性。大家不再夸大（amplify）困难，而是专注于解决问题：定期检查管道、储备应急物资、制定疏散预案。这些努力，既弥补了过去的疏漏，也为未来增添了底气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-027-magnify",
+                                                  "canonicalWord":  "magnify",
+                                                  "word":  "magnify",
+                                                  "phonetic":  "ˈmæɡnɪfaɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 放大，夸大",
+                                                  "meanings":  [
+                                                                   "放大，夸大"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "修复过程充满挑战。管道老化的程度被放大（magnify），原本计划两小时完成的焊接，因接口腐蚀不得不延长（prolong）工期。技术人员反复核实（verify）数据，详细说明（specify）每一步操作，终于堵住了漏洞。随后，他们开始补充（replenish）干净水源，供应（supply）生活物资，努力抵消（offset）灾害带来的影响。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-028-propel",
+                                                  "canonicalWord":  "propel",
+                                                  "word":  "propel",
+                                                  "phonetic":  "prəˈpel",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 推动，驱使",
+                                                  "meanings":  [
+                                                                   "推动，驱使"
+                                                               ],
+                                                  "englishContext":  "The former embarrassment was overshadowed by the light of growth, and the resilience gained in getting through the predicament is propelling life towards new vitality.",
+                                                  "chineseContext":  "日子慢慢回到正轨，但经历过困境的人们更懂得珍惜。他们会在清晨问候（greet）邻里，在节日互相致意（ salute）， 用细微的善意温暖彼此。曾经的狼狈被成长的光芒掩盖 （overshadow），那些在破局中收获的坚韧，正推动（propel）着生活走向新的生机。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-029-overshadow",
+                                                  "canonicalWord":  "overshadow",
+                                                  "word":  "overshadow",
+                                                  "phonetic":  "ˌəʊvəˈʃædəʊ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使黯然失色",
+                                                  "meanings":  [
+                                                                   "使黯然失色"
+                                                               ],
+                                                  "englishContext":  "The former embarrassment was overshadowed by the light of growth, and the resilience gained in getting through the predicament is propelling life towards new vitality.",
+                                                  "chineseContext":  "日子慢慢回到正轨，但经历过困境的人们更懂得珍惜。他们会在清晨问候（greet）邻里，在节日互相致意（ salute）， 用细微的善意温暖彼此。曾经的狼狈被成长的光芒掩盖 （overshadow），那些在破局中收获的坚韧，正推动（propel）着生活走向新的生机。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-030-greet",
+                                                  "canonicalWord":  "greet",
+                                                  "word":  "greet",
+                                                  "phonetic":  "ɡriː t",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 向……问好；对……作出反应",
+                                                  "meanings":  [
+                                                                   "向……问好",
+                                                                   "对……作出反应"
+                                                               ],
+                                                  "englishContext":  "They would greet neighbors in the morning, salute each other on festivals, and warm each other with small acts of kindness.",
+                                                  "chineseContext":  "日子慢慢回到正轨，但经历过困境的人们更懂得珍惜。他们会在清晨问候（greet）邻里，在节日互相致意（ salute）， 用细微的善意温暖彼此。曾经的狼狈被成长的光芒掩盖 （overshadow），那些在破局中收获的坚韧，正推动（propel）着生活走向新的生机。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-031-salute",
+                                                  "canonicalWord":  "salute",
+                                                  "word":  "salute",
+                                                  "phonetic":  "səˈluː t",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 行礼，致敬",
+                                                  "meanings":  [
+                                                                   "行礼，致敬"
+                                                               ],
+                                                  "englishContext":  "They would greet neighbors in the morning, salute each other on festivals, and warm each other with small acts of kindness.",
+                                                  "chineseContext":  "日子慢慢回到正轨，但经历过困境的人们更懂得珍惜。他们会在清晨问候（greet）邻里，在节日互相致意（ salute）， 用细微的善意温暖彼此。曾经的狼狈被成长的光芒掩盖 （overshadow），那些在破局中收获的坚韧，正推动（propel）着生活走向新的生机。"
+                                              },
+                                              {
+                                                  "id":  "source-day-54-032-uphold",
+                                                  "canonicalWord":  "uphold",
+                                                  "word":  "uphold",
+                                                  "phonetic":  "ʌpˈhəʊld",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 支持，维护，维持",
+                                                  "meanings":  [
+                                                                   "支持，维护，维持"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              }
+                                          ]
+                       }
+                   ]
+}

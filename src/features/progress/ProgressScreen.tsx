@@ -1,12 +1,11 @@
 "use client";
 
 import { useAppStore } from "@/store/app-store";
-import { RingChart } from "@/components/RingChart";
 import { SCHEDULE_META, WEEKDAY_LABELS_CN, WEEKLY_SESSIONS_MOCK } from "@/data/content";
 import { getScheduleTodayIndex } from "@/lib/date";
+import { useReadingVocabularyStore } from "@/features/vocabulary/useReadingVocabularyStore";
 
 export function ProgressScreen() {
-  const topicsData = useAppStore((s) => s.topicsData);
   const weeklySchedule = useAppStore((s) => s.weeklySchedule);
   const cycleScheduleDay = useAppStore((s) => s.cycleScheduleDay);
   const doneToday = useAppStore((s) => s.doneToday);
@@ -14,7 +13,14 @@ export function ProgressScreen() {
   const todayIdx = getScheduleTodayIndex();
   const tasksCompletedToday = Object.values(doneToday).filter(Boolean).length;
   const weeklySessions = WEEKLY_SESSIONS_MOCK + (tasksCompletedToday > 0 ? 1 : 0);
-  const totalMastered = Math.round(topicsData.reduce((a, t) => a + t.mastery, 0) / topicsData.length);
+  const { progress, responses } = useReadingVocabularyStore();
+  const completedSessions = Object.values(progress.sessions).filter((session) => session.completed).length;
+  const completedDays = Array.from({ length: 20 }, (_, dayIndex) => {
+    const studyDay = dayIndex + 1;
+    return Object.values(progress.sessions).filter((session) => session.studyDay === studyDay && session.completed).length === 3;
+  }).filter(Boolean).length;
+  const described = responses.filter((response) => response.response === "described").length;
+  const unknown = responses.filter((response) => response.response === "unknown").length;
 
   return (
     <div>
@@ -27,8 +33,8 @@ export function ProgressScreen() {
           <div className="text-[13px] font-bold text-muted1">Weekly sessions</div>
         </div>
         <div className="bg-white rounded-[18px] p-5.5 shadow-card">
-          <div className="text-[30px] font-black text-ink">{totalMastered}%</div>
-          <div className="text-[13px] font-bold text-muted1">Words mastered</div>
+          <div className="text-[30px] font-black text-ink">{completedDays}/20</div>
+          <div className="text-[13px] font-bold text-muted1">Reading-vocabulary days</div>
         </div>
       </div>
 
@@ -55,12 +61,12 @@ export function ProgressScreen() {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 min-[520px]:grid-cols-2 lg:grid-cols-4 gap-4">
-        {topicsData.map((t) => (
-          <div key={t.name} className="bg-white rounded-[18px] p-5.5 flex flex-col items-center gap-1.5 shadow-card min-w-0">
-            <RingChart mastery={t.mastery} color={t.color} size={96} />
-            <div className="-mt-16 text-[19px] font-black text-ink">{t.mastery}%</div>
-            <div className="mt-11 text-[13.5px] font-extrabold text-muted2 text-center">{t.name}</div>
+      <div className="mb-3 text-base font-black text-ink">Reading vocabulary activity</div>
+      <div className="grid grid-cols-1 min-[520px]:grid-cols-3 gap-4">
+        {[["Sessions completed", `${completedSessions}/60`], ["Descriptions saved", described], ["Marked unknown", unknown]].map(([label, value]) => (
+          <div key={label} className="bg-white rounded-[18px] p-5.5 shadow-card min-w-0">
+            <div className="text-[26px] font-black text-ink">{value}</div>
+            <div className="text-[13px] font-bold text-muted1">{label}</div>
           </div>
         ))}
       </div>

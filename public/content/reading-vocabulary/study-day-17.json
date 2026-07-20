@@ -1,0 +1,1346 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  17,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-49",
+                           "originalDay":  49,
+                           "title":  "传承荣耀",
+                           "category":  "战争",
+                           "chineseArticle":  [
+                                                  "历史的长河中，荣耀与传承交织成不朽的篇章。胜利（victory）的欢呼与征服（conquer）的壮举，被镌刻在纪念碑（monument）与石碑（tablet）上，成为世代相传的记忆。那些赢得勋章（medal）的英雄，用奉献（devote）与贡献（contribute）铸就荣誉（honour），他们的故事如雕像（statue）般矗立，提醒着人们：伟大的胜利（triumph）从不是偶然，而是无数人共同拼搏的结果。",
+                                                  "守卫（guard）与守护是荣耀的延续。士兵（soldier）巡逻（patrol）在边疆，侦察兵（scout）潜伏侦察，间谍（spy）隐藏行踪（camouflage），他们共同筑起防线，抵御障碍（obstacle）。老兵（veteran）的经验与先锋（pioneer）的勇气，让守护不仅是职责，更是对家园的深情 ——正如人们常说，我们亏欠（owe）他们一份安宁。",
+                                                  "家族是传承的最小单元。配偶（spouse）相伴，兄弟姐妹（sibling）扶持，堂表亲（cousin）相聚，侄子（nephew）侄女（niece）承欢膝下，这些亲属（relative）构成的亲情网络，是 “家”的模样。一代人（generation）将智慧传给下一代，从婴儿（infant）的啼哭到少年（juvenile）的成长，从青年（youth）的朝气到长者的沉稳，生命的延续本身就是最动人的传承。",
+                                                  "年轻人（youngster）是未来的希望。青春期（adolescence）的他们，带着前辈的荣耀启航，像先驱者一样敢于探索。他们从家族（folk）的故事中汲取力量，视 beloved（挚爱）与信念为动力，终将在属于自己的时代，续写新的胜利与传奇。",
+                                                  "传承荣耀，不仅是铭记过去，更是用当下的行动，为未来埋下希望的种子。"
+                                              ],
+                           "englishArticle":  [
+                                                  "In the long river of history, glory and inheritance interweave into an immortal chapter. The cheers of victory and the feats of conquest are engraved on monuments and tablets, becoming memories passed down from generation to generation. Those heroes who won medals forged honour with devotion and contributions. Their stories stand like statues, reminding people that great triumphs are never accidental, but the result of countless people\u0027s joint efforts.",
+                                                  "Guarding and protecting are the continuation of glory. Soldiers patrol the borders, scouts lurk for reconnaissance, and spies camouflage their tracks. Together, they build a defensive line to resist obstacles. The experience of veterans and the courage of pioneers make guarding not only a duty but also a deep affection for their homeland—as people often say, we owe them a sense of peace.",
+                                                  "The family is the smallest unit of inheritance. Spouses accompany each other, siblings support one another, cousins gather together, and nephews and nieces play around the knees. This network of relatives forms the image of a \"home\". One generation passes wisdom to the next: from the cry of an infant to the growth of a juvenile, from the vitality of youth to the composure of the elderly, the continuation of life itself is the most touching form of inheritance.",
+                                                  "Youngsters are the hope of the future. In their adolescence, they set sail with the glory of their predecessors, daring to explore like pioneers. They draw strength from the stories of their folks, regard their beloved and beliefs as motivation, and will eventually continue to write new victories and legends in their own era.",
+                                                  "Inheriting glory is not only about remembering the past, but also about sowing the seeds of hope for the future with actions in the present."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-49-001-victory",
+                                                  "canonicalWord":  "victory",
+                                                  "word":  "victory",
+                                                  "phonetic":  "ˈvɪktəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 胜利，成功",
+                                                  "meanings":  [
+                                                                   "胜利，成功"
+                                                               ],
+                                                  "englishContext":  "The cheers of victory and the feats of conquest are engraved on monuments and tablets, becoming memories passed down from generation to generation.",
+                                                  "chineseContext":  "历史的长河中，荣耀与传承交织成不朽的篇章。胜利（victory）的欢呼与征服（conquer）的壮举，被镌刻在纪念碑（monument）与石碑（tablet）上，成为世代相传的记忆。那些赢得勋章（medal）的英雄，用奉献（devote）与贡献（contribute）铸就荣誉（honour），他们的故事如雕像（statue）般矗立，提醒着人们：伟大的胜利（triumph）从不是偶然，而是无数人共同拼搏的结果。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-002-triumph",
+                                                  "canonicalWord":  "triumph",
+                                                  "word":  "triumph",
+                                                  "phonetic":  "ˈtraɪʌmf",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 伟大胜利",
+                                                  "meanings":  [
+                                                                   "伟大胜利"
+                                                               ],
+                                                  "englishContext":  "Their stories stand like statues, reminding people that great triumphs are never accidental, but the result of countless people\u0027s joint efforts.",
+                                                  "chineseContext":  "历史的长河中，荣耀与传承交织成不朽的篇章。胜利（victory）的欢呼与征服（conquer）的壮举，被镌刻在纪念碑（monument）与石碑（tablet）上，成为世代相传的记忆。那些赢得勋章（medal）的英雄，用奉献（devote）与贡献（contribute）铸就荣誉（honour），他们的故事如雕像（statue）般矗立，提醒着人们：伟大的胜利（triumph）从不是偶然，而是无数人共同拼搏的结果。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-003-conquer",
+                                                  "canonicalWord":  "conquer",
+                                                  "word":  "conquer",
+                                                  "phonetic":  "ˈkɒŋkə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 征服，克服",
+                                                  "meanings":  [
+                                                                   "征服，克服"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "历史的长河中，荣耀与传承交织成不朽的篇章。胜利（victory）的欢呼与征服（conquer）的壮举，被镌刻在纪念碑（monument）与石碑（tablet）上，成为世代相传的记忆。那些赢得勋章（medal）的英雄，用奉献（devote）与贡献（contribute）铸就荣誉（honour），他们的故事如雕像（statue）般矗立，提醒着人们：伟大的胜利（triumph）从不是偶然，而是无数人共同拼搏的结果。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-004-monument",
+                                                  "canonicalWord":  "monument",
+                                                  "word":  "monument",
+                                                  "phonetic":  "ˈmɒnjumənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 纪念碑，历史遗迹",
+                                                  "meanings":  [
+                                                                   "纪念碑，历史遗迹"
+                                                               ],
+                                                  "englishContext":  "The cheers of victory and the feats of conquest are engraved on monuments and tablets, becoming memories passed down from generation to generation.",
+                                                  "chineseContext":  "历史的长河中，荣耀与传承交织成不朽的篇章。胜利（victory）的欢呼与征服（conquer）的壮举，被镌刻在纪念碑（monument）与石碑（tablet）上，成为世代相传的记忆。那些赢得勋章（medal）的英雄，用奉献（devote）与贡献（contribute）铸就荣誉（honour），他们的故事如雕像（statue）般矗立，提醒着人们：伟大的胜利（triumph）从不是偶然，而是无数人共同拼搏的结果。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-005-honour",
+                                                  "canonicalWord":  "honour",
+                                                  "word":  "honour",
+                                                  "phonetic":  "ˈɒnə(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 尊敬，荣誉；尊敬",
+                                                  "meanings":  [
+                                                                   "尊敬，荣誉",
+                                                                   "尊敬"
+                                                               ],
+                                                  "englishContext":  "Those heroes who won medals forged honour with devotion and contributions.",
+                                                  "chineseContext":  "历史的长河中，荣耀与传承交织成不朽的篇章。胜利（victory）的欢呼与征服（conquer）的壮举，被镌刻在纪念碑（monument）与石碑（tablet）上，成为世代相传的记忆。那些赢得勋章（medal）的英雄，用奉献（devote）与贡献（contribute）铸就荣誉（honour），他们的故事如雕像（statue）般矗立，提醒着人们：伟大的胜利（triumph）从不是偶然，而是无数人共同拼搏的结果。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-006-medal",
+                                                  "canonicalWord":  "medal",
+                                                  "word":  "medal",
+                                                  "phonetic":  "ˈmedl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 勋章，奖章",
+                                                  "meanings":  [
+                                                                   "勋章，奖章"
+                                                               ],
+                                                  "englishContext":  "Those heroes who won medals forged honour with devotion and contributions.",
+                                                  "chineseContext":  "历史的长河中，荣耀与传承交织成不朽的篇章。胜利（victory）的欢呼与征服（conquer）的壮举，被镌刻在纪念碑（monument）与石碑（tablet）上，成为世代相传的记忆。那些赢得勋章（medal）的英雄，用奉献（devote）与贡献（contribute）铸就荣誉（honour），他们的故事如雕像（statue）般矗立，提醒着人们：伟大的胜利（triumph）从不是偶然，而是无数人共同拼搏的结果。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-007-soldier",
+                                                  "canonicalWord":  "soldier",
+                                                  "word":  "soldier",
+                                                  "phonetic":  "ˈsəʊldʒə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 战士，士兵",
+                                                  "meanings":  [
+                                                                   "战士，士兵"
+                                                               ],
+                                                  "englishContext":  "Soldiers patrol the borders, scouts lurk for reconnaissance, and spies camouflage their tracks.",
+                                                  "chineseContext":  "守卫（guard）与守护是荣耀的延续。士兵（soldier）巡逻（patrol）在边疆，侦察兵（scout）潜伏侦察，间谍（spy）隐藏行踪（camouflage），他们共同筑起防线，抵御障碍（obstacle）。老兵（veteran）的经验与先锋（pioneer）的勇气，让守护不仅是职责，更是对家园的深情 ——正如人们常说，我们亏欠（owe）他们一份安宁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-008-patrol",
+                                                  "canonicalWord":  "patrol",
+                                                  "word":  "patrol",
+                                                  "phonetic":  "pəˈtrəʊl",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 巡逻，巡查",
+                                                  "meanings":  [
+                                                                   "巡逻，巡查"
+                                                               ],
+                                                  "englishContext":  "Soldiers patrol the borders, scouts lurk for reconnaissance, and spies camouflage their tracks.",
+                                                  "chineseContext":  "守卫（guard）与守护是荣耀的延续。士兵（soldier）巡逻（patrol）在边疆，侦察兵（scout）潜伏侦察，间谍（spy）隐藏行踪（camouflage），他们共同筑起防线，抵御障碍（obstacle）。老兵（veteran）的经验与先锋（pioneer）的勇气，让守护不仅是职责，更是对家园的深情 ——正如人们常说，我们亏欠（owe）他们一份安宁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-009-guard",
+                                                  "canonicalWord":  "guard",
+                                                  "word":  "guard",
+                                                  "phonetic":  "ɡɑː d",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 警卫员；看守",
+                                                  "meanings":  [
+                                                                   "警卫员",
+                                                                   "看守"
+                                                               ],
+                                                  "englishContext":  "Guarding and protecting are the continuation of glory.",
+                                                  "chineseContext":  "守卫（guard）与守护是荣耀的延续。士兵（soldier）巡逻（patrol）在边疆，侦察兵（scout）潜伏侦察，间谍（spy）隐藏行踪（camouflage），他们共同筑起防线，抵御障碍（obstacle）。老兵（veteran）的经验与先锋（pioneer）的勇气，让守护不仅是职责，更是对家园的深情 ——正如人们常说，我们亏欠（owe）他们一份安宁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-010-obstacle",
+                                                  "canonicalWord":  "obstacle",
+                                                  "word":  "obstacle",
+                                                  "phonetic":  "ˈɒbstəkl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 障碍，障碍物",
+                                                  "meanings":  [
+                                                                   "障碍，障碍物"
+                                                               ],
+                                                  "englishContext":  "Together, they build a defensive line to resist obstacles.",
+                                                  "chineseContext":  "守卫（guard）与守护是荣耀的延续。士兵（soldier）巡逻（patrol）在边疆，侦察兵（scout）潜伏侦察，间谍（spy）隐藏行踪（camouflage），他们共同筑起防线，抵御障碍（obstacle）。老兵（veteran）的经验与先锋（pioneer）的勇气，让守护不仅是职责，更是对家园的深情 ——正如人们常说，我们亏欠（owe）他们一份安宁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-011-veteran",
+                                                  "canonicalWord":  "veteran",
+                                                  "word":  "veteran",
+                                                  "phonetic":  "ˈvetərən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 老兵，老手",
+                                                  "meanings":  [
+                                                                   "老兵，老手"
+                                                               ],
+                                                  "englishContext":  "The experience of veterans and the courage of pioneers make guarding not only a duty but also a deep affection for their homeland—as people often say, we owe them a sense of peace.",
+                                                  "chineseContext":  "守卫（guard）与守护是荣耀的延续。士兵（soldier）巡逻（patrol）在边疆，侦察兵（scout）潜伏侦察，间谍（spy）隐藏行踪（camouflage），他们共同筑起防线，抵御障碍（obstacle）。老兵（veteran）的经验与先锋（pioneer）的勇气，让守护不仅是职责，更是对家园的深情 ——正如人们常说，我们亏欠（owe）他们一份安宁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-012-pioneer",
+                                                  "canonicalWord":  "pioneer",
+                                                  "word":  "pioneer",
+                                                  "phonetic":  "ˌpaɪəˈnɪə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 先驱，开创者",
+                                                  "meanings":  [
+                                                                   "先驱，开创者"
+                                                               ],
+                                                  "englishContext":  "The experience of veterans and the courage of pioneers make guarding not only a duty but also a deep affection for their homeland—as people often say, we owe them a sense of peace.",
+                                                  "chineseContext":  "守卫（guard）与守护是荣耀的延续。士兵（soldier）巡逻（patrol）在边疆，侦察兵（scout）潜伏侦察，间谍（spy）隐藏行踪（camouflage），他们共同筑起防线，抵御障碍（obstacle）。老兵（veteran）的经验与先锋（pioneer）的勇气，让守护不仅是职责，更是对家园的深情 ——正如人们常说，我们亏欠（owe）他们一份安宁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-013-generation",
+                                                  "canonicalWord":  "generation",
+                                                  "word":  "generation",
+                                                  "phonetic":  "ˌdʒenəˈreɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 一代人",
+                                                  "meanings":  [
+                                                                   "一代人"
+                                                               ],
+                                                  "englishContext":  "The cheers of victory and the feats of conquest are engraved on monuments and tablets, becoming memories passed down from generation to generation.",
+                                                  "chineseContext":  "家族是传承的最小单元。配偶（spouse）相伴，兄弟姐妹（sibling）扶持，堂表亲（cousin）相聚，侄子（nephew）侄女（niece）承欢膝下，这些亲属（relative）构成的亲情网络，是 “家”的模样。一代人（generation）将智慧传给下一代，从婴儿（infant）的啼哭到少年（juvenile）的成长，从青年（youth）的朝气到长者的沉稳，生命的延续本身就是最动人的传承。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-014-spouse",
+                                                  "canonicalWord":  "spouse",
+                                                  "word":  "spouse",
+                                                  "phonetic":  "spaʊs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 配偶",
+                                                  "meanings":  [
+                                                                   "配偶"
+                                                               ],
+                                                  "englishContext":  "Spouses accompany each other, siblings support one another, cousins gather together, and nephews and nieces play around the knees.",
+                                                  "chineseContext":  "家族是传承的最小单元。配偶（spouse）相伴，兄弟姐妹（sibling）扶持，堂表亲（cousin）相聚，侄子（nephew）侄女（niece）承欢膝下，这些亲属（relative）构成的亲情网络，是 “家”的模样。一代人（generation）将智慧传给下一代，从婴儿（infant）的啼哭到少年（juvenile）的成长，从青年（youth）的朝气到长者的沉稳，生命的延续本身就是最动人的传承。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-015-sibling",
+                                                  "canonicalWord":  "sibling",
+                                                  "word":  "sibling",
+                                                  "phonetic":  "ˈsɪblɪŋ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 兄；弟；姐；妹",
+                                                  "meanings":  [
+                                                                   "兄",
+                                                                   "弟",
+                                                                   "姐",
+                                                                   "妹"
+                                                               ],
+                                                  "englishContext":  "Spouses accompany each other, siblings support one another, cousins gather together, and nephews and nieces play around the knees.",
+                                                  "chineseContext":  "家族是传承的最小单元。配偶（spouse）相伴，兄弟姐妹（sibling）扶持，堂表亲（cousin）相聚，侄子（nephew）侄女（niece）承欢膝下，这些亲属（relative）构成的亲情网络，是 “家”的模样。一代人（generation）将智慧传给下一代，从婴儿（infant）的啼哭到少年（juvenile）的成长，从青年（youth）的朝气到长者的沉稳，生命的延续本身就是最动人的传承。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-016-cousin",
+                                                  "canonicalWord":  "cousin",
+                                                  "word":  "cousin",
+                                                  "phonetic":  "ˈkʌzn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 堂（或表）兄（或弟、姐、妹）",
+                                                  "meanings":  [
+                                                                   "堂（或表）兄（或弟、姐、妹）"
+                                                               ],
+                                                  "englishContext":  "Spouses accompany each other, siblings support one another, cousins gather together, and nephews and nieces play around the knees.",
+                                                  "chineseContext":  "家族是传承的最小单元。配偶（spouse）相伴，兄弟姐妹（sibling）扶持，堂表亲（cousin）相聚，侄子（nephew）侄女（niece）承欢膝下，这些亲属（relative）构成的亲情网络，是 “家”的模样。一代人（generation）将智慧传给下一代，从婴儿（infant）的啼哭到少年（juvenile）的成长，从青年（youth）的朝气到长者的沉稳，生命的延续本身就是最动人的传承。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-017-nephew",
+                                                  "canonicalWord":  "nephew",
+                                                  "word":  "nephew",
+                                                  "phonetic":  "ˈnefjuː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 侄子，外甥",
+                                                  "meanings":  [
+                                                                   "侄子，外甥"
+                                                               ],
+                                                  "englishContext":  "Spouses accompany each other, siblings support one another, cousins gather together, and nephews and nieces play around the knees.",
+                                                  "chineseContext":  "家族是传承的最小单元。配偶（spouse）相伴，兄弟姐妹（sibling）扶持，堂表亲（cousin）相聚，侄子（nephew）侄女（niece）承欢膝下，这些亲属（relative）构成的亲情网络，是 “家”的模样。一代人（generation）将智慧传给下一代，从婴儿（infant）的啼哭到少年（juvenile）的成长，从青年（youth）的朝气到长者的沉稳，生命的延续本身就是最动人的传承。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-018-niece",
+                                                  "canonicalWord":  "niece",
+                                                  "word":  "niece",
+                                                  "phonetic":  "niː s",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 侄女，外甥女",
+                                                  "meanings":  [
+                                                                   "侄女，外甥女"
+                                                               ],
+                                                  "englishContext":  "Spouses accompany each other, siblings support one another, cousins gather together, and nephews and nieces play around the knees.",
+                                                  "chineseContext":  "家族是传承的最小单元。配偶（spouse）相伴，兄弟姐妹（sibling）扶持，堂表亲（cousin）相聚，侄子（nephew）侄女（niece）承欢膝下，这些亲属（relative）构成的亲情网络，是 “家”的模样。一代人（generation）将智慧传给下一代，从婴儿（infant）的啼哭到少年（juvenile）的成长，从青年（youth）的朝气到长者的沉稳，生命的延续本身就是最动人的传承。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-019-youth",
+                                                  "canonicalWord":  "youth",
+                                                  "word":  "youth",
+                                                  "phonetic":  "juː θ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 青年时期；年轻人",
+                                                  "meanings":  [
+                                                                   "青年时期",
+                                                                   "年轻人"
+                                                               ],
+                                                  "englishContext":  "One generation passes wisdom to the next: from the cry of an infant to the growth of a juvenile, from the vitality of youth to the composure of the elderly, the continuation of life itself is the most touching form of inheritance.",
+                                                  "chineseContext":  "家族是传承的最小单元。配偶（spouse）相伴，兄弟姐妹（sibling）扶持，堂表亲（cousin）相聚，侄子（nephew）侄女（niece）承欢膝下，这些亲属（relative）构成的亲情网络，是 “家”的模样。一代人（generation）将智慧传给下一代，从婴儿（infant）的啼哭到少年（juvenile）的成长，从青年（youth）的朝气到长者的沉稳，生命的延续本身就是最动人的传承。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-020-youngster",
+                                                  "canonicalWord":  "youngster",
+                                                  "word":  "youngster",
+                                                  "phonetic":  "ˈjʌŋstə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 年轻人",
+                                                  "meanings":  [
+                                                                   "年轻人"
+                                                               ],
+                                                  "englishContext":  "Youngsters are the hope of the future.",
+                                                  "chineseContext":  "年轻人（youngster）是未来的希望。青春期（adolescence）的他们，带着前辈的荣耀启航，像先驱者一样敢于探索。他们从家族（folk）的故事中汲取力量，视 beloved（挚爱）与信念为动力，终将在属于自己的时代，续写新的胜利与传奇。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-021-juvenile",
+                                                  "canonicalWord":  "juvenile",
+                                                  "word":  "juvenile",
+                                                  "phonetic":  "ˈdʒuː vənaɪl",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 少年；少年的",
+                                                  "meanings":  [
+                                                                   "少年",
+                                                                   "少年的"
+                                                               ],
+                                                  "englishContext":  "One generation passes wisdom to the next: from the cry of an infant to the growth of a juvenile, from the vitality of youth to the composure of the elderly, the continuation of life itself is the most touching form of inheritance.",
+                                                  "chineseContext":  "家族是传承的最小单元。配偶（spouse）相伴，兄弟姐妹（sibling）扶持，堂表亲（cousin）相聚，侄子（nephew）侄女（niece）承欢膝下，这些亲属（relative）构成的亲情网络，是 “家”的模样。一代人（generation）将智慧传给下一代，从婴儿（infant）的啼哭到少年（juvenile）的成长，从青年（youth）的朝气到长者的沉稳，生命的延续本身就是最动人的传承。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-022-infant",
+                                                  "canonicalWord":  "infant",
+                                                  "word":  "infant",
+                                                  "phonetic":  "ˈɪnfənt",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 婴儿；供婴儿用的",
+                                                  "meanings":  [
+                                                                   "婴儿",
+                                                                   "供婴儿用的"
+                                                               ],
+                                                  "englishContext":  "One generation passes wisdom to the next: from the cry of an infant to the growth of a juvenile, from the vitality of youth to the composure of the elderly, the continuation of life itself is the most touching form of inheritance.",
+                                                  "chineseContext":  "家族是传承的最小单元。配偶（spouse）相伴，兄弟姐妹（sibling）扶持，堂表亲（cousin）相聚，侄子（nephew）侄女（niece）承欢膝下，这些亲属（relative）构成的亲情网络，是 “家”的模样。一代人（generation）将智慧传给下一代，从婴儿（infant）的啼哭到少年（juvenile）的成长，从青年（youth）的朝气到长者的沉稳，生命的延续本身就是最动人的传承。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-023-relative",
+                                                  "canonicalWord":  "relative",
+                                                  "word":  "relative",
+                                                  "phonetic":  "ˈrelətɪv",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 亲戚；相对的",
+                                                  "meanings":  [
+                                                                   "亲戚",
+                                                                   "相对的"
+                                                               ],
+                                                  "englishContext":  "This network of relatives forms the image of a \"home\".",
+                                                  "chineseContext":  "家族是传承的最小单元。配偶（spouse）相伴，兄弟姐妹（sibling）扶持，堂表亲（cousin）相聚，侄子（nephew）侄女（niece）承欢膝下，这些亲属（relative）构成的亲情网络，是 “家”的模样。一代人（generation）将智慧传给下一代，从婴儿（infant）的啼哭到少年（juvenile）的成长，从青年（youth）的朝气到长者的沉稳，生命的延续本身就是最动人的传承。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-024-folk",
+                                                  "canonicalWord":  "folk",
+                                                  "word":  "folk",
+                                                  "phonetic":  "fəʊk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 人们，家属，亲属",
+                                                  "meanings":  [
+                                                                   "人们，家属，亲属"
+                                                               ],
+                                                  "englishContext":  "They draw strength from the stories of their folks, regard their beloved and beliefs as motivation, and will eventually continue to write new victories and legends in their own era.",
+                                                  "chineseContext":  "年轻人（youngster）是未来的希望。青春期（adolescence）的他们，带着前辈的荣耀启航，像先驱者一样敢于探索。他们从家族（folk）的故事中汲取力量，视 beloved（挚爱）与信念为动力，终将在属于自己的时代，续写新的胜利与传奇。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-025-beloved",
+                                                  "canonicalWord":  "beloved",
+                                                  "word":  "beloved",
+                                                  "phonetic":  "bɪˈlʌvd",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 爱人；深受喜爱的",
+                                                  "meanings":  [
+                                                                   "爱人",
+                                                                   "深受喜爱的"
+                                                               ],
+                                                  "englishContext":  "They draw strength from the stories of their folks, regard their beloved and beliefs as motivation, and will eventually continue to write new victories and legends in their own era.",
+                                                  "chineseContext":  "年轻人（youngster）是未来的希望。青春期（adolescence）的他们，带着前辈的荣耀启航，像先驱者一样敢于探索。他们从家族（folk）的故事中汲取力量，视 beloved（挚爱）与信念为动力，终将在属于自己的时代，续写新的胜利与传奇。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-026-capture",
+                                                  "canonicalWord":  "capture",
+                                                  "word":  "capture",
+                                                  "phonetic":  "ˈkæptʃə(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 战利品；捕获，夺得",
+                                                  "meanings":  [
+                                                                   "战利品",
+                                                                   "捕获，夺得"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-49-027-devote",
+                                                  "canonicalWord":  "devote",
+                                                  "word":  "devote",
+                                                  "phonetic":  "dɪˈvəʊt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 献身，投入",
+                                                  "meanings":  [
+                                                                   "献身，投入"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "历史的长河中，荣耀与传承交织成不朽的篇章。胜利（victory）的欢呼与征服（conquer）的壮举，被镌刻在纪念碑（monument）与石碑（tablet）上，成为世代相传的记忆。那些赢得勋章（medal）的英雄，用奉献（devote）与贡献（contribute）铸就荣誉（honour），他们的故事如雕像（statue）般矗立，提醒着人们：伟大的胜利（triumph）从不是偶然，而是无数人共同拼搏的结果。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-028-contribute",
+                                                  "canonicalWord":  "contribute",
+                                                  "word":  "contribute",
+                                                  "phonetic":  "kən ˈ trɪbju ː t",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 捐献， （为……）作贡献",
+                                                  "meanings":  [
+                                                                   "捐献， （为……）作贡献"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "历史的长河中，荣耀与传承交织成不朽的篇章。胜利（victory）的欢呼与征服（conquer）的壮举，被镌刻在纪念碑（monument）与石碑（tablet）上，成为世代相传的记忆。那些赢得勋章（medal）的英雄，用奉献（devote）与贡献（contribute）铸就荣誉（honour），他们的故事如雕像（statue）般矗立，提醒着人们：伟大的胜利（triumph）从不是偶然，而是无数人共同拼搏的结果。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-029-owe",
+                                                  "canonicalWord":  "owe",
+                                                  "word":  "owe",
+                                                  "phonetic":  "əʊ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 欠，应把……归功于",
+                                                  "meanings":  [
+                                                                   "欠，应把……归功于"
+                                                               ],
+                                                  "englishContext":  "The experience of veterans and the courage of pioneers make guarding not only a duty but also a deep affection for their homeland—as people often say, we owe them a sense of peace.",
+                                                  "chineseContext":  "守卫（guard）与守护是荣耀的延续。士兵（soldier）巡逻（patrol）在边疆，侦察兵（scout）潜伏侦察，间谍（spy）隐藏行踪（camouflage），他们共同筑起防线，抵御障碍（obstacle）。老兵（veteran）的经验与先锋（pioneer）的勇气，让守护不仅是职责，更是对家园的深情 ——正如人们常说，我们亏欠（owe）他们一份安宁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-030-camouflage",
+                                                  "canonicalWord":  "camouflage",
+                                                  "word":  "camouflage",
+                                                  "phonetic":  "ˈkæməflɑː ʒ",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 伪装",
+                                                  "meanings":  [
+                                                                   "伪装"
+                                                               ],
+                                                  "englishContext":  "Soldiers patrol the borders, scouts lurk for reconnaissance, and spies camouflage their tracks.",
+                                                  "chineseContext":  "守卫（guard）与守护是荣耀的延续。士兵（soldier）巡逻（patrol）在边疆，侦察兵（scout）潜伏侦察，间谍（spy）隐藏行踪（camouflage），他们共同筑起防线，抵御障碍（obstacle）。老兵（veteran）的经验与先锋（pioneer）的勇气，让守护不仅是职责，更是对家园的深情 ——正如人们常说，我们亏欠（owe）他们一份安宁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-031-spy",
+                                                  "canonicalWord":  "spy",
+                                                  "word":  "spy",
+                                                  "phonetic":  "spaɪ",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 间谍；搜集情报",
+                                                  "meanings":  [
+                                                                   "间谍",
+                                                                   "搜集情报"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "守卫（guard）与守护是荣耀的延续。士兵（soldier）巡逻（patrol）在边疆，侦察兵（scout）潜伏侦察，间谍（spy）隐藏行踪（camouflage），他们共同筑起防线，抵御障碍（obstacle）。老兵（veteran）的经验与先锋（pioneer）的勇气，让守护不仅是职责，更是对家园的深情 ——正如人们常说，我们亏欠（owe）他们一份安宁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-49-032-scout",
+                                                  "canonicalWord":  "scout",
+                                                  "word":  "scout",
+                                                  "phonetic":  "skaʊt",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 侦察员；侦察",
+                                                  "meanings":  [
+                                                                   "侦察员",
+                                                                   "侦察"
+                                                               ],
+                                                  "englishContext":  "Soldiers patrol the borders, scouts lurk for reconnaissance, and spies camouflage their tracks.",
+                                                  "chineseContext":  "守卫（guard）与守护是荣耀的延续。士兵（soldier）巡逻（patrol）在边疆，侦察兵（scout）潜伏侦察，间谍（spy）隐藏行踪（camouflage），他们共同筑起防线，抵御障碍（obstacle）。老兵（veteran）的经验与先锋（pioneer）的勇气，让守护不仅是职责，更是对家园的深情 ——正如人们常说，我们亏欠（owe）他们一份安宁。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-50",
+                           "originalDay":  50,
+                           "title":  "社区交际",
+                           "category":  "关系",
+                           "chineseArticle":  [
+                                                  "社区（neighbourhood）是人们生活的基本单元，这里每天上演着形形色色的故事。房东 （landlord）与房客（tenant）因房屋琐事沟通，通勤者（commuter）早晚穿梭于家和工作地，邻居偶遇（encounter）时的一句问候，让平凡的日子有了温度。家庭杂务（chore）虽琐碎，却维系着家的秩序——就像东道主（host）筹备聚会，从采购到整理，每一步都藏着对生活的认真。",
+                                                  "情感与关系是社区的纽带。有人求婚（propose）成功，婚约（engagement）带来喜悦；有人步入婚姻（marry），配偶（partner）相伴走过岁月；也有人无奈离婚（divorce），各自 （respective）开始新的生活。这些悲欢离合中，个体（individual）的选择与成长，构成了社区最生动的底色。",
+                                                  "工作场合同样充满人际交织。经理（manager）统筹安排，下属（subordinate）协作执行， 同事（colleague）间既有竞争也有扶持。客户（customer）与委托人（client）的需求，推动着服务的完善；顾问（consultant）与律师（attorney）用专业知识解决难题，就像兽医（veterinary）照料动物，各有其责。",
+                                                  "社区里的角色丰富多样。园丁（gardener）打理花草，理发师（barber）修剪发型，出纳员 （cashier）经手收支，这些平凡岗位支撑着日常运转。也有特殊身影：乞丐（beggar）蜷缩街角，英雄（hero）默默助人，懦夫（coward）逃避责任，个体的差异让社区更显真实。",
+                                                  "从依赖（dependent）到独立，从相识（acquaintance）到相知，社区中的每段关系、每个角色，都在诉说着生活的多元。正是这些交织的人际，让社区不仅是居住的地方，更是情感的归宿。"
+                                              ],
+                           "englishArticle":  [
+                                                  "A neighbourhood is the basic unit of people\u0027s lives, where all kinds of stories unfold every day. Landlords and tenants communicate over house matters, commuters shuttle between home and work in the morning and evening, and a greeting when neighbours encounter each other adds warmth to ordinary days. Household chores, though trivial, maintain the order of a home—just like a host preparing a party, every step from shopping to tidying up shows earnestness towards life.",
+                                                  "Emotions and relationships are the bonds of a neighbourhood. Some succeed in proposing, and the engagement brings joy; some get married, with partners accompanying each other through the years; others have to divorce, starting their respective new lives. In these joys and sorrows, the choices and growth of each individual form the most vivid background of the neighbourhood.",
+                                                  "Workplaces are also full of interpersonal interactions. Managers make overall arrangements, subordinates collaborate to execute, and colleagues both compete and support each other. The needs of customers and clients drive the improvement of services; consultants and attorneys solve problems with professional knowledge, just like veterinarians take care of animals, each with their own responsibilities.",
+                                                  "There are various roles in the neighbourhood. Gardeners take care of flowers and plants, barbers trim hair, cashiers handle income and expenses—these ordinary posts support daily operations. There are also special figures: beggars huddle on street corners, heroes help others silently, cowards shirk responsibilities. Individual differences make the neighbourhood more real.",
+                                                  "From being dependent to independent, from acquaintance to mutual understanding, every relationship and every role in the neighbourhood tells of the diversity of life. It is these interwoven human connections that make the neighbourhood not just a place to live, but also a home for emotions."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-50-001-neighbourhood",
+                                                  "canonicalWord":  "neighbourhood",
+                                                  "word":  "neighbourhood",
+                                                  "phonetic":  "ˈneɪbəhʊd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 街坊，居住区",
+                                                  "meanings":  [
+                                                                   "街坊，居住区"
+                                                               ],
+                                                  "englishContext":  "A neighbourhood is the basic unit of people\u0027s lives, where all kinds of stories unfold every day.",
+                                                  "chineseContext":  "社区（neighbourhood）是人们生活的基本单元，这里每天上演着形形色色的故事。房东 （landlord）与房客（tenant）因房屋琐事沟通，通勤者（commuter）早晚穿梭于家和工作地，邻居偶遇（encounter）时的一句问候，让平凡的日子有了温度。家庭杂务（chore）虽琐碎，却维系着家的秩序——就像东道主（host）筹备聚会，从采购到整理，每一步都藏着对生活的认真。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-002-landlord",
+                                                  "canonicalWord":  "landlord",
+                                                  "word":  "landlord",
+                                                  "phonetic":  "ˈlændlɔː d",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 房东，（酒吧）店主",
+                                                  "meanings":  [
+                                                                   "房东，（酒吧）店主"
+                                                               ],
+                                                  "englishContext":  "Landlords and tenants communicate over house matters, commuters shuttle between home and work in the morning and evening, and a greeting when neighbours encounter each other adds warmth to ordinary days.",
+                                                  "chineseContext":  "社区（neighbourhood）是人们生活的基本单元，这里每天上演着形形色色的故事。房东 （landlord）与房客（tenant）因房屋琐事沟通，通勤者（commuter）早晚穿梭于家和工作地，邻居偶遇（encounter）时的一句问候，让平凡的日子有了温度。家庭杂务（chore）虽琐碎，却维系着家的秩序——就像东道主（host）筹备聚会，从采购到整理，每一步都藏着对生活的认真。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-003-tenant",
+                                                  "canonicalWord":  "tenant",
+                                                  "word":  "tenant",
+                                                  "phonetic":  "ˈtenənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 房客，租户",
+                                                  "meanings":  [
+                                                                   "房客，租户"
+                                                               ],
+                                                  "englishContext":  "Landlords and tenants communicate over house matters, commuters shuttle between home and work in the morning and evening, and a greeting when neighbours encounter each other adds warmth to ordinary days.",
+                                                  "chineseContext":  "社区（neighbourhood）是人们生活的基本单元，这里每天上演着形形色色的故事。房东 （landlord）与房客（tenant）因房屋琐事沟通，通勤者（commuter）早晚穿梭于家和工作地，邻居偶遇（encounter）时的一句问候，让平凡的日子有了温度。家庭杂务（chore）虽琐碎，却维系着家的秩序——就像东道主（host）筹备聚会，从采购到整理，每一步都藏着对生活的认真。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-004-commuter",
+                                                  "canonicalWord":  "commuter",
+                                                  "word":  "commuter",
+                                                  "phonetic":  "kəˈmjuː tə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 通勤者",
+                                                  "meanings":  [
+                                                                   "通勤者"
+                                                               ],
+                                                  "englishContext":  "Landlords and tenants communicate over house matters, commuters shuttle between home and work in the morning and evening, and a greeting when neighbours encounter each other adds warmth to ordinary days.",
+                                                  "chineseContext":  "社区（neighbourhood）是人们生活的基本单元，这里每天上演着形形色色的故事。房东 （landlord）与房客（tenant）因房屋琐事沟通，通勤者（commuter）早晚穿梭于家和工作地，邻居偶遇（encounter）时的一句问候，让平凡的日子有了温度。家庭杂务（chore）虽琐碎，却维系着家的秩序——就像东道主（host）筹备聚会，从采购到整理，每一步都藏着对生活的认真。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-005-encounter",
+                                                  "canonicalWord":  "encounter",
+                                                  "word":  "encounter",
+                                                  "phonetic":  "ɪnˈkaʊntə(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 遭遇，偶遇",
+                                                  "meanings":  [
+                                                                   "遭遇，偶遇"
+                                                               ],
+                                                  "englishContext":  "Landlords and tenants communicate over house matters, commuters shuttle between home and work in the morning and evening, and a greeting when neighbours encounter each other adds warmth to ordinary days.",
+                                                  "chineseContext":  "社区（neighbourhood）是人们生活的基本单元，这里每天上演着形形色色的故事。房东 （landlord）与房客（tenant）因房屋琐事沟通，通勤者（commuter）早晚穿梭于家和工作地，邻居偶遇（encounter）时的一句问候，让平凡的日子有了温度。家庭杂务（chore）虽琐碎，却维系着家的秩序——就像东道主（host）筹备聚会，从采购到整理，每一步都藏着对生活的认真。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-006-chore",
+                                                  "canonicalWord":  "chore",
+                                                  "word":  "chore",
+                                                  "phonetic":  "tʃɔː (r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 乏味的工作，家庭杂务",
+                                                  "meanings":  [
+                                                                   "乏味的工作，家庭杂务"
+                                                               ],
+                                                  "englishContext":  "Household chores, though trivial, maintain the order of a home—just like a host preparing a party, every step from shopping to tidying up shows earnestness towards life.",
+                                                  "chineseContext":  "社区（neighbourhood）是人们生活的基本单元，这里每天上演着形形色色的故事。房东 （landlord）与房客（tenant）因房屋琐事沟通，通勤者（commuter）早晚穿梭于家和工作地，邻居偶遇（encounter）时的一句问候，让平凡的日子有了温度。家庭杂务（chore）虽琐碎，却维系着家的秩序——就像东道主（host）筹备聚会，从采购到整理，每一步都藏着对生活的认真。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-007-host",
+                                                  "canonicalWord":  "host",
+                                                  "word":  "host",
+                                                  "phonetic":  "həʊst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 东道主",
+                                                  "meanings":  [
+                                                                   "东道主"
+                                                               ],
+                                                  "englishContext":  "Household chores, though trivial, maintain the order of a home—just like a host preparing a party, every step from shopping to tidying up shows earnestness towards life.",
+                                                  "chineseContext":  "社区（neighbourhood）是人们生活的基本单元，这里每天上演着形形色色的故事。房东 （landlord）与房客（tenant）因房屋琐事沟通，通勤者（commuter）早晚穿梭于家和工作地，邻居偶遇（encounter）时的一句问候，让平凡的日子有了温度。家庭杂务（chore）虽琐碎，却维系着家的秩序——就像东道主（host）筹备聚会，从采购到整理，每一步都藏着对生活的认真。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-008-propose",
+                                                  "canonicalWord":  "propose",
+                                                  "word":  "propose",
+                                                  "phonetic":  "prəˈpəʊz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 提议，向……求婚",
+                                                  "meanings":  [
+                                                                   "提议，向……求婚"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "情感与关系是社区的纽带。有人求婚（propose）成功，婚约（engagement）带来喜悦；有人步入婚姻（marry），配偶（partner）相伴走过岁月；也有人无奈离婚（divorce），各自 （respective）开始新的生活。这些悲欢离合中，个体（individual）的选择与成长，构成了社区最生动的底色。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-009-engagement",
+                                                  "canonicalWord":  "engagement",
+                                                  "word":  "engagement",
+                                                  "phonetic":  "ɪnˈɡeɪdʒmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 婚约，约定",
+                                                  "meanings":  [
+                                                                   "婚约，约定"
+                                                               ],
+                                                  "englishContext":  "Some succeed in proposing, and the engagement brings joy; some get married, with partners accompanying each other through the years; others have to divorce, starting their respective new lives.",
+                                                  "chineseContext":  "情感与关系是社区的纽带。有人求婚（propose）成功，婚约（engagement）带来喜悦；有人步入婚姻（marry），配偶（partner）相伴走过岁月；也有人无奈离婚（divorce），各自 （respective）开始新的生活。这些悲欢离合中，个体（individual）的选择与成长，构成了社区最生动的底色。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-010-marry",
+                                                  "canonicalWord":  "marry",
+                                                  "word":  "marry",
+                                                  "phonetic":  "ˈmæri",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 娶，嫁，结婚",
+                                                  "meanings":  [
+                                                                   "娶，嫁，结婚"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "情感与关系是社区的纽带。有人求婚（propose）成功，婚约（engagement）带来喜悦；有人步入婚姻（marry），配偶（partner）相伴走过岁月；也有人无奈离婚（divorce），各自 （respective）开始新的生活。这些悲欢离合中，个体（individual）的选择与成长，构成了社区最生动的底色。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-011-divorce",
+                                                  "canonicalWord":  "divorce",
+                                                  "word":  "divorce",
+                                                  "phonetic":  "dɪˈvɔː s",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 离婚，脱离",
+                                                  "meanings":  [
+                                                                   "离婚，脱离"
+                                                               ],
+                                                  "englishContext":  "Some succeed in proposing, and the engagement brings joy; some get married, with partners accompanying each other through the years; others have to divorce, starting their respective new lives.",
+                                                  "chineseContext":  "情感与关系是社区的纽带。有人求婚（propose）成功，婚约（engagement）带来喜悦；有人步入婚姻（marry），配偶（partner）相伴走过岁月；也有人无奈离婚（divorce），各自 （respective）开始新的生活。这些悲欢离合中，个体（individual）的选择与成长，构成了社区最生动的底色。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-012-respective",
+                                                  "canonicalWord":  "respective",
+                                                  "word":  "respective",
+                                                  "phonetic":  "rɪˈspektɪv",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 各自的，分别的",
+                                                  "meanings":  [
+                                                                   "各自的，分别的"
+                                                               ],
+                                                  "englishContext":  "Some succeed in proposing, and the engagement brings joy; some get married, with partners accompanying each other through the years; others have to divorce, starting their respective new lives.",
+                                                  "chineseContext":  "情感与关系是社区的纽带。有人求婚（propose）成功，婚约（engagement）带来喜悦；有人步入婚姻（marry），配偶（partner）相伴走过岁月；也有人无奈离婚（divorce），各自 （respective）开始新的生活。这些悲欢离合中，个体（individual）的选择与成长，构成了社区最生动的底色。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-013-individual",
+                                                  "canonicalWord":  "individual",
+                                                  "word":  "individual",
+                                                  "phonetic":  "ˌɪndɪˈvɪdʒuəl",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 个体；个别的",
+                                                  "meanings":  [
+                                                                   "个体",
+                                                                   "个别的"
+                                                               ],
+                                                  "englishContext":  "In these joys and sorrows, the choices and growth of each individual form the most vivid background of the neighbourhood.",
+                                                  "chineseContext":  "情感与关系是社区的纽带。有人求婚（propose）成功，婚约（engagement）带来喜悦；有人步入婚姻（marry），配偶（partner）相伴走过岁月；也有人无奈离婚（divorce），各自 （respective）开始新的生活。这些悲欢离合中，个体（individual）的选择与成长，构成了社区最生动的底色。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-014-manager",
+                                                  "canonicalWord":  "manager",
+                                                  "word":  "manager",
+                                                  "phonetic":  "ˈmænɪdʒə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 经理，管理人",
+                                                  "meanings":  [
+                                                                   "经理，管理人"
+                                                               ],
+                                                  "englishContext":  "Managers make overall arrangements, subordinates collaborate to execute, and colleagues both compete and support each other.",
+                                                  "chineseContext":  "工作场合同样充满人际交织。经理（manager）统筹安排，下属（subordinate）协作执行， 同事（colleague）间既有竞争也有扶持。客户（customer）与委托人（client）的需求，推动着服务的完善；顾问（consultant）与律师（attorney）用专业知识解决难题，就像兽医（veterinary）照料动物，各有其责。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-015-subordinate",
+                                                  "canonicalWord":  "subordinate",
+                                                  "word":  "subordinate",
+                                                  "phonetic":  "səˈbɔː dɪnət",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 部属；次要的",
+                                                  "meanings":  [
+                                                                   "部属",
+                                                                   "次要的"
+                                                               ],
+                                                  "englishContext":  "Managers make overall arrangements, subordinates collaborate to execute, and colleagues both compete and support each other.",
+                                                  "chineseContext":  "工作场合同样充满人际交织。经理（manager）统筹安排，下属（subordinate）协作执行， 同事（colleague）间既有竞争也有扶持。客户（customer）与委托人（client）的需求，推动着服务的完善；顾问（consultant）与律师（attorney）用专业知识解决难题，就像兽医（veterinary）照料动物，各有其责。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-016-colleague",
+                                                  "canonicalWord":  "colleague",
+                                                  "word":  "colleague",
+                                                  "phonetic":  "ˈkɒliː ɡ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 同事，同僚",
+                                                  "meanings":  [
+                                                                   "同事，同僚"
+                                                               ],
+                                                  "englishContext":  "Managers make overall arrangements, subordinates collaborate to execute, and colleagues both compete and support each other.",
+                                                  "chineseContext":  "工作场合同样充满人际交织。经理（manager）统筹安排，下属（subordinate）协作执行， 同事（colleague）间既有竞争也有扶持。客户（customer）与委托人（client）的需求，推动着服务的完善；顾问（consultant）与律师（attorney）用专业知识解决难题，就像兽医（veterinary）照料动物，各有其责。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-017-customer",
+                                                  "canonicalWord":  "customer",
+                                                  "word":  "customer",
+                                                  "phonetic":  "ˈkʌstəmə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 顾客，客户",
+                                                  "meanings":  [
+                                                                   "顾客，客户"
+                                                               ],
+                                                  "englishContext":  "The needs of customers and clients drive the improvement of services; consultants and attorneys solve problems with professional knowledge, just like veterinarians take care of animals, each with their own responsibilities.",
+                                                  "chineseContext":  "工作场合同样充满人际交织。经理（manager）统筹安排，下属（subordinate）协作执行， 同事（colleague）间既有竞争也有扶持。客户（customer）与委托人（client）的需求，推动着服务的完善；顾问（consultant）与律师（attorney）用专业知识解决难题，就像兽医（veterinary）照料动物，各有其责。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-018-client",
+                                                  "canonicalWord":  "client",
+                                                  "word":  "client",
+                                                  "phonetic":  "ˈklaɪənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 客户，委托人",
+                                                  "meanings":  [
+                                                                   "客户，委托人"
+                                                               ],
+                                                  "englishContext":  "The needs of customers and clients drive the improvement of services; consultants and attorneys solve problems with professional knowledge, just like veterinarians take care of animals, each with their own responsibilities.",
+                                                  "chineseContext":  "工作场合同样充满人际交织。经理（manager）统筹安排，下属（subordinate）协作执行， 同事（colleague）间既有竞争也有扶持。客户（customer）与委托人（client）的需求，推动着服务的完善；顾问（consultant）与律师（attorney）用专业知识解决难题，就像兽医（veterinary）照料动物，各有其责。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-019-consultant",
+                                                  "canonicalWord":  "consultant",
+                                                  "word":  "consultant",
+                                                  "phonetic":  "kənˈsʌltənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 顾问，会诊医师",
+                                                  "meanings":  [
+                                                                   "顾问，会诊医师"
+                                                               ],
+                                                  "englishContext":  "The needs of customers and clients drive the improvement of services; consultants and attorneys solve problems with professional knowledge, just like veterinarians take care of animals, each with their own responsibilities.",
+                                                  "chineseContext":  "工作场合同样充满人际交织。经理（manager）统筹安排，下属（subordinate）协作执行， 同事（colleague）间既有竞争也有扶持。客户（customer）与委托人（client）的需求，推动着服务的完善；顾问（consultant）与律师（attorney）用专业知识解决难题，就像兽医（veterinary）照料动物，各有其责。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-020-attorney",
+                                                  "canonicalWord":  "attorney",
+                                                  "word":  "attorney",
+                                                  "phonetic":  "əˈtɜː ni",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 律师",
+                                                  "meanings":  [
+                                                                   "律师"
+                                                               ],
+                                                  "englishContext":  "The needs of customers and clients drive the improvement of services; consultants and attorneys solve problems with professional knowledge, just like veterinarians take care of animals, each with their own responsibilities.",
+                                                  "chineseContext":  "工作场合同样充满人际交织。经理（manager）统筹安排，下属（subordinate）协作执行， 同事（colleague）间既有竞争也有扶持。客户（customer）与委托人（client）的需求，推动着服务的完善；顾问（consultant）与律师（attorney）用专业知识解决难题，就像兽医（veterinary）照料动物，各有其责。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-021-veterinary",
+                                                  "canonicalWord":  "veterinary",
+                                                  "word":  "veterinary",
+                                                  "phonetic":  "ˈvetərənəri",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 兽医的",
+                                                  "meanings":  [
+                                                                   "兽医的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "工作场合同样充满人际交织。经理（manager）统筹安排，下属（subordinate）协作执行， 同事（colleague）间既有竞争也有扶持。客户（customer）与委托人（client）的需求，推动着服务的完善；顾问（consultant）与律师（attorney）用专业知识解决难题，就像兽医（veterinary）照料动物，各有其责。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-022-gardener",
+                                                  "canonicalWord":  "gardener",
+                                                  "word":  "gardener",
+                                                  "phonetic":  "ˈɡɑː dnə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 园丁，花匠",
+                                                  "meanings":  [
+                                                                   "园丁，花匠"
+                                                               ],
+                                                  "englishContext":  "Gardeners take care of flowers and plants, barbers trim hair, cashiers handle income and expenses—these ordinary posts support daily operations.",
+                                                  "chineseContext":  "社区里的角色丰富多样。园丁（gardener）打理花草，理发师（barber）修剪发型，出纳员 （cashier）经手收支，这些平凡岗位支撑着日常运转。也有特殊身影：乞丐（beggar）蜷缩街角，英雄（hero）默默助人，懦夫（coward）逃避责任，个体的差异让社区更显真实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-023-barber",
+                                                  "canonicalWord":  "barber",
+                                                  "word":  "barber",
+                                                  "phonetic":  "ˈbɑː bə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 理发师",
+                                                  "meanings":  [
+                                                                   "理发师"
+                                                               ],
+                                                  "englishContext":  "Gardeners take care of flowers and plants, barbers trim hair, cashiers handle income and expenses—these ordinary posts support daily operations.",
+                                                  "chineseContext":  "社区里的角色丰富多样。园丁（gardener）打理花草，理发师（barber）修剪发型，出纳员 （cashier）经手收支，这些平凡岗位支撑着日常运转。也有特殊身影：乞丐（beggar）蜷缩街角，英雄（hero）默默助人，懦夫（coward）逃避责任，个体的差异让社区更显真实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-024-cashier",
+                                                  "canonicalWord":  "cashier",
+                                                  "word":  "cashier",
+                                                  "phonetic":  "kæˈʃɪə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 出纳员，收银员",
+                                                  "meanings":  [
+                                                                   "出纳员，收银员"
+                                                               ],
+                                                  "englishContext":  "Gardeners take care of flowers and plants, barbers trim hair, cashiers handle income and expenses—these ordinary posts support daily operations.",
+                                                  "chineseContext":  "社区里的角色丰富多样。园丁（gardener）打理花草，理发师（barber）修剪发型，出纳员 （cashier）经手收支，这些平凡岗位支撑着日常运转。也有特殊身影：乞丐（beggar）蜷缩街角，英雄（hero）默默助人，懦夫（coward）逃避责任，个体的差异让社区更显真实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-025-beggar",
+                                                  "canonicalWord":  "beggar",
+                                                  "word":  "beggar",
+                                                  "phonetic":  "ˈbeɡə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 乞丐",
+                                                  "meanings":  [
+                                                                   "乞丐"
+                                                               ],
+                                                  "englishContext":  "There are also special figures: beggars huddle on street corners, heroes help others silently, cowards shirk responsibilities.",
+                                                  "chineseContext":  "社区里的角色丰富多样。园丁（gardener）打理花草，理发师（barber）修剪发型，出纳员 （cashier）经手收支，这些平凡岗位支撑着日常运转。也有特殊身影：乞丐（beggar）蜷缩街角，英雄（hero）默默助人，懦夫（coward）逃避责任，个体的差异让社区更显真实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-026-hero",
+                                                  "canonicalWord":  "hero",
+                                                  "word":  "hero",
+                                                  "phonetic":  "ˈhɪərəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 男主角，英雄",
+                                                  "meanings":  [
+                                                                   "男主角，英雄"
+                                                               ],
+                                                  "englishContext":  "There are also special figures: beggars huddle on street corners, heroes help others silently, cowards shirk responsibilities.",
+                                                  "chineseContext":  "社区里的角色丰富多样。园丁（gardener）打理花草，理发师（barber）修剪发型，出纳员 （cashier）经手收支，这些平凡岗位支撑着日常运转。也有特殊身影：乞丐（beggar）蜷缩街角，英雄（hero）默默助人，懦夫（coward）逃避责任，个体的差异让社区更显真实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-027-coward",
+                                                  "canonicalWord":  "coward",
+                                                  "word":  "coward",
+                                                  "phonetic":  "ˈkaʊəd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 懦夫，胆小鬼",
+                                                  "meanings":  [
+                                                                   "懦夫，胆小鬼"
+                                                               ],
+                                                  "englishContext":  "There are also special figures: beggars huddle on street corners, heroes help others silently, cowards shirk responsibilities.",
+                                                  "chineseContext":  "社区里的角色丰富多样。园丁（gardener）打理花草，理发师（barber）修剪发型，出纳员 （cashier）经手收支，这些平凡岗位支撑着日常运转。也有特殊身影：乞丐（beggar）蜷缩街角，英雄（hero）默默助人，懦夫（coward）逃避责任，个体的差异让社区更显真实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-028-dependent",
+                                                  "canonicalWord":  "dependent",
+                                                  "word":  "dependent",
+                                                  "phonetic":  "dɪˈpendənt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 依靠的，依赖的",
+                                                  "meanings":  [
+                                                                   "依靠的，依赖的"
+                                                               ],
+                                                  "englishContext":  "From being dependent to independent, from acquaintance to mutual understanding, every relationship and every role in the neighbourhood tells of the diversity of life.",
+                                                  "chineseContext":  "从依赖（dependent）到独立，从相识（acquaintance）到相知，社区中的每段关系、每个角色，都在诉说着生活的多元。正是这些交织的人际，让社区不仅是居住的地方，更是情感的归宿。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-029-acquaintance",
+                                                  "canonicalWord":  "acquaintance",
+                                                  "word":  "acquaintance",
+                                                  "phonetic":  "əˈkweɪntəns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 相识的人，泛泛之交",
+                                                  "meanings":  [
+                                                                   "相识的人，泛泛之交"
+                                                               ],
+                                                  "englishContext":  "From being dependent to independent, from acquaintance to mutual understanding, every relationship and every role in the neighbourhood tells of the diversity of life.",
+                                                  "chineseContext":  "从依赖（dependent）到独立，从相识（acquaintance）到相知，社区中的每段关系、每个角色，都在诉说着生活的多元。正是这些交织的人际，让社区不仅是居住的地方，更是情感的归宿。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-030-partner",
+                                                  "canonicalWord":  "partner",
+                                                  "word":  "partner",
+                                                  "phonetic":  "ˈpɑː tnə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 合伙人，搭档",
+                                                  "meanings":  [
+                                                                   "合伙人，搭档"
+                                                               ],
+                                                  "englishContext":  "Some succeed in proposing, and the engagement brings joy; some get married, with partners accompanying each other through the years; others have to divorce, starting their respective new lives.",
+                                                  "chineseContext":  "情感与关系是社区的纽带。有人求婚（propose）成功，婚约（engagement）带来喜悦；有人步入婚姻（marry），配偶（partner）相伴走过岁月；也有人无奈离婚（divorce），各自 （respective）开始新的生活。这些悲欢离合中，个体（individual）的选择与成长，构成了社区最生动的底色。"
+                                              },
+                                              {
+                                                  "id":  "source-day-50-031-appointment",
+                                                  "canonicalWord":  "appointment",
+                                                  "word":  "appointment",
+                                                  "phonetic":  "əˈpɔɪntmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 约会，指派",
+                                                  "meanings":  [
+                                                                   "约会，指派"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-50-032-accompany",
+                                                  "canonicalWord":  "accompany",
+                                                  "word":  "accompany",
+                                                  "phonetic":  "əˈkʌmpəni",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 陪伴，伴随",
+                                                  "meanings":  [
+                                                                   "陪伴，伴随"
+                                                               ],
+                                                  "englishContext":  "Some succeed in proposing, and the engagement brings joy; some get married, with partners accompanying each other through the years; others have to divorce, starting their respective new lives.",
+                                                  "chineseContext":  null
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-51",
+                           "originalDay":  51,
+                           "title":  "言行与互动",
+                           "category":  "行为",
+                           "chineseArticle":  [
+                                                  "生活由无数行为（act）与活动（activity）构成。有人习惯（accustom）早起修剪草坪（mow），有人忙于参与社区活动，这些日常举止（behaviour）折射出不同的生活态度。好的行为（deed）如暖阳，能温暖他人；不当的举动则可能引发不快，就像有人因匆忙（hurry）撞到他人却不道歉，难免让人侧目。",
+                                                  "观察与反应（react）是人际互动的起点。瞥见（glimpse）熟人时的微笑，凝视（gaze）艺术品时的专注，怒视（glare）冲突时的激动，这些眼神传递着无声的信息。面对他人的言行，有人迅速回应（respond），有人陷入沉思（contemplate），不同的反应（reaction）背后，是各异的心境与思考。",
+                                                  "言语与争执常伴随互动。有人轻声回应（reply），有人急切促（urge），争论（quarrel）与辩论（dispute）也时有发生——或许因意见不合，或许因误解。抱怨（complain）虽能宣泄情绪，却不如直接沟通有效；自夸（boast）或许能一时得意，却难获真心认可。有时，一句提及（mention）便能化解矛盾，一声誓言（vow）可坚定彼此的信任。",
+                                                  "支持（support）与生存（survive）离不开互动的力量。亲人的滋养（nourish）让成长更有力，朋友的扶持（support）助我们渡过难关。遭遇困境时，有人紧握（grasp）希望苏醒（revive），有人在他人帮助下幸存（survive）。吸气（inhale）与呼气（exhale）间，是生命的律动；触摸（touch）与鼓掌（clap）中，是情感的传递。",
+                                                  "言行是桥，互动是舟。从一瞥（glance）的默契到争执的和解，从誓言的郑重到日常的扶持，这些瞬间共同织就了生活的真实模样。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Life is made up of countless acts and activities. Some people are accustomed to getting up early to mow the lawn, while others are busy taking part in community activities. These daily behaviours reflect different attitudes towards life. Good deeds are like warm sunshine, which can warm others; improper actions may cause displeasure. For example, if someone bumps into others in a hurry without apologizing, it will inevitably make people look sideways.",
+                                                  "Observation and reaction are the starting point of interpersonal interaction. A smile when catching a glimpse of an acquaintance, concentration when gazing at a work of art, excitement when glaring during a conflict — these glances convey silent messages. Faced with others\u0027 words and actions, some respond quickly, while others fall into contemplation. Behind different reactions lie various moods and thoughts.",
+                                                  "Words and disputes often accompany interaction. Some reply softly, some urge eagerly, and quarrels and disputes happen from time to time—maybe due to different opinions or misunderstandings. Complaining can vent emotions, but it is not as effective as direct communication; boasting may bring temporary pride, but it is hard to gain sincere recognition. Sometimes, a simple mention can resolve conflicts, and a vow can strengthen mutual trust.",
+                                                  "Support and survival depend on the power of interaction. The nourishment from relatives makes growth stronger, and the support from friends helps us get through difficulties. When in trouble, some grasp hope and revive, while others survive with the help of others. Between inhaling and exhaling is the rhythm of life; in touching and clapping is the transmission of emotions.",
+                                                  "Words and deeds are bridges, and interaction is a boat. From the tacit understanding in a glance to the reconciliation of disputes, from the solemnity of vows to the daily support, these moments together weave the true appearance of life."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-51-001-act",
+                                                  "canonicalWord":  "act",
+                                                  "word":  "act",
+                                                  "phonetic":  "ækt",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 行动；行为",
+                                                  "meanings":  [
+                                                                   "行动",
+                                                                   "行为"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "生活由无数行为（act）与活动（activity）构成。有人习惯（accustom）早起修剪草坪（mow），有人忙于参与社区活动，这些日常举止（behaviour）折射出不同的生活态度。好的行为（deed）如暖阳，能温暖他人；不当的举动则可能引发不快，就像有人因匆忙（hurry）撞到他人却不道歉，难免让人侧目。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-002-activity",
+                                                  "canonicalWord":  "activity",
+                                                  "word":  "activity",
+                                                  "phonetic":  "ækˈtɪvəti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 活动",
+                                                  "meanings":  [
+                                                                   "活动"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "生活由无数行为（act）与活动（activity）构成。有人习惯（accustom）早起修剪草坪（mow），有人忙于参与社区活动，这些日常举止（behaviour）折射出不同的生活态度。好的行为（deed）如暖阳，能温暖他人；不当的举动则可能引发不快，就像有人因匆忙（hurry）撞到他人却不道歉，难免让人侧目。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-003-behave",
+                                                  "canonicalWord":  "behave",
+                                                  "word":  "behave",
+                                                  "phonetic":  "bɪˈheɪv",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 表现，（机器等）运转",
+                                                  "meanings":  [
+                                                                   "表现，（机器等）运转"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-51-004-behaviour",
+                                                  "canonicalWord":  "behaviour",
+                                                  "word":  "behaviour",
+                                                  "phonetic":  "bɪˈheɪvjə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 行为",
+                                                  "meanings":  [
+                                                                   "行为"
+                                                               ],
+                                                  "englishContext":  "These daily behaviours reflect different attitudes towards life.",
+                                                  "chineseContext":  "生活由无数行为（act）与活动（activity）构成。有人习惯（accustom）早起修剪草坪（mow），有人忙于参与社区活动，这些日常举止（behaviour）折射出不同的生活态度。好的行为（deed）如暖阳，能温暖他人；不当的举动则可能引发不快，就像有人因匆忙（hurry）撞到他人却不道歉，难免让人侧目。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-005-deed",
+                                                  "canonicalWord":  "deed",
+                                                  "word":  "deed",
+                                                  "phonetic":  "diː d",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 行为，功绩",
+                                                  "meanings":  [
+                                                                   "行为，功绩"
+                                                               ],
+                                                  "englishContext":  "Good deeds are like warm sunshine, which can warm others; improper actions may cause displeasure.",
+                                                  "chineseContext":  "生活由无数行为（act）与活动（activity）构成。有人习惯（accustom）早起修剪草坪（mow），有人忙于参与社区活动，这些日常举止（behaviour）折射出不同的生活态度。好的行为（deed）如暖阳，能温暖他人；不当的举动则可能引发不快，就像有人因匆忙（hurry）撞到他人却不道歉，难免让人侧目。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-006-accustom",
+                                                  "canonicalWord":  "accustom",
+                                                  "word":  "accustom",
+                                                  "phonetic":  "əˈkʌstəm",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使习惯（于）",
+                                                  "meanings":  [
+                                                                   "使习惯（于）"
+                                                               ],
+                                                  "englishContext":  "Some people are accustomed to getting up early to mow the lawn, while others are busy taking part in community activities.",
+                                                  "chineseContext":  "生活由无数行为（act）与活动（activity）构成。有人习惯（accustom）早起修剪草坪（mow），有人忙于参与社区活动，这些日常举止（behaviour）折射出不同的生活态度。好的行为（deed）如暖阳，能温暖他人；不当的举动则可能引发不快，就像有人因匆忙（hurry）撞到他人却不道歉，难免让人侧目。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-007-mow",
+                                                  "canonicalWord":  "mow",
+                                                  "word":  "mow",
+                                                  "phonetic":  "məʊ",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 干草堆；割（草）",
+                                                  "meanings":  [
+                                                                   "干草堆",
+                                                                   "割（草）"
+                                                               ],
+                                                  "englishContext":  "Some people are accustomed to getting up early to mow the lawn, while others are busy taking part in community activities.",
+                                                  "chineseContext":  "生活由无数行为（act）与活动（activity）构成。有人习惯（accustom）早起修剪草坪（mow），有人忙于参与社区活动，这些日常举止（behaviour）折射出不同的生活态度。好的行为（deed）如暖阳，能温暖他人；不当的举动则可能引发不快，就像有人因匆忙（hurry）撞到他人却不道歉，难免让人侧目。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-008-react",
+                                                  "canonicalWord":  "react",
+                                                  "word":  "react",
+                                                  "phonetic":  "riˈækt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 作出反应",
+                                                  "meanings":  [
+                                                                   "作出反应"
+                                                               ],
+                                                  "englishContext":  "Observation and reaction are the starting point of interpersonal interaction.",
+                                                  "chineseContext":  "观察与反应（react）是人际互动的起点。瞥见（glimpse）熟人时的微笑，凝视（gaze）艺术品时的专注，怒视（glare）冲突时的激动，这些眼神传递着无声的信息。面对他人的言行，有人迅速回应（respond），有人陷入沉思（contemplate），不同的反应（reaction）背后，是各异的心境与思考。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-009-response",
+                                                  "canonicalWord":  "response",
+                                                  "word":  "response",
+                                                  "phonetic":  "rɪˈspɒns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 反应，回应",
+                                                  "meanings":  [
+                                                                   "反应，回应"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-51-010-respond",
+                                                  "canonicalWord":  "respond",
+                                                  "word":  "respond",
+                                                  "phonetic":  "rɪˈspɒnd",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 回答，响应",
+                                                  "meanings":  [
+                                                                   "回答，响应"
+                                                               ],
+                                                  "englishContext":  "Faced with others\u0027 words and actions, some respond quickly, while others fall into contemplation.",
+                                                  "chineseContext":  "观察与反应（react）是人际互动的起点。瞥见（glimpse）熟人时的微笑，凝视（gaze）艺术品时的专注，怒视（glare）冲突时的激动，这些眼神传递着无声的信息。面对他人的言行，有人迅速回应（respond），有人陷入沉思（contemplate），不同的反应（reaction）背后，是各异的心境与思考。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-011-glance",
+                                                  "canonicalWord":  "glance",
+                                                  "word":  "glance",
+                                                  "phonetic":  "ɡlɑː ns",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 迅速看一眼；一瞥",
+                                                  "meanings":  [
+                                                                   "迅速看一眼",
+                                                                   "一瞥"
+                                                               ],
+                                                  "englishContext":  "From the tacit understanding in a glance to the reconciliation of disputes, from the solemnity of vows to the daily support, these moments together weave the true appearance of life.",
+                                                  "chineseContext":  "言行是桥，互动是舟。从一瞥（glance）的默契到争执的和解，从誓言的郑重到日常的扶持，这些瞬间共同织就了生活的真实模样。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-012-glimpse",
+                                                  "canonicalWord":  "glimpse",
+                                                  "word":  "glimpse",
+                                                  "phonetic":  "ɡlɪmps",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 瞥见；一瞥",
+                                                  "meanings":  [
+                                                                   "瞥见",
+                                                                   "一瞥"
+                                                               ],
+                                                  "englishContext":  "A smile when catching a glimpse of an acquaintance, concentration when gazing at a work of art, excitement when glaring during a conflict — these glances convey silent messages.",
+                                                  "chineseContext":  "观察与反应（react）是人际互动的起点。瞥见（glimpse）熟人时的微笑，凝视（gaze）艺术品时的专注，怒视（glare）冲突时的激动，这些眼神传递着无声的信息。面对他人的言行，有人迅速回应（respond），有人陷入沉思（contemplate），不同的反应（reaction）背后，是各异的心境与思考。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-013-gaze",
+                                                  "canonicalWord":  "gaze",
+                                                  "word":  "gaze",
+                                                  "phonetic":  "ɡeɪz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 凝视，注视",
+                                                  "meanings":  [
+                                                                   "凝视，注视"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "观察与反应（react）是人际互动的起点。瞥见（glimpse）熟人时的微笑，凝视（gaze）艺术品时的专注，怒视（glare）冲突时的激动，这些眼神传递着无声的信息。面对他人的言行，有人迅速回应（respond），有人陷入沉思（contemplate），不同的反应（reaction）背后，是各异的心境与思考。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-014-glare",
+                                                  "canonicalWord":  "glare",
+                                                  "word":  "glare",
+                                                  "phonetic":  "ɡleə(r)",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 怒目而视；怒视",
+                                                  "meanings":  [
+                                                                   "怒目而视",
+                                                                   "怒视"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "观察与反应（react）是人际互动的起点。瞥见（glimpse）熟人时的微笑，凝视（gaze）艺术品时的专注，怒视（glare）冲突时的激动，这些眼神传递着无声的信息。面对他人的言行，有人迅速回应（respond），有人陷入沉思（contemplate），不同的反应（reaction）背后，是各异的心境与思考。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-015-contemplate",
+                                                  "canonicalWord":  "contemplate",
+                                                  "word":  "contemplate",
+                                                  "phonetic":  "ˈkɒntəmpleɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 凝视，沉思",
+                                                  "meanings":  [
+                                                                   "凝视，沉思"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "观察与反应（react）是人际互动的起点。瞥见（glimpse）熟人时的微笑，凝视（gaze）艺术品时的专注，怒视（glare）冲突时的激动，这些眼神传递着无声的信息。面对他人的言行，有人迅速回应（respond），有人陷入沉思（contemplate），不同的反应（reaction）背后，是各异的心境与思考。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-016-hurry",
+                                                  "canonicalWord":  "hurry",
+                                                  "word":  "hurry",
+                                                  "phonetic":  "ˈhʌri",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 赶紧；匆忙",
+                                                  "meanings":  [
+                                                                   "赶紧",
+                                                                   "匆忙"
+                                                               ],
+                                                  "englishContext":  "For example, if someone bumps into others in a hurry without apologizing, it will inevitably make people look sideways.",
+                                                  "chineseContext":  "生活由无数行为（act）与活动（activity）构成。有人习惯（accustom）早起修剪草坪（mow），有人忙于参与社区活动，这些日常举止（behaviour）折射出不同的生活态度。好的行为（deed）如暖阳，能温暖他人；不当的举动则可能引发不快，就像有人因匆忙（hurry）撞到他人却不道歉，难免让人侧目。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-017-urge",
+                                                  "canonicalWord":  "urge",
+                                                  "word":  "urge",
+                                                  "phonetic":  "ɜː dʒ",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 促；冲动",
+                                                  "meanings":  [
+                                                                   "促",
+                                                                   "冲动"
+                                                               ],
+                                                  "englishContext":  "Some reply softly, some urge eagerly, and quarrels and disputes happen from time to time—maybe due to different opinions or misunderstandings.",
+                                                  "chineseContext":  "言语与争执常伴随互动。有人轻声回应（reply），有人急切促（urge），争论（quarrel）与辩论（dispute）也时有发生——或许因意见不合，或许因误解。抱怨（complain）虽能宣泄情绪，却不如直接沟通有效；自夸（boast）或许能一时得意，却难获真心认可。有时，一句提及（mention）便能化解矛盾，一声誓言（vow）可坚定彼此的信任。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-018-quarrel",
+                                                  "canonicalWord":  "quarrel",
+                                                  "word":  "quarrel",
+                                                  "phonetic":  "ˈkwɒrəl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 吵架，争论",
+                                                  "meanings":  [
+                                                                   "吵架，争论"
+                                                               ],
+                                                  "englishContext":  "Some reply softly, some urge eagerly, and quarrels and disputes happen from time to time—maybe due to different opinions or misunderstandings.",
+                                                  "chineseContext":  "言语与争执常伴随互动。有人轻声回应（reply），有人急切促（urge），争论（quarrel）与辩论（dispute）也时有发生——或许因意见不合，或许因误解。抱怨（complain）虽能宣泄情绪，却不如直接沟通有效；自夸（boast）或许能一时得意，却难获真心认可。有时，一句提及（mention）便能化解矛盾，一声誓言（vow）可坚定彼此的信任。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-019-dispute",
+                                                  "canonicalWord":  "dispute",
+                                                  "word":  "dispute",
+                                                  "phonetic":  "dɪˈspjuː t",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 争论，辩论",
+                                                  "meanings":  [
+                                                                   "争论，辩论"
+                                                               ],
+                                                  "englishContext":  "Words and disputes often accompany interaction.",
+                                                  "chineseContext":  "言语与争执常伴随互动。有人轻声回应（reply），有人急切促（urge），争论（quarrel）与辩论（dispute）也时有发生——或许因意见不合，或许因误解。抱怨（complain）虽能宣泄情绪，却不如直接沟通有效；自夸（boast）或许能一时得意，却难获真心认可。有时，一句提及（mention）便能化解矛盾，一声誓言（vow）可坚定彼此的信任。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-020-complain",
+                                                  "canonicalWord":  "complain",
+                                                  "word":  "complain",
+                                                  "phonetic":  "kəmˈpleɪn",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 抱怨",
+                                                  "meanings":  [
+                                                                   "抱怨"
+                                                               ],
+                                                  "englishContext":  "Complaining can vent emotions, but it is not as effective as direct communication; boasting may bring temporary pride, but it is hard to gain sincere recognition.",
+                                                  "chineseContext":  "言语与争执常伴随互动。有人轻声回应（reply），有人急切促（urge），争论（quarrel）与辩论（dispute）也时有发生——或许因意见不合，或许因误解。抱怨（complain）虽能宣泄情绪，却不如直接沟通有效；自夸（boast）或许能一时得意，却难获真心认可。有时，一句提及（mention）便能化解矛盾，一声誓言（vow）可坚定彼此的信任。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-021-boast",
+                                                  "canonicalWord":  "boast",
+                                                  "word":  "boast",
+                                                  "phonetic":  "bəʊst",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 自夸",
+                                                  "meanings":  [
+                                                                   "自夸"
+                                                               ],
+                                                  "englishContext":  "Complaining can vent emotions, but it is not as effective as direct communication; boasting may bring temporary pride, but it is hard to gain sincere recognition.",
+                                                  "chineseContext":  "言语与争执常伴随互动。有人轻声回应（reply），有人急切促（urge），争论（quarrel）与辩论（dispute）也时有发生——或许因意见不合，或许因误解。抱怨（complain）虽能宣泄情绪，却不如直接沟通有效；自夸（boast）或许能一时得意，却难获真心认可。有时，一句提及（mention）便能化解矛盾，一声誓言（vow）可坚定彼此的信任。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-022-mention",
+                                                  "canonicalWord":  "mention",
+                                                  "word":  "mention",
+                                                  "phonetic":  "ˈmenʃn",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 提及",
+                                                  "meanings":  [
+                                                                   "提及"
+                                                               ],
+                                                  "englishContext":  "Sometimes, a simple mention can resolve conflicts, and a vow can strengthen mutual trust.",
+                                                  "chineseContext":  "言语与争执常伴随互动。有人轻声回应（reply），有人急切促（urge），争论（quarrel）与辩论（dispute）也时有发生——或许因意见不合，或许因误解。抱怨（complain）虽能宣泄情绪，却不如直接沟通有效；自夸（boast）或许能一时得意，却难获真心认可。有时，一句提及（mention）便能化解矛盾，一声誓言（vow）可坚定彼此的信任。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-023-vow",
+                                                  "canonicalWord":  "vow",
+                                                  "word":  "vow",
+                                                  "phonetic":  "vaʊ",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 誓约；发誓",
+                                                  "meanings":  [
+                                                                   "誓约",
+                                                                   "发誓"
+                                                               ],
+                                                  "englishContext":  "Sometimes, a simple mention can resolve conflicts, and a vow can strengthen mutual trust.",
+                                                  "chineseContext":  "言语与争执常伴随互动。有人轻声回应（reply），有人急切促（urge），争论（quarrel）与辩论（dispute）也时有发生——或许因意见不合，或许因误解。抱怨（complain）虽能宣泄情绪，却不如直接沟通有效；自夸（boast）或许能一时得意，却难获真心认可。有时，一句提及（mention）便能化解矛盾，一声誓言（vow）可坚定彼此的信任。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-024-support",
+                                                  "canonicalWord":  "support",
+                                                  "word":  "support",
+                                                  "phonetic":  "səˈpɔː t",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 支持；支撑",
+                                                  "meanings":  [
+                                                                   "支持",
+                                                                   "支撑"
+                                                               ],
+                                                  "englishContext":  "Support and survival depend on the power of interaction.",
+                                                  "chineseContext":  "支持（support）与生存（survive）离不开互动的力量。亲人的滋养（nourish）让成长更有力，朋友的扶持（support）助我们渡过难关。遭遇困境时，有人紧握（grasp）希望苏醒（revive），有人在他人帮助下幸存（survive）。吸气（inhale）与呼气（exhale）间，是生命的律动；触摸（touch）与鼓掌（clap）中，是情感的传递。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-025-nourish",
+                                                  "canonicalWord":  "nourish",
+                                                  "word":  "nourish",
+                                                  "phonetic":  "ˈnʌrɪʃ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 滋养，提供营养",
+                                                  "meanings":  [
+                                                                   "滋养，提供营养"
+                                                               ],
+                                                  "englishContext":  "The nourishment from relatives makes growth stronger, and the support from friends helps us get through difficulties.",
+                                                  "chineseContext":  "支持（support）与生存（survive）离不开互动的力量。亲人的滋养（nourish）让成长更有力，朋友的扶持（support）助我们渡过难关。遭遇困境时，有人紧握（grasp）希望苏醒（revive），有人在他人帮助下幸存（survive）。吸气（inhale）与呼气（exhale）间，是生命的律动；触摸（touch）与鼓掌（clap）中，是情感的传递。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-026-survive",
+                                                  "canonicalWord":  "survive",
+                                                  "word":  "survive",
+                                                  "phonetic":  "səˈvaɪv",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 幸存，生存",
+                                                  "meanings":  [
+                                                                   "幸存，生存"
+                                                               ],
+                                                  "englishContext":  "When in trouble, some grasp hope and revive, while others survive with the help of others.",
+                                                  "chineseContext":  "支持（support）与生存（survive）离不开互动的力量。亲人的滋养（nourish）让成长更有力，朋友的扶持（support）助我们渡过难关。遭遇困境时，有人紧握（grasp）希望苏醒（revive），有人在他人帮助下幸存（survive）。吸气（inhale）与呼气（exhale）间，是生命的律动；触摸（touch）与鼓掌（clap）中，是情感的传递。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-027-revive",
+                                                  "canonicalWord":  "revive",
+                                                  "word":  "revive",
+                                                  "phonetic":  "rɪˈvaɪv",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 苏醒，（使）复兴",
+                                                  "meanings":  [
+                                                                   "苏醒，（使）复兴"
+                                                               ],
+                                                  "englishContext":  "When in trouble, some grasp hope and revive, while others survive with the help of others.",
+                                                  "chineseContext":  "支持（support）与生存（survive）离不开互动的力量。亲人的滋养（nourish）让成长更有力，朋友的扶持（support）助我们渡过难关。遭遇困境时，有人紧握（grasp）希望苏醒（revive），有人在他人帮助下幸存（survive）。吸气（inhale）与呼气（exhale）间，是生命的律动；触摸（touch）与鼓掌（clap）中，是情感的传递。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-028-inhale",
+                                                  "canonicalWord":  "inhale",
+                                                  "word":  "inhale",
+                                                  "phonetic":  "ɪnˈheɪl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 吸气",
+                                                  "meanings":  [
+                                                                   "吸气"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "支持（support）与生存（survive）离不开互动的力量。亲人的滋养（nourish）让成长更有力，朋友的扶持（support）助我们渡过难关。遭遇困境时，有人紧握（grasp）希望苏醒（revive），有人在他人帮助下幸存（survive）。吸气（inhale）与呼气（exhale）间，是生命的律动；触摸（touch）与鼓掌（clap）中，是情感的传递。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-029-exhale",
+                                                  "canonicalWord":  "exhale",
+                                                  "word":  "exhale",
+                                                  "phonetic":  "eksˈheɪl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 呼气",
+                                                  "meanings":  [
+                                                                   "呼气"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "支持（support）与生存（survive）离不开互动的力量。亲人的滋养（nourish）让成长更有力，朋友的扶持（support）助我们渡过难关。遭遇困境时，有人紧握（grasp）希望苏醒（revive），有人在他人帮助下幸存（survive）。吸气（inhale）与呼气（exhale）间，是生命的律动；触摸（touch）与鼓掌（clap）中，是情感的传递。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-030-touch",
+                                                  "canonicalWord":  "touch",
+                                                  "word":  "touch",
+                                                  "phonetic":  "tʌtʃ",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 触摸；触觉",
+                                                  "meanings":  [
+                                                                   "触摸",
+                                                                   "触觉"
+                                                               ],
+                                                  "englishContext":  "Between inhaling and exhaling is the rhythm of life; in touching and clapping is the transmission of emotions.",
+                                                  "chineseContext":  "支持（support）与生存（survive）离不开互动的力量。亲人的滋养（nourish）让成长更有力，朋友的扶持（support）助我们渡过难关。遭遇困境时，有人紧握（grasp）希望苏醒（revive），有人在他人帮助下幸存（survive）。吸气（inhale）与呼气（exhale）间，是生命的律动；触摸（touch）与鼓掌（clap）中，是情感的传递。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-031-clap",
+                                                  "canonicalWord":  "clap",
+                                                  "word":  "clap",
+                                                  "phonetic":  "klæp",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 鼓掌；拍手",
+                                                  "meanings":  [
+                                                                   "鼓掌",
+                                                                   "拍手"
+                                                               ],
+                                                  "englishContext":  "Between inhaling and exhaling is the rhythm of life; in touching and clapping is the transmission of emotions.",
+                                                  "chineseContext":  "支持（support）与生存（survive）离不开互动的力量。亲人的滋养（nourish）让成长更有力，朋友的扶持（support）助我们渡过难关。遭遇困境时，有人紧握（grasp）希望苏醒（revive），有人在他人帮助下幸存（survive）。吸气（inhale）与呼气（exhale）间，是生命的律动；触摸（touch）与鼓掌（clap）中，是情感的传递。"
+                                              },
+                                              {
+                                                  "id":  "source-day-51-032-grasp",
+                                                  "canonicalWord":  "grasp",
+                                                  "word":  "grasp",
+                                                  "phonetic":  "ɡrɑː sp",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 抓牢，完全理解",
+                                                  "meanings":  [
+                                                                   "抓牢，完全理解"
+                                                               ],
+                                                  "englishContext":  "When in trouble, some grasp hope and revive, while others survive with the help of others.",
+                                                  "chineseContext":  "支持（support）与生存（survive）离不开互动的力量。亲人的滋养（nourish）让成长更有力，朋友的扶持（support）助我们渡过难关。遭遇困境时，有人紧握（grasp）希望苏醒（revive），有人在他人帮助下幸存（survive）。吸气（inhale）与呼气（exhale）间，是生命的律动；触摸（touch）与鼓掌（clap）中，是情感的传递。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

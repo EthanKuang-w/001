@@ -1,0 +1,1343 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  15,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-43",
+                           "originalDay":  43,
+                           "title":  "规则与公正",
+                           "category":  "法规",
+                           "chineseArticle":  [
+                                                  "社会的有序运行，离不开各类规则的支撑。从国家间的条约（treaty）到人际间的协定 （agreement），从官方的规定（regulation）到群体的规范（norm），这些约定共同构成了秩序的骨架。法律（law）是最具刚性的规则，合法的（legal）行为边界由此划定——什么可为，什么不可为，规则中早有明确定义。",
+                                                  "规则的制定需严谨。立法者通过颁布（enact）确立法律，通过立法（legislate）完善体系，官方的（official）条文将规则转化为可执行的细则。标准（standard）与准则（criteria）是判断的依据，基准（benchmark）标示着合理的尺度，小到一项条款（item），大到宪章（charter），皆需细致考量。",
+                                                  "规则的执行需合力。合作（cooperate）与协作（collaborate）让多方力量协同，强制执行（enforce）确保规则落地。法定的（mandatory）义务与责任（obligation）推动人们遵守，若有人违约 （default）或拒绝（reject）约束，限制（constraint）便会生效：或被起诉（sue），或遭检举（prosecute），法院（court）成为裁决场所，申诉（appeal）权为公正兜底。",
+                                                  "公平是规则的核心。公平的（fair）与公正的（just）是底线，公平（equity）追求实质平等，偏见（prejudice）与歧视（discrimination）则被摒弃。争议出现时，调解（mediate）、调查 （investigate）、目击（witness）能还原真相，合理的（reasonable）判断与辩护（justify）让裁决经得起检验。",
+                                                  "规则亦需应变。有争议的（controversial）议题推动规则迭代，抱怨（complain）为改进提供线索。协调（coordinate）分歧，允许（permit）与准许（allow）必要的弹性，这不是松弛，而是让规则更贴合现实。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The orderly operation of society cannot do without the support of various rules. From international treaties to interpersonal agreements, from official regulations to group norms, these conventions together form the framework of order. Law is the most rigid rule, which defines the boundaries of legal behavior—what can be done and what cannot be done are clearly stated in the rules.",
+                                                  "The formulation of rules requires rigor. Legislators establish laws through enactment and improve the system through legislation. Official provisions transform rules into enforceable details. Standards and criteria are the basis for judgment, and benchmarks mark a reasonable measure. Everything, from a small item to a large charter, needs careful consideration.",
+                                                  "The enforcement of rules requires joint efforts. Cooperation and collaboration enable multiple forces to work together, and enforcement ensures that rules are put into practice. Mandatory obligations and responsibilities drive people to comply. If someone defaults or rejects constraints, constraints will take effect: they may be sued or prosecuted. Courts serve as places for adjudication, and the right to appeal ensures fairness.",
+                                                  "Fairness is the core of rules. Fair and just are the bottom lines. Equity pursues substantive equality, while prejudice and discrimination are rejected. When disputes arise, mediation, investigation, and witness accounts can restore the truth. Reasonable judgments and justifications make rulings stand the test.",
+                                                  "Rules also need to adapt to changes. Controversial issues promote the iteration of rules, and complaints provide clues for improvement. Coordinating differences and permitting necessary flexibility is not relaxation, but making rules more in line with reality."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-43-001-law",
+                                                  "canonicalWord":  "law",
+                                                  "word":  "law",
+                                                  "phonetic":  "lɔː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 法律",
+                                                  "meanings":  [
+                                                                   "法律"
+                                                               ],
+                                                  "englishContext":  "Law is the most rigid rule, which defines the boundaries of legal behavior—what can be done and what cannot be done are clearly stated in the rules.",
+                                                  "chineseContext":  "社会的有序运行，离不开各类规则的支撑。从国家间的条约（treaty）到人际间的协定 （agreement），从官方的规定（regulation）到群体的规范（norm），这些约定共同构成了秩序的骨架。法律（law）是最具刚性的规则，合法的（legal）行为边界由此划定——什么可为，什么不可为，规则中早有明确定义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-002-legal",
+                                                  "canonicalWord":  "legal",
+                                                  "word":  "legal",
+                                                  "phonetic":  "ˈliː ɡl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 法律的；合法的",
+                                                  "meanings":  [
+                                                                   "法律的",
+                                                                   "合法的"
+                                                               ],
+                                                  "englishContext":  "Law is the most rigid rule, which defines the boundaries of legal behavior—what can be done and what cannot be done are clearly stated in the rules.",
+                                                  "chineseContext":  "社会的有序运行，离不开各类规则的支撑。从国家间的条约（treaty）到人际间的协定 （agreement），从官方的规定（regulation）到群体的规范（norm），这些约定共同构成了秩序的骨架。法律（law）是最具刚性的规则，合法的（legal）行为边界由此划定——什么可为，什么不可为，规则中早有明确定义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-003-regulation",
+                                                  "canonicalWord":  "regulation",
+                                                  "word":  "regulation",
+                                                  "phonetic":  "ˌreɡjuˈleɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 规则；规定",
+                                                  "meanings":  [
+                                                                   "规则",
+                                                                   "规定"
+                                                               ],
+                                                  "englishContext":  "From international treaties to interpersonal agreements, from official regulations to group norms, these conventions together form the framework of order.",
+                                                  "chineseContext":  "社会的有序运行，离不开各类规则的支撑。从国家间的条约（treaty）到人际间的协定 （agreement），从官方的规定（regulation）到群体的规范（norm），这些约定共同构成了秩序的骨架。法律（law）是最具刚性的规则，合法的（legal）行为边界由此划定——什么可为，什么不可为，规则中早有明确定义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-004-treaty",
+                                                  "canonicalWord":  "treaty",
+                                                  "word":  "treaty",
+                                                  "phonetic":  "ˈtriː ti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 条约；协议",
+                                                  "meanings":  [
+                                                                   "条约",
+                                                                   "协议"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "社会的有序运行，离不开各类规则的支撑。从国家间的条约（treaty）到人际间的协定 （agreement），从官方的规定（regulation）到群体的规范（norm），这些约定共同构成了秩序的骨架。法律（law）是最具刚性的规则，合法的（legal）行为边界由此划定——什么可为，什么不可为，规则中早有明确定义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-005-agreement",
+                                                  "canonicalWord":  "agreement",
+                                                  "word":  "agreement",
+                                                  "phonetic":  "əˈɡriː mənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 协定；同意",
+                                                  "meanings":  [
+                                                                   "协定",
+                                                                   "同意"
+                                                               ],
+                                                  "englishContext":  "From international treaties to interpersonal agreements, from official regulations to group norms, these conventions together form the framework of order.",
+                                                  "chineseContext":  "社会的有序运行，离不开各类规则的支撑。从国家间的条约（treaty）到人际间的协定 （agreement），从官方的规定（regulation）到群体的规范（norm），这些约定共同构成了秩序的骨架。法律（law）是最具刚性的规则，合法的（legal）行为边界由此划定——什么可为，什么不可为，规则中早有明确定义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-006-enforce",
+                                                  "canonicalWord":  "enforce",
+                                                  "word":  "enforce",
+                                                  "phonetic":  "ɪnˈfɔː s",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 强制执行",
+                                                  "meanings":  [
+                                                                   "强制执行"
+                                                               ],
+                                                  "englishContext":  "Official provisions transform rules into enforceable details.",
+                                                  "chineseContext":  "规则的执行需合力。合作（cooperate）与协作（collaborate）让多方力量协同，强制执行（enforce）确保规则落地。法定的（mandatory）义务与责任（obligation）推动人们遵守，若有人违约 （default）或拒绝（reject）约束，限制（constraint）便会生效：或被起诉（sue），或遭检举（prosecute），法院（court）成为裁决场所，申诉（appeal）权为公正兜底。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-007-court",
+                                                  "canonicalWord":  "court",
+                                                  "word":  "court",
+                                                  "phonetic":  "kɔː t",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 法院",
+                                                  "meanings":  [
+                                                                   "法院"
+                                                               ],
+                                                  "englishContext":  "Courts serve as places for adjudication, and the right to appeal ensures fairness.",
+                                                  "chineseContext":  "规则的执行需合力。合作（cooperate）与协作（collaborate）让多方力量协同，强制执行（enforce）确保规则落地。法定的（mandatory）义务与责任（obligation）推动人们遵守，若有人违约 （default）或拒绝（reject）约束，限制（constraint）便会生效：或被起诉（sue），或遭检举（prosecute），法院（court）成为裁决场所，申诉（appeal）权为公正兜底。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-008-sue",
+                                                  "canonicalWord":  "sue",
+                                                  "word":  "sue",
+                                                  "phonetic":  "suː",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 控告；起诉",
+                                                  "meanings":  [
+                                                                   "控告",
+                                                                   "起诉"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "规则的执行需合力。合作（cooperate）与协作（collaborate）让多方力量协同，强制执行（enforce）确保规则落地。法定的（mandatory）义务与责任（obligation）推动人们遵守，若有人违约 （default）或拒绝（reject）约束，限制（constraint）便会生效：或被起诉（sue），或遭检举（prosecute），法院（court）成为裁决场所，申诉（appeal）权为公正兜底。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-009-prosecute",
+                                                  "canonicalWord":  "prosecute",
+                                                  "word":  "prosecute",
+                                                  "phonetic":  "ˈprɒsɪkjuː t",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 检举；起诉",
+                                                  "meanings":  [
+                                                                   "检举",
+                                                                   "起诉"
+                                                               ],
+                                                  "englishContext":  "If someone defaults or rejects constraints, constraints will take effect: they may be sued or prosecuted.",
+                                                  "chineseContext":  "规则的执行需合力。合作（cooperate）与协作（collaborate）让多方力量协同，强制执行（enforce）确保规则落地。法定的（mandatory）义务与责任（obligation）推动人们遵守，若有人违约 （default）或拒绝（reject）约束，限制（constraint）便会生效：或被起诉（sue），或遭检举（prosecute），法院（court）成为裁决场所，申诉（appeal）权为公正兜底。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-010-appeal",
+                                                  "canonicalWord":  "appeal",
+                                                  "word":  "appeal",
+                                                  "phonetic":  "əˈpiː l",
+                                                  "partOfSpeech":  "v./n.",
+                                                  "definition":  "v./n. 申诉；呼吁",
+                                                  "meanings":  [
+                                                                   "申诉",
+                                                                   "呼吁"
+                                                               ],
+                                                  "englishContext":  "Courts serve as places for adjudication, and the right to appeal ensures fairness.",
+                                                  "chineseContext":  "规则的执行需合力。合作（cooperate）与协作（collaborate）让多方力量协同，强制执行（enforce）确保规则落地。法定的（mandatory）义务与责任（obligation）推动人们遵守，若有人违约 （default）或拒绝（reject）约束，限制（constraint）便会生效：或被起诉（sue），或遭检举（prosecute），法院（court）成为裁决场所，申诉（appeal）权为公正兜底。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-011-mediate",
+                                                  "canonicalWord":  "mediate",
+                                                  "word":  "mediate",
+                                                  "phonetic":  "ˈmiː dieɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 斡旋；调解",
+                                                  "meanings":  [
+                                                                   "斡旋",
+                                                                   "调解"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "公平是规则的核心。公平的（fair）与公正的（just）是底线，公平（equity）追求实质平等，偏见（prejudice）与歧视（discrimination）则被摒弃。争议出现时，调解（mediate）、调查 （investigate）、目击（witness）能还原真相，合理的（reasonable）判断与辩护（justify）让裁决经得起检验。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-012-enact",
+                                                  "canonicalWord":  "enact",
+                                                  "word":  "enact",
+                                                  "phonetic":  "ɪˈnækt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 通过（法律）",
+                                                  "meanings":  [
+                                                                   "通过（法律）"
+                                                               ],
+                                                  "englishContext":  "Legislators establish laws through enactment and improve the system through legislation.",
+                                                  "chineseContext":  "规则的制定需严谨。立法者通过颁布（enact）确立法律，通过立法（legislate）完善体系，官方的（official）条文将规则转化为可执行的细则。标准（standard）与准则（criteria）是判断的依据，基准（benchmark）标示着合理的尺度，小到一项条款（item），大到宪章（charter），皆需细致考量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-013-legislate",
+                                                  "canonicalWord":  "legislate",
+                                                  "word":  "legislate",
+                                                  "phonetic":  "ˈledʒɪsleɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 立法",
+                                                  "meanings":  [
+                                                                   "立法"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "规则的制定需严谨。立法者通过颁布（enact）确立法律，通过立法（legislate）完善体系，官方的（official）条文将规则转化为可执行的细则。标准（standard）与准则（criteria）是判断的依据，基准（benchmark）标示着合理的尺度，小到一项条款（item），大到宪章（charter），皆需细致考量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-014-official",
+                                                  "canonicalWord":  "official",
+                                                  "word":  "official",
+                                                  "phonetic":  "əˈfɪʃl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 官方的；正式的",
+                                                  "meanings":  [
+                                                                   "官方的",
+                                                                   "正式的"
+                                                               ],
+                                                  "englishContext":  "From international treaties to interpersonal agreements, from official regulations to group norms, these conventions together form the framework of order.",
+                                                  "chineseContext":  "规则的制定需严谨。立法者通过颁布（enact）确立法律，通过立法（legislate）完善体系，官方的（official）条文将规则转化为可执行的细则。标准（standard）与准则（criteria）是判断的依据，基准（benchmark）标示着合理的尺度，小到一项条款（item），大到宪章（charter），皆需细致考量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-015-mandatory",
+                                                  "canonicalWord":  "mandatory",
+                                                  "word":  "mandatory",
+                                                  "phonetic":  "ˈmændətri",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 法定的；强制的",
+                                                  "meanings":  [
+                                                                   "法定的",
+                                                                   "强制的"
+                                                               ],
+                                                  "englishContext":  "Mandatory obligations and responsibilities drive people to comply.",
+                                                  "chineseContext":  "规则的执行需合力。合作（cooperate）与协作（collaborate）让多方力量协同，强制执行（enforce）确保规则落地。法定的（mandatory）义务与责任（obligation）推动人们遵守，若有人违约 （default）或拒绝（reject）约束，限制（constraint）便会生效：或被起诉（sue），或遭检举（prosecute），法院（court）成为裁决场所，申诉（appeal）权为公正兜底。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-016-obligation",
+                                                  "canonicalWord":  "obligation",
+                                                  "word":  "obligation",
+                                                  "phonetic":  "ˌɒblɪˈɡeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 义务；责任",
+                                                  "meanings":  [
+                                                                   "义务",
+                                                                   "责任"
+                                                               ],
+                                                  "englishContext":  "Mandatory obligations and responsibilities drive people to comply.",
+                                                  "chineseContext":  "规则的执行需合力。合作（cooperate）与协作（collaborate）让多方力量协同，强制执行（enforce）确保规则落地。法定的（mandatory）义务与责任（obligation）推动人们遵守，若有人违约 （default）或拒绝（reject）约束，限制（constraint）便会生效：或被起诉（sue），或遭检举（prosecute），法院（court）成为裁决场所，申诉（appeal）权为公正兜底。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-017-default",
+                                                  "canonicalWord":  "default",
+                                                  "word":  "default",
+                                                  "phonetic":  "dɪˈfɔː lt",
+                                                  "partOfSpeech":  "v./n.",
+                                                  "definition":  "v./n. 违约；不履行",
+                                                  "meanings":  [
+                                                                   "违约",
+                                                                   "不履行"
+                                                               ],
+                                                  "englishContext":  "If someone defaults or rejects constraints, constraints will take effect: they may be sued or prosecuted.",
+                                                  "chineseContext":  "规则的执行需合力。合作（cooperate）与协作（collaborate）让多方力量协同，强制执行（enforce）确保规则落地。法定的（mandatory）义务与责任（obligation）推动人们遵守，若有人违约 （default）或拒绝（reject）约束，限制（constraint）便会生效：或被起诉（sue），或遭检举（prosecute），法院（court）成为裁决场所，申诉（appeal）权为公正兜底。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-018-reject",
+                                                  "canonicalWord":  "reject",
+                                                  "word":  "reject",
+                                                  "phonetic":  "rɪˈdʒekt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 拒绝接受",
+                                                  "meanings":  [
+                                                                   "拒绝接受"
+                                                               ],
+                                                  "englishContext":  "If someone defaults or rejects constraints, constraints will take effect: they may be sued or prosecuted.",
+                                                  "chineseContext":  "规则的执行需合力。合作（cooperate）与协作（collaborate）让多方力量协同，强制执行（enforce）确保规则落地。法定的（mandatory）义务与责任（obligation）推动人们遵守，若有人违约 （default）或拒绝（reject）约束，限制（constraint）便会生效：或被起诉（sue），或遭检举（prosecute），法院（court）成为裁决场所，申诉（appeal）权为公正兜底。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-019-constraint",
+                                                  "canonicalWord":  "constraint",
+                                                  "word":  "constraint",
+                                                  "phonetic":  "kənˈstreɪnt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 约束；限制",
+                                                  "meanings":  [
+                                                                   "约束",
+                                                                   "限制"
+                                                               ],
+                                                  "englishContext":  "If someone defaults or rejects constraints, constraints will take effect: they may be sued or prosecuted.",
+                                                  "chineseContext":  "规则的执行需合力。合作（cooperate）与协作（collaborate）让多方力量协同，强制执行（enforce）确保规则落地。法定的（mandatory）义务与责任（obligation）推动人们遵守，若有人违约 （default）或拒绝（reject）约束，限制（constraint）便会生效：或被起诉（sue），或遭检举（prosecute），法院（court）成为裁决场所，申诉（appeal）权为公正兜底。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-020-fair",
+                                                  "canonicalWord":  "fair",
+                                                  "word":  "fair",
+                                                  "phonetic":  "feə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 公平的；公正的",
+                                                  "meanings":  [
+                                                                   "公平的",
+                                                                   "公正的"
+                                                               ],
+                                                  "englishContext":  "Fair and just are the bottom lines.",
+                                                  "chineseContext":  "公平是规则的核心。公平的（fair）与公正的（just）是底线，公平（equity）追求实质平等，偏见（prejudice）与歧视（discrimination）则被摒弃。争议出现时，调解（mediate）、调查 （investigate）、目击（witness）能还原真相，合理的（reasonable）判断与辩护（justify）让裁决经得起检验。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-021-just",
+                                                  "canonicalWord":  "just",
+                                                  "word":  "just",
+                                                  "phonetic":  "dʒʌst",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 公正的；正义的",
+                                                  "meanings":  [
+                                                                   "公正的",
+                                                                   "正义的"
+                                                               ],
+                                                  "englishContext":  "Fair and just are the bottom lines.",
+                                                  "chineseContext":  "公平是规则的核心。公平的（fair）与公正的（just）是底线，公平（equity）追求实质平等，偏见（prejudice）与歧视（discrimination）则被摒弃。争议出现时，调解（mediate）、调查 （investigate）、目击（witness）能还原真相，合理的（reasonable）判断与辩护（justify）让裁决经得起检验。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-022-equity",
+                                                  "canonicalWord":  "equity",
+                                                  "word":  "equity",
+                                                  "phonetic":  "ˈekwəti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 公平",
+                                                  "meanings":  [
+                                                                   "公平"
+                                                               ],
+                                                  "englishContext":  "Equity pursues substantive equality, while prejudice and discrimination are rejected.",
+                                                  "chineseContext":  "公平是规则的核心。公平的（fair）与公正的（just）是底线，公平（equity）追求实质平等，偏见（prejudice）与歧视（discrimination）则被摒弃。争议出现时，调解（mediate）、调查 （investigate）、目击（witness）能还原真相，合理的（reasonable）判断与辩护（justify）让裁决经得起检验。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-023-prejudice",
+                                                  "canonicalWord":  "prejudice",
+                                                  "word":  "prejudice",
+                                                  "phonetic":  "ˈpredʒudɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 偏见；成见",
+                                                  "meanings":  [
+                                                                   "偏见",
+                                                                   "成见"
+                                                               ],
+                                                  "englishContext":  "Equity pursues substantive equality, while prejudice and discrimination are rejected.",
+                                                  "chineseContext":  "公平是规则的核心。公平的（fair）与公正的（just）是底线，公平（equity）追求实质平等，偏见（prejudice）与歧视（discrimination）则被摒弃。争议出现时，调解（mediate）、调查 （investigate）、目击（witness）能还原真相，合理的（reasonable）判断与辩护（justify）让裁决经得起检验。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-024-discrimination",
+                                                  "canonicalWord":  "discrimination",
+                                                  "word":  "discrimination",
+                                                  "phonetic":  "dɪˌskrɪmɪˈneɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 歧视",
+                                                  "meanings":  [
+                                                                   "歧视"
+                                                               ],
+                                                  "englishContext":  "Equity pursues substantive equality, while prejudice and discrimination are rejected.",
+                                                  "chineseContext":  "公平是规则的核心。公平的（fair）与公正的（just）是底线，公平（equity）追求实质平等，偏见（prejudice）与歧视（discrimination）则被摒弃。争议出现时，调解（mediate）、调查 （investigate）、目击（witness）能还原真相，合理的（reasonable）判断与辩护（justify）让裁决经得起检验。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-025-cooperate",
+                                                  "canonicalWord":  "cooperate",
+                                                  "word":  "cooperate",
+                                                  "phonetic":  "kəʊˈɒpəreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 合作；协作",
+                                                  "meanings":  [
+                                                                   "合作",
+                                                                   "协作"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "规则的执行需合力。合作（cooperate）与协作（collaborate）让多方力量协同，强制执行（enforce）确保规则落地。法定的（mandatory）义务与责任（obligation）推动人们遵守，若有人违约 （default）或拒绝（reject）约束，限制（constraint）便会生效：或被起诉（sue），或遭检举（prosecute），法院（court）成为裁决场所，申诉（appeal）权为公正兜底。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-026-collaborate",
+                                                  "canonicalWord":  "collaborate",
+                                                  "word":  "collaborate",
+                                                  "phonetic":  "kəˈlæbəreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 合作",
+                                                  "meanings":  [
+                                                                   "合作"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "规则的执行需合力。合作（cooperate）与协作（collaborate）让多方力量协同，强制执行（enforce）确保规则落地。法定的（mandatory）义务与责任（obligation）推动人们遵守，若有人违约 （default）或拒绝（reject）约束，限制（constraint）便会生效：或被起诉（sue），或遭检举（prosecute），法院（court）成为裁决场所，申诉（appeal）权为公正兜底。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-027-coordinate",
+                                                  "canonicalWord":  "coordinate",
+                                                  "word":  "coordinate",
+                                                  "phonetic":  "kəʊˈɔː dɪneɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 调和；协调",
+                                                  "meanings":  [
+                                                                   "调和",
+                                                                   "协调"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "规则亦需应变。有争议的（controversial）议题推动规则迭代，抱怨（complain）为改进提供线索。协调（coordinate）分歧，允许（permit）与准许（allow）必要的弹性，这不是松弛，而是让规则更贴合现实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-028-permit",
+                                                  "canonicalWord":  "permit",
+                                                  "word":  "permit",
+                                                  "phonetic":  "pəˈmɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 允许；准许",
+                                                  "meanings":  [
+                                                                   "允许",
+                                                                   "准许"
+                                                               ],
+                                                  "englishContext":  "Coordinating differences and permitting necessary flexibility is not relaxation, but making rules more in line with reality.",
+                                                  "chineseContext":  "规则亦需应变。有争议的（controversial）议题推动规则迭代，抱怨（complain）为改进提供线索。协调（coordinate）分歧，允许（permit）与准许（allow）必要的弹性，这不是松弛，而是让规则更贴合现实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-029-allow",
+                                                  "canonicalWord":  "allow",
+                                                  "word":  "allow",
+                                                  "phonetic":  "əˈlaʊ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 允许；准许",
+                                                  "meanings":  [
+                                                                   "允许",
+                                                                   "准许"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "规则亦需应变。有争议的（controversial）议题推动规则迭代，抱怨（complain）为改进提供线索。协调（coordinate）分歧，允许（permit）与准许（allow）必要的弹性，这不是松弛，而是让规则更贴合现实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-030-investigate",
+                                                  "canonicalWord":  "investigate",
+                                                  "word":  "investigate",
+                                                  "phonetic":  "ɪnˈvestɪɡeɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 调查",
+                                                  "meanings":  [
+                                                                   "调查"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "公平是规则的核心。公平的（fair）与公正的（just）是底线，公平（equity）追求实质平等，偏见（prejudice）与歧视（discrimination）则被摒弃。争议出现时，调解（mediate）、调查 （investigate）、目击（witness）能还原真相，合理的（reasonable）判断与辩护（justify）让裁决经得起检验。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-031-witness",
+                                                  "canonicalWord":  "witness",
+                                                  "word":  "witness",
+                                                  "phonetic":  "ˈwɪtnəs",
+                                                  "partOfSpeech":  "n./v.",
+                                                  "definition":  "n./v. 目击者；目击",
+                                                  "meanings":  [
+                                                                   "目击者",
+                                                                   "目击"
+                                                               ],
+                                                  "englishContext":  "When disputes arise, mediation, investigation, and witness accounts can restore the truth.",
+                                                  "chineseContext":  "公平是规则的核心。公平的（fair）与公正的（just）是底线，公平（equity）追求实质平等，偏见（prejudice）与歧视（discrimination）则被摒弃。争议出现时，调解（mediate）、调查 （investigate）、目击（witness）能还原真相，合理的（reasonable）判断与辩护（justify）让裁决经得起检验。"
+                                              },
+                                              {
+                                                  "id":  "source-day-43-032-reasonable",
+                                                  "canonicalWord":  "reasonable",
+                                                  "word":  "reasonable",
+                                                  "phonetic":  "ˈriː znəbl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 合理的；理智的",
+                                                  "meanings":  [
+                                                                   "合理的",
+                                                                   "理智的"
+                                                               ],
+                                                  "englishContext":  "Standards and criteria are the basis for judgment, and benchmarks mark a reasonable measure.",
+                                                  "chineseContext":  "公平是规则的核心。公平的（fair）与公正的（just）是底线，公平（equity）追求实质平等，偏见（prejudice）与歧视（discrimination）则被摒弃。争议出现时，调解（mediate）、调查 （investigate）、目击（witness）能还原真相，合理的（reasonable）判断与辩护（justify）让裁决经得起检验。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-44",
+                           "originalDay":  44,
+                           "title":  "法律体系",
+                           "category":  "法规",
+                           "chineseArticle":  [
+                                                  "法律体系是社会运行的核心框架。立法（legislate）机构通过（enact）法律（law），将公平 （equity）与正义（just）作为基本准则（criteria），经官方（official）批准（sanction）后成为全社会的行为规范（norm）。合法（legal）的行为受法律保护，而违法（illegal）行为则会受到约束（constraint），这是维护社会秩序的基准（benchmark）。",
+                                                  "国际层面，各国通过条约（treaty）和协议（agreement）协调（coordinate）关系，议定书 （protocol）则进一步细化合作标准（standard）。参与方有义务（obligation）履行（perform）约定，若违约（default），可能面临制裁（sanction）。合作（cooperate）与协作（collaborate）是达成共识的关键，任何一方的拒绝（reject）都可能引发争议（controversy）。",
+                                                  "司法系统保障法律执行（enforce）。法院（court）负责审理案件，检察官（prosecute）检举违法者，受损方可起诉（sue）或控告（accuse）侵权行为。法官需秉持公正（fair），依据合理（reasonable）的证据作出判决，杜绝偏见（prejudice）与歧视（discrimination）。当事人对判决不满可申诉（appeal），也可请求第三方斡旋（mediate）。",
+                                                  "社会生活中，规则（regulation）无处不在。从必须遵守的法定（mandatory）条款，到约定俗成的礼仪，都在引导人们的行为。面对不公，可呼吁（appeal）正义、谴责（condemn）错误；遇到纠纷，应理性沟通而非抱怨（complain）或低语（whisper）指责。沉默（silent）有时是尊重，但维护权益更需合理表达诉求（plea）。",
+                                                  "法律与道德共同构成社会的平衡机制，遵守规则、履行义务，才能让公平正义成为现实。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The legal system is the core framework for the operation of society. Legislative bodies enact laws, taking equity and justice as basic criteria, which, after official sanction, become norms of conduct for the whole society. Legal acts are protected by law, while illegal acts are subject to constraints—this is the benchmark for maintaining social order.",
+                                                  "At the international level, countries coordinate relations through treaties and agreements, and protocols further refine cooperation standards. Participants have the obligation to perform their commitments; if they default, they may face sanctions. Cooperation and collaboration are key to reaching consensus, and rejection by any party may lead to controversy.",
+                                                  "The judicial system ensures the enforcement of laws. Courts are responsible for hearing cases, prosecutors prosecute lawbreakers, and injured parties can sue or accuse others of infringement. Judges must uphold fairness, make judgments based on reasonable evidence, and eliminate prejudice and discrimination. If a party is dissatisfied with the judgment, they can appeal or request a third party to mediate.",
+                                                  "In social life, regulations are everywhere. From mandatory clauses that must be observed to established etiquette, all guide people\u0027s behavior. In the face of injustice, one can appeal for justice and condemn wrongdoings; when encountering disputes, one should communicate rationally rather than complain or whisper accusations. Silence is sometimes a form of respect, but safeguarding rights requires expressing appeals reasonably.",
+                                                  "Laws and morality together form the balance mechanism of society. Only by abiding by rules and fulfilling obligations can fairness and justice become a reality."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-44-001-sanction",
+                                                  "canonicalWord":  "sanction",
+                                                  "word":  "sanction",
+                                                  "phonetic":  "ˈsæŋkʃn",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 批准；对……实施制裁",
+                                                  "meanings":  [
+                                                                   "批准",
+                                                                   "对……实施制裁"
+                                                               ],
+                                                  "englishContext":  "Legislative bodies enact laws, taking equity and justice as basic criteria, which, after official sanction, become norms of conduct for the whole society.",
+                                                  "chineseContext":  "法律体系是社会运行的核心框架。立法（legislate）机构通过（enact）法律（law），将公平 （equity）与正义（just）作为基本准则（criteria），经官方（official）批准（sanction）后成为全社会的行为规范（norm）。合法（legal）的行为受法律保护，而违法（illegal）行为则会受到约束（constraint），这是维护社会秩序的基准（benchmark）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-002-coordinate",
+                                                  "canonicalWord":  "coordinate",
+                                                  "word":  "coordinate",
+                                                  "phonetic":  "kəʊˈɔː dɪneɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 调和，协调",
+                                                  "meanings":  [
+                                                                   "调和，协调"
+                                                               ],
+                                                  "englishContext":  "At the international level, countries coordinate relations through treaties and agreements, and protocols further refine cooperation standards.",
+                                                  "chineseContext":  "国际层面，各国通过条约（treaty）和协议（agreement）协调（coordinate）关系，议定书 （protocol）则进一步细化合作标准（standard）。参与方有义务（obligation）履行（perform）约定，若违约（default），可能面临制裁（sanction）。合作（cooperate）与协作（collaborate）是达成共识的关键，任何一方的拒绝（reject）都可能引发争议（controversy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-003-cooperate",
+                                                  "canonicalWord":  "cooperate",
+                                                  "word":  "cooperate",
+                                                  "phonetic":  "kəʊˈɒpəreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 合作，协作",
+                                                  "meanings":  [
+                                                                   "合作，协作"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "国际层面，各国通过条约（treaty）和协议（agreement）协调（coordinate）关系，议定书 （protocol）则进一步细化合作标准（standard）。参与方有义务（obligation）履行（perform）约定，若违约（default），可能面临制裁（sanction）。合作（cooperate）与协作（collaborate）是达成共识的关键，任何一方的拒绝（reject）都可能引发争议（controversy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-004-collaborate",
+                                                  "canonicalWord":  "collaborate",
+                                                  "word":  "collaborate",
+                                                  "phonetic":  "kəˈlæbəreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 合作",
+                                                  "meanings":  [
+                                                                   "合作"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "国际层面，各国通过条约（treaty）和协议（agreement）协调（coordinate）关系，议定书 （protocol）则进一步细化合作标准（standard）。参与方有义务（obligation）履行（perform）约定，若违约（default），可能面临制裁（sanction）。合作（cooperate）与协作（collaborate）是达成共识的关键，任何一方的拒绝（reject）都可能引发争议（controversy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-005-law",
+                                                  "canonicalWord":  "law",
+                                                  "word":  "law",
+                                                  "phonetic":  "lɔː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 法律；规律",
+                                                  "meanings":  [
+                                                                   "法律",
+                                                                   "规律"
+                                                               ],
+                                                  "englishContext":  "Legal acts are protected by law, while illegal acts are subject to constraints—this is the benchmark for maintaining social order.",
+                                                  "chineseContext":  "法律体系是社会运行的核心框架。立法（legislate）机构通过（enact）法律（law），将公平 （equity）与正义（just）作为基本准则（criteria），经官方（official）批准（sanction）后成为全社会的行为规范（norm）。合法（legal）的行为受法律保护，而违法（illegal）行为则会受到约束（constraint），这是维护社会秩序的基准（benchmark）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-006-legal",
+                                                  "canonicalWord":  "legal",
+                                                  "word":  "legal",
+                                                  "phonetic":  "ˈliː ɡl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 法律的；合法的",
+                                                  "meanings":  [
+                                                                   "法律的",
+                                                                   "合法的"
+                                                               ],
+                                                  "englishContext":  "The legal system is the core framework for the operation of society.",
+                                                  "chineseContext":  "法律体系是社会运行的核心框架。立法（legislate）机构通过（enact）法律（law），将公平 （equity）与正义（just）作为基本准则（criteria），经官方（official）批准（sanction）后成为全社会的行为规范（norm）。合法（legal）的行为受法律保护，而违法（illegal）行为则会受到约束（constraint），这是维护社会秩序的基准（benchmark）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-007-regulation",
+                                                  "canonicalWord":  "regulation",
+                                                  "word":  "regulation",
+                                                  "phonetic":  "ˌreɡjuˈleɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 规则；规定",
+                                                  "meanings":  [
+                                                                   "规则",
+                                                                   "规定"
+                                                               ],
+                                                  "englishContext":  "In social life, regulations are everywhere.",
+                                                  "chineseContext":  "社会生活中，规则（regulation）无处不在。从必须遵守的法定（mandatory）条款，到约定俗成的礼仪，都在引导人们的行为。面对不公，可呼吁（appeal）正义、谴责（condemn）错误；遇到纠纷，应理性沟通而非抱怨（complain）或低语（whisper）指责。沉默（silent）有时是尊重，但维护权益更需合理表达诉求（plea）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-008-treaty",
+                                                  "canonicalWord":  "treaty",
+                                                  "word":  "treaty",
+                                                  "phonetic":  "ˈtriː ti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 条约，协议",
+                                                  "meanings":  [
+                                                                   "条约，协议"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "国际层面，各国通过条约（treaty）和协议（agreement）协调（coordinate）关系，议定书 （protocol）则进一步细化合作标准（standard）。参与方有义务（obligation）履行（perform）约定，若违约（default），可能面临制裁（sanction）。合作（cooperate）与协作（collaborate）是达成共识的关键，任何一方的拒绝（reject）都可能引发争议（controversy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-009-agreement",
+                                                  "canonicalWord":  "agreement",
+                                                  "word":  "agreement",
+                                                  "phonetic":  "əˈɡriː mənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 协定，同意",
+                                                  "meanings":  [
+                                                                   "协定，同意"
+                                                               ],
+                                                  "englishContext":  "At the international level, countries coordinate relations through treaties and agreements, and protocols further refine cooperation standards.",
+                                                  "chineseContext":  "国际层面，各国通过条约（treaty）和协议（agreement）协调（coordinate）关系，议定书 （protocol）则进一步细化合作标准（standard）。参与方有义务（obligation）履行（perform）约定，若违约（default），可能面临制裁（sanction）。合作（cooperate）与协作（collaborate）是达成共识的关键，任何一方的拒绝（reject）都可能引发争议（controversy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-010-protocol",
+                                                  "canonicalWord":  "protocol",
+                                                  "word":  "protocol",
+                                                  "phonetic":  "ˈprəʊtəkɒl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 议定书，协议",
+                                                  "meanings":  [
+                                                                   "议定书，协议"
+                                                               ],
+                                                  "englishContext":  "At the international level, countries coordinate relations through treaties and agreements, and protocols further refine cooperation standards.",
+                                                  "chineseContext":  "国际层面，各国通过条约（treaty）和协议（agreement）协调（coordinate）关系，议定书 （protocol）则进一步细化合作标准（standard）。参与方有义务（obligation）履行（perform）约定，若违约（default），可能面临制裁（sanction）。合作（cooperate）与协作（collaborate）是达成共识的关键，任何一方的拒绝（reject）都可能引发争议（controversy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-011-norm",
+                                                  "canonicalWord":  "norm",
+                                                  "word":  "norm",
+                                                  "phonetic":  "nɔː m",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 行为准则，规范",
+                                                  "meanings":  [
+                                                                   "行为准则，规范"
+                                                               ],
+                                                  "englishContext":  "Legislative bodies enact laws, taking equity and justice as basic criteria, which, after official sanction, become norms of conduct for the whole society.",
+                                                  "chineseContext":  "法律体系是社会运行的核心框架。立法（legislate）机构通过（enact）法律（law），将公平 （equity）与正义（just）作为基本准则（criteria），经官方（official）批准（sanction）后成为全社会的行为规范（norm）。合法（legal）的行为受法律保护，而违法（illegal）行为则会受到约束（constraint），这是维护社会秩序的基准（benchmark）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-012-benchmark",
+                                                  "canonicalWord":  "benchmark",
+                                                  "word":  "benchmark",
+                                                  "phonetic":  "ˈbentʃmɑː k",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 基准，水准点",
+                                                  "meanings":  [
+                                                                   "基准，水准点"
+                                                               ],
+                                                  "englishContext":  "Legal acts are protected by law, while illegal acts are subject to constraints—this is the benchmark for maintaining social order.",
+                                                  "chineseContext":  "法律体系是社会运行的核心框架。立法（legislate）机构通过（enact）法律（law），将公平 （equity）与正义（just）作为基本准则（criteria），经官方（official）批准（sanction）后成为全社会的行为规范（norm）。合法（legal）的行为受法律保护，而违法（illegal）行为则会受到约束（constraint），这是维护社会秩序的基准（benchmark）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-013-criteria",
+                                                  "canonicalWord":  "criteria",
+                                                  "word":  "criteria",
+                                                  "phonetic":  "kraɪˈtɪəriə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 标准，准则",
+                                                  "meanings":  [
+                                                                   "标准，准则"
+                                                               ],
+                                                  "englishContext":  "Legislative bodies enact laws, taking equity and justice as basic criteria, which, after official sanction, become norms of conduct for the whole society.",
+                                                  "chineseContext":  "法律体系是社会运行的核心框架。立法（legislate）机构通过（enact）法律（law），将公平 （equity）与正义（just）作为基本准则（criteria），经官方（official）批准（sanction）后成为全社会的行为规范（norm）。合法（legal）的行为受法律保护，而违法（illegal）行为则会受到约束（constraint），这是维护社会秩序的基准（benchmark）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-014-standard",
+                                                  "canonicalWord":  "standard",
+                                                  "word":  "standard",
+                                                  "phonetic":  "ˈstændəd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 标准",
+                                                  "meanings":  [
+                                                                   "标准"
+                                                               ],
+                                                  "englishContext":  "At the international level, countries coordinate relations through treaties and agreements, and protocols further refine cooperation standards.",
+                                                  "chineseContext":  "国际层面，各国通过条约（treaty）和协议（agreement）协调（coordinate）关系，议定书 （protocol）则进一步细化合作标准（standard）。参与方有义务（obligation）履行（perform）约定，若违约（default），可能面临制裁（sanction）。合作（cooperate）与协作（collaborate）是达成共识的关键，任何一方的拒绝（reject）都可能引发争议（controversy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-015-official",
+                                                  "canonicalWord":  "official",
+                                                  "word":  "official",
+                                                  "phonetic":  "əˈfɪʃl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 正式的，官方的",
+                                                  "meanings":  [
+                                                                   "正式的，官方的"
+                                                               ],
+                                                  "englishContext":  "Legislative bodies enact laws, taking equity and justice as basic criteria, which, after official sanction, become norms of conduct for the whole society.",
+                                                  "chineseContext":  "法律体系是社会运行的核心框架。立法（legislate）机构通过（enact）法律（law），将公平 （equity）与正义（just）作为基本准则（criteria），经官方（official）批准（sanction）后成为全社会的行为规范（norm）。合法（legal）的行为受法律保护，而违法（illegal）行为则会受到约束（constraint），这是维护社会秩序的基准（benchmark）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-016-mandatory",
+                                                  "canonicalWord":  "mandatory",
+                                                  "word":  "mandatory",
+                                                  "phonetic":  "ˈmændətri",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 法定的，强制的",
+                                                  "meanings":  [
+                                                                   "法定的，强制的"
+                                                               ],
+                                                  "englishContext":  "From mandatory clauses that must be observed to established etiquette, all guide people\u0027s behavior.",
+                                                  "chineseContext":  "社会生活中，规则（regulation）无处不在。从必须遵守的法定（mandatory）条款，到约定俗成的礼仪，都在引导人们的行为。面对不公，可呼吁（appeal）正义、谴责（condemn）错误；遇到纠纷，应理性沟通而非抱怨（complain）或低语（whisper）指责。沉默（silent）有时是尊重，但维护权益更需合理表达诉求（plea）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-017-enforce",
+                                                  "canonicalWord":  "enforce",
+                                                  "word":  "enforce",
+                                                  "phonetic":  "ɪnˈfɔː s",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 强制执行，迫使",
+                                                  "meanings":  [
+                                                                   "强制执行，迫使"
+                                                               ],
+                                                  "englishContext":  "The judicial system ensures the enforcement of laws.",
+                                                  "chineseContext":  "司法系统保障法律执行（enforce）。法院（court）负责审理案件，检察官（prosecute）检举违法者，受损方可起诉（sue）或控告（accuse）侵权行为。法官需秉持公正（fair），依据合理（reasonable）的证据作出判决，杜绝偏见（prejudice）与歧视（discrimination）。当事人对判决不满可申诉（appeal），也可请求第三方斡旋（mediate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-018-default",
+                                                  "canonicalWord":  "default",
+                                                  "word":  "default",
+                                                  "phonetic":  "dɪˈfɔː lt",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 违约，不履行",
+                                                  "meanings":  [
+                                                                   "违约，不履行"
+                                                               ],
+                                                  "englishContext":  "Participants have the obligation to perform their commitments; if they default, they may face sanctions.",
+                                                  "chineseContext":  "国际层面，各国通过条约（treaty）和协议（agreement）协调（coordinate）关系，议定书 （protocol）则进一步细化合作标准（standard）。参与方有义务（obligation）履行（perform）约定，若违约（default），可能面临制裁（sanction）。合作（cooperate）与协作（collaborate）是达成共识的关键，任何一方的拒绝（reject）都可能引发争议（controversy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-019-court",
+                                                  "canonicalWord":  "court",
+                                                  "word":  "court",
+                                                  "phonetic":  "kɔː t",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 法院；庭院",
+                                                  "meanings":  [
+                                                                   "法院",
+                                                                   "庭院"
+                                                               ],
+                                                  "englishContext":  "Courts are responsible for hearing cases, prosecutors prosecute lawbreakers, and injured parties can sue or accuse others of infringement.",
+                                                  "chineseContext":  "司法系统保障法律执行（enforce）。法院（court）负责审理案件，检察官（prosecute）检举违法者，受损方可起诉（sue）或控告（accuse）侵权行为。法官需秉持公正（fair），依据合理（reasonable）的证据作出判决，杜绝偏见（prejudice）与歧视（discrimination）。当事人对判决不满可申诉（appeal），也可请求第三方斡旋（mediate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-020-prosecute",
+                                                  "canonicalWord":  "prosecute",
+                                                  "word":  "prosecute",
+                                                  "phonetic":  "ˈprɒsɪkjuː t",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 检举，起诉",
+                                                  "meanings":  [
+                                                                   "检举，起诉"
+                                                               ],
+                                                  "englishContext":  "Courts are responsible for hearing cases, prosecutors prosecute lawbreakers, and injured parties can sue or accuse others of infringement.",
+                                                  "chineseContext":  "司法系统保障法律执行（enforce）。法院（court）负责审理案件，检察官（prosecute）检举违法者，受损方可起诉（sue）或控告（accuse）侵权行为。法官需秉持公正（fair），依据合理（reasonable）的证据作出判决，杜绝偏见（prejudice）与歧视（discrimination）。当事人对判决不满可申诉（appeal），也可请求第三方斡旋（mediate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-021-sue",
+                                                  "canonicalWord":  "sue",
+                                                  "word":  "sue",
+                                                  "phonetic":  "suː",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 控告，提起诉讼",
+                                                  "meanings":  [
+                                                                   "控告，提起诉讼"
+                                                               ],
+                                                  "englishContext":  "Courts are responsible for hearing cases, prosecutors prosecute lawbreakers, and injured parties can sue or accuse others of infringement.",
+                                                  "chineseContext":  "司法系统保障法律执行（enforce）。法院（court）负责审理案件，检察官（prosecute）检举违法者，受损方可起诉（sue）或控告（accuse）侵权行为。法官需秉持公正（fair），依据合理（reasonable）的证据作出判决，杜绝偏见（prejudice）与歧视（discrimination）。当事人对判决不满可申诉（appeal），也可请求第三方斡旋（mediate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-022-accuse",
+                                                  "canonicalWord":  "accuse",
+                                                  "word":  "accuse",
+                                                  "phonetic":  "əˈkjuː z",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 控告，指责",
+                                                  "meanings":  [
+                                                                   "控告，指责"
+                                                               ],
+                                                  "englishContext":  "Courts are responsible for hearing cases, prosecutors prosecute lawbreakers, and injured parties can sue or accuse others of infringement.",
+                                                  "chineseContext":  "司法系统保障法律执行（enforce）。法院（court）负责审理案件，检察官（prosecute）检举违法者，受损方可起诉（sue）或控告（accuse）侵权行为。法官需秉持公正（fair），依据合理（reasonable）的证据作出判决，杜绝偏见（prejudice）与歧视（discrimination）。当事人对判决不满可申诉（appeal），也可请求第三方斡旋（mediate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-023-mediate",
+                                                  "canonicalWord":  "mediate",
+                                                  "word":  "mediate",
+                                                  "phonetic":  "ˈmiː dieɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 斡旋，调解",
+                                                  "meanings":  [
+                                                                   "斡旋，调解"
+                                                               ],
+                                                  "englishContext":  "If a party is dissatisfied with the judgment, they can appeal or request a third party to mediate.",
+                                                  "chineseContext":  "司法系统保障法律执行（enforce）。法院（court）负责审理案件，检察官（prosecute）检举违法者，受损方可起诉（sue）或控告（accuse）侵权行为。法官需秉持公正（fair），依据合理（reasonable）的证据作出判决，杜绝偏见（prejudice）与歧视（discrimination）。当事人对判决不满可申诉（appeal），也可请求第三方斡旋（mediate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-024-appeal",
+                                                  "canonicalWord":  "appeal",
+                                                  "word":  "appeal",
+                                                  "phonetic":  "əˈpiː l",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 呼吁，申诉",
+                                                  "meanings":  [
+                                                                   "呼吁，申诉"
+                                                               ],
+                                                  "englishContext":  "If a party is dissatisfied with the judgment, they can appeal or request a third party to mediate.",
+                                                  "chineseContext":  "司法系统保障法律执行（enforce）。法院（court）负责审理案件，检察官（prosecute）检举违法者，受损方可起诉（sue）或控告（accuse）侵权行为。法官需秉持公正（fair），依据合理（reasonable）的证据作出判决，杜绝偏见（prejudice）与歧视（discrimination）。当事人对判决不满可申诉（appeal），也可请求第三方斡旋（mediate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-025-controversy",
+                                                  "canonicalWord":  "controversy",
+                                                  "word":  "controversy",
+                                                  "phonetic":  "ˈkɒntrəvɜː si",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 争议，辩论",
+                                                  "meanings":  [
+                                                                   "争议，辩论"
+                                                               ],
+                                                  "englishContext":  "Cooperation and collaboration are key to reaching consensus, and rejection by any party may lead to controversy.",
+                                                  "chineseContext":  "国际层面，各国通过条约（treaty）和协议（agreement）协调（coordinate）关系，议定书 （protocol）则进一步细化合作标准（standard）。参与方有义务（obligation）履行（perform）约定，若违约（default），可能面临制裁（sanction）。合作（cooperate）与协作（collaborate）是达成共识的关键，任何一方的拒绝（reject）都可能引发争议（controversy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-026-obligation",
+                                                  "canonicalWord":  "obligation",
+                                                  "word":  "obligation",
+                                                  "phonetic":  "ˌɒblɪˈɡeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 义务，责任",
+                                                  "meanings":  [
+                                                                   "义务，责任"
+                                                               ],
+                                                  "englishContext":  "Participants have the obligation to perform their commitments; if they default, they may face sanctions.",
+                                                  "chineseContext":  "国际层面，各国通过条约（treaty）和协议（agreement）协调（coordinate）关系，议定书 （protocol）则进一步细化合作标准（standard）。参与方有义务（obligation）履行（perform）约定，若违约（default），可能面临制裁（sanction）。合作（cooperate）与协作（collaborate）是达成共识的关键，任何一方的拒绝（reject）都可能引发争议（controversy）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-027-constraint",
+                                                  "canonicalWord":  "constraint",
+                                                  "word":  "constraint",
+                                                  "phonetic":  "kənˈstreɪnt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 约束，限制",
+                                                  "meanings":  [
+                                                                   "约束，限制"
+                                                               ],
+                                                  "englishContext":  "Legal acts are protected by law, while illegal acts are subject to constraints—this is the benchmark for maintaining social order.",
+                                                  "chineseContext":  "法律体系是社会运行的核心框架。立法（legislate）机构通过（enact）法律（law），将公平 （equity）与正义（just）作为基本准则（criteria），经官方（official）批准（sanction）后成为全社会的行为规范（norm）。合法（legal）的行为受法律保护，而违法（illegal）行为则会受到约束（constraint），这是维护社会秩序的基准（benchmark）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-028-equity",
+                                                  "canonicalWord":  "equity",
+                                                  "word":  "equity",
+                                                  "phonetic":  "ˈekwəti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 公平",
+                                                  "meanings":  [
+                                                                   "公平"
+                                                               ],
+                                                  "englishContext":  "Legislative bodies enact laws, taking equity and justice as basic criteria, which, after official sanction, become norms of conduct for the whole society.",
+                                                  "chineseContext":  "法律体系是社会运行的核心框架。立法（legislate）机构通过（enact）法律（law），将公平 （equity）与正义（just）作为基本准则（criteria），经官方（official）批准（sanction）后成为全社会的行为规范（norm）。合法（legal）的行为受法律保护，而违法（illegal）行为则会受到约束（constraint），这是维护社会秩序的基准（benchmark）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-029-fair",
+                                                  "canonicalWord":  "fair",
+                                                  "word":  "fair",
+                                                  "phonetic":  "feə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 公平的，公正的",
+                                                  "meanings":  [
+                                                                   "公平的，公正的"
+                                                               ],
+                                                  "englishContext":  "Judges must uphold fairness, make judgments based on reasonable evidence, and eliminate prejudice and discrimination.",
+                                                  "chineseContext":  "司法系统保障法律执行（enforce）。法院（court）负责审理案件，检察官（prosecute）检举违法者，受损方可起诉（sue）或控告（accuse）侵权行为。法官需秉持公正（fair），依据合理（reasonable）的证据作出判决，杜绝偏见（prejudice）与歧视（discrimination）。当事人对判决不满可申诉（appeal），也可请求第三方斡旋（mediate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-030-just",
+                                                  "canonicalWord":  "just",
+                                                  "word":  "just",
+                                                  "phonetic":  "dʒʌst",
+                                                  "partOfSpeech":  "adj/adv.",
+                                                  "definition":  "adj/adv. 公正的；刚刚",
+                                                  "meanings":  [
+                                                                   "公正的",
+                                                                   "刚刚"
+                                                               ],
+                                                  "englishContext":  "Legislative bodies enact laws, taking equity and justice as basic criteria, which, after official sanction, become norms of conduct for the whole society.",
+                                                  "chineseContext":  "法律体系是社会运行的核心框架。立法（legislate）机构通过（enact）法律（law），将公平 （equity）与正义（just）作为基本准则（criteria），经官方（official）批准（sanction）后成为全社会的行为规范（norm）。合法（legal）的行为受法律保护，而违法（illegal）行为则会受到约束（constraint），这是维护社会秩序的基准（benchmark）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-031-prejudice",
+                                                  "canonicalWord":  "prejudice",
+                                                  "word":  "prejudice",
+                                                  "phonetic":  "ˈpredʒudɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 偏见，成见",
+                                                  "meanings":  [
+                                                                   "偏见，成见"
+                                                               ],
+                                                  "englishContext":  "Judges must uphold fairness, make judgments based on reasonable evidence, and eliminate prejudice and discrimination.",
+                                                  "chineseContext":  "司法系统保障法律执行（enforce）。法院（court）负责审理案件，检察官（prosecute）检举违法者，受损方可起诉（sue）或控告（accuse）侵权行为。法官需秉持公正（fair），依据合理（reasonable）的证据作出判决，杜绝偏见（prejudice）与歧视（discrimination）。当事人对判决不满可申诉（appeal），也可请求第三方斡旋（mediate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-44-032-discrimination",
+                                                  "canonicalWord":  "discrimination",
+                                                  "word":  "discrimination",
+                                                  "phonetic":  "dɪˌskrɪmɪˈneɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 歧视",
+                                                  "meanings":  [
+                                                                   "歧视"
+                                                               ],
+                                                  "englishContext":  "Judges must uphold fairness, make judgments based on reasonable evidence, and eliminate prejudice and discrimination.",
+                                                  "chineseContext":  "司法系统保障法律执行（enforce）。法院（court）负责审理案件，检察官（prosecute）检举违法者，受损方可起诉（sue）或控告（accuse）侵权行为。法官需秉持公正（fair），依据合理（reasonable）的证据作出判决，杜绝偏见（prejudice）与歧视（discrimination）。当事人对判决不满可申诉（appeal），也可请求第三方斡旋（mediate）。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-45",
+                           "originalDay":  45,
+                           "title":  "司法规范",
+                           "category":  "法规",
+                           "chineseArticle":  [
+                                                  "司法系统是维护社会正义的重要屏障。当有人涉嫌犯罪（crime），警方会先逮捕（arrest）嫌疑人（suspect），收集线索（clue）后移交法庭。审判（trial）过程中，陪审团（jury）负责评估证据，法官（judge）依据法律作出判决（sentence），有罪者可能面临监禁（jail）或罚款（fine），这是对犯罪行为的合理惩罚（penalty）。",
+                                                  "社会中存在多种违法行为。窃贼（thief）偷窃（steal）财物、海盗（pirate）盗用版权（copyright）、骗子（fraud）实施欺骗（deceive），这些行为都违反法律。更严重的如谋杀（murder），会受到严厉惩处。此外，贿赂（bribe）、抢劫（rob）等恶行（vice），不仅触犯法律，也会带来耻辱（stigma）。",
+                                                  "个人行为需受规则约束。我们应遵守（obey）法律与道德，克制（restrain）私欲，不被诱惑落入陷阱（trap）。若不慎犯错，坦白（confess）过错、承担责任，比编造谎言（falsehood）更易获得谅解。假装（pretend）无辜或试图逃避，只会让后果（consequence）更严重。",
+                                                  "监管（supervise）与引导也很关键。相关部门需监督（oversee）社会行为，限制（restrict）不当行为，确保每个人在合适（suitable）的范围内活动。对于合理的需求（demand），可通过请求（request）或请愿（petition）表达；而特权（privilege）不能凌驾于规则之上，所有权（ownership）也需依法维护。",
+                                                  "遵守法律、坚守诚信，才能让社会在有序中运行，让正义得到彰显。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The judicial system is an important barrier to safeguarding social justice. When someone is suspected of a crime, the police will first arrest the suspect, collect clues, and then transfer the case to the court. During the trial, the jury is responsible for evaluating the evidence, and the judge makes a sentence in accordance with the law. Those found guilty may face jail or a fine, which is a reasonable penalty for criminal acts.",
+                                                  "There are various illegal acts in society. Thieves steal property, pirates infringe copyrights, and frauds deceive others—all these acts violate the law. More serious crimes such as murder will be severely punished. In addition, vices like bribery and robbery not only break the law but also bring stigma.",
+                                                  "Personal behavior needs to be restricted by rules. We should obey laws and morality, restrain selfish desires, and not be tempted into traps. If we accidentally make a mistake, confessing the fault and taking responsibility is easier to gain forgiveness than making up falsehoods. Pretending to be innocent or trying to escape will only make the consequences more serious.",
+                                                  "Supervision and guidance are also crucial. Relevant departments need to oversee social behaviors, restrict improper acts, and ensure that everyone acts within a suitable scope. For reasonable demands, they can be expressed through requests or petitions. Privileges cannot override rules, and ownership should also be protected in accordance with the law.",
+                                                  "Only by abiding by the law and adhering to integrity can society operate in order and justice be manifested."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-45-001-judge",
+                                                  "canonicalWord":  "judge",
+                                                  "word":  "judge",
+                                                  "phonetic":  "dʒʌdʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 法官，裁判员",
+                                                  "meanings":  [
+                                                                   "法官，裁判员"
+                                                               ],
+                                                  "englishContext":  "During the trial, the jury is responsible for evaluating the evidence, and the judge makes a sentence in accordance with the law.",
+                                                  "chineseContext":  "司法系统是维护社会正义的重要屏障。当有人涉嫌犯罪（crime），警方会先逮捕（arrest）嫌疑人（suspect），收集线索（clue）后移交法庭。审判（trial）过程中，陪审团（jury）负责评估证据，法官（judge）依据法律作出判决（sentence），有罪者可能面临监禁（jail）或罚款（fine），这是对犯罪行为的合理惩罚（penalty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-002-deceive",
+                                                  "canonicalWord":  "deceive",
+                                                  "word":  "deceive",
+                                                  "phonetic":  "dɪˈsiː v",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 欺骗，蒙蔽",
+                                                  "meanings":  [
+                                                                   "欺骗，蒙蔽"
+                                                               ],
+                                                  "englishContext":  "Thieves steal property, pirates infringe copyrights, and frauds deceive others—all these acts violate the law.",
+                                                  "chineseContext":  "社会中存在多种违法行为。窃贼（thief）偷窃（steal）财物、海盗（pirate）盗用版权（copyright）、骗子（fraud）实施欺骗（deceive），这些行为都违反法律。更严重的如谋杀（murder），会受到严厉惩处。此外，贿赂（bribe）、抢劫（rob）等恶行（vice），不仅触犯法律，也会带来耻辱（stigma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-003-jury",
+                                                  "canonicalWord":  "jury",
+                                                  "word":  "jury",
+                                                  "phonetic":  "ˈdʒʊəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 陪审团，评判委员会",
+                                                  "meanings":  [
+                                                                   "陪审团，评判委员会"
+                                                               ],
+                                                  "englishContext":  "During the trial, the jury is responsible for evaluating the evidence, and the judge makes a sentence in accordance with the law.",
+                                                  "chineseContext":  "司法系统是维护社会正义的重要屏障。当有人涉嫌犯罪（crime），警方会先逮捕（arrest）嫌疑人（suspect），收集线索（clue）后移交法庭。审判（trial）过程中，陪审团（jury）负责评估证据，法官（judge）依据法律作出判决（sentence），有罪者可能面临监禁（jail）或罚款（fine），这是对犯罪行为的合理惩罚（penalty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-004-trial",
+                                                  "canonicalWord":  "trial",
+                                                  "word":  "trial",
+                                                  "phonetic":  "ˈtraɪəl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 试验，审判",
+                                                  "meanings":  [
+                                                                   "试验，审判"
+                                                               ],
+                                                  "englishContext":  "During the trial, the jury is responsible for evaluating the evidence, and the judge makes a sentence in accordance with the law.",
+                                                  "chineseContext":  "司法系统是维护社会正义的重要屏障。当有人涉嫌犯罪（crime），警方会先逮捕（arrest）嫌疑人（suspect），收集线索（clue）后移交法庭。审判（trial）过程中，陪审团（jury）负责评估证据，法官（judge）依据法律作出判决（sentence），有罪者可能面临监禁（jail）或罚款（fine），这是对犯罪行为的合理惩罚（penalty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-005-suspect",
+                                                  "canonicalWord":  "suspect",
+                                                  "word":  "suspect",
+                                                  "phonetic":  "səˈspekt",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 嫌疑犯；怀疑",
+                                                  "meanings":  [
+                                                                   "嫌疑犯",
+                                                                   "怀疑"
+                                                               ],
+                                                  "englishContext":  "When someone is suspected of a crime, the police will first arrest the suspect, collect clues, and then transfer the case to the court.",
+                                                  "chineseContext":  "司法系统是维护社会正义的重要屏障。当有人涉嫌犯罪（crime），警方会先逮捕（arrest）嫌疑人（suspect），收集线索（clue）后移交法庭。审判（trial）过程中，陪审团（jury）负责评估证据，法官（judge）依据法律作出判决（sentence），有罪者可能面临监禁（jail）或罚款（fine），这是对犯罪行为的合理惩罚（penalty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-006-sentence",
+                                                  "canonicalWord":  "sentence",
+                                                  "word":  "sentence",
+                                                  "phonetic":  "ˈsentəns",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 判决；宣判",
+                                                  "meanings":  [
+                                                                   "判决",
+                                                                   "宣判"
+                                                               ],
+                                                  "englishContext":  "During the trial, the jury is responsible for evaluating the evidence, and the judge makes a sentence in accordance with the law.",
+                                                  "chineseContext":  "司法系统是维护社会正义的重要屏障。当有人涉嫌犯罪（crime），警方会先逮捕（arrest）嫌疑人（suspect），收集线索（clue）后移交法庭。审判（trial）过程中，陪审团（jury）负责评估证据，法官（judge）依据法律作出判决（sentence），有罪者可能面临监禁（jail）或罚款（fine），这是对犯罪行为的合理惩罚（penalty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-007-arrest",
+                                                  "canonicalWord":  "arrest",
+                                                  "word":  "arrest",
+                                                  "phonetic":  "əˈrest",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 逮捕，吸引",
+                                                  "meanings":  [
+                                                                   "逮捕，吸引"
+                                                               ],
+                                                  "englishContext":  "When someone is suspected of a crime, the police will first arrest the suspect, collect clues, and then transfer the case to the court.",
+                                                  "chineseContext":  "司法系统是维护社会正义的重要屏障。当有人涉嫌犯罪（crime），警方会先逮捕（arrest）嫌疑人（suspect），收集线索（clue）后移交法庭。审判（trial）过程中，陪审团（jury）负责评估证据，法官（judge）依据法律作出判决（sentence），有罪者可能面临监禁（jail）或罚款（fine），这是对犯罪行为的合理惩罚（penalty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-008-jail",
+                                                  "canonicalWord":  "jail",
+                                                  "word":  "jail",
+                                                  "phonetic":  "dʒeɪl",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 监狱；监禁",
+                                                  "meanings":  [
+                                                                   "监狱",
+                                                                   "监禁"
+                                                               ],
+                                                  "englishContext":  "Those found guilty may face jail or a fine, which is a reasonable penalty for criminal acts.",
+                                                  "chineseContext":  "司法系统是维护社会正义的重要屏障。当有人涉嫌犯罪（crime），警方会先逮捕（arrest）嫌疑人（suspect），收集线索（clue）后移交法庭。审判（trial）过程中，陪审团（jury）负责评估证据，法官（judge）依据法律作出判决（sentence），有罪者可能面临监禁（jail）或罚款（fine），这是对犯罪行为的合理惩罚（penalty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-009-prison",
+                                                  "canonicalWord":  "prison",
+                                                  "word":  "prison",
+                                                  "phonetic":  "ˈprɪzn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 监狱，监禁",
+                                                  "meanings":  [
+                                                                   "监狱，监禁"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-45-010-crime",
+                                                  "canonicalWord":  "crime",
+                                                  "word":  "crime",
+                                                  "phonetic":  "kraɪm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 罪行，犯罪活动",
+                                                  "meanings":  [
+                                                                   "罪行，犯罪活动"
+                                                               ],
+                                                  "englishContext":  "When someone is suspected of a crime, the police will first arrest the suspect, collect clues, and then transfer the case to the court.",
+                                                  "chineseContext":  "司法系统是维护社会正义的重要屏障。当有人涉嫌犯罪（crime），警方会先逮捕（arrest）嫌疑人（suspect），收集线索（clue）后移交法庭。审判（trial）过程中，陪审团（jury）负责评估证据，法官（judge）依据法律作出判决（sentence），有罪者可能面临监禁（jail）或罚款（fine），这是对犯罪行为的合理惩罚（penalty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-011-vice",
+                                                  "canonicalWord":  "vice",
+                                                  "word":  "vice",
+                                                  "phonetic":  "vaɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 恶行，缺点",
+                                                  "meanings":  [
+                                                                   "恶行，缺点"
+                                                               ],
+                                                  "englishContext":  "In addition, vices like bribery and robbery not only break the law but also bring stigma.",
+                                                  "chineseContext":  "社会中存在多种违法行为。窃贼（thief）偷窃（steal）财物、海盗（pirate）盗用版权（copyright）、骗子（fraud）实施欺骗（deceive），这些行为都违反法律。更严重的如谋杀（murder），会受到严厉惩处。此外，贿赂（bribe）、抢劫（rob）等恶行（vice），不仅触犯法律，也会带来耻辱（stigma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-012-bribe",
+                                                  "canonicalWord":  "bribe",
+                                                  "word":  "bribe",
+                                                  "phonetic":  "braɪb",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 贿赂；向……行贿",
+                                                  "meanings":  [
+                                                                   "贿赂",
+                                                                   "向……行贿"
+                                                               ],
+                                                  "englishContext":  "In addition, vices like bribery and robbery not only break the law but also bring stigma.",
+                                                  "chineseContext":  "社会中存在多种违法行为。窃贼（thief）偷窃（steal）财物、海盗（pirate）盗用版权（copyright）、骗子（fraud）实施欺骗（deceive），这些行为都违反法律。更严重的如谋杀（murder），会受到严厉惩处。此外，贿赂（bribe）、抢劫（rob）等恶行（vice），不仅触犯法律，也会带来耻辱（stigma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-013-rob",
+                                                  "canonicalWord":  "rob",
+                                                  "word":  "rob",
+                                                  "phonetic":  "rɒb",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 抢劫，夺走",
+                                                  "meanings":  [
+                                                                   "抢劫，夺走"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "社会中存在多种违法行为。窃贼（thief）偷窃（steal）财物、海盗（pirate）盗用版权（copyright）、骗子（fraud）实施欺骗（deceive），这些行为都违反法律。更严重的如谋杀（murder），会受到严厉惩处。此外，贿赂（bribe）、抢劫（rob）等恶行（vice），不仅触犯法律，也会带来耻辱（stigma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-014-pirate",
+                                                  "canonicalWord":  "pirate",
+                                                  "word":  "pirate",
+                                                  "phonetic":  "ˈpaɪrət",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 海盗，盗版者；盗印",
+                                                  "meanings":  [
+                                                                   "海盗，盗版者",
+                                                                   "盗印"
+                                                               ],
+                                                  "englishContext":  "Thieves steal property, pirates infringe copyrights, and frauds deceive others—all these acts violate the law.",
+                                                  "chineseContext":  "社会中存在多种违法行为。窃贼（thief）偷窃（steal）财物、海盗（pirate）盗用版权（copyright）、骗子（fraud）实施欺骗（deceive），这些行为都违反法律。更严重的如谋杀（murder），会受到严厉惩处。此外，贿赂（bribe）、抢劫（rob）等恶行（vice），不仅触犯法律，也会带来耻辱（stigma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-015-steal",
+                                                  "canonicalWord":  "steal",
+                                                  "word":  "steal",
+                                                  "phonetic":  "stiː l",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 偷，窃取，剽窃",
+                                                  "meanings":  [
+                                                                   "偷，窃取，剽窃"
+                                                               ],
+                                                  "englishContext":  "Thieves steal property, pirates infringe copyrights, and frauds deceive others—all these acts violate the law.",
+                                                  "chineseContext":  "社会中存在多种违法行为。窃贼（thief）偷窃（steal）财物、海盗（pirate）盗用版权（copyright）、骗子（fraud）实施欺骗（deceive），这些行为都违反法律。更严重的如谋杀（murder），会受到严厉惩处。此外，贿赂（bribe）、抢劫（rob）等恶行（vice），不仅触犯法律，也会带来耻辱（stigma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-016-thief",
+                                                  "canonicalWord":  "thief",
+                                                  "word":  "thief",
+                                                  "phonetic":  "θiː f",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 窃贼，偷窃犯",
+                                                  "meanings":  [
+                                                                   "窃贼，偷窃犯"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "社会中存在多种违法行为。窃贼（thief）偷窃（steal）财物、海盗（pirate）盗用版权（copyright）、骗子（fraud）实施欺骗（deceive），这些行为都违反法律。更严重的如谋杀（murder），会受到严厉惩处。此外，贿赂（bribe）、抢劫（rob）等恶行（vice），不仅触犯法律，也会带来耻辱（stigma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-017-murder",
+                                                  "canonicalWord":  "murder",
+                                                  "word":  "murder",
+                                                  "phonetic":  "ˈmɜː də(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 谋杀",
+                                                  "meanings":  [
+                                                                   "谋杀"
+                                                               ],
+                                                  "englishContext":  "More serious crimes such as murder will be severely punished.",
+                                                  "chineseContext":  "社会中存在多种违法行为。窃贼（thief）偷窃（steal）财物、海盗（pirate）盗用版权（copyright）、骗子（fraud）实施欺骗（deceive），这些行为都违反法律。更严重的如谋杀（murder），会受到严厉惩处。此外，贿赂（bribe）、抢劫（rob）等恶行（vice），不仅触犯法律，也会带来耻辱（stigma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-018-fraud",
+                                                  "canonicalWord":  "fraud",
+                                                  "word":  "fraud",
+                                                  "phonetic":  "frɔː d",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 骗子，欺诈",
+                                                  "meanings":  [
+                                                                   "骗子，欺诈"
+                                                               ],
+                                                  "englishContext":  "Thieves steal property, pirates infringe copyrights, and frauds deceive others—all these acts violate the law.",
+                                                  "chineseContext":  "社会中存在多种违法行为。窃贼（thief）偷窃（steal）财物、海盗（pirate）盗用版权（copyright）、骗子（fraud）实施欺骗（deceive），这些行为都违反法律。更严重的如谋杀（murder），会受到严厉惩处。此外，贿赂（bribe）、抢劫（rob）等恶行（vice），不仅触犯法律，也会带来耻辱（stigma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-019-copyright",
+                                                  "canonicalWord":  "copyright",
+                                                  "word":  "copyright",
+                                                  "phonetic":  "ˈkɒpiraɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 版权",
+                                                  "meanings":  [
+                                                                   "版权"
+                                                               ],
+                                                  "englishContext":  "Thieves steal property, pirates infringe copyrights, and frauds deceive others—all these acts violate the law.",
+                                                  "chineseContext":  "社会中存在多种违法行为。窃贼（thief）偷窃（steal）财物、海盗（pirate）盗用版权（copyright）、骗子（fraud）实施欺骗（deceive），这些行为都违反法律。更严重的如谋杀（murder），会受到严厉惩处。此外，贿赂（bribe）、抢劫（rob）等恶行（vice），不仅触犯法律，也会带来耻辱（stigma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-020-clue",
+                                                  "canonicalWord":  "clue",
+                                                  "word":  "clue",
+                                                  "phonetic":  "kluː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 线索，提示",
+                                                  "meanings":  [
+                                                                   "线索，提示"
+                                                               ],
+                                                  "englishContext":  "When someone is suspected of a crime, the police will first arrest the suspect, collect clues, and then transfer the case to the court.",
+                                                  "chineseContext":  "司法系统是维护社会正义的重要屏障。当有人涉嫌犯罪（crime），警方会先逮捕（arrest）嫌疑人（suspect），收集线索（clue）后移交法庭。审判（trial）过程中，陪审团（jury）负责评估证据，法官（judge）依据法律作出判决（sentence），有罪者可能面临监禁（jail）或罚款（fine），这是对犯罪行为的合理惩罚（penalty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-021-trap",
+                                                  "canonicalWord":  "trap",
+                                                  "word":  "trap",
+                                                  "phonetic":  "træp",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 陷阱；诱骗",
+                                                  "meanings":  [
+                                                                   "陷阱",
+                                                                   "诱骗"
+                                                               ],
+                                                  "englishContext":  "We should obey laws and morality, restrain selfish desires, and not be tempted into traps.",
+                                                  "chineseContext":  "个人行为需受规则约束。我们应遵守（obey）法律与道德，克制（restrain）私欲，不被诱惑落入陷阱（trap）。若不慎犯错，坦白（confess）过错、承担责任，比编造谎言（falsehood）更易获得谅解。假装（pretend）无辜或试图逃避，只会让后果（consequence）更严重。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-022-trick",
+                                                  "canonicalWord":  "trick",
+                                                  "word":  "trick",
+                                                  "phonetic":  "trɪk",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 诡计；哄骗",
+                                                  "meanings":  [
+                                                                   "诡计",
+                                                                   "哄骗"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-45-023-pretend",
+                                                  "canonicalWord":  "pretend",
+                                                  "word":  "pretend",
+                                                  "phonetic":  "prɪˈtend",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 假装，假扮",
+                                                  "meanings":  [
+                                                                   "假装，假扮"
+                                                               ],
+                                                  "englishContext":  "Pretending to be innocent or trying to escape will only make the consequences more serious.",
+                                                  "chineseContext":  "个人行为需受规则约束。我们应遵守（obey）法律与道德，克制（restrain）私欲，不被诱惑落入陷阱（trap）。若不慎犯错，坦白（confess）过错、承担责任，比编造谎言（falsehood）更易获得谅解。假装（pretend）无辜或试图逃避，只会让后果（consequence）更严重。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-024-confess",
+                                                  "canonicalWord":  "confess",
+                                                  "word":  "confess",
+                                                  "phonetic":  "kənˈfes",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 供认，忏悔",
+                                                  "meanings":  [
+                                                                   "供认，忏悔"
+                                                               ],
+                                                  "englishContext":  "If we accidentally make a mistake, confessing the fault and taking responsibility is easier to gain forgiveness than making up falsehoods.",
+                                                  "chineseContext":  "个人行为需受规则约束。我们应遵守（obey）法律与道德，克制（restrain）私欲，不被诱惑落入陷阱（trap）。若不慎犯错，坦白（confess）过错、承担责任，比编造谎言（falsehood）更易获得谅解。假装（pretend）无辜或试图逃避，只会让后果（consequence）更严重。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-025-obey",
+                                                  "canonicalWord":  "obey",
+                                                  "word":  "obey",
+                                                  "phonetic":  "əˈbeɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 服从，顺从",
+                                                  "meanings":  [
+                                                                   "服从，顺从"
+                                                               ],
+                                                  "englishContext":  "We should obey laws and morality, restrain selfish desires, and not be tempted into traps.",
+                                                  "chineseContext":  "个人行为需受规则约束。我们应遵守（obey）法律与道德，克制（restrain）私欲，不被诱惑落入陷阱（trap）。若不慎犯错，坦白（confess）过错、承担责任，比编造谎言（falsehood）更易获得谅解。假装（pretend）无辜或试图逃避，只会让后果（consequence）更严重。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-026-penalty",
+                                                  "canonicalWord":  "penalty",
+                                                  "word":  "penalty",
+                                                  "phonetic":  "ˈpenəlti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 惩罚，刑罚",
+                                                  "meanings":  [
+                                                                   "惩罚，刑罚"
+                                                               ],
+                                                  "englishContext":  "Those found guilty may face jail or a fine, which is a reasonable penalty for criminal acts.",
+                                                  "chineseContext":  "司法系统是维护社会正义的重要屏障。当有人涉嫌犯罪（crime），警方会先逮捕（arrest）嫌疑人（suspect），收集线索（clue）后移交法庭。审判（trial）过程中，陪审团（jury）负责评估证据，法官（judge）依据法律作出判决（sentence），有罪者可能面临监禁（jail）或罚款（fine），这是对犯罪行为的合理惩罚（penalty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-027-fine",
+                                                  "canonicalWord":  "fine",
+                                                  "word":  "fine",
+                                                  "phonetic":  "faɪn",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 罚款；美好的",
+                                                  "meanings":  [
+                                                                   "罚款",
+                                                                   "美好的"
+                                                               ],
+                                                  "englishContext":  "Those found guilty may face jail or a fine, which is a reasonable penalty for criminal acts.",
+                                                  "chineseContext":  "司法系统是维护社会正义的重要屏障。当有人涉嫌犯罪（crime），警方会先逮捕（arrest）嫌疑人（suspect），收集线索（clue）后移交法庭。审判（trial）过程中，陪审团（jury）负责评估证据，法官（judge）依据法律作出判决（sentence），有罪者可能面临监禁（jail）或罚款（fine），这是对犯罪行为的合理惩罚（penalty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-028-stigma",
+                                                  "canonicalWord":  "stigma",
+                                                  "word":  "stigma",
+                                                  "phonetic":  "ˈstɪɡmə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 耻辱，污名",
+                                                  "meanings":  [
+                                                                   "耻辱，污名"
+                                                               ],
+                                                  "englishContext":  "In addition, vices like bribery and robbery not only break the law but also bring stigma.",
+                                                  "chineseContext":  "社会中存在多种违法行为。窃贼（thief）偷窃（steal）财物、海盗（pirate）盗用版权（copyright）、骗子（fraud）实施欺骗（deceive），这些行为都违反法律。更严重的如谋杀（murder），会受到严厉惩处。此外，贿赂（bribe）、抢劫（rob）等恶行（vice），不仅触犯法律，也会带来耻辱（stigma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-029-falsehood",
+                                                  "canonicalWord":  "falsehood",
+                                                  "word":  "falsehood",
+                                                  "phonetic":  "ˈfɔː lshʊd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 谎言，假话",
+                                                  "meanings":  [
+                                                                   "谎言，假话"
+                                                               ],
+                                                  "englishContext":  "If we accidentally make a mistake, confessing the fault and taking responsibility is easier to gain forgiveness than making up falsehoods.",
+                                                  "chineseContext":  "个人行为需受规则约束。我们应遵守（obey）法律与道德，克制（restrain）私欲，不被诱惑落入陷阱（trap）。若不慎犯错，坦白（confess）过错、承担责任，比编造谎言（falsehood）更易获得谅解。假装（pretend）无辜或试图逃避，只会让后果（consequence）更严重。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-030-consequence",
+                                                  "canonicalWord":  "consequence",
+                                                  "word":  "consequence",
+                                                  "phonetic":  "ˈkɒnsɪkwəns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 后果",
+                                                  "meanings":  [
+                                                                   "后果"
+                                                               ],
+                                                  "englishContext":  "Pretending to be innocent or trying to escape will only make the consequences more serious.",
+                                                  "chineseContext":  "个人行为需受规则约束。我们应遵守（obey）法律与道德，克制（restrain）私欲，不被诱惑落入陷阱（trap）。若不慎犯错，坦白（confess）过错、承担责任，比编造谎言（falsehood）更易获得谅解。假装（pretend）无辜或试图逃避，只会让后果（consequence）更严重。"
+                                              },
+                                              {
+                                                  "id":  "source-day-45-031-suitable",
+                                                  "canonicalWord":  "suitable",
+                                                  "word":  "suitable",
+                                                  "phonetic":  "ˈsuː təbl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 合适的，适宜的",
+                                                  "meanings":  [
+                                                                   "合适的，适宜的"
+                                                               ],
+                                                  "englishContext":  "Relevant departments need to oversee social behaviors, restrict improper acts, and ensure that everyone acts within a suitable scope.",
+                                                  "chineseContext":  "监管（supervise）与引导也很关键。相关部门需监督（oversee）社会行为，限制（restrict）不当行为，确保每个人在合适（suitable）的范围内活动。对于合理的需求（demand），可通过请求（request）或请愿（petition）表达；而特权（privilege）不能凌驾于规则之上，所有权（ownership）也需依法维护。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

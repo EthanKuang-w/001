@@ -1,0 +1,1451 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  9,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-25",
+                           "originalDay":  25,
+                           "title":  "行走与环保",
+                           "category":  "物品",
+                           "chineseArticle":  [
+                                                  "脚步丈量世界，环保守护家园。从急促的奔跑 to 悠闲的漫步，从日常的器物 to 垃圾的处理，生活的每一处都藏着平衡的智慧。",
+                                                  "奔跑的道上，马拉松（marathon）选手保持着稳定的步速（pace），每一步（step）都凝聚着坚持；道旁，行人（pedestrian）驻足加油，脚步声（footstep）与欢呼交织。而户外的世界更自由：徒步（hike）者穿梭山林，慢跑（jog）者迎着晨光，他们的步伐（stride）轻快，偶尔驻足流连（linger），看云卷云舒。远足（excursion）时，人们带着成套装备（kit），用天然材料（material）制成的器具（utensil）盛装食物，既实用又环保。",
+                                                  "日常器物藏着巧思。原材料（raw material）经加工变成必需品（necessity）：肥皂（soap）清洁污渍，洗涤剂（detergent）去除油污，水管（pipe）输送清水，龙头（tap）控制水流。这些物品让生活便捷，却也带来了垃圾问题——垃圾桶里堆满垃圾（garbage）、废物（trash）和无用之物（junk），若随意丢弃（litter）， landfill（垃圾填埋地）将不堪重负。",
+                                                  "环保始于小事。垃圾分类让可回收物（recycle）重获新生，旧物再利用（reuse）减少浪费 （waste）；用扫帚（broom）清扫落叶，用拖把（mop）擦拭地面，保持环境整洁。就像行人不随意丢垃圾，徒步者带走废弃物，每个人的小行动，都是对家园的守护。",
+                                                  "行走不停，环保不止。脚步所至，既要欣赏风景，也要留下清洁——这是人与自然最美的约定。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Feet measure the world, and environmental protection guards our home. From hurried running to leisurely walking, from daily utensils to garbage disposal, every part of life holds the wisdom of balance.",
+                                                  "On the running track, marathon runners maintain a steady pace, with every step embodying persistence; beside the track, pedestrians stop to cheer, and footsteps interweave with shouts of encouragement. The outdoor world is even freer: hikers trek through mountains and forests, joggers greet the morning light, their strides are light, and they occasionally linger to watch the clouds drift and gather. During excursions, people carry a full set of kits, using utensils made of natural materials to hold food, which are both practical and environmentally friendly.",
+                                                  "Daily utensils hide clever ideas. Raw materials are processed into necessities: soap cleans stains, detergent removes oil, pipes transport clean water, and taps control water flow. These items make life convenient but also bring garbage problems — trash cans are filled with garbage, trash, and junk. If littered casually, landfills will be overwhelmed.",
+                                                  "Environmental protection starts with small things. Garbage classification gives recyclables a new life, and reusing old things reduces waste; sweeping fallen leaves with a broom and mopping the floor with a mop keep the environment clean. Just as pedestrians don’t litter casually and hikers take away waste, every small action of each person is a guard for our home.",
+                                                  "Walking never stops, and environmental protection never ends. Wherever our feet reach, we should not only enjoy the scenery but also leave cleanliness — this is the most beautiful agreement between humans and nature."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-25-001-race",
+                                                  "canonicalWord":  "race",
+                                                  "word":  "race",
+                                                  "phonetic":  "reɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 跑；种族",
+                                                  "meanings":  [
+                                                                   "跑",
+                                                                   "种族"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-25-002-marathon",
+                                                  "canonicalWord":  "marathon",
+                                                  "word":  "marathon",
+                                                  "phonetic":  "ˈmærəθən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 马拉松跑",
+                                                  "meanings":  [
+                                                                   "马拉松跑"
+                                                               ],
+                                                  "englishContext":  "On the running track, marathon runners maintain a steady pace, with every step embodying persistence; beside the track, pedestrians stop to cheer, and footsteps interweave with shouts of encouragement.",
+                                                  "chineseContext":  "奔跑的道上，马拉松（marathon）选手保持着稳定的步速（pace），每一步（step）都凝聚着坚持；道旁，行人（pedestrian）驻足加油，脚步声（footstep）与欢呼交织。而户外的世界更自由：徒步（hike）者穿梭山林，慢跑（jog）者迎着晨光，他们的步伐（stride）轻快，偶尔驻足流连（linger），看云卷云舒。远足（excursion）时，人们带着成套装备（kit），用天然材料（material）制成的器具（utensil）盛装食物，既实用又环保。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-003-pedestrian",
+                                                  "canonicalWord":  "pedestrian",
+                                                  "word":  "pedestrian",
+                                                  "phonetic":  "pəˈdestriən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 行人",
+                                                  "meanings":  [
+                                                                   "行人"
+                                                               ],
+                                                  "englishContext":  "On the running track, marathon runners maintain a steady pace, with every step embodying persistence; beside the track, pedestrians stop to cheer, and footsteps interweave with shouts of encouragement.",
+                                                  "chineseContext":  "奔跑的道上，马拉松（marathon）选手保持着稳定的步速（pace），每一步（step）都凝聚着坚持；道旁，行人（pedestrian）驻足加油，脚步声（footstep）与欢呼交织。而户外的世界更自由：徒步（hike）者穿梭山林，慢跑（jog）者迎着晨光，他们的步伐（stride）轻快，偶尔驻足流连（linger），看云卷云舒。远足（excursion）时，人们带着成套装备（kit），用天然材料（material）制成的器具（utensil）盛装食物，既实用又环保。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-004-pace",
+                                                  "canonicalWord":  "pace",
+                                                  "word":  "pace",
+                                                  "phonetic":  "peɪs",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 步速；调节节奏",
+                                                  "meanings":  [
+                                                                   "步速",
+                                                                   "调节节奏"
+                                                               ],
+                                                  "englishContext":  "On the running track, marathon runners maintain a steady pace, with every step embodying persistence; beside the track, pedestrians stop to cheer, and footsteps interweave with shouts of encouragement.",
+                                                  "chineseContext":  "奔跑的道上，马拉松（marathon）选手保持着稳定的步速（pace），每一步（step）都凝聚着坚持；道旁，行人（pedestrian）驻足加油，脚步声（footstep）与欢呼交织。而户外的世界更自由：徒步（hike）者穿梭山林，慢跑（jog）者迎着晨光，他们的步伐（stride）轻快，偶尔驻足流连（linger），看云卷云舒。远足（excursion）时，人们带着成套装备（kit），用天然材料（material）制成的器具（utensil）盛装食物，既实用又环保。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-005-step",
+                                                  "canonicalWord":  "step",
+                                                  "word":  "step",
+                                                  "phonetic":  "step",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 步伐；步骤",
+                                                  "meanings":  [
+                                                                   "步伐",
+                                                                   "步骤"
+                                                               ],
+                                                  "englishContext":  "On the running track, marathon runners maintain a steady pace, with every step embodying persistence; beside the track, pedestrians stop to cheer, and footsteps interweave with shouts of encouragement.",
+                                                  "chineseContext":  "奔跑的道上，马拉松（marathon）选手保持着稳定的步速（pace），每一步（step）都凝聚着坚持；道旁，行人（pedestrian）驻足加油，脚步声（footstep）与欢呼交织。而户外的世界更自由：徒步（hike）者穿梭山林，慢跑（jog）者迎着晨光，他们的步伐（stride）轻快，偶尔驻足流连（linger），看云卷云舒。远足（excursion）时，人们带着成套装备（kit），用天然材料（material）制成的器具（utensil）盛装食物，既实用又环保。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-006-footstep",
+                                                  "canonicalWord":  "footstep",
+                                                  "word":  "footstep",
+                                                  "phonetic":  "ˈfʊtstep",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 脚步声",
+                                                  "meanings":  [
+                                                                   "脚步声"
+                                                               ],
+                                                  "englishContext":  "On the running track, marathon runners maintain a steady pace, with every step embodying persistence; beside the track, pedestrians stop to cheer, and footsteps interweave with shouts of encouragement.",
+                                                  "chineseContext":  "奔跑的道上，马拉松（marathon）选手保持着稳定的步速（pace），每一步（step）都凝聚着坚持；道旁，行人（pedestrian）驻足加油，脚步声（footstep）与欢呼交织。而户外的世界更自由：徒步（hike）者穿梭山林，慢跑（jog）者迎着晨光，他们的步伐（stride）轻快，偶尔驻足流连（linger），看云卷云舒。远足（excursion）时，人们带着成套装备（kit），用天然材料（material）制成的器具（utensil）盛装食物，既实用又环保。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-007-excursion",
+                                                  "canonicalWord":  "excursion",
+                                                  "word":  "excursion",
+                                                  "phonetic":  "ɪkˈskɜː ʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 远足，短程旅行",
+                                                  "meanings":  [
+                                                                   "远足，短程旅行"
+                                                               ],
+                                                  "englishContext":  "During excursions, people carry a full set of kits, using utensils made of natural materials to hold food, which are both practical and environmentally friendly.",
+                                                  "chineseContext":  "奔跑的道上，马拉松（marathon）选手保持着稳定的步速（pace），每一步（step）都凝聚着坚持；道旁，行人（pedestrian）驻足加油，脚步声（footstep）与欢呼交织。而户外的世界更自由：徒步（hike）者穿梭山林，慢跑（jog）者迎着晨光，他们的步伐（stride）轻快，偶尔驻足流连（linger），看云卷云舒。远足（excursion）时，人们带着成套装备（kit），用天然材料（material）制成的器具（utensil）盛装食物，既实用又环保。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-008-hike",
+                                                  "canonicalWord":  "hike",
+                                                  "word":  "hike",
+                                                  "phonetic":  "haɪk",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 徒步旅行，远足",
+                                                  "meanings":  [
+                                                                   "徒步旅行，远足"
+                                                               ],
+                                                  "englishContext":  "The outdoor world is even freer: hikers trek through mountains and forests, joggers greet the morning light, their strides are light, and they occasionally linger to watch the clouds drift and gather.",
+                                                  "chineseContext":  "奔跑的道上，马拉松（marathon）选手保持着稳定的步速（pace），每一步（step）都凝聚着坚持；道旁，行人（pedestrian）驻足加油，脚步声（footstep）与欢呼交织。而户外的世界更自由：徒步（hike）者穿梭山林，慢跑（jog）者迎着晨光，他们的步伐（stride）轻快，偶尔驻足流连（linger），看云卷云舒。远足（excursion）时，人们带着成套装备（kit），用天然材料（material）制成的器具（utensil）盛装食物，既实用又环保。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-009-jog",
+                                                  "canonicalWord":  "jog",
+                                                  "word":  "jog",
+                                                  "phonetic":  "dʒɒɡ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 慢跑；jogging n. 慢跑",
+                                                  "meanings":  [
+                                                                   "慢跑",
+                                                                   "jogging n. 慢跑"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "奔跑的道上，马拉松（marathon）选手保持着稳定的步速（pace），每一步（step）都凝聚着坚持；道旁，行人（pedestrian）驻足加油，脚步声（footstep）与欢呼交织。而户外的世界更自由：徒步（hike）者穿梭山林，慢跑（jog）者迎着晨光，他们的步伐（stride）轻快，偶尔驻足流连（linger），看云卷云舒。远足（excursion）时，人们带着成套装备（kit），用天然材料（material）制成的器具（utensil）盛装食物，既实用又环保。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-010-jogger",
+                                                  "canonicalWord":  "jogger",
+                                                  "word":  "jogger",
+                                                  "phonetic":  "ˈdʒɒɡə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 慢跑锻炼的人",
+                                                  "meanings":  [
+                                                                   "慢跑锻炼的人"
+                                                               ],
+                                                  "englishContext":  "The outdoor world is even freer: hikers trek through mountains and forests, joggers greet the morning light, their strides are light, and they occasionally linger to watch the clouds drift and gather.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-25-011-stride",
+                                                  "canonicalWord":  "stride",
+                                                  "word":  "stride",
+                                                  "phonetic":  "straɪd",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 大步走，阔步行走",
+                                                  "meanings":  [
+                                                                   "大步走，阔步行走"
+                                                               ],
+                                                  "englishContext":  "The outdoor world is even freer: hikers trek through mountains and forests, joggers greet the morning light, their strides are light, and they occasionally linger to watch the clouds drift and gather.",
+                                                  "chineseContext":  "奔跑的道上，马拉松（marathon）选手保持着稳定的步速（pace），每一步（step）都凝聚着坚持；道旁，行人（pedestrian）驻足加油，脚步声（footstep）与欢呼交织。而户外的世界更自由：徒步（hike）者穿梭山林，慢跑（jog）者迎着晨光，他们的步伐（stride）轻快，偶尔驻足流连（linger），看云卷云舒。远足（excursion）时，人们带着成套装备（kit），用天然材料（material）制成的器具（utensil）盛装食物，既实用又环保。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-012-wander",
+                                                  "canonicalWord":  "wander",
+                                                  "word":  "wander",
+                                                  "phonetic":  "ˈwɒndə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 闲逛，漫步",
+                                                  "meanings":  [
+                                                                   "闲逛，漫步"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-25-013-linger",
+                                                  "canonicalWord":  "linger",
+                                                  "word":  "linger",
+                                                  "phonetic":  "ˈlɪŋɡə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 逗留，流连",
+                                                  "meanings":  [
+                                                                   "逗留，流连"
+                                                               ],
+                                                  "englishContext":  "The outdoor world is even freer: hikers trek through mountains and forests, joggers greet the morning light, their strides are light, and they occasionally linger to watch the clouds drift and gather.",
+                                                  "chineseContext":  "奔跑的道上，马拉松（marathon）选手保持着稳定的步速（pace），每一步（step）都凝聚着坚持；道旁，行人（pedestrian）驻足加油，脚步声（footstep）与欢呼交织。而户外的世界更自由：徒步（hike）者穿梭山林，慢跑（jog）者迎着晨光，他们的步伐（stride）轻快，偶尔驻足流连（linger），看云卷云舒。远足（excursion）时，人们带着成套装备（kit），用天然材料（material）制成的器具（utensil）盛装食物，既实用又环保。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-014-lag",
+                                                  "canonicalWord":  "lag",
+                                                  "word":  "lag",
+                                                  "phonetic":  "læɡ",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 落后；间隔",
+                                                  "meanings":  [
+                                                                   "落后",
+                                                                   "间隔"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-25-015-material",
+                                                  "canonicalWord":  "material",
+                                                  "word":  "material",
+                                                  "phonetic":  "məˈtɪəriəl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 材料，原料；人才",
+                                                  "meanings":  [
+                                                                   "材料，原料",
+                                                                   "人才"
+                                                               ],
+                                                  "englishContext":  "During excursions, people carry a full set of kits, using utensils made of natural materials to hold food, which are both practical and environmentally friendly.",
+                                                  "chineseContext":  "奔跑的道上，马拉松（marathon）选手保持着稳定的步速（pace），每一步（step）都凝聚着坚持；道旁，行人（pedestrian）驻足加油，脚步声（footstep）与欢呼交织。而户外的世界更自由：徒步（hike）者穿梭山林，慢跑（jog）者迎着晨光，他们的步伐（stride）轻快，偶尔驻足流连（linger），看云卷云舒。远足（excursion）时，人们带着成套装备（kit），用天然材料（material）制成的器具（utensil）盛装食物，既实用又环保。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-016-raw",
+                                                  "canonicalWord":  "raw",
+                                                  "word":  "raw",
+                                                  "phonetic":  "rɔː",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 天然的，未经加工的",
+                                                  "meanings":  [
+                                                                   "天然的，未经加工的"
+                                                               ],
+                                                  "englishContext":  "Raw materials are processed into necessities: soap cleans stains, detergent removes oil, pipes transport clean water, and taps control water flow.",
+                                                  "chineseContext":  "日常器物藏着巧思。原材料（raw material）经加工变成必需品（necessity）：肥皂（soap）清洁污渍，洗涤剂（detergent）去除油污，水管（pipe）输送清水，龙头（tap）控制水流。这些物品让生活便捷，却也带来了垃圾问题——垃圾桶里堆满垃圾（garbage）、废物（trash）和无用之物（junk），若随意丢弃（litter）， landfill（垃圾填埋地）将不堪重负。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-017-necessity",
+                                                  "canonicalWord":  "necessity",
+                                                  "word":  "necessity",
+                                                  "phonetic":  "nəˈsesəti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 必需品",
+                                                  "meanings":  [
+                                                                   "必需品"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "日常器物藏着巧思。原材料（raw material）经加工变成必需品（necessity）：肥皂（soap）清洁污渍，洗涤剂（detergent）去除油污，水管（pipe）输送清水，龙头（tap）控制水流。这些物品让生活便捷，却也带来了垃圾问题——垃圾桶里堆满垃圾（garbage）、废物（trash）和无用之物（junk），若随意丢弃（litter）， landfill（垃圾填埋地）将不堪重负。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-018-necessary",
+                                                  "canonicalWord":  "necessary",
+                                                  "word":  "necessary",
+                                                  "phonetic":  "ˈnesəsəri",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 必需的，必要的",
+                                                  "meanings":  [
+                                                                   "必需的，必要的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-25-019-utensil",
+                                                  "canonicalWord":  "utensil",
+                                                  "word":  "utensil",
+                                                  "phonetic":  "juː ˈtensl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 用具，器皿",
+                                                  "meanings":  [
+                                                                   "用具，器皿"
+                                                               ],
+                                                  "englishContext":  "From hurried running to leisurely walking, from daily utensils to garbage disposal, every part of life holds the wisdom of balance.",
+                                                  "chineseContext":  "奔跑的道上，马拉松（marathon）选手保持着稳定的步速（pace），每一步（step）都凝聚着坚持；道旁，行人（pedestrian）驻足加油，脚步声（footstep）与欢呼交织。而户外的世界更自由：徒步（hike）者穿梭山林，慢跑（jog）者迎着晨光，他们的步伐（stride）轻快，偶尔驻足流连（linger），看云卷云舒。远足（excursion）时，人们带着成套装备（kit），用天然材料（material）制成的器具（utensil）盛装食物，既实用又环保。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-020-garbage",
+                                                  "canonicalWord":  "garbage",
+                                                  "word":  "garbage",
+                                                  "phonetic":  "ˈɡɑː bɪdʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 垃圾，废物",
+                                                  "meanings":  [
+                                                                   "垃圾，废物"
+                                                               ],
+                                                  "englishContext":  "From hurried running to leisurely walking, from daily utensils to garbage disposal, every part of life holds the wisdom of balance.",
+                                                  "chineseContext":  "日常器物藏着巧思。原材料（raw material）经加工变成必需品（necessity）：肥皂（soap）清洁污渍，洗涤剂（detergent）去除油污，水管（pipe）输送清水，龙头（tap）控制水流。这些物品让生活便捷，却也带来了垃圾问题——垃圾桶里堆满垃圾（garbage）、废物（trash）和无用之物（junk），若随意丢弃（litter）， landfill（垃圾填埋地）将不堪重负。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-021-trash",
+                                                  "canonicalWord":  "trash",
+                                                  "word":  "trash",
+                                                  "phonetic":  "træʃ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 垃圾",
+                                                  "meanings":  [
+                                                                   "垃圾"
+                                                               ],
+                                                  "englishContext":  "These items make life convenient but also bring garbage problems — trash cans are filled with garbage, trash, and junk.",
+                                                  "chineseContext":  "日常器物藏着巧思。原材料（raw material）经加工变成必需品（necessity）：肥皂（soap）清洁污渍，洗涤剂（detergent）去除油污，水管（pipe）输送清水，龙头（tap）控制水流。这些物品让生活便捷，却也带来了垃圾问题——垃圾桶里堆满垃圾（garbage）、废物（trash）和无用之物（junk），若随意丢弃（litter）， landfill（垃圾填埋地）将不堪重负。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-022-rubbish",
+                                                  "canonicalWord":  "rubbish",
+                                                  "word":  "rubbish",
+                                                  "phonetic":  "ˈrʌbɪʃ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 垃圾，废弃物",
+                                                  "meanings":  [
+                                                                   "垃圾，废弃物"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-25-023-recycle",
+                                                  "canonicalWord":  "recycle",
+                                                  "word":  "recycle",
+                                                  "phonetic":  "ˌriː ˈsaɪkl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使再循环，回收利用",
+                                                  "meanings":  [
+                                                                   "使再循环，回收利用"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "环保始于小事。垃圾分类让可回收物（recycle）重获新生，旧物再利用（reuse）减少浪费 （waste）；用扫帚（broom）清扫落叶，用拖把（mop）擦拭地面，保持环境整洁。就像行人不随意丢垃圾，徒步者带走废弃物，每个人的小行动，都是对家园的守护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-024-reuse",
+                                                  "canonicalWord":  "reuse",
+                                                  "word":  "reuse",
+                                                  "phonetic":  "ˌriː ˈjuː z",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 再次使用",
+                                                  "meanings":  [
+                                                                   "再次使用"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "环保始于小事。垃圾分类让可回收物（recycle）重获新生，旧物再利用（reuse）减少浪费 （waste）；用扫帚（broom）清扫落叶，用拖把（mop）擦拭地面，保持环境整洁。就像行人不随意丢垃圾，徒步者带走废弃物，每个人的小行动，都是对家园的守护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-025-litter",
+                                                  "canonicalWord":  "litter",
+                                                  "word":  "litter",
+                                                  "phonetic":  "ˈlɪtə(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 垃圾；乱丢东西",
+                                                  "meanings":  [
+                                                                   "垃圾",
+                                                                   "乱丢东西"
+                                                               ],
+                                                  "englishContext":  "Just as pedestrians don’t litter casually and hikers take away waste, every small action of each person is a guard for our home.",
+                                                  "chineseContext":  "日常器物藏着巧思。原材料（raw material）经加工变成必需品（necessity）：肥皂（soap）清洁污渍，洗涤剂（detergent）去除油污，水管（pipe）输送清水，龙头（tap）控制水流。这些物品让生活便捷，却也带来了垃圾问题——垃圾桶里堆满垃圾（garbage）、废物（trash）和无用之物（junk），若随意丢弃（litter）， landfill（垃圾填埋地）将不堪重负。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-026-waste",
+                                                  "canonicalWord":  "waste",
+                                                  "word":  "waste",
+                                                  "phonetic":  "weɪst",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 废物；浪费",
+                                                  "meanings":  [
+                                                                   "废物",
+                                                                   "浪费"
+                                                               ],
+                                                  "englishContext":  "Garbage classification gives recyclables a new life, and reusing old things reduces waste; sweeping fallen leaves with a broom and mopping the floor with a mop keep the environment clean.",
+                                                  "chineseContext":  "环保始于小事。垃圾分类让可回收物（recycle）重获新生，旧物再利用（reuse）减少浪费 （waste）；用扫帚（broom）清扫落叶，用拖把（mop）擦拭地面，保持环境整洁。就像行人不随意丢垃圾，徒步者带走废弃物，每个人的小行动，都是对家园的守护。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-027-junk",
+                                                  "canonicalWord":  "junk",
+                                                  "word":  "junk",
+                                                  "phonetic":  "dʒʌŋk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 无用的东西，废物",
+                                                  "meanings":  [
+                                                                   "无用的东西，废物"
+                                                               ],
+                                                  "englishContext":  "These items make life convenient but also bring garbage problems — trash cans are filled with garbage, trash, and junk.",
+                                                  "chineseContext":  "日常器物藏着巧思。原材料（raw material）经加工变成必需品（necessity）：肥皂（soap）清洁污渍，洗涤剂（detergent）去除油污，水管（pipe）输送清水，龙头（tap）控制水流。这些物品让生活便捷，却也带来了垃圾问题——垃圾桶里堆满垃圾（garbage）、废物（trash）和无用之物（junk），若随意丢弃（litter）， landfill（垃圾填埋地）将不堪重负。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-028-landfill",
+                                                  "canonicalWord":  "landfill",
+                                                  "word":  "landfill",
+                                                  "phonetic":  "ˈlændfɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 垃圾填埋地",
+                                                  "meanings":  [
+                                                                   "垃圾填埋地"
+                                                               ],
+                                                  "englishContext":  "If littered casually, landfills will be overwhelmed.",
+                                                  "chineseContext":  "日常器物藏着巧思。原材料（raw material）经加工变成必需品（necessity）：肥皂（soap）清洁污渍，洗涤剂（detergent）去除油污，水管（pipe）输送清水，龙头（tap）控制水流。这些物品让生活便捷，却也带来了垃圾问题——垃圾桶里堆满垃圾（garbage）、废物（trash）和无用之物（junk），若随意丢弃（litter）， landfill（垃圾填埋地）将不堪重负。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-029-detergent",
+                                                  "canonicalWord":  "detergent",
+                                                  "word":  "detergent",
+                                                  "phonetic":  "dɪˈtɜː dʒənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 洗涤剂",
+                                                  "meanings":  [
+                                                                   "洗涤剂"
+                                                               ],
+                                                  "englishContext":  "Raw materials are processed into necessities: soap cleans stains, detergent removes oil, pipes transport clean water, and taps control water flow.",
+                                                  "chineseContext":  "日常器物藏着巧思。原材料（raw material）经加工变成必需品（necessity）：肥皂（soap）清洁污渍，洗涤剂（detergent）去除油污，水管（pipe）输送清水，龙头（tap）控制水流。这些物品让生活便捷，却也带来了垃圾问题——垃圾桶里堆满垃圾（garbage）、废物（trash）和无用之物（junk），若随意丢弃（litter）， landfill（垃圾填埋地）将不堪重负。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-030-soap",
+                                                  "canonicalWord":  "soap",
+                                                  "word":  "soap",
+                                                  "phonetic":  "səʊp",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 肥皂；用肥皂擦洗",
+                                                  "meanings":  [
+                                                                   "肥皂",
+                                                                   "用肥皂擦洗"
+                                                               ],
+                                                  "englishContext":  "Raw materials are processed into necessities: soap cleans stains, detergent removes oil, pipes transport clean water, and taps control water flow.",
+                                                  "chineseContext":  "日常器物藏着巧思。原材料（raw material）经加工变成必需品（necessity）：肥皂（soap）清洁污渍，洗涤剂（detergent）去除油污，水管（pipe）输送清水，龙头（tap）控制水流。这些物品让生活便捷，却也带来了垃圾问题——垃圾桶里堆满垃圾（garbage）、废物（trash）和无用之物（junk），若随意丢弃（litter）， landfill（垃圾填埋地）将不堪重负。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-031-tap",
+                                                  "canonicalWord":  "tap",
+                                                  "word":  "tap",
+                                                  "phonetic":  "tæp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 旋塞，龙头",
+                                                  "meanings":  [
+                                                                   "旋塞，龙头"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "日常器物藏着巧思。原材料（raw material）经加工变成必需品（necessity）：肥皂（soap）清洁污渍，洗涤剂（detergent）去除油污，水管（pipe）输送清水，龙头（tap）控制水流。这些物品让生活便捷，却也带来了垃圾问题——垃圾桶里堆满垃圾（garbage）、废物（trash）和无用之物（junk），若随意丢弃（litter）， landfill（垃圾填埋地）将不堪重负。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-032-pipe",
+                                                  "canonicalWord":  "pipe",
+                                                  "word":  "pipe",
+                                                  "phonetic":  "paɪp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 管子，管道",
+                                                  "meanings":  [
+                                                                   "管子，管道"
+                                                               ],
+                                                  "englishContext":  "Raw materials are processed into necessities: soap cleans stains, detergent removes oil, pipes transport clean water, and taps control water flow.",
+                                                  "chineseContext":  "日常器物藏着巧思。原材料（raw material）经加工变成必需品（necessity）：肥皂（soap）清洁污渍，洗涤剂（detergent）去除油污，水管（pipe）输送清水，龙头（tap）控制水流。这些物品让生活便捷，却也带来了垃圾问题——垃圾桶里堆满垃圾（garbage）、废物（trash）和无用之物（junk），若随意丢弃（litter）， landfill（垃圾填埋地）将不堪重负。"
+                                              },
+                                              {
+                                                  "id":  "source-day-25-033-broom",
+                                                  "canonicalWord":  "broom",
+                                                  "word":  "broom",
+                                                  "phonetic":  "bruː m",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 扫帚；用扫帚扫",
+                                                  "meanings":  [
+                                                                   "扫帚",
+                                                                   "用扫帚扫"
+                                                               ],
+                                                  "englishContext":  "Garbage classification gives recyclables a new life, and reusing old things reduces waste; sweeping fallen leaves with a broom and mopping the floor with a mop keep the environment clean.",
+                                                  "chineseContext":  "环保始于小事。垃圾分类让可回收物（recycle）重获新生，旧物再利用（reuse）减少浪费 （waste）；用扫帚（broom）清扫落叶，用拖把（mop）擦拭地面，保持环境整洁。就像行人不随意丢垃圾，徒步者带走废弃物，每个人的小行动，都是对家园的守护。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-26",
+                           "originalDay":  26,
+                           "title":  "生活器物",
+                           "category":  "物品",
+                           "chineseArticle":  [
+                                                  "生活的温度，藏在一件件器物里。它们默默陪伴，从清晨的苏醒到深夜的休憩，从书桌前的书写到房间里的整洁，构成了平凡日子的底色。",
+                                                  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。",
+                                                  "日常的琐碎里藏着巧思。剪刀（scissors）剪开包裹，剃刀（razor）打理仪表，钉子（nail）固定松动的架子。蜡烛（candle）在停电时点亮微光，毛巾（towel）擦干湿漉漉的手，海绵 （sponge）擦去桌面的污渍。门把手（handle）握着开关的力道，窗帘（curtain）挡住过强的阳光，窗玻璃（pane）映着窗外的四季——这些器物各有使命，让日子过得从容。",
+                                                  "器物从不是冰冷的存在。它们带着使用的痕迹，藏着习惯的温度，是生活最忠实的伙伴。正是这些寻常物件，拼凑出了烟火气满满的日常。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The warmth of life lies in every object. They accompany us silently, from waking up in the morning to resting at night, from writing at the desk to keeping the room tidy, forming the background of ordinary days.",
+                                                  "The desk holds the secret of focus. Stationery is neatly arranged: the pad notes down things to do, the staple fixes scattered pages, and the glue mends broken book pages. The paperback spreads out stories, the pamphlet prints practical guides, and the portfolio stores important documents. Occasionally, when a wrong character is written, the rubber gently erases it; when copying is needed, the Xerox copier gets it done quickly — these small tools allow thoughts to flow smoothly.",
+                                                  "There are clever ideas hidden in daily trivialities. Scissors cut open packages, razors groom appearance, and nails fix loose shelves. Candles light up a faint glow during power outages, towels dry wet hands, and sponges wipe away stains on the table. The door handle holds the strength to open and close, the curtain blocks too strong sunlight, and the window pane reflects the four seasons outside — each of these objects has its own mission, making life go on calmly.",
+                                                  "Objects are never cold existences. They bear the traces of use, hold the warmth of habits, and are the most loyal partners of life. It is these ordinary things that piece together a daily life full of the smoke and fire of human life."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-26-001-mattress",
+                                                  "canonicalWord":  "mattress",
+                                                  "word":  "mattress",
+                                                  "phonetic":  "ˈmætrəs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 床垫",
+                                                  "meanings":  [
+                                                                   "床垫"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-002-carpet",
+                                                  "canonicalWord":  "carpet",
+                                                  "word":  "carpet",
+                                                  "phonetic":  "ˈkɑː pɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 地毯；red carpet （红地毯）",
+                                                  "meanings":  [
+                                                                   "地毯",
+                                                                   "red carpet （红地毯）"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-003-rug",
+                                                  "canonicalWord":  "rug",
+                                                  "word":  "rug",
+                                                  "phonetic":  "rʌɡ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小地毯",
+                                                  "meanings":  [
+                                                                   "小地毯"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-26-004-mat",
+                                                  "canonicalWord":  "mat",
+                                                  "word":  "mat",
+                                                  "phonetic":  "mæt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 地垫，地席",
+                                                  "meanings":  [
+                                                                   "地垫，地席"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-005-cushion",
+                                                  "canonicalWord":  "cushion",
+                                                  "word":  "cushion",
+                                                  "phonetic":  "ˈkʌʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 软垫；a back cushion （靠背垫）",
+                                                  "meanings":  [
+                                                                   "软垫",
+                                                                   "a back cushion （靠背垫）"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-006-pad",
+                                                  "canonicalWord":  "pad",
+                                                  "word":  "pad",
+                                                  "phonetic":  "pæd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 垫；便笺本",
+                                                  "meanings":  [
+                                                                   "垫",
+                                                                   "便笺本"
+                                                               ],
+                                                  "englishContext":  "Stationery is neatly arranged: the pad notes down things to do, the staple fixes scattered pages, and the glue mends broken book pages.",
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-007-blanket",
+                                                  "canonicalWord":  "blanket",
+                                                  "word":  "blanket",
+                                                  "phonetic":  "ˈblæŋkɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 毛毯，毯子",
+                                                  "meanings":  [
+                                                                   "毛毯，毯子"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-008-quilt",
+                                                  "canonicalWord":  "quilt",
+                                                  "word":  "quilt",
+                                                  "phonetic":  "kwɪlt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 被子",
+                                                  "meanings":  [
+                                                                   "被子"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-009-sheet",
+                                                  "canonicalWord":  "sheet",
+                                                  "word":  "sheet",
+                                                  "phonetic":  "ʃiː t",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 被单；床单；一张（纸）",
+                                                  "meanings":  [
+                                                                   "被单",
+                                                                   "床单",
+                                                                   "一张（纸）"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-010-pillow",
+                                                  "canonicalWord":  "pillow",
+                                                  "word":  "pillow",
+                                                  "phonetic":  "ˈpɪləʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 枕头",
+                                                  "meanings":  [
+                                                                   "枕头"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-011-sponge",
+                                                  "canonicalWord":  "sponge",
+                                                  "word":  "sponge",
+                                                  "phonetic":  "spʌndʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 海绵",
+                                                  "meanings":  [
+                                                                   "海绵"
+                                                               ],
+                                                  "englishContext":  "Candles light up a faint glow during power outages, towels dry wet hands, and sponges wipe away stains on the table.",
+                                                  "chineseContext":  "日常的琐碎里藏着巧思。剪刀（scissors）剪开包裹，剃刀（razor）打理仪表，钉子（nail）固定松动的架子。蜡烛（candle）在停电时点亮微光，毛巾（towel）擦干湿漉漉的手，海绵 （sponge）擦去桌面的污渍。门把手（handle）握着开关的力道，窗帘（curtain）挡住过强的阳光，窗玻璃（pane）映着窗外的四季——这些器物各有使命，让日子过得从容。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-012-towel",
+                                                  "canonicalWord":  "towel",
+                                                  "word":  "towel",
+                                                  "phonetic":  "ˈtaʊəl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 毛巾，手巾",
+                                                  "meanings":  [
+                                                                   "毛巾，手巾"
+                                                               ],
+                                                  "englishContext":  "Candles light up a faint glow during power outages, towels dry wet hands, and sponges wipe away stains on the table.",
+                                                  "chineseContext":  "日常的琐碎里藏着巧思。剪刀（scissors）剪开包裹，剃刀（razor）打理仪表，钉子（nail）固定松动的架子。蜡烛（candle）在停电时点亮微光，毛巾（towel）擦干湿漉漉的手，海绵 （sponge）擦去桌面的污渍。门把手（handle）握着开关的力道，窗帘（curtain）挡住过强的阳光，窗玻璃（pane）映着窗外的四季——这些器物各有使命，让日子过得从容。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-013-staple",
+                                                  "canonicalWord":  "staple",
+                                                  "word":  "staple",
+                                                  "phonetic":  "ˈsteɪpl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 订书钉；主要部分",
+                                                  "meanings":  [
+                                                                   "订书钉",
+                                                                   "主要部分"
+                                                               ],
+                                                  "englishContext":  "Stationery is neatly arranged: the pad notes down things to do, the staple fixes scattered pages, and the glue mends broken book pages.",
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-014-nail",
+                                                  "canonicalWord":  "nail",
+                                                  "word":  "nail",
+                                                  "phonetic":  "neɪl",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 指甲；钉子；（用钉子）钉住",
+                                                  "meanings":  [
+                                                                   "指甲",
+                                                                   "钉子",
+                                                                   "（用钉子）钉住"
+                                                               ],
+                                                  "englishContext":  "Scissors cut open packages, razors groom appearance, and nails fix loose shelves.",
+                                                  "chineseContext":  "日常的琐碎里藏着巧思。剪刀（scissors）剪开包裹，剃刀（razor）打理仪表，钉子（nail）固定松动的架子。蜡烛（candle）在停电时点亮微光，毛巾（towel）擦干湿漉漉的手，海绵 （sponge）擦去桌面的污渍。门把手（handle）握着开关的力道，窗帘（curtain）挡住过强的阳光，窗玻璃（pane）映着窗外的四季——这些器物各有使命，让日子过得从容。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-015-razor",
+                                                  "canonicalWord":  "razor",
+                                                  "word":  "razor",
+                                                  "phonetic":  "ˈreɪzə(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 剃刀；剃",
+                                                  "meanings":  [
+                                                                   "剃刀",
+                                                                   "剃"
+                                                               ],
+                                                  "englishContext":  "Scissors cut open packages, razors groom appearance, and nails fix loose shelves.",
+                                                  "chineseContext":  "日常的琐碎里藏着巧思。剪刀（scissors）剪开包裹，剃刀（razor）打理仪表，钉子（nail）固定松动的架子。蜡烛（candle）在停电时点亮微光，毛巾（towel）擦干湿漉漉的手，海绵 （sponge）擦去桌面的污渍。门把手（handle）握着开关的力道，窗帘（curtain）挡住过强的阳光，窗玻璃（pane）映着窗外的四季——这些器物各有使命，让日子过得从容。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-016-scissors",
+                                                  "canonicalWord":  "scissors",
+                                                  "word":  "scissors",
+                                                  "phonetic":  "ˈsɪzəz",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 剪刀，剪子",
+                                                  "meanings":  [
+                                                                   "剪刀，剪子"
+                                                               ],
+                                                  "englishContext":  "Scissors cut open packages, razors groom appearance, and nails fix loose shelves.",
+                                                  "chineseContext":  "日常的琐碎里藏着巧思。剪刀（scissors）剪开包裹，剃刀（razor）打理仪表，钉子（nail）固定松动的架子。蜡烛（candle）在停电时点亮微光，毛巾（towel）擦干湿漉漉的手，海绵 （sponge）擦去桌面的污渍。门把手（handle）握着开关的力道，窗帘（curtain）挡住过强的阳光，窗玻璃（pane）映着窗外的四季——这些器物各有使命，让日子过得从容。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-017-candle",
+                                                  "canonicalWord":  "candle",
+                                                  "word":  "candle",
+                                                  "phonetic":  "ˈkændl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 蜡烛；light a candle （点亮蜡烛）",
+                                                  "meanings":  [
+                                                                   "蜡烛",
+                                                                   "light a candle （点亮蜡烛）"
+                                                               ],
+                                                  "englishContext":  "Candles light up a faint glow during power outages, towels dry wet hands, and sponges wipe away stains on the table.",
+                                                  "chineseContext":  "日常的琐碎里藏着巧思。剪刀（scissors）剪开包裹，剃刀（razor）打理仪表，钉子（nail）固定松动的架子。蜡烛（candle）在停电时点亮微光，毛巾（towel）擦干湿漉漉的手，海绵 （sponge）擦去桌面的污渍。门把手（handle）握着开关的力道，窗帘（curtain）挡住过强的阳光，窗玻璃（pane）映着窗外的四季——这些器物各有使命，让日子过得从容。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-018-wax",
+                                                  "canonicalWord":  "wax",
+                                                  "word":  "wax",
+                                                  "phonetic":  "wæks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 蜡；蜂蜡",
+                                                  "meanings":  [
+                                                                   "蜡",
+                                                                   "蜂蜡"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-26-019-portfolio",
+                                                  "canonicalWord":  "portfolio",
+                                                  "word":  "portfolio",
+                                                  "phonetic":  "pɔː tˈfəʊliəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 文件夹，公事包",
+                                                  "meanings":  [
+                                                                   "文件夹，公事包"
+                                                               ],
+                                                  "englishContext":  "The paperback spreads out stories, the pamphlet prints practical guides, and the portfolio stores important documents.",
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-020-paperback",
+                                                  "canonicalWord":  "paperback",
+                                                  "word":  "paperback",
+                                                  "phonetic":  "ˈpeɪpəbæk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 简装书，平装书",
+                                                  "meanings":  [
+                                                                   "简装书，平装书"
+                                                               ],
+                                                  "englishContext":  "The paperback spreads out stories, the pamphlet prints practical guides, and the portfolio stores important documents.",
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-021-pamphlet",
+                                                  "canonicalWord":  "pamphlet",
+                                                  "word":  "pamphlet",
+                                                  "phonetic":  "ˈpæmflət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小册子",
+                                                  "meanings":  [
+                                                                   "小册子"
+                                                               ],
+                                                  "englishContext":  "The paperback spreads out stories, the pamphlet prints practical guides, and the portfolio stores important documents.",
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-022-booklet",
+                                                  "canonicalWord":  "booklet",
+                                                  "word":  "booklet",
+                                                  "phonetic":  "ˈbʊklət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小册，资料手册",
+                                                  "meanings":  [
+                                                                   "小册，资料手册"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-26-023-leaflet",
+                                                  "canonicalWord":  "leaflet",
+                                                  "word":  "leaflet",
+                                                  "phonetic":  "ˈliː flət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 传单",
+                                                  "meanings":  [
+                                                                   "传单"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-26-024-brochure",
+                                                  "canonicalWord":  "brochure",
+                                                  "word":  "brochure",
+                                                  "phonetic":  "ˈbrəʊʃə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. （广告或资料）手册",
+                                                  "meanings":  [
+                                                                   "（广告或资料）手册"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-26-025-tissue",
+                                                  "canonicalWord":  "tissue",
+                                                  "word":  "tissue",
+                                                  "phonetic":  "ˈtɪʃuː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 薄纸；面巾纸；组织",
+                                                  "meanings":  [
+                                                                   "薄纸",
+                                                                   "面巾纸",
+                                                                   "组织"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-26-026-stationery",
+                                                  "canonicalWord":  "stationery",
+                                                  "word":  "stationery",
+                                                  "phonetic":  "ˈsteɪʃənri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 文具；信纸； office stationery（办公文具）",
+                                                  "meanings":  [
+                                                                   "文具",
+                                                                   "信纸",
+                                                                   "office stationery（办公文具）"
+                                                               ],
+                                                  "englishContext":  "Stationery is neatly arranged: the pad notes down things to do, the staple fixes scattered pages, and the glue mends broken book pages.",
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-027-stationer",
+                                                  "canonicalWord":  "stationer",
+                                                  "word":  "stationer",
+                                                  "phonetic":  "ˈsteɪʃənə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 文具店；文具商",
+                                                  "meanings":  [
+                                                                   "文具店",
+                                                                   "文具商"
+                                                               ],
+                                                  "englishContext":  "Stationery is neatly arranged: the pad notes down things to do, the staple fixes scattered pages, and the glue mends broken book pages.",
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-028-glue",
+                                                  "canonicalWord":  "glue",
+                                                  "word":  "glue",
+                                                  "phonetic":  "ɡluː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 胶，胶水",
+                                                  "meanings":  [
+                                                                   "胶，胶水"
+                                                               ],
+                                                  "englishContext":  "Stationery is neatly arranged: the pad notes down things to do, the staple fixes scattered pages, and the glue mends broken book pages.",
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-029-rubber",
+                                                  "canonicalWord":  "rubber",
+                                                  "word":  "rubber",
+                                                  "phonetic":  "ˈrʌbə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 橡皮擦，橡胶",
+                                                  "meanings":  [
+                                                                   "橡皮擦，橡胶"
+                                                               ],
+                                                  "englishContext":  "Occasionally, when a wrong character is written, the rubber gently erases it; when copying is needed, the Xerox copier gets it done quickly — these small tools allow thoughts to flow smoothly.",
+                                                  "chineseContext":  "卧室是器物的温柔乡。床垫（mattress）承托着疲惫的身体，地毯（carpet）柔软了赤脚的触感，地垫（mat）在门口接住风尘。枕头（pillow）裹着阳光的味道，被子（quilt）盖着安稳的梦，床单（sheet）铺展着整洁的开始。毛毯（blanket）在微凉的夜晚添一份暖，靠垫 （cushion）让沙发成了放松的角落——这些柔软的存在，悄悄抚平生活的褶皱。 The bedroom is a gentle haven for objects. The mattress supports the tired body, the carpet softens the touch of bare feet, and the mat catches the dust at the door. The pillow carries the smell of sunshine, the quilt covers 安稳的梦，and the sheet spreads a neat start. The blanket adds a touch of warmth on cool nights, and the cushion turns the sofa into a relaxing corner — these soft existences quietly smooth out the wrinkles of life. 书桌前藏着专注的秘密。文具（stationery）整齐排列：便笺本（pad）记着待办的事，订书钉（staple）固定着散落的纸页，胶水（glue）粘好破损的书页。平装书（paperback）摊开着故事，小册子（pamphlet）印着实用的指南，文件夹（portfolio）收纳着重要的文件。偶尔划错字，橡皮擦（rubber）轻轻擦去；需要复制，施乐复印机（Xerox）快速搞定——这些小小的工具，让思绪得以顺畅流淌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-030-handle",
+                                                  "canonicalWord":  "handle",
+                                                  "word":  "handle",
+                                                  "phonetic":  "ˈhændl",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 柄，把手；处理； handle with care（小心轻放）",
+                                                  "meanings":  [
+                                                                   "柄，把手",
+                                                                   "处理",
+                                                                   "handle with care（小心轻放）"
+                                                               ],
+                                                  "englishContext":  "The door handle holds the strength to open and close, the curtain blocks too strong sunlight, and the window pane reflects the four seasons outside — each of these objects has its own mission, making life go on calmly.",
+                                                  "chineseContext":  "日常的琐碎里藏着巧思。剪刀（scissors）剪开包裹，剃刀（razor）打理仪表，钉子（nail）固定松动的架子。蜡烛（candle）在停电时点亮微光，毛巾（towel）擦干湿漉漉的手，海绵 （sponge）擦去桌面的污渍。门把手（handle）握着开关的力道，窗帘（curtain）挡住过强的阳光，窗玻璃（pane）映着窗外的四季——这些器物各有使命，让日子过得从容。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-031-curtain",
+                                                  "canonicalWord":  "curtain",
+                                                  "word":  "curtain",
+                                                  "phonetic":  "ˈ kɜ ː tn",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 窗帘； 幕布；给……装上帘子",
+                                                  "meanings":  [
+                                                                   "窗帘",
+                                                                   "幕布",
+                                                                   "给……装上帘子"
+                                                               ],
+                                                  "englishContext":  "The door handle holds the strength to open and close, the curtain blocks too strong sunlight, and the window pane reflects the four seasons outside — each of these objects has its own mission, making life go on calmly.",
+                                                  "chineseContext":  "日常的琐碎里藏着巧思。剪刀（scissors）剪开包裹，剃刀（razor）打理仪表，钉子（nail）固定松动的架子。蜡烛（candle）在停电时点亮微光，毛巾（towel）擦干湿漉漉的手，海绵 （sponge）擦去桌面的污渍。门把手（handle）握着开关的力道，窗帘（curtain）挡住过强的阳光，窗玻璃（pane）映着窗外的四季——这些器物各有使命，让日子过得从容。"
+                                              },
+                                              {
+                                                  "id":  "source-day-26-032-pane",
+                                                  "canonicalWord":  "pane",
+                                                  "word":  "pane",
+                                                  "phonetic":  "peɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 窗玻璃",
+                                                  "meanings":  [
+                                                                   "窗玻璃"
+                                                               ],
+                                                  "englishContext":  "The door handle holds the strength to open and close, the curtain blocks too strong sunlight, and the window pane reflects the four seasons outside — each of these objects has its own mission, making life go on calmly.",
+                                                  "chineseContext":  "日常的琐碎里藏着巧思。剪刀（scissors）剪开包裹，剃刀（razor）打理仪表，钉子（nail）固定松动的架子。蜡烛（candle）在停电时点亮微光，毛巾（towel）擦干湿漉漉的手，海绵 （sponge）擦去桌面的污渍。门把手（handle）握着开关的力道，窗帘（curtain）挡住过强的阳光，窗玻璃（pane）映着窗外的四季——这些器物各有使命，让日子过得从容。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-27",
+                           "originalDay":  27,
+                           "title":  "器物与材料",
+                           "category":  "物品",
+                           "chineseArticle":  [
+                                                  "生活的每一处，都藏着器物与材料的智慧。它们或朴素实用，或精巧耐用，从家居角落到日常使用，默默构建着生活的秩序与温度。",
+                                                  "家居器物藏着便利。厨房里，冰箱（refrigerator）静静守护着新鲜，真空吸尘器（vacuum）清扫着尘埃，风扇（fan）在夏日送来清凉。墙上的开关（switch）控制着光明，灯泡（bulb）点亮夜晚，手电筒（flashlight）是停电时的好帮手。客厅里，架子（shelf）摆放着零碎物件，凳子（stool）供人临时歇脚，梯子（ladder）让人够到高处的物品。便携式（portable）相机 （camera）记录着欢笑，门铃（bell）响起访客的信号，这些器物让生活井井有条。",
+                                                  "材料的多样赋予器物性格。金属（metal）家族各有千秋：铁（iron）坚固，可制栏杆；黄铜 （brass）光亮，常做装饰；青铜（bronze）古朴，多用于艺术品。塑料（plastic）轻便灵活，从容器到玩具无处不在；木材（lumber）温润，木制（wooden）家具带着自然气息。织物 （fabric）柔软贴身，棉（cotton）透气、尼龙（nylon）耐磨、亚麻（linen）清爽；皮革（leather）坚韧，制成的包袋既美观又耐用（durable）。",
+                                                  "器物的功能藏着巧思。易碎（fragile）的玻璃制品透光，耐用的合金（alloy）抗腐蚀；水泥 （cement）凝固成坚固的建筑，石灰（lime）助力墙面平整。踏板（pedal）控制着自行车的行进，栅栏（fence）守护着家园的边界，抽屉（drawer）收纳着零散的小物。灯笼（lantern）在夜晚照亮前路，雨衣（raincoat）在雨天隔绝湿气，这些器物虽小，却让生活少了许多麻烦。",
+                                                  "从冰冷的金属到柔软的织物，从大件的家电到小巧的工具，器物与材料以各自的特质，共同编织着生活的肌理。它们不仅是实用的工具，更藏着人类对生活的热爱与创造。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Every corner of life holds the wisdom of objects and materials. They are either simple and practical, or exquisite and durable, silently building the order and warmth of life from household corners to daily use.",
+                                                  "Household objects hide convenience. In the kitchen, the refrigerator quietly preserves freshness, the vacuum cleans up dust, and the fan brings coolness in summer. The switch on the wall controls light, the bulb illuminates the night, and the flashlight is a good helper during power outages. In the living room, shelves hold small items, stools provide temporary seating, and ladders help reach things at high places. Portable cameras record laughter, and doorbells ring as a signal for visitors. These objects keep life in order.",
+                                                  "The diversity of materials endows objects with character. The metal family has its own merits: iron is strong and can be made into railings; brass is bright and often used for decoration; bronze is simple and elegant, mostly used for works of art. Plastic is light and flexible, existing everywhere from containers to toys; lumber is warm, and wooden furniture carries a natural vibe. Fabric is soft and skin-friendly — cotton is breathable, nylon is wear-resistant, and linen is refreshing; leather is tough, and the bags made of it are both beautiful and durable.",
+                                                  "The functions of objects hide clever ideas. Fragile glass products are transparent, and durable alloys are corrosion-resistant; cement solidifies into strong buildings, and lime helps make walls smooth. Pedals control the movement of bicycles, fences guard the boundaries of homes, and drawers store scattered small items. Lanterns light up the way at night, and raincoats keep out moisture on rainy days. Though these objects are small, they save life from many troubles.",
+                                                  "From cold metals to soft fabrics, from large household appliances to small tools, objects and materials, with their respective characteristics, jointly weave the texture of life. They are not only practical tools but also hold humanity\u0027s love and creativity for life."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-27-001-pail",
+                                                  "canonicalWord":  "pail",
+                                                  "word":  "pail",
+                                                  "phonetic":  "peɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. （金属或木制的）桶，提桶",
+                                                  "meanings":  [
+                                                                   "（金属或木制的）桶，提桶"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-27-002-bell",
+                                                  "canonicalWord":  "bell",
+                                                  "word":  "bell",
+                                                  "phonetic":  "bel",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 钟；铃；ring a bell（听起来有印象）",
+                                                  "meanings":  [
+                                                                   "钟",
+                                                                   "铃",
+                                                                   "ring a bell（听起来有印象）"
+                                                               ],
+                                                  "englishContext":  "Portable cameras record laughter, and doorbells ring as a signal for visitors.",
+                                                  "chineseContext":  "家居器物藏着便利。厨房里，冰箱（refrigerator）静静守护着新鲜，真空吸尘器（vacuum）清扫着尘埃，风扇（fan）在夏日送来清凉。墙上的开关（switch）控制着光明，灯泡（bulb）点亮夜晚，手电筒（flashlight）是停电时的好帮手。客厅里，架子（shelf）摆放着零碎物件，凳子（stool）供人临时歇脚，梯子（ladder）让人够到高处的物品。便携式（portable）相机 （camera）记录着欢笑，门铃（bell）响起访客的信号，这些器物让生活井井有条。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-003-camera",
+                                                  "canonicalWord":  "camera",
+                                                  "word":  "camera",
+                                                  "phonetic":  "ˈkæmərə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 相机； a built-in camera（手机内置照相机）",
+                                                  "meanings":  [
+                                                                   "相机",
+                                                                   "a built-in camera（手机内置照相机）"
+                                                               ],
+                                                  "englishContext":  "Portable cameras record laughter, and doorbells ring as a signal for visitors.",
+                                                  "chineseContext":  "家居器物藏着便利。厨房里，冰箱（refrigerator）静静守护着新鲜，真空吸尘器（vacuum）清扫着尘埃，风扇（fan）在夏日送来清凉。墙上的开关（switch）控制着光明，灯泡（bulb）点亮夜晚，手电筒（flashlight）是停电时的好帮手。客厅里，架子（shelf）摆放着零碎物件，凳子（stool）供人临时歇脚，梯子（ladder）让人够到高处的物品。便携式（portable）相机 （camera）记录着欢笑，门铃（bell）响起访客的信号，这些器物让生活井井有条。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-004-portable",
+                                                  "canonicalWord":  "portable",
+                                                  "word":  "portable",
+                                                  "phonetic":  "ˈpɔː təbl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 手提式的，便携式的",
+                                                  "meanings":  [
+                                                                   "手提式的，便携式的"
+                                                               ],
+                                                  "englishContext":  "Portable cameras record laughter, and doorbells ring as a signal for visitors.",
+                                                  "chineseContext":  "家居器物藏着便利。厨房里，冰箱（refrigerator）静静守护着新鲜，真空吸尘器（vacuum）清扫着尘埃，风扇（fan）在夏日送来清凉。墙上的开关（switch）控制着光明，灯泡（bulb）点亮夜晚，手电筒（flashlight）是停电时的好帮手。客厅里，架子（shelf）摆放着零碎物件，凳子（stool）供人临时歇脚，梯子（ladder）让人够到高处的物品。便携式（portable）相机 （camera）记录着欢笑，门铃（bell）响起访客的信号，这些器物让生活井井有条。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-005-spotlight",
+                                                  "canonicalWord":  "spotlight",
+                                                  "word":  "spotlight",
+                                                  "phonetic":  "ˈspɒtlaɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 聚光灯；聚光灯照出的光圈",
+                                                  "meanings":  [
+                                                                   "聚光灯",
+                                                                   "聚光灯照出的光圈"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-27-006-lantern",
+                                                  "canonicalWord":  "lantern",
+                                                  "word":  "lantern",
+                                                  "phonetic":  "ˈlæntən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 提灯，灯笼",
+                                                  "meanings":  [
+                                                                   "提灯，灯笼"
+                                                               ],
+                                                  "englishContext":  "Lanterns light up the way at night, and raincoats keep out moisture on rainy days.",
+                                                  "chineseContext":  "器物的功能藏着巧思。易碎（fragile）的玻璃制品透光，耐用的合金（alloy）抗腐蚀；水泥 （cement）凝固成坚固的建筑，石灰（lime）助力墙面平整。踏板（pedal）控制着自行车的行进，栅栏（fence）守护着家园的边界，抽屉（drawer）收纳着零散的小物。灯笼（lantern）在夜晚照亮前路，雨衣（raincoat）在雨天隔绝湿气，这些器物虽小，却让生活少了许多麻烦。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-007-bulb",
+                                                  "canonicalWord":  "bulb",
+                                                  "word":  "bulb",
+                                                  "phonetic":  "bʌlb",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 电灯泡；球茎",
+                                                  "meanings":  [
+                                                                   "电灯泡",
+                                                                   "球茎"
+                                                               ],
+                                                  "englishContext":  "The switch on the wall controls light, the bulb illuminates the night, and the flashlight is a good helper during power outages.",
+                                                  "chineseContext":  "家居器物藏着便利。厨房里，冰箱（refrigerator）静静守护着新鲜，真空吸尘器（vacuum）清扫着尘埃，风扇（fan）在夏日送来清凉。墙上的开关（switch）控制着光明，灯泡（bulb）点亮夜晚，手电筒（flashlight）是停电时的好帮手。客厅里，架子（shelf）摆放着零碎物件，凳子（stool）供人临时歇脚，梯子（ladder）让人够到高处的物品。便携式（portable）相机 （camera）记录着欢笑，门铃（bell）响起访客的信号，这些器物让生活井井有条。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-008-flashlight",
+                                                  "canonicalWord":  "flashlight",
+                                                  "word":  "flashlight",
+                                                  "phonetic":  "ˈflæʃlaɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 手电筒",
+                                                  "meanings":  [
+                                                                   "手电筒"
+                                                               ],
+                                                  "englishContext":  "The switch on the wall controls light, the bulb illuminates the night, and the flashlight is a good helper during power outages.",
+                                                  "chineseContext":  "家居器物藏着便利。厨房里，冰箱（refrigerator）静静守护着新鲜，真空吸尘器（vacuum）清扫着尘埃，风扇（fan）在夏日送来清凉。墙上的开关（switch）控制着光明，灯泡（bulb）点亮夜晚，手电筒（flashlight）是停电时的好帮手。客厅里，架子（shelf）摆放着零碎物件，凳子（stool）供人临时歇脚，梯子（ladder）让人够到高处的物品。便携式（portable）相机 （camera）记录着欢笑，门铃（bell）响起访客的信号，这些器物让生活井井有条。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-009-refrigerator",
+                                                  "canonicalWord":  "refrigerator",
+                                                  "word":  "refrigerator",
+                                                  "phonetic":  "rɪˈfrɪdʒəreɪtə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 冰箱",
+                                                  "meanings":  [
+                                                                   "冰箱"
+                                                               ],
+                                                  "englishContext":  "In the kitchen, the refrigerator quietly preserves freshness, the vacuum cleans up dust, and the fan brings coolness in summer.",
+                                                  "chineseContext":  "家居器物藏着便利。厨房里，冰箱（refrigerator）静静守护着新鲜，真空吸尘器（vacuum）清扫着尘埃，风扇（fan）在夏日送来清凉。墙上的开关（switch）控制着光明，灯泡（bulb）点亮夜晚，手电筒（flashlight）是停电时的好帮手。客厅里，架子（shelf）摆放着零碎物件，凳子（stool）供人临时歇脚，梯子（ladder）让人够到高处的物品。便携式（portable）相机 （camera）记录着欢笑，门铃（bell）响起访客的信号，这些器物让生活井井有条。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-010-fridge",
+                                                  "canonicalWord":  "fridge",
+                                                  "word":  "fridge",
+                                                  "phonetic":  "frɪdʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 冰箱",
+                                                  "meanings":  [
+                                                                   "冰箱"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-27-011-vacuum",
+                                                  "canonicalWord":  "vacuum",
+                                                  "word":  "vacuum",
+                                                  "phonetic":  "ˈvækjuəm",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 真空；真空吸尘器；真空的",
+                                                  "meanings":  [
+                                                                   "真空",
+                                                                   "真空吸尘器",
+                                                                   "真空的"
+                                                               ],
+                                                  "englishContext":  "In the kitchen, the refrigerator quietly preserves freshness, the vacuum cleans up dust, and the fan brings coolness in summer.",
+                                                  "chineseContext":  "家居器物藏着便利。厨房里，冰箱（refrigerator）静静守护着新鲜，真空吸尘器（vacuum）清扫着尘埃，风扇（fan）在夏日送来清凉。墙上的开关（switch）控制着光明，灯泡（bulb）点亮夜晚，手电筒（flashlight）是停电时的好帮手。客厅里，架子（shelf）摆放着零碎物件，凳子（stool）供人临时歇脚，梯子（ladder）让人够到高处的物品。便携式（portable）相机 （camera）记录着欢笑，门铃（bell）响起访客的信号，这些器物让生活井井有条。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-012-fan",
+                                                  "canonicalWord":  "fan",
+                                                  "word":  "fan",
+                                                  "phonetic":  "fæn",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 扇子；风扇；扇",
+                                                  "meanings":  [
+                                                                   "扇子",
+                                                                   "风扇",
+                                                                   "扇"
+                                                               ],
+                                                  "englishContext":  "In the kitchen, the refrigerator quietly preserves freshness, the vacuum cleans up dust, and the fan brings coolness in summer.",
+                                                  "chineseContext":  "家居器物藏着便利。厨房里，冰箱（refrigerator）静静守护着新鲜，真空吸尘器（vacuum）清扫着尘埃，风扇（fan）在夏日送来清凉。墙上的开关（switch）控制着光明，灯泡（bulb）点亮夜晚，手电筒（flashlight）是停电时的好帮手。客厅里，架子（shelf）摆放着零碎物件，凳子（stool）供人临时歇脚，梯子（ladder）让人够到高处的物品。便携式（portable）相机 （camera）记录着欢笑，门铃（bell）响起访客的信号，这些器物让生活井井有条。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-013-switch",
+                                                  "canonicalWord":  "switch",
+                                                  "word":  "switch",
+                                                  "phonetic":  "swɪtʃ",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 开关；转换",
+                                                  "meanings":  [
+                                                                   "开关",
+                                                                   "转换"
+                                                               ],
+                                                  "englishContext":  "The switch on the wall controls light, the bulb illuminates the night, and the flashlight is a good helper during power outages.",
+                                                  "chineseContext":  "家居器物藏着便利。厨房里，冰箱（refrigerator）静静守护着新鲜，真空吸尘器（vacuum）清扫着尘埃，风扇（fan）在夏日送来清凉。墙上的开关（switch）控制着光明，灯泡（bulb）点亮夜晚，手电筒（flashlight）是停电时的好帮手。客厅里，架子（shelf）摆放着零碎物件，凳子（stool）供人临时歇脚，梯子（ladder）让人够到高处的物品。便携式（portable）相机 （camera）记录着欢笑，门铃（bell）响起访客的信号，这些器物让生活井井有条。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-014-fence",
+                                                  "canonicalWord":  "fence",
+                                                  "word":  "fence",
+                                                  "phonetic":  "fens",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 栅栏； 围栏； set up fences（设立栅栏）",
+                                                  "meanings":  [
+                                                                   "栅栏",
+                                                                   "围栏",
+                                                                   "set up fences（设立栅栏）"
+                                                               ],
+                                                  "englishContext":  "Pedals control the movement of bicycles, fences guard the boundaries of homes, and drawers store scattered small items.",
+                                                  "chineseContext":  "器物的功能藏着巧思。易碎（fragile）的玻璃制品透光，耐用的合金（alloy）抗腐蚀；水泥 （cement）凝固成坚固的建筑，石灰（lime）助力墙面平整。踏板（pedal）控制着自行车的行进，栅栏（fence）守护着家园的边界，抽屉（drawer）收纳着零散的小物。灯笼（lantern）在夜晚照亮前路，雨衣（raincoat）在雨天隔绝湿气，这些器物虽小，却让生活少了许多麻烦。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-015-pedal",
+                                                  "canonicalWord":  "pedal",
+                                                  "word":  "pedal",
+                                                  "phonetic":  "ˈpedl",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 踏板；踩踏板",
+                                                  "meanings":  [
+                                                                   "踏板",
+                                                                   "踩踏板"
+                                                               ],
+                                                  "englishContext":  "Pedals control the movement of bicycles, fences guard the boundaries of homes, and drawers store scattered small items.",
+                                                  "chineseContext":  "器物的功能藏着巧思。易碎（fragile）的玻璃制品透光，耐用的合金（alloy）抗腐蚀；水泥 （cement）凝固成坚固的建筑，石灰（lime）助力墙面平整。踏板（pedal）控制着自行车的行进，栅栏（fence）守护着家园的边界，抽屉（drawer）收纳着零散的小物。灯笼（lantern）在夜晚照亮前路，雨衣（raincoat）在雨天隔绝湿气，这些器物虽小，却让生活少了许多麻烦。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-016-shelf",
+                                                  "canonicalWord":  "shelf",
+                                                  "word":  "shelf",
+                                                  "phonetic":  "ʃelf",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 架子，搁板",
+                                                  "meanings":  [
+                                                                   "架子，搁板"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "家居器物藏着便利。厨房里，冰箱（refrigerator）静静守护着新鲜，真空吸尘器（vacuum）清扫着尘埃，风扇（fan）在夏日送来清凉。墙上的开关（switch）控制着光明，灯泡（bulb）点亮夜晚，手电筒（flashlight）是停电时的好帮手。客厅里，架子（shelf）摆放着零碎物件，凳子（stool）供人临时歇脚，梯子（ladder）让人够到高处的物品。便携式（portable）相机 （camera）记录着欢笑，门铃（bell）响起访客的信号，这些器物让生活井井有条。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-017-ladder",
+                                                  "canonicalWord":  "ladder",
+                                                  "word":  "ladder",
+                                                  "phonetic":  "ˈlædə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 梯子；（进步的）阶梯",
+                                                  "meanings":  [
+                                                                   "梯子",
+                                                                   "（进步的）阶梯"
+                                                               ],
+                                                  "englishContext":  "In the living room, shelves hold small items, stools provide temporary seating, and ladders help reach things at high places.",
+                                                  "chineseContext":  "家居器物藏着便利。厨房里，冰箱（refrigerator）静静守护着新鲜，真空吸尘器（vacuum）清扫着尘埃，风扇（fan）在夏日送来清凉。墙上的开关（switch）控制着光明，灯泡（bulb）点亮夜晚，手电筒（flashlight）是停电时的好帮手。客厅里，架子（shelf）摆放着零碎物件，凳子（stool）供人临时歇脚，梯子（ladder）让人够到高处的物品。便携式（portable）相机 （camera）记录着欢笑，门铃（bell）响起访客的信号，这些器物让生活井井有条。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-018-lift",
+                                                  "canonicalWord":  "lift",
+                                                  "word":  "lift",
+                                                  "phonetic":  "lɪft",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 电梯；提，抬",
+                                                  "meanings":  [
+                                                                   "电梯",
+                                                                   "提，抬"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-27-019-stool",
+                                                  "canonicalWord":  "stool",
+                                                  "word":  "stool",
+                                                  "phonetic":  "stuː l",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 凳子",
+                                                  "meanings":  [
+                                                                   "凳子"
+                                                               ],
+                                                  "englishContext":  "In the living room, shelves hold small items, stools provide temporary seating, and ladders help reach things at high places.",
+                                                  "chineseContext":  "家居器物藏着便利。厨房里，冰箱（refrigerator）静静守护着新鲜，真空吸尘器（vacuum）清扫着尘埃，风扇（fan）在夏日送来清凉。墙上的开关（switch）控制着光明，灯泡（bulb）点亮夜晚，手电筒（flashlight）是停电时的好帮手。客厅里，架子（shelf）摆放着零碎物件，凳子（stool）供人临时歇脚，梯子（ladder）让人够到高处的物品。便携式（portable）相机 （camera）记录着欢笑，门铃（bell）响起访客的信号，这些器物让生活井井有条。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-020-drawer",
+                                                  "canonicalWord":  "drawer",
+                                                  "word":  "drawer",
+                                                  "phonetic":  "drɔː (r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 抽屉",
+                                                  "meanings":  [
+                                                                   "抽屉"
+                                                               ],
+                                                  "englishContext":  "Pedals control the movement of bicycles, fences guard the boundaries of homes, and drawers store scattered small items.",
+                                                  "chineseContext":  "器物的功能藏着巧思。易碎（fragile）的玻璃制品透光，耐用的合金（alloy）抗腐蚀；水泥 （cement）凝固成坚固的建筑，石灰（lime）助力墙面平整。踏板（pedal）控制着自行车的行进，栅栏（fence）守护着家园的边界，抽屉（drawer）收纳着零散的小物。灯笼（lantern）在夜晚照亮前路，雨衣（raincoat）在雨天隔绝湿气，这些器物虽小，却让生活少了许多麻烦。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-021-raincoat",
+                                                  "canonicalWord":  "raincoat",
+                                                  "word":  "raincoat",
+                                                  "phonetic":  "ˈreɪnkəʊt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 雨衣",
+                                                  "meanings":  [
+                                                                   "雨衣"
+                                                               ],
+                                                  "englishContext":  "Lanterns light up the way at night, and raincoats keep out moisture on rainy days.",
+                                                  "chineseContext":  "器物的功能藏着巧思。易碎（fragile）的玻璃制品透光，耐用的合金（alloy）抗腐蚀；水泥 （cement）凝固成坚固的建筑，石灰（lime）助力墙面平整。踏板（pedal）控制着自行车的行进，栅栏（fence）守护着家园的边界，抽屉（drawer）收纳着零散的小物。灯笼（lantern）在夜晚照亮前路，雨衣（raincoat）在雨天隔绝湿气，这些器物虽小，却让生活少了许多麻烦。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-022-metal",
+                                                  "canonicalWord":  "metal",
+                                                  "word":  "metal",
+                                                  "phonetic":  "ˈmetl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 金属",
+                                                  "meanings":  [
+                                                                   "金属"
+                                                               ],
+                                                  "englishContext":  "The metal family has its own merits: iron is strong and can be made into railings; brass is bright and often used for decoration; bronze is simple and elegant, mostly used for works of art.",
+                                                  "chineseContext":  "材料的多样赋予器物性格。金属（metal）家族各有千秋：铁（iron）坚固，可制栏杆；黄铜 （brass）光亮，常做装饰；青铜（bronze）古朴，多用于艺术品。塑料（plastic）轻便灵活，从容器到玩具无处不在；木材（lumber）温润，木制（wooden）家具带着自然气息。织物 （fabric）柔软贴身，棉（cotton）透气、尼龙（nylon）耐磨、亚麻（linen）清爽；皮革（leather）坚韧，制成的包袋既美观又耐用（durable）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-023-iron",
+                                                  "canonicalWord":  "iron",
+                                                  "word":  "iron",
+                                                  "phonetic":  "ˈaɪən",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 铁；熨斗；熨，烫",
+                                                  "meanings":  [
+                                                                   "铁",
+                                                                   "熨斗",
+                                                                   "熨，烫"
+                                                               ],
+                                                  "englishContext":  "The metal family has its own merits: iron is strong and can be made into railings; brass is bright and often used for decoration; bronze is simple and elegant, mostly used for works of art.",
+                                                  "chineseContext":  "材料的多样赋予器物性格。金属（metal）家族各有千秋：铁（iron）坚固，可制栏杆；黄铜 （brass）光亮，常做装饰；青铜（bronze）古朴，多用于艺术品。塑料（plastic）轻便灵活，从容器到玩具无处不在；木材（lumber）温润，木制（wooden）家具带着自然气息。织物 （fabric）柔软贴身，棉（cotton）透气、尼龙（nylon）耐磨、亚麻（linen）清爽；皮革（leather）坚韧，制成的包袋既美观又耐用（durable）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-024-brass",
+                                                  "canonicalWord":  "brass",
+                                                  "word":  "brass",
+                                                  "phonetic":  "brɑː s",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 黄铜",
+                                                  "meanings":  [
+                                                                   "黄铜"
+                                                               ],
+                                                  "englishContext":  "The metal family has its own merits: iron is strong and can be made into railings; brass is bright and often used for decoration; bronze is simple and elegant, mostly used for works of art.",
+                                                  "chineseContext":  "材料的多样赋予器物性格。金属（metal）家族各有千秋：铁（iron）坚固，可制栏杆；黄铜 （brass）光亮，常做装饰；青铜（bronze）古朴，多用于艺术品。塑料（plastic）轻便灵活，从容器到玩具无处不在；木材（lumber）温润，木制（wooden）家具带着自然气息。织物 （fabric）柔软贴身，棉（cotton）透气、尼龙（nylon）耐磨、亚麻（linen）清爽；皮革（leather）坚韧，制成的包袋既美观又耐用（durable）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-025-bronze",
+                                                  "canonicalWord":  "bronze",
+                                                  "word":  "bronze",
+                                                  "phonetic":  "brɒnz",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 青铜；青铜艺术品",
+                                                  "meanings":  [
+                                                                   "青铜",
+                                                                   "青铜艺术品"
+                                                               ],
+                                                  "englishContext":  "The metal family has its own merits: iron is strong and can be made into railings; brass is bright and often used for decoration; bronze is simple and elegant, mostly used for works of art.",
+                                                  "chineseContext":  "材料的多样赋予器物性格。金属（metal）家族各有千秋：铁（iron）坚固，可制栏杆；黄铜 （brass）光亮，常做装饰；青铜（bronze）古朴，多用于艺术品。塑料（plastic）轻便灵活，从容器到玩具无处不在；木材（lumber）温润，木制（wooden）家具带着自然气息。织物 （fabric）柔软贴身，棉（cotton）透气、尼龙（nylon）耐磨、亚麻（linen）清爽；皮革（leather）坚韧，制成的包袋既美观又耐用（durable）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-026-cement",
+                                                  "canonicalWord":  "cement",
+                                                  "word":  "cement",
+                                                  "phonetic":  "sɪˈment",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 水泥；使黏结",
+                                                  "meanings":  [
+                                                                   "水泥",
+                                                                   "使黏结"
+                                                               ],
+                                                  "englishContext":  "Fragile glass products are transparent, and durable alloys are corrosion-resistant; cement solidifies into strong buildings, and lime helps make walls smooth.",
+                                                  "chineseContext":  "器物的功能藏着巧思。易碎（fragile）的玻璃制品透光，耐用的合金（alloy）抗腐蚀；水泥 （cement）凝固成坚固的建筑，石灰（lime）助力墙面平整。踏板（pedal）控制着自行车的行进，栅栏（fence）守护着家园的边界，抽屉（drawer）收纳着零散的小物。灯笼（lantern）在夜晚照亮前路，雨衣（raincoat）在雨天隔绝湿气，这些器物虽小，却让生活少了许多麻烦。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-027-leather",
+                                                  "canonicalWord":  "leather",
+                                                  "word":  "leather",
+                                                  "phonetic":  "ˈleðə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 皮革；皮衣",
+                                                  "meanings":  [
+                                                                   "皮革",
+                                                                   "皮衣"
+                                                               ],
+                                                  "englishContext":  "Fabric is soft and skin-friendly — cotton is breathable, nylon is wear-resistant, and linen is refreshing; leather is tough, and the bags made of it are both beautiful and durable.",
+                                                  "chineseContext":  "材料的多样赋予器物性格。金属（metal）家族各有千秋：铁（iron）坚固，可制栏杆；黄铜 （brass）光亮，常做装饰；青铜（bronze）古朴，多用于艺术品。塑料（plastic）轻便灵活，从容器到玩具无处不在；木材（lumber）温润，木制（wooden）家具带着自然气息。织物 （fabric）柔软贴身，棉（cotton）透气、尼龙（nylon）耐磨、亚麻（linen）清爽；皮革（leather）坚韧，制成的包袋既美观又耐用（durable）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-028-plastic",
+                                                  "canonicalWord":  "plastic",
+                                                  "word":  "plastic",
+                                                  "phonetic":  "ˈplæstɪk",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 塑料；有塑性的",
+                                                  "meanings":  [
+                                                                   "塑料",
+                                                                   "有塑性的"
+                                                               ],
+                                                  "englishContext":  "Plastic is light and flexible, existing everywhere from containers to toys; lumber is warm, and wooden furniture carries a natural vibe.",
+                                                  "chineseContext":  "材料的多样赋予器物性格。金属（metal）家族各有千秋：铁（iron）坚固，可制栏杆；黄铜 （brass）光亮，常做装饰；青铜（bronze）古朴，多用于艺术品。塑料（plastic）轻便灵活，从容器到玩具无处不在；木材（lumber）温润，木制（wooden）家具带着自然气息。织物 （fabric）柔软贴身，棉（cotton）透气、尼龙（nylon）耐磨、亚麻（linen）清爽；皮革（leather）坚韧，制成的包袋既美观又耐用（durable）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-029-fibre",
+                                                  "canonicalWord":  "fibre",
+                                                  "word":  "fibre",
+                                                  "phonetic":  "ˈfaɪbə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 纤维（=fiber",
+                                                  "meanings":  [
+                                                                   "纤维（=fiber"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-27-030-fabric",
+                                                  "canonicalWord":  "fabric",
+                                                  "word":  "fabric",
+                                                  "phonetic":  "ˈfæbrɪk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 织物，布料",
+                                                  "meanings":  [
+                                                                   "织物，布料"
+                                                               ],
+                                                  "englishContext":  "Fabric is soft and skin-friendly — cotton is breathable, nylon is wear-resistant, and linen is refreshing; leather is tough, and the bags made of it are both beautiful and durable.",
+                                                  "chineseContext":  "材料的多样赋予器物性格。金属（metal）家族各有千秋：铁（iron）坚固，可制栏杆；黄铜 （brass）光亮，常做装饰；青铜（bronze）古朴，多用于艺术品。塑料（plastic）轻便灵活，从容器到玩具无处不在；木材（lumber）温润，木制（wooden）家具带着自然气息。织物 （fabric）柔软贴身，棉（cotton）透气、尼龙（nylon）耐磨、亚麻（linen）清爽；皮革（leather）坚韧，制成的包袋既美观又耐用（durable）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-031-cotton",
+                                                  "canonicalWord":  "cotton",
+                                                  "word":  "cotton",
+                                                  "phonetic":  "ˈkɒtn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 棉；棉布",
+                                                  "meanings":  [
+                                                                   "棉",
+                                                                   "棉布"
+                                                               ],
+                                                  "englishContext":  "Fabric is soft and skin-friendly — cotton is breathable, nylon is wear-resistant, and linen is refreshing; leather is tough, and the bags made of it are both beautiful and durable.",
+                                                  "chineseContext":  "材料的多样赋予器物性格。金属（metal）家族各有千秋：铁（iron）坚固，可制栏杆；黄铜 （brass）光亮，常做装饰；青铜（bronze）古朴，多用于艺术品。塑料（plastic）轻便灵活，从容器到玩具无处不在；木材（lumber）温润，木制（wooden）家具带着自然气息。织物 （fabric）柔软贴身，棉（cotton）透气、尼龙（nylon）耐磨、亚麻（linen）清爽；皮革（leather）坚韧，制成的包袋既美观又耐用（durable）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-032-nylon",
+                                                  "canonicalWord":  "nylon",
+                                                  "word":  "nylon",
+                                                  "phonetic":  "ˈnaɪlɒn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 尼龙",
+                                                  "meanings":  [
+                                                                   "尼龙"
+                                                               ],
+                                                  "englishContext":  "Fabric is soft and skin-friendly — cotton is breathable, nylon is wear-resistant, and linen is refreshing; leather is tough, and the bags made of it are both beautiful and durable.",
+                                                  "chineseContext":  "材料的多样赋予器物性格。金属（metal）家族各有千秋：铁（iron）坚固，可制栏杆；黄铜 （brass）光亮，常做装饰；青铜（bronze）古朴，多用于艺术品。塑料（plastic）轻便灵活，从容器到玩具无处不在；木材（lumber）温润，木制（wooden）家具带着自然气息。织物 （fabric）柔软贴身，棉（cotton）透气、尼龙（nylon）耐磨、亚麻（linen）清爽；皮革（leather）坚韧，制成的包袋既美观又耐用（durable）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-033-linen",
+                                                  "canonicalWord":  "linen",
+                                                  "word":  "linen",
+                                                  "phonetic":  "ˈlɪnɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 亚麻布；亚麻织品",
+                                                  "meanings":  [
+                                                                   "亚麻布",
+                                                                   "亚麻织品"
+                                                               ],
+                                                  "englishContext":  "Fabric is soft and skin-friendly — cotton is breathable, nylon is wear-resistant, and linen is refreshing; leather is tough, and the bags made of it are both beautiful and durable.",
+                                                  "chineseContext":  "材料的多样赋予器物性格。金属（metal）家族各有千秋：铁（iron）坚固，可制栏杆；黄铜 （brass）光亮，常做装饰；青铜（bronze）古朴，多用于艺术品。塑料（plastic）轻便灵活，从容器到玩具无处不在；木材（lumber）温润，木制（wooden）家具带着自然气息。织物 （fabric）柔软贴身，棉（cotton）透气、尼龙（nylon）耐磨、亚麻（linen）清爽；皮革（leather）坚韧，制成的包袋既美观又耐用（durable）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-034-lumber",
+                                                  "canonicalWord":  "lumber",
+                                                  "word":  "lumber",
+                                                  "phonetic":  "ˈlʌmbə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 木材，木料",
+                                                  "meanings":  [
+                                                                   "木材，木料"
+                                                               ],
+                                                  "englishContext":  "Plastic is light and flexible, existing everywhere from containers to toys; lumber is warm, and wooden furniture carries a natural vibe.",
+                                                  "chineseContext":  "材料的多样赋予器物性格。金属（metal）家族各有千秋：铁（iron）坚固，可制栏杆；黄铜 （brass）光亮，常做装饰；青铜（bronze）古朴，多用于艺术品。塑料（plastic）轻便灵活，从容器到玩具无处不在；木材（lumber）温润，木制（wooden）家具带着自然气息。织物 （fabric）柔软贴身，棉（cotton）透气、尼龙（nylon）耐磨、亚麻（linen）清爽；皮革（leather）坚韧，制成的包袋既美观又耐用（durable）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-035-wooden",
+                                                  "canonicalWord":  "wooden",
+                                                  "word":  "wooden",
+                                                  "phonetic":  "ˈwʊdn",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 木制的；呆板的",
+                                                  "meanings":  [
+                                                                   "木制的",
+                                                                   "呆板的"
+                                                               ],
+                                                  "englishContext":  "Plastic is light and flexible, existing everywhere from containers to toys; lumber is warm, and wooden furniture carries a natural vibe.",
+                                                  "chineseContext":  "材料的多样赋予器物性格。金属（metal）家族各有千秋：铁（iron）坚固，可制栏杆；黄铜 （brass）光亮，常做装饰；青铜（bronze）古朴，多用于艺术品。塑料（plastic）轻便灵活，从容器到玩具无处不在；木材（lumber）温润，木制（wooden）家具带着自然气息。织物 （fabric）柔软贴身，棉（cotton）透气、尼龙（nylon）耐磨、亚麻（linen）清爽；皮革（leather）坚韧，制成的包袋既美观又耐用（durable）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-036-durable",
+                                                  "canonicalWord":  "durable",
+                                                  "word":  "durable",
+                                                  "phonetic":  "ˈdjʊərəbl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 耐用的，持久的",
+                                                  "meanings":  [
+                                                                   "耐用的，持久的"
+                                                               ],
+                                                  "englishContext":  "They are either simple and practical, or exquisite and durable, silently building the order and warmth of life from household corners to daily use.",
+                                                  "chineseContext":  "材料的多样赋予器物性格。金属（metal）家族各有千秋：铁（iron）坚固，可制栏杆；黄铜 （brass）光亮，常做装饰；青铜（bronze）古朴，多用于艺术品。塑料（plastic）轻便灵活，从容器到玩具无处不在；木材（lumber）温润，木制（wooden）家具带着自然气息。织物 （fabric）柔软贴身，棉（cotton）透气、尼龙（nylon）耐磨、亚麻（linen）清爽；皮革（leather）坚韧，制成的包袋既美观又耐用（durable）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-27-037-fragile",
+                                                  "canonicalWord":  "fragile",
+                                                  "word":  "fragile",
+                                                  "phonetic":  "ˈfrædʒaɪl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 易碎的；脆弱的",
+                                                  "meanings":  [
+                                                                   "易碎的",
+                                                                   "脆弱的"
+                                                               ],
+                                                  "englishContext":  "Fragile glass products are transparent, and durable alloys are corrosion-resistant; cement solidifies into strong buildings, and lime helps make walls smooth.",
+                                                  "chineseContext":  "器物的功能藏着巧思。易碎（fragile）的玻璃制品透光，耐用的合金（alloy）抗腐蚀；水泥 （cement）凝固成坚固的建筑，石灰（lime）助力墙面平整。踏板（pedal）控制着自行车的行进，栅栏（fence）守护着家园的边界，抽屉（drawer）收纳着零散的小物。灯笼（lantern）在夜晚照亮前路，雨衣（raincoat）在雨天隔绝湿气，这些器物虽小，却让生活少了许多麻烦。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

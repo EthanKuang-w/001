@@ -1,0 +1,1366 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  4,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-10",
+                           "originalDay":  10,
+                           "title":  "探索宇宙",
+                           "category":  "太空",
+                           "chineseArticle":  [
+                                                  "宇宙（cosmos）浩瀚无垠，宇宙万物（universe）中，星系（galaxy）如散落的明珠，星际（interstellar）空间藏着无数秘密。地球（terrestrial）是颗蓝色星球，而天上的（celestial）天体各有风采：彗星（comet）拖着长尾（tail）划过天际，陨石（meteorite）撞击行星留下陨石坑（crater），尘埃（dust）与灰烬（ash）构成它们的外层（envelope）。",
+                                                  "天文学（astronomy）揭开宇宙面纱。天文台（observatory）里，望远镜（telescope）捕捉遥远星光，展现壮观景象（spectacle）。行星沿轨道（orbit）运行，黄道（ecliptic）是它们的路径，直径（diameter）与半径（radius）决定其大小，曲线（curve）轨迹藏着动力学（dynamics）规律。",
+                                                  "人类从未停止探索（exploration）。宇航员（astronaut）乘宇宙飞船（spacecraft/spaceship）出征，探测器（probe）执行飞掠（flyby）任务，推进力（propulsion）助其穿越星际。他们收集样本（sample）与标本（specimen），研究物质成分（composition）：原子（atom）、分子（molecule）、粒子（particle）构成万物，电子（electron）与离子（ion）藏着微观奥秘。",
+                                                  "从固态（solid）岩石到液态（liquid）星球，从化石（fossil）记录到宇宙存在（existence），探索之路虽有压力（pressure），却让我们更懂宇宙的宏大。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The cosmos is vast and boundless. In the universe, galaxies are like scattered pearls, and interstellar space holds countless secrets. The terrestrial Earth is a blue planet, while celestial bodies in the sky each have their own charm: comets streak across the sky with long tails, meteorites strike planets leaving craters, and dust and ash form their outer envelopes.",
+                                                  "Astronomy uncovers the veil of the universe. In observatories, telescopes capture distant starlight, revealing spectacular spectacles. Planets move along orbits, with the ecliptic as their path. Their diameter and radius determine their size, and the curved trajectories hold the laws of dynamics.",
+                                                  "Humans have never stopped exploration. Astronauts set out in spacecraft/spaceships, probes carry out flyby missions, and propulsion helps them travel through interstellar space. They collect samples and specimens to study material composition: atoms, molecules, and particles make up everything, while electrons and ions hold microscopic mysteries.",
+                                                  "From solid rocks to liquid planets, from fossil records to the existence of the universe, the journey of exploration, though under pressure, helps us better understand the grandeur of the cosmos."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-10-001-galaxy",
+                                                  "canonicalWord":  "galaxy",
+                                                  "word":  "galaxy",
+                                                  "phonetic":  "ˈɡæləksi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 星系，银河系",
+                                                  "meanings":  [
+                                                                   "星系，银河系"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "宇宙（cosmos）浩瀚无垠，宇宙万物（universe）中，星系（galaxy）如散落的明珠，星际（interstellar）空间藏着无数秘密。地球（terrestrial）是颗蓝色星球，而天上的（celestial）天体各有风采：彗星（comet）拖着长尾（tail）划过天际，陨石（meteorite）撞击行星留下陨石坑（crater），尘埃（dust）与灰烬（ash）构成它们的外层（envelope）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-002-cosmos",
+                                                  "canonicalWord":  "cosmos",
+                                                  "word":  "cosmos",
+                                                  "phonetic":  "ˈkɒzmɒs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 宇宙",
+                                                  "meanings":  [
+                                                                   "宇宙"
+                                                               ],
+                                                  "englishContext":  "The cosmos is vast and boundless.",
+                                                  "chineseContext":  "宇宙（cosmos）浩瀚无垠，宇宙万物（universe）中，星系（galaxy）如散落的明珠，星际（interstellar）空间藏着无数秘密。地球（terrestrial）是颗蓝色星球，而天上的（celestial）天体各有风采：彗星（comet）拖着长尾（tail）划过天际，陨石（meteorite）撞击行星留下陨石坑（crater），尘埃（dust）与灰烬（ash）构成它们的外层（envelope）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-003-universe",
+                                                  "canonicalWord":  "universe",
+                                                  "word":  "universe",
+                                                  "phonetic":  "ˈjuː nɪvɜː s",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 宇宙万物",
+                                                  "meanings":  [
+                                                                   "宇宙万物"
+                                                               ],
+                                                  "englishContext":  "In the universe, galaxies are like scattered pearls, and interstellar space holds countless secrets.",
+                                                  "chineseContext":  "宇宙（cosmos）浩瀚无垠，宇宙万物（universe）中，星系（galaxy）如散落的明珠，星际（interstellar）空间藏着无数秘密。地球（terrestrial）是颗蓝色星球，而天上的（celestial）天体各有风采：彗星（comet）拖着长尾（tail）划过天际，陨石（meteorite）撞击行星留下陨石坑（crater），尘埃（dust）与灰烬（ash）构成它们的外层（envelope）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-004-interstellar",
+                                                  "canonicalWord":  "interstellar",
+                                                  "word":  "interstellar",
+                                                  "phonetic":  "ˌɪntəˈstelə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 星际的",
+                                                  "meanings":  [
+                                                                   "星际的"
+                                                               ],
+                                                  "englishContext":  "In the universe, galaxies are like scattered pearls, and interstellar space holds countless secrets.",
+                                                  "chineseContext":  "宇宙（cosmos）浩瀚无垠，宇宙万物（universe）中，星系（galaxy）如散落的明珠，星际（interstellar）空间藏着无数秘密。地球（terrestrial）是颗蓝色星球，而天上的（celestial）天体各有风采：彗星（comet）拖着长尾（tail）划过天际，陨石（meteorite）撞击行星留下陨石坑（crater），尘埃（dust）与灰烬（ash）构成它们的外层（envelope）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-005-terrestrial",
+                                                  "canonicalWord":  "terrestrial",
+                                                  "word":  "terrestrial",
+                                                  "phonetic":  "təˈrestriəl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 地球的，陆地的",
+                                                  "meanings":  [
+                                                                   "地球的，陆地的"
+                                                               ],
+                                                  "englishContext":  "The terrestrial Earth is a blue planet, while celestial bodies in the sky each have their own charm: comets streak across the sky with long tails, meteorites strike planets leaving craters, and dust and ash form their outer envelopes.",
+                                                  "chineseContext":  "宇宙（cosmos）浩瀚无垠，宇宙万物（universe）中，星系（galaxy）如散落的明珠，星际（interstellar）空间藏着无数秘密。地球（terrestrial）是颗蓝色星球，而天上的（celestial）天体各有风采：彗星（comet）拖着长尾（tail）划过天际，陨石（meteorite）撞击行星留下陨石坑（crater），尘埃（dust）与灰烬（ash）构成它们的外层（envelope）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-006-celestial",
+                                                  "canonicalWord":  "celestial",
+                                                  "word":  "celestial",
+                                                  "phonetic":  "səˈlestʃl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 天上的",
+                                                  "meanings":  [
+                                                                   "天上的"
+                                                               ],
+                                                  "englishContext":  "The terrestrial Earth is a blue planet, while celestial bodies in the sky each have their own charm: comets streak across the sky with long tails, meteorites strike planets leaving craters, and dust and ash form their outer envelopes.",
+                                                  "chineseContext":  "宇宙（cosmos）浩瀚无垠，宇宙万物（universe）中，星系（galaxy）如散落的明珠，星际（interstellar）空间藏着无数秘密。地球（terrestrial）是颗蓝色星球，而天上的（celestial）天体各有风采：彗星（comet）拖着长尾（tail）划过天际，陨石（meteorite）撞击行星留下陨石坑（crater），尘埃（dust）与灰烬（ash）构成它们的外层（envelope）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-007-astronomy",
+                                                  "canonicalWord":  "astronomy",
+                                                  "word":  "astronomy",
+                                                  "phonetic":  "əˈstrɒnəmi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 天文学",
+                                                  "meanings":  [
+                                                                   "天文学"
+                                                               ],
+                                                  "englishContext":  "Astronomy uncovers the veil of the universe.",
+                                                  "chineseContext":  "天文学（astronomy）揭开宇宙面纱。天文台（observatory）里，望远镜（telescope）捕捉遥远星光，展现壮观景象（spectacle）。行星沿轨道（orbit）运行，黄道（ecliptic）是它们的路径，直径（diameter）与半径（radius）决定其大小，曲线（curve）轨迹藏着动力学（dynamics）规律。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-008-astronaut",
+                                                  "canonicalWord":  "astronaut",
+                                                  "word":  "astronaut",
+                                                  "phonetic":  "ˈæstrənɔː t",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 宇航员",
+                                                  "meanings":  [
+                                                                   "宇航员"
+                                                               ],
+                                                  "englishContext":  "Astronauts set out in spacecraft/spaceships, probes carry out flyby missions, and propulsion helps them travel through interstellar space.",
+                                                  "chineseContext":  "人类从未停止探索（exploration）。宇航员（astronaut）乘宇宙飞船（spacecraft/spaceship）出征，探测器（probe）执行飞掠（flyby）任务，推进力（propulsion）助其穿越星际。他们收集样本（sample）与标本（specimen），研究物质成分（composition）：原子（atom）、分子（molecule）、粒子（particle）构成万物，电子（electron）与离子（ion）藏着微观奥秘。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-009-comet",
+                                                  "canonicalWord":  "comet",
+                                                  "word":  "comet",
+                                                  "phonetic":  "ˈkɒmɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 彗星",
+                                                  "meanings":  [
+                                                                   "彗星"
+                                                               ],
+                                                  "englishContext":  "The terrestrial Earth is a blue planet, while celestial bodies in the sky each have their own charm: comets streak across the sky with long tails, meteorites strike planets leaving craters, and dust and ash form their outer envelopes.",
+                                                  "chineseContext":  "宇宙（cosmos）浩瀚无垠，宇宙万物（universe）中，星系（galaxy）如散落的明珠，星际（interstellar）空间藏着无数秘密。地球（terrestrial）是颗蓝色星球，而天上的（celestial）天体各有风采：彗星（comet）拖着长尾（tail）划过天际，陨石（meteorite）撞击行星留下陨石坑（crater），尘埃（dust）与灰烬（ash）构成它们的外层（envelope）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-010-meteorite",
+                                                  "canonicalWord":  "meteorite",
+                                                  "word":  "meteorite",
+                                                  "phonetic":  "ˈmiː tiəraɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 陨石",
+                                                  "meanings":  [
+                                                                   "陨石"
+                                                               ],
+                                                  "englishContext":  "The terrestrial Earth is a blue planet, while celestial bodies in the sky each have their own charm: comets streak across the sky with long tails, meteorites strike planets leaving craters, and dust and ash form their outer envelopes.",
+                                                  "chineseContext":  "宇宙（cosmos）浩瀚无垠，宇宙万物（universe）中，星系（galaxy）如散落的明珠，星际（interstellar）空间藏着无数秘密。地球（terrestrial）是颗蓝色星球，而天上的（celestial）天体各有风采：彗星（comet）拖着长尾（tail）划过天际，陨石（meteorite）撞击行星留下陨石坑（crater），尘埃（dust）与灰烬（ash）构成它们的外层（envelope）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-011-crater",
+                                                  "canonicalWord":  "crater",
+                                                  "word":  "crater",
+                                                  "phonetic":  "ˈkreɪtə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 陨石坑",
+                                                  "meanings":  [
+                                                                   "陨石坑"
+                                                               ],
+                                                  "englishContext":  "The terrestrial Earth is a blue planet, while celestial bodies in the sky each have their own charm: comets streak across the sky with long tails, meteorites strike planets leaving craters, and dust and ash form their outer envelopes.",
+                                                  "chineseContext":  "宇宙（cosmos）浩瀚无垠，宇宙万物（universe）中，星系（galaxy）如散落的明珠，星际（interstellar）空间藏着无数秘密。地球（terrestrial）是颗蓝色星球，而天上的（celestial）天体各有风采：彗星（comet）拖着长尾（tail）划过天际，陨石（meteorite）撞击行星留下陨石坑（crater），尘埃（dust）与灰烬（ash）构成它们的外层（envelope）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-012-dust",
+                                                  "canonicalWord":  "dust",
+                                                  "word":  "dust",
+                                                  "phonetic":  "dʌst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 尘土",
+                                                  "meanings":  [
+                                                                   "尘土"
+                                                               ],
+                                                  "englishContext":  "The terrestrial Earth is a blue planet, while celestial bodies in the sky each have their own charm: comets streak across the sky with long tails, meteorites strike planets leaving craters, and dust and ash form their outer envelopes.",
+                                                  "chineseContext":  "宇宙（cosmos）浩瀚无垠，宇宙万物（universe）中，星系（galaxy）如散落的明珠，星际（interstellar）空间藏着无数秘密。地球（terrestrial）是颗蓝色星球，而天上的（celestial）天体各有风采：彗星（comet）拖着长尾（tail）划过天际，陨石（meteorite）撞击行星留下陨石坑（crater），尘埃（dust）与灰烬（ash）构成它们的外层（envelope）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-013-ash",
+                                                  "canonicalWord":  "ash",
+                                                  "word":  "ash",
+                                                  "phonetic":  "æʃ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 灰烬",
+                                                  "meanings":  [
+                                                                   "灰烬"
+                                                               ],
+                                                  "englishContext":  "The terrestrial Earth is a blue planet, while celestial bodies in the sky each have their own charm: comets streak across the sky with long tails, meteorites strike planets leaving craters, and dust and ash form their outer envelopes.",
+                                                  "chineseContext":  "宇宙（cosmos）浩瀚无垠，宇宙万物（universe）中，星系（galaxy）如散落的明珠，星际（interstellar）空间藏着无数秘密。地球（terrestrial）是颗蓝色星球，而天上的（celestial）天体各有风采：彗星（comet）拖着长尾（tail）划过天际，陨石（meteorite）撞击行星留下陨石坑（crater），尘埃（dust）与灰烬（ash）构成它们的外层（envelope）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-014-envelope",
+                                                  "canonicalWord":  "envelope",
+                                                  "word":  "envelope",
+                                                  "phonetic":  "ˈenvələʊp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 外裹物，外层",
+                                                  "meanings":  [
+                                                                   "外裹物，外层"
+                                                               ],
+                                                  "englishContext":  "The terrestrial Earth is a blue planet, while celestial bodies in the sky each have their own charm: comets streak across the sky with long tails, meteorites strike planets leaving craters, and dust and ash form their outer envelopes.",
+                                                  "chineseContext":  "宇宙（cosmos）浩瀚无垠，宇宙万物（universe）中，星系（galaxy）如散落的明珠，星际（interstellar）空间藏着无数秘密。地球（terrestrial）是颗蓝色星球，而天上的（celestial）天体各有风采：彗星（comet）拖着长尾（tail）划过天际，陨石（meteorite）撞击行星留下陨石坑（crater），尘埃（dust）与灰烬（ash）构成它们的外层（envelope）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-015-observatory",
+                                                  "canonicalWord":  "observatory",
+                                                  "word":  "observatory",
+                                                  "phonetic":  "əbˈzɜː vətri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 天文台",
+                                                  "meanings":  [
+                                                                   "天文台"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "天文学（astronomy）揭开宇宙面纱。天文台（observatory）里，望远镜（telescope）捕捉遥远星光，展现壮观景象（spectacle）。行星沿轨道（orbit）运行，黄道（ecliptic）是它们的路径，直径（diameter）与半径（radius）决定其大小，曲线（curve）轨迹藏着动力学（dynamics）规律。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-016-telescope",
+                                                  "canonicalWord":  "telescope",
+                                                  "word":  "telescope",
+                                                  "phonetic":  "ˈtelɪskəʊp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 望远镜",
+                                                  "meanings":  [
+                                                                   "望远镜"
+                                                               ],
+                                                  "englishContext":  "In observatories, telescopes capture distant starlight, revealing spectacular spectacles.",
+                                                  "chineseContext":  "天文学（astronomy）揭开宇宙面纱。天文台（observatory）里，望远镜（telescope）捕捉遥远星光，展现壮观景象（spectacle）。行星沿轨道（orbit）运行，黄道（ecliptic）是它们的路径，直径（diameter）与半径（radius）决定其大小，曲线（curve）轨迹藏着动力学（dynamics）规律。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-017-spectacle",
+                                                  "canonicalWord":  "spectacle",
+                                                  "word":  "spectacle",
+                                                  "phonetic":  "ˈspektəkl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 壮观的景象",
+                                                  "meanings":  [
+                                                                   "壮观的景象"
+                                                               ],
+                                                  "englishContext":  "In observatories, telescopes capture distant starlight, revealing spectacular spectacles.",
+                                                  "chineseContext":  "天文学（astronomy）揭开宇宙面纱。天文台（observatory）里，望远镜（telescope）捕捉遥远星光，展现壮观景象（spectacle）。行星沿轨道（orbit）运行，黄道（ecliptic）是它们的路径，直径（diameter）与半径（radius）决定其大小，曲线（curve）轨迹藏着动力学（dynamics）规律。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-018-orbit",
+                                                  "canonicalWord":  "orbit",
+                                                  "word":  "orbit",
+                                                  "phonetic":  "ˈɔː bɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 轨道",
+                                                  "meanings":  [
+                                                                   "轨道"
+                                                               ],
+                                                  "englishContext":  "Planets move along orbits, with the ecliptic as their path.",
+                                                  "chineseContext":  "天文学（astronomy）揭开宇宙面纱。天文台（observatory）里，望远镜（telescope）捕捉遥远星光，展现壮观景象（spectacle）。行星沿轨道（orbit）运行，黄道（ecliptic）是它们的路径，直径（diameter）与半径（radius）决定其大小，曲线（curve）轨迹藏着动力学（dynamics）规律。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-019-ecliptic",
+                                                  "canonicalWord":  "ecliptic",
+                                                  "word":  "ecliptic",
+                                                  "phonetic":  "ɪˈklɪptɪk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 黄道",
+                                                  "meanings":  [
+                                                                   "黄道"
+                                                               ],
+                                                  "englishContext":  "Planets move along orbits, with the ecliptic as their path.",
+                                                  "chineseContext":  "天文学（astronomy）揭开宇宙面纱。天文台（observatory）里，望远镜（telescope）捕捉遥远星光，展现壮观景象（spectacle）。行星沿轨道（orbit）运行，黄道（ecliptic）是它们的路径，直径（diameter）与半径（radius）决定其大小，曲线（curve）轨迹藏着动力学（dynamics）规律。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-020-diameter",
+                                                  "canonicalWord":  "diameter",
+                                                  "word":  "diameter",
+                                                  "phonetic":  "daɪˈæmɪtə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 直径",
+                                                  "meanings":  [
+                                                                   "直径"
+                                                               ],
+                                                  "englishContext":  "Their diameter and radius determine their size, and the curved trajectories hold the laws of dynamics.",
+                                                  "chineseContext":  "天文学（astronomy）揭开宇宙面纱。天文台（observatory）里，望远镜（telescope）捕捉遥远星光，展现壮观景象（spectacle）。行星沿轨道（orbit）运行，黄道（ecliptic）是它们的路径，直径（diameter）与半径（radius）决定其大小，曲线（curve）轨迹藏着动力学（dynamics）规律。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-021-radius",
+                                                  "canonicalWord":  "radius",
+                                                  "word":  "radius",
+                                                  "phonetic":  "ˈreɪdiəs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 半径",
+                                                  "meanings":  [
+                                                                   "半径"
+                                                               ],
+                                                  "englishContext":  "Their diameter and radius determine their size, and the curved trajectories hold the laws of dynamics.",
+                                                  "chineseContext":  "天文学（astronomy）揭开宇宙面纱。天文台（observatory）里，望远镜（telescope）捕捉遥远星光，展现壮观景象（spectacle）。行星沿轨道（orbit）运行，黄道（ecliptic）是它们的路径，直径（diameter）与半径（radius）决定其大小，曲线（curve）轨迹藏着动力学（dynamics）规律。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-022-curve",
+                                                  "canonicalWord":  "curve",
+                                                  "word":  "curve",
+                                                  "phonetic":  "kɜː v",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 曲线",
+                                                  "meanings":  [
+                                                                   "曲线"
+                                                               ],
+                                                  "englishContext":  "Their diameter and radius determine their size, and the curved trajectories hold the laws of dynamics.",
+                                                  "chineseContext":  "天文学（astronomy）揭开宇宙面纱。天文台（observatory）里，望远镜（telescope）捕捉遥远星光，展现壮观景象（spectacle）。行星沿轨道（orbit）运行，黄道（ecliptic）是它们的路径，直径（diameter）与半径（radius）决定其大小，曲线（curve）轨迹藏着动力学（dynamics）规律。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-023-dynamics",
+                                                  "canonicalWord":  "dynamics",
+                                                  "word":  "dynamics",
+                                                  "phonetic":  "daɪˈnæmɪks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 动力学",
+                                                  "meanings":  [
+                                                                   "动力学"
+                                                               ],
+                                                  "englishContext":  "Their diameter and radius determine their size, and the curved trajectories hold the laws of dynamics.",
+                                                  "chineseContext":  "天文学（astronomy）揭开宇宙面纱。天文台（observatory）里，望远镜（telescope）捕捉遥远星光，展现壮观景象（spectacle）。行星沿轨道（orbit）运行，黄道（ecliptic）是它们的路径，直径（diameter）与半径（radius）决定其大小，曲线（curve）轨迹藏着动力学（dynamics）规律。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-024-exploration",
+                                                  "canonicalWord":  "exploration",
+                                                  "word":  "exploration",
+                                                  "phonetic":  "ˌekspləˈreɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 探索",
+                                                  "meanings":  [
+                                                                   "探索"
+                                                               ],
+                                                  "englishContext":  "Humans have never stopped exploration.",
+                                                  "chineseContext":  "人类从未停止探索（exploration）。宇航员（astronaut）乘宇宙飞船（spacecraft/spaceship）出征，探测器（probe）执行飞掠（flyby）任务，推进力（propulsion）助其穿越星际。他们收集样本（sample）与标本（specimen），研究物质成分（composition）：原子（atom）、分子（molecule）、粒子（particle）构成万物，电子（electron）与离子（ion）藏着微观奥秘。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-025-spacecraft",
+                                                  "canonicalWord":  "spacecraft",
+                                                  "word":  "spacecraft",
+                                                  "phonetic":  "ˈspeɪskrɑː ft",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 宇宙飞船",
+                                                  "meanings":  [
+                                                                   "宇宙飞船"
+                                                               ],
+                                                  "englishContext":  "Astronauts set out in spacecraft/spaceships, probes carry out flyby missions, and propulsion helps them travel through interstellar space.",
+                                                  "chineseContext":  "人类从未停止探索（exploration）。宇航员（astronaut）乘宇宙飞船（spacecraft/spaceship）出征，探测器（probe）执行飞掠（flyby）任务，推进力（propulsion）助其穿越星际。他们收集样本（sample）与标本（specimen），研究物质成分（composition）：原子（atom）、分子（molecule）、粒子（particle）构成万物，电子（electron）与离子（ion）藏着微观奥秘。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-026-spaceship",
+                                                  "canonicalWord":  "spaceship",
+                                                  "word":  "spaceship",
+                                                  "phonetic":  "ˈspeɪsʃɪp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 宇宙飞船",
+                                                  "meanings":  [
+                                                                   "宇宙飞船"
+                                                               ],
+                                                  "englishContext":  "Astronauts set out in spacecraft/spaceships, probes carry out flyby missions, and propulsion helps them travel through interstellar space.",
+                                                  "chineseContext":  "人类从未停止探索（exploration）。宇航员（astronaut）乘宇宙飞船（spacecraft/spaceship）出征，探测器（probe）执行飞掠（flyby）任务，推进力（propulsion）助其穿越星际。他们收集样本（sample）与标本（specimen），研究物质成分（composition）：原子（atom）、分子（molecule）、粒子（particle）构成万物，电子（electron）与离子（ion）藏着微观奥秘。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-027-probe",
+                                                  "canonicalWord":  "probe",
+                                                  "word":  "probe",
+                                                  "phonetic":  "prəʊb",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 太空探测器",
+                                                  "meanings":  [
+                                                                   "太空探测器"
+                                                               ],
+                                                  "englishContext":  "Astronauts set out in spacecraft/spaceships, probes carry out flyby missions, and propulsion helps them travel through interstellar space.",
+                                                  "chineseContext":  "人类从未停止探索（exploration）。宇航员（astronaut）乘宇宙飞船（spacecraft/spaceship）出征，探测器（probe）执行飞掠（flyby）任务，推进力（propulsion）助其穿越星际。他们收集样本（sample）与标本（specimen），研究物质成分（composition）：原子（atom）、分子（molecule）、粒子（particle）构成万物，电子（electron）与离子（ion）藏着微观奥秘。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-028-flyby",
+                                                  "canonicalWord":  "flyby",
+                                                  "word":  "flyby",
+                                                  "phonetic":  "ˈflaɪbaɪ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. （航天器的）飞掠",
+                                                  "meanings":  [
+                                                                   "（航天器的）飞掠"
+                                                               ],
+                                                  "englishContext":  "Astronauts set out in spacecraft/spaceships, probes carry out flyby missions, and propulsion helps them travel through interstellar space.",
+                                                  "chineseContext":  "人类从未停止探索（exploration）。宇航员（astronaut）乘宇宙飞船（spacecraft/spaceship）出征，探测器（probe）执行飞掠（flyby）任务，推进力（propulsion）助其穿越星际。他们收集样本（sample）与标本（specimen），研究物质成分（composition）：原子（atom）、分子（molecule）、粒子（particle）构成万物，电子（electron）与离子（ion）藏着微观奥秘。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-029-propulsion",
+                                                  "canonicalWord":  "propulsion",
+                                                  "word":  "propulsion",
+                                                  "phonetic":  "prəˈpʌlʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 推进力",
+                                                  "meanings":  [
+                                                                   "推进力"
+                                                               ],
+                                                  "englishContext":  "Astronauts set out in spacecraft/spaceships, probes carry out flyby missions, and propulsion helps them travel through interstellar space.",
+                                                  "chineseContext":  "人类从未停止探索（exploration）。宇航员（astronaut）乘宇宙飞船（spacecraft/spaceship）出征，探测器（probe）执行飞掠（flyby）任务，推进力（propulsion）助其穿越星际。他们收集样本（sample）与标本（specimen），研究物质成分（composition）：原子（atom）、分子（molecule）、粒子（particle）构成万物，电子（electron）与离子（ion）藏着微观奥秘。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-030-sample",
+                                                  "canonicalWord":  "sample",
+                                                  "word":  "sample",
+                                                  "phonetic":  "ˈsɑː mpl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 样品",
+                                                  "meanings":  [
+                                                                   "样品"
+                                                               ],
+                                                  "englishContext":  "They collect samples and specimens to study material composition: atoms, molecules, and particles make up everything, while electrons and ions hold microscopic mysteries.",
+                                                  "chineseContext":  "人类从未停止探索（exploration）。宇航员（astronaut）乘宇宙飞船（spacecraft/spaceship）出征，探测器（probe）执行飞掠（flyby）任务，推进力（propulsion）助其穿越星际。他们收集样本（sample）与标本（specimen），研究物质成分（composition）：原子（atom）、分子（molecule）、粒子（particle）构成万物，电子（electron）与离子（ion）藏着微观奥秘。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-031-specimen",
+                                                  "canonicalWord":  "specimen",
+                                                  "word":  "specimen",
+                                                  "phonetic":  "ˈspesɪmən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 标本",
+                                                  "meanings":  [
+                                                                   "标本"
+                                                               ],
+                                                  "englishContext":  "They collect samples and specimens to study material composition: atoms, molecules, and particles make up everything, while electrons and ions hold microscopic mysteries.",
+                                                  "chineseContext":  "人类从未停止探索（exploration）。宇航员（astronaut）乘宇宙飞船（spacecraft/spaceship）出征，探测器（probe）执行飞掠（flyby）任务，推进力（propulsion）助其穿越星际。他们收集样本（sample）与标本（specimen），研究物质成分（composition）：原子（atom）、分子（molecule）、粒子（particle）构成万物，电子（electron）与离子（ion）藏着微观奥秘。"
+                                              },
+                                              {
+                                                  "id":  "source-day-10-032-atom",
+                                                  "canonicalWord":  "atom",
+                                                  "word":  "atom",
+                                                  "phonetic":  "ˈætəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 原子",
+                                                  "meanings":  [
+                                                                   "原子"
+                                                               ],
+                                                  "englishContext":  "They collect samples and specimens to study material composition: atoms, molecules, and particles make up everything, while electrons and ions hold microscopic mysteries.",
+                                                  "chineseContext":  "人类从未停止探索（exploration）。宇航员（astronaut）乘宇宙飞船（spacecraft/spaceship）出征，探测器（probe）执行飞掠（flyby）任务，推进力（propulsion）助其穿越星际。他们收集样本（sample）与标本（specimen），研究物质成分（composition）：原子（atom）、分子（molecule）、粒子（particle）构成万物，电子（electron）与离子（ion）藏着微观奥秘。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-11",
+                           "originalDay":  11,
+                           "title":  "教育英才",
+                           "category":  "教育",
+                           "chineseArticle":  [
+                                                  "教育（education）是成长的基石。从小学（primary）到中学（secondary），再到大学（university）与学院（college），专科院校（academy）和研究所（institute）是学术（academic）探索的殿堂。在这里，人们学习（study）知识，获取（acquire）学识（knowledge）与专门技能（expertise），新手（novice）逐渐成长为能手。",
+                                                  "学习中，读写能力（literate）与识数能力（numerate）是基础，扫除文盲（illiteracy）是重要目标。教育不只是死记硬背（cram），更要激发（inspire）兴趣、激励（motivate）思考、刺激（stimulate）潜能，使人能够（enable）突破局限。有才智的（intelligent）人善用智慧 （wisdom），有能力的（capable）人发挥天赋（aptitude），天才（genius）也需教育滋养。",
+                                                  "过程中难免有挑战：明显的（distinct）困难、有争议的（controversial）问题（issue），甚至压倒性的（overwhelming）压力，但绝望（despair）与无望（hopeless）不应长存。教育强调（emphasise）理解，提升（enhance）能力，让复杂变明晰，使每个人都能绽放光彩。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Education is the cornerstone of growth. From primary school to secondary school, then to university and college, academies and institutes are halls of academic exploration. Here, people study to acquire knowledge and expertise, and novices gradually grow into skilled hands.",
+                                                  "In learning, being literate and numerate are the foundations, and eliminating illiteracy is an important goal. Education is not just about cramming; it is more about inspiring interest, motivating thinking, stimulating potential, and enabling people to break through limitations. Intelligent people make good use of wisdom, capable people give play to their aptitude, and even geniuses need nourishment from education.",
+                                                  "There are inevitably challenges in the process: distinct difficulties, controversial issues, and even overwhelming pressure, but despair and hopelessness should not last long. Education emphasises understanding and enhances abilities, making the complex clear and enabling everyone to shine."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-11-001-education",
+                                                  "canonicalWord":  "education",
+                                                  "word":  "education",
+                                                  "phonetic":  "ˌedʒuˈkeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 教育",
+                                                  "meanings":  [
+                                                                   "教育"
+                                                               ],
+                                                  "englishContext":  "Education is the cornerstone of growth.",
+                                                  "chineseContext":  "教育（education）是成长的基石。从小学（primary）到中学（secondary），再到大学（university）与学院（college），专科院校（academy）和研究所（institute）是学术（academic）探索的殿堂。在这里，人们学习（study）知识，获取（acquire）学识（knowledge）与专门技能（expertise），新手（novice）逐渐成长为能手。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-002-primary",
+                                                  "canonicalWord":  "primary",
+                                                  "word":  "primary",
+                                                  "phonetic":  "ˈpraɪməri",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 小学教育的",
+                                                  "meanings":  [
+                                                                   "小学教育的"
+                                                               ],
+                                                  "englishContext":  "From primary school to secondary school, then to university and college, academies and institutes are halls of academic exploration.",
+                                                  "chineseContext":  "教育（education）是成长的基石。从小学（primary）到中学（secondary），再到大学（university）与学院（college），专科院校（academy）和研究所（institute）是学术（academic）探索的殿堂。在这里，人们学习（study）知识，获取（acquire）学识（knowledge）与专门技能（expertise），新手（novice）逐渐成长为能手。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-003-secondary",
+                                                  "canonicalWord":  "secondary",
+                                                  "word":  "secondary",
+                                                  "phonetic":  "ˈsekəndri",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 中等教育的",
+                                                  "meanings":  [
+                                                                   "中等教育的"
+                                                               ],
+                                                  "englishContext":  "From primary school to secondary school, then to university and college, academies and institutes are halls of academic exploration.",
+                                                  "chineseContext":  "教育（education）是成长的基石。从小学（primary）到中学（secondary），再到大学（university）与学院（college），专科院校（academy）和研究所（institute）是学术（academic）探索的殿堂。在这里，人们学习（study）知识，获取（acquire）学识（knowledge）与专门技能（expertise），新手（novice）逐渐成长为能手。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-004-university",
+                                                  "canonicalWord":  "university",
+                                                  "word":  "university",
+                                                  "phonetic":  "ˌjuː nɪˈvɜː səti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大学",
+                                                  "meanings":  [
+                                                                   "大学"
+                                                               ],
+                                                  "englishContext":  "From primary school to secondary school, then to university and college, academies and institutes are halls of academic exploration.",
+                                                  "chineseContext":  "教育（education）是成长的基石。从小学（primary）到中学（secondary），再到大学（university）与学院（college），专科院校（academy）和研究所（institute）是学术（academic）探索的殿堂。在这里，人们学习（study）知识，获取（acquire）学识（knowledge）与专门技能（expertise），新手（novice）逐渐成长为能手。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-005-college",
+                                                  "canonicalWord":  "college",
+                                                  "word":  "college",
+                                                  "phonetic":  "ˈkɒlɪdʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 学院",
+                                                  "meanings":  [
+                                                                   "学院"
+                                                               ],
+                                                  "englishContext":  "From primary school to secondary school, then to university and college, academies and institutes are halls of academic exploration.",
+                                                  "chineseContext":  "教育（education）是成长的基石。从小学（primary）到中学（secondary），再到大学（university）与学院（college），专科院校（academy）和研究所（institute）是学术（academic）探索的殿堂。在这里，人们学习（study）知识，获取（acquire）学识（knowledge）与专门技能（expertise），新手（novice）逐渐成长为能手。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-006-institute",
+                                                  "canonicalWord":  "institute",
+                                                  "word":  "institute",
+                                                  "phonetic":  "ˈɪnstɪtjuː t",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 研究所",
+                                                  "meanings":  [
+                                                                   "研究所"
+                                                               ],
+                                                  "englishContext":  "From primary school to secondary school, then to university and college, academies and institutes are halls of academic exploration.",
+                                                  "chineseContext":  "教育（education）是成长的基石。从小学（primary）到中学（secondary），再到大学（university）与学院（college），专科院校（academy）和研究所（institute）是学术（academic）探索的殿堂。在这里，人们学习（study）知识，获取（acquire）学识（knowledge）与专门技能（expertise），新手（novice）逐渐成长为能手。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-007-academy",
+                                                  "canonicalWord":  "academy",
+                                                  "word":  "academy",
+                                                  "phonetic":  "əˈkædəmi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 专科院校",
+                                                  "meanings":  [
+                                                                   "专科院校"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "教育（education）是成长的基石。从小学（primary）到中学（secondary），再到大学（university）与学院（college），专科院校（academy）和研究所（institute）是学术（academic）探索的殿堂。在这里，人们学习（study）知识，获取（acquire）学识（knowledge）与专门技能（expertise），新手（novice）逐渐成长为能手。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-008-academic",
+                                                  "canonicalWord":  "academic",
+                                                  "word":  "academic",
+                                                  "phonetic":  "ˌækəˈdemɪk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 学术的",
+                                                  "meanings":  [
+                                                                   "学术的"
+                                                               ],
+                                                  "englishContext":  "From primary school to secondary school, then to university and college, academies and institutes are halls of academic exploration.",
+                                                  "chineseContext":  "教育（education）是成长的基石。从小学（primary）到中学（secondary），再到大学（university）与学院（college），专科院校（academy）和研究所（institute）是学术（academic）探索的殿堂。在这里，人们学习（study）知识，获取（acquire）学识（knowledge）与专门技能（expertise），新手（novice）逐渐成长为能手。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-009-study",
+                                                  "canonicalWord":  "study",
+                                                  "word":  "study",
+                                                  "phonetic":  "ˈstʌdi",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 学习",
+                                                  "meanings":  [
+                                                                   "学习"
+                                                               ],
+                                                  "englishContext":  "Here, people study to acquire knowledge and expertise, and novices gradually grow into skilled hands.",
+                                                  "chineseContext":  "教育（education）是成长的基石。从小学（primary）到中学（secondary），再到大学（university）与学院（college），专科院校（academy）和研究所（institute）是学术（academic）探索的殿堂。在这里，人们学习（study）知识，获取（acquire）学识（knowledge）与专门技能（expertise），新手（novice）逐渐成长为能手。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-010-acquire",
+                                                  "canonicalWord":  "acquire",
+                                                  "word":  "acquire",
+                                                  "phonetic":  "əˈkwaɪə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 获得",
+                                                  "meanings":  [
+                                                                   "获得"
+                                                               ],
+                                                  "englishContext":  "Here, people study to acquire knowledge and expertise, and novices gradually grow into skilled hands.",
+                                                  "chineseContext":  "教育（education）是成长的基石。从小学（primary）到中学（secondary），再到大学（university）与学院（college），专科院校（academy）和研究所（institute）是学术（academic）探索的殿堂。在这里，人们学习（study）知识，获取（acquire）学识（knowledge）与专门技能（expertise），新手（novice）逐渐成长为能手。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-011-knowledge",
+                                                  "canonicalWord":  "knowledge",
+                                                  "word":  "knowledge",
+                                                  "phonetic":  "ˈnɒlɪdʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 知识",
+                                                  "meanings":  [
+                                                                   "知识"
+                                                               ],
+                                                  "englishContext":  "Here, people study to acquire knowledge and expertise, and novices gradually grow into skilled hands.",
+                                                  "chineseContext":  "教育（education）是成长的基石。从小学（primary）到中学（secondary），再到大学（university）与学院（college），专科院校（academy）和研究所（institute）是学术（academic）探索的殿堂。在这里，人们学习（study）知识，获取（acquire）学识（knowledge）与专门技能（expertise），新手（novice）逐渐成长为能手。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-012-expertise",
+                                                  "canonicalWord":  "expertise",
+                                                  "word":  "expertise",
+                                                  "phonetic":  "ˌekspɜː ˈtiː z",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 专门技能",
+                                                  "meanings":  [
+                                                                   "专门技能"
+                                                               ],
+                                                  "englishContext":  "Here, people study to acquire knowledge and expertise, and novices gradually grow into skilled hands.",
+                                                  "chineseContext":  "教育（education）是成长的基石。从小学（primary）到中学（secondary），再到大学（university）与学院（college），专科院校（academy）和研究所（institute）是学术（academic）探索的殿堂。在这里，人们学习（study）知识，获取（acquire）学识（knowledge）与专门技能（expertise），新手（novice）逐渐成长为能手。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-013-novice",
+                                                  "canonicalWord":  "novice",
+                                                  "word":  "novice",
+                                                  "phonetic":  "ˈnɒvɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 新手",
+                                                  "meanings":  [
+                                                                   "新手"
+                                                               ],
+                                                  "englishContext":  "Here, people study to acquire knowledge and expertise, and novices gradually grow into skilled hands.",
+                                                  "chineseContext":  "教育（education）是成长的基石。从小学（primary）到中学（secondary），再到大学（university）与学院（college），专科院校（academy）和研究所（institute）是学术（academic）探索的殿堂。在这里，人们学习（study）知识，获取（acquire）学识（knowledge）与专门技能（expertise），新手（novice）逐渐成长为能手。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-014-literate",
+                                                  "canonicalWord":  "literate",
+                                                  "word":  "literate",
+                                                  "phonetic":  "ˈlɪtərət",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 有读写能力的",
+                                                  "meanings":  [
+                                                                   "有读写能力的"
+                                                               ],
+                                                  "englishContext":  "In learning, being literate and numerate are the foundations, and eliminating illiteracy is an important goal.",
+                                                  "chineseContext":  "学习中，读写能力（literate）与识数能力（numerate）是基础，扫除文盲（illiteracy）是重要目标。教育不只是死记硬背（cram），更要激发（inspire）兴趣、激励（motivate）思考、刺激（stimulate）潜能，使人能够（enable）突破局限。有才智的（intelligent）人善用智慧 （wisdom），有能力的（capable）人发挥天赋（aptitude），天才（genius）也需教育滋养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-015-numerate",
+                                                  "canonicalWord":  "numerate",
+                                                  "word":  "numerate",
+                                                  "phonetic":  "ˈnjuː mərət",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 识数的",
+                                                  "meanings":  [
+                                                                   "识数的"
+                                                               ],
+                                                  "englishContext":  "In learning, being literate and numerate are the foundations, and eliminating illiteracy is an important goal.",
+                                                  "chineseContext":  "学习中，读写能力（literate）与识数能力（numerate）是基础，扫除文盲（illiteracy）是重要目标。教育不只是死记硬背（cram），更要激发（inspire）兴趣、激励（motivate）思考、刺激（stimulate）潜能，使人能够（enable）突破局限。有才智的（intelligent）人善用智慧 （wisdom），有能力的（capable）人发挥天赋（aptitude），天才（genius）也需教育滋养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-016-inspire",
+                                                  "canonicalWord":  "inspire",
+                                                  "word":  "inspire",
+                                                  "phonetic":  "ɪnˈspaɪə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 鼓舞",
+                                                  "meanings":  [
+                                                                   "鼓舞"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "学习中，读写能力（literate）与识数能力（numerate）是基础，扫除文盲（illiteracy）是重要目标。教育不只是死记硬背（cram），更要激发（inspire）兴趣、激励（motivate）思考、刺激（stimulate）潜能，使人能够（enable）突破局限。有才智的（intelligent）人善用智慧 （wisdom），有能力的（capable）人发挥天赋（aptitude），天才（genius）也需教育滋养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-017-motivate",
+                                                  "canonicalWord":  "motivate",
+                                                  "word":  "motivate",
+                                                  "phonetic":  "ˈməʊtɪveɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 激励",
+                                                  "meanings":  [
+                                                                   "激励"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "学习中，读写能力（literate）与识数能力（numerate）是基础，扫除文盲（illiteracy）是重要目标。教育不只是死记硬背（cram），更要激发（inspire）兴趣、激励（motivate）思考、刺激（stimulate）潜能，使人能够（enable）突破局限。有才智的（intelligent）人善用智慧 （wisdom），有能力的（capable）人发挥天赋（aptitude），天才（genius）也需教育滋养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-018-stimulate",
+                                                  "canonicalWord":  "stimulate",
+                                                  "word":  "stimulate",
+                                                  "phonetic":  "ˈstɪmjuleɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 刺激",
+                                                  "meanings":  [
+                                                                   "刺激"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "学习中，读写能力（literate）与识数能力（numerate）是基础，扫除文盲（illiteracy）是重要目标。教育不只是死记硬背（cram），更要激发（inspire）兴趣、激励（motivate）思考、刺激（stimulate）潜能，使人能够（enable）突破局限。有才智的（intelligent）人善用智慧 （wisdom），有能力的（capable）人发挥天赋（aptitude），天才（genius）也需教育滋养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-019-enable",
+                                                  "canonicalWord":  "enable",
+                                                  "word":  "enable",
+                                                  "phonetic":  "ɪˈneɪbl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使能够",
+                                                  "meanings":  [
+                                                                   "使能够"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "学习中，读写能力（literate）与识数能力（numerate）是基础，扫除文盲（illiteracy）是重要目标。教育不只是死记硬背（cram），更要激发（inspire）兴趣、激励（motivate）思考、刺激（stimulate）潜能，使人能够（enable）突破局限。有才智的（intelligent）人善用智慧 （wisdom），有能力的（capable）人发挥天赋（aptitude），天才（genius）也需教育滋养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-020-intelligent",
+                                                  "canonicalWord":  "intelligent",
+                                                  "word":  "intelligent",
+                                                  "phonetic":  "ɪnˈtelɪdʒənt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 有才智的",
+                                                  "meanings":  [
+                                                                   "有才智的"
+                                                               ],
+                                                  "englishContext":  "Intelligent people make good use of wisdom, capable people give play to their aptitude, and even geniuses need nourishment from education.",
+                                                  "chineseContext":  "学习中，读写能力（literate）与识数能力（numerate）是基础，扫除文盲（illiteracy）是重要目标。教育不只是死记硬背（cram），更要激发（inspire）兴趣、激励（motivate）思考、刺激（stimulate）潜能，使人能够（enable）突破局限。有才智的（intelligent）人善用智慧 （wisdom），有能力的（capable）人发挥天赋（aptitude），天才（genius）也需教育滋养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-021-wisdom",
+                                                  "canonicalWord":  "wisdom",
+                                                  "word":  "wisdom",
+                                                  "phonetic":  "ˈwɪzdəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 智慧",
+                                                  "meanings":  [
+                                                                   "智慧"
+                                                               ],
+                                                  "englishContext":  "Intelligent people make good use of wisdom, capable people give play to their aptitude, and even geniuses need nourishment from education.",
+                                                  "chineseContext":  "学习中，读写能力（literate）与识数能力（numerate）是基础，扫除文盲（illiteracy）是重要目标。教育不只是死记硬背（cram），更要激发（inspire）兴趣、激励（motivate）思考、刺激（stimulate）潜能，使人能够（enable）突破局限。有才智的（intelligent）人善用智慧 （wisdom），有能力的（capable）人发挥天赋（aptitude），天才（genius）也需教育滋养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-022-capable",
+                                                  "canonicalWord":  "capable",
+                                                  "word":  "capable",
+                                                  "phonetic":  "ˈkeɪpəbl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 有能力的",
+                                                  "meanings":  [
+                                                                   "有能力的"
+                                                               ],
+                                                  "englishContext":  "Intelligent people make good use of wisdom, capable people give play to their aptitude, and even geniuses need nourishment from education.",
+                                                  "chineseContext":  "学习中，读写能力（literate）与识数能力（numerate）是基础，扫除文盲（illiteracy）是重要目标。教育不只是死记硬背（cram），更要激发（inspire）兴趣、激励（motivate）思考、刺激（stimulate）潜能，使人能够（enable）突破局限。有才智的（intelligent）人善用智慧 （wisdom），有能力的（capable）人发挥天赋（aptitude），天才（genius）也需教育滋养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-023-aptitude",
+                                                  "canonicalWord":  "aptitude",
+                                                  "word":  "aptitude",
+                                                  "phonetic":  "ˈæptɪtjuː d",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 天赋",
+                                                  "meanings":  [
+                                                                   "天赋"
+                                                               ],
+                                                  "englishContext":  "Intelligent people make good use of wisdom, capable people give play to their aptitude, and even geniuses need nourishment from education.",
+                                                  "chineseContext":  "学习中，读写能力（literate）与识数能力（numerate）是基础，扫除文盲（illiteracy）是重要目标。教育不只是死记硬背（cram），更要激发（inspire）兴趣、激励（motivate）思考、刺激（stimulate）潜能，使人能够（enable）突破局限。有才智的（intelligent）人善用智慧 （wisdom），有能力的（capable）人发挥天赋（aptitude），天才（genius）也需教育滋养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-024-genius",
+                                                  "canonicalWord":  "genius",
+                                                  "word":  "genius",
+                                                  "phonetic":  "ˈdʒiː niəs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 天才",
+                                                  "meanings":  [
+                                                                   "天才"
+                                                               ],
+                                                  "englishContext":  "Intelligent people make good use of wisdom, capable people give play to their aptitude, and even geniuses need nourishment from education.",
+                                                  "chineseContext":  "学习中，读写能力（literate）与识数能力（numerate）是基础，扫除文盲（illiteracy）是重要目标。教育不只是死记硬背（cram），更要激发（inspire）兴趣、激励（motivate）思考、刺激（stimulate）潜能，使人能够（enable）突破局限。有才智的（intelligent）人善用智慧 （wisdom），有能力的（capable）人发挥天赋（aptitude），天才（genius）也需教育滋养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-025-distinct",
+                                                  "canonicalWord":  "distinct",
+                                                  "word":  "distinct",
+                                                  "phonetic":  "dɪˈstɪŋkt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 明显的",
+                                                  "meanings":  [
+                                                                   "明显的"
+                                                               ],
+                                                  "englishContext":  "There are inevitably challenges in the process: distinct difficulties, controversial issues, and even overwhelming pressure, but despair and hopelessness should not last long.",
+                                                  "chineseContext":  "过程中难免有挑战：明显的（distinct）困难、有争议的（controversial）问题（issue），甚至压倒性的（overwhelming）压力，但绝望（despair）与无望（hopeless）不应长存。教育强调（emphasise）理解，提升（enhance）能力，让复杂变明晰，使每个人都能绽放光彩。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-026-overwhelming",
+                                                  "canonicalWord":  "overwhelming",
+                                                  "word":  "overwhelming",
+                                                  "phonetic":  "ˌ əʊvəˈ welmɪŋ",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 压倒性的",
+                                                  "meanings":  [
+                                                                   "压倒性的"
+                                                               ],
+                                                  "englishContext":  "There are inevitably challenges in the process: distinct difficulties, controversial issues, and even overwhelming pressure, but despair and hopelessness should not last long.",
+                                                  "chineseContext":  "过程中难免有挑战：明显的（distinct）困难、有争议的（controversial）问题（issue），甚至压倒性的（overwhelming）压力，但绝望（despair）与无望（hopeless）不应长存。教育强调（emphasise）理解，提升（enhance）能力，让复杂变明晰，使每个人都能绽放光彩。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-027-despair",
+                                                  "canonicalWord":  "despair",
+                                                  "word":  "despair",
+                                                  "phonetic":  "dɪˈspeə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 绝望",
+                                                  "meanings":  [
+                                                                   "绝望"
+                                                               ],
+                                                  "englishContext":  "There are inevitably challenges in the process: distinct difficulties, controversial issues, and even overwhelming pressure, but despair and hopelessness should not last long.",
+                                                  "chineseContext":  "过程中难免有挑战：明显的（distinct）困难、有争议的（controversial）问题（issue），甚至压倒性的（overwhelming）压力，但绝望（despair）与无望（hopeless）不应长存。教育强调（emphasise）理解，提升（enhance）能力，让复杂变明晰，使每个人都能绽放光彩。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-028-hopeless",
+                                                  "canonicalWord":  "hopeless",
+                                                  "word":  "hopeless",
+                                                  "phonetic":  "ˈhəʊpləs",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 无望的",
+                                                  "meanings":  [
+                                                                   "无望的"
+                                                               ],
+                                                  "englishContext":  "There are inevitably challenges in the process: distinct difficulties, controversial issues, and even overwhelming pressure, but despair and hopelessness should not last long.",
+                                                  "chineseContext":  "过程中难免有挑战：明显的（distinct）困难、有争议的（controversial）问题（issue），甚至压倒性的（overwhelming）压力，但绝望（despair）与无望（hopeless）不应长存。教育强调（emphasise）理解，提升（enhance）能力，让复杂变明晰，使每个人都能绽放光彩。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-029-controversial",
+                                                  "canonicalWord":  "controversial",
+                                                  "word":  "controversial",
+                                                  "phonetic":  "ˌkɒntrəˈvɜː ʃl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 有争议的",
+                                                  "meanings":  [
+                                                                   "有争议的"
+                                                               ],
+                                                  "englishContext":  "There are inevitably challenges in the process: distinct difficulties, controversial issues, and even overwhelming pressure, but despair and hopelessness should not last long.",
+                                                  "chineseContext":  "过程中难免有挑战：明显的（distinct）困难、有争议的（controversial）问题（issue），甚至压倒性的（overwhelming）压力，但绝望（despair）与无望（hopeless）不应长存。教育强调（emphasise）理解，提升（enhance）能力，让复杂变明晰，使每个人都能绽放光彩。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-030-issue",
+                                                  "canonicalWord":  "issue",
+                                                  "word":  "issue",
+                                                  "phonetic":  "ˈɪʃuː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 问题",
+                                                  "meanings":  [
+                                                                   "问题"
+                                                               ],
+                                                  "englishContext":  "There are inevitably challenges in the process: distinct difficulties, controversial issues, and even overwhelming pressure, but despair and hopelessness should not last long.",
+                                                  "chineseContext":  "过程中难免有挑战：明显的（distinct）困难、有争议的（controversial）问题（issue），甚至压倒性的（overwhelming）压力，但绝望（despair）与无望（hopeless）不应长存。教育强调（emphasise）理解，提升（enhance）能力，让复杂变明晰，使每个人都能绽放光彩。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-031-emphasise",
+                                                  "canonicalWord":  "emphasise",
+                                                  "word":  "emphasise",
+                                                  "phonetic":  "ˈemfəsaɪz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 强调",
+                                                  "meanings":  [
+                                                                   "强调"
+                                                               ],
+                                                  "englishContext":  "Education emphasises understanding and enhances abilities, making the complex clear and enabling everyone to shine.",
+                                                  "chineseContext":  "过程中难免有挑战：明显的（distinct）困难、有争议的（controversial）问题（issue），甚至压倒性的（overwhelming）压力，但绝望（despair）与无望（hopeless）不应长存。教育强调（emphasise）理解，提升（enhance）能力，让复杂变明晰，使每个人都能绽放光彩。"
+                                              },
+                                              {
+                                                  "id":  "source-day-11-032-enhance",
+                                                  "canonicalWord":  "enhance",
+                                                  "word":  "enhance",
+                                                  "phonetic":  "ɪnˈhɑː ns",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 提高",
+                                                  "meanings":  [
+                                                                   "提高"
+                                                               ],
+                                                  "englishContext":  "Education emphasises understanding and enhances abilities, making the complex clear and enabling everyone to shine.",
+                                                  "chineseContext":  "过程中难免有挑战：明显的（distinct）困难、有争议的（controversial）问题（issue），甚至压倒性的（overwhelming）压力，但绝望（despair）与无望（hopeless）不应长存。教育强调（emphasise）理解，提升（enhance）能力，让复杂变明晰，使每个人都能绽放光彩。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-12",
+                           "originalDay":  12,
+                           "title":  "校园成长",
+                           "category":  "学校",
+                           "chineseArticle":  [
+                                                  "一所拥有声望（prestige）与良好声誉（reputation）的学校，总能吸引优秀（excellent）的学子。校园（campus）里，杰出（outstanding）的学者（scholar）与聪颖（brilliant）的学生相映成趣，共同编织着成长的画卷。",
+                                                  "入学时，新生（fresher）参加迎新会（orientation），在注册（register）后开启校园生活。宿舍（dorm）是休息的港湾，食堂（dining hall）飘着饭菜香，图书馆（library）与实验室 （laboratory）是探索知识的天地。在这里，教授（professor）授课解惑，讲师（lecturer）分享见解，导师（mentor）指引方向，助教（assistant）耐心辅导，家庭教师（tutor）查漏补缺，每位老师都在用爱与智慧陪伴学生成长。",
+                                                  "学生的成长分阶而上：大二（sophomore）适应节奏，大三（junior）深耕专业，大四（senior）备战毕业。勤奋（diligent）的学子总在图书馆伏案，他们注重技能（skill）提升，探索适合自己的学习方法（approach）。实验室里，实验（experiment）数据（data）记录着探索的足迹；讲台上，学生在平台（platform）上展现风采，锻炼着表达与思维。",
+                                                  "毕业季，毕业典礼（ceremony）庄重而热烈。学生们手持毕业文凭（diploma），获得学位 （degree）——学士（bachelor）、硕士（master），用多年的付出换来了资格认证（qualify）。校长（principal）、院长（dean）与系里的全体教员（faculty）为他们祝福，昔日的学子成为校友（alumni），带着母校的印记走向更广阔的天地。",
+                                                  "从新生到校友，校园里的每一份努力都值得尊重（respect），每一次成长都闪耀着光芒。这里不仅培养能力，更孕育品格，让每一个人都能成为更好的自己。"
+                                              ],
+                           "englishArticle":  [
+                                                  "A school with prestige and a good reputation can always attract excellent students. On the campus, outstanding scholars and brilliant students complement each other, jointly weaving a picture of growth.",
+                                                  "When entering the school, freshers attend orientation and start their campus life after registration. The dorm is a haven for rest, the dining hall is filled with the aroma of food, and the library and laboratory are places to explore knowledge. Here, professors give lectures and solve doubts, lecturers share insights, mentors guide the way, assistants provide patient tutoring, and tutors help make up for gaps. Every teacher accompanies students\u0027 growth with love and wisdom.",
+                                                  "Students\u0027 growth progresses step by step: sophomores adapt to the rhythm, juniors delve into their majors, and seniors prepare for graduation. Diligent students always bury themselves in study in the library. They focus on skill improvement and explore learning approaches that suit themselves. In the laboratory, experimental data records the traces of exploration; on the podium, students show their talents on the platform, exercising their expression and thinking abilities.",
+                                                  "During graduation season, the graduation ceremony is solemn and warm. Students hold their diplomas and obtain degrees — bachelor\u0027s, master\u0027s — earning qualification through years of efforts. The principal, deans and all faculty members of the department bless them. The former students become alumni, moving towards a broader world with the imprint of their alma mater.",
+                                                  "From freshers to alumni, every effort on campus deserves respect, and every growth shines with brilliance. This place not only cultivates abilities but also nurtures character, enabling everyone to become a better version of themselves."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-12-001-excellent",
+                                                  "canonicalWord":  "excellent",
+                                                  "word":  "excellent",
+                                                  "phonetic":  "ˈeksələnt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 优秀的",
+                                                  "meanings":  [
+                                                                   "优秀的"
+                                                               ],
+                                                  "englishContext":  "A school with prestige and a good reputation can always attract excellent students.",
+                                                  "chineseContext":  "一所拥有声望（prestige）与良好声誉（reputation）的学校，总能吸引优秀（excellent）的学子。校园（campus）里，杰出（outstanding）的学者（scholar）与聪颖（brilliant）的学生相映成趣，共同编织着成长的画卷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-002-outstanding",
+                                                  "canonicalWord":  "outstanding",
+                                                  "word":  "outstanding",
+                                                  "phonetic":  "aʊtˈstændɪŋ",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 杰出的",
+                                                  "meanings":  [
+                                                                   "杰出的"
+                                                               ],
+                                                  "englishContext":  "On the campus, outstanding scholars and brilliant students complement each other, jointly weaving a picture of growth.",
+                                                  "chineseContext":  "一所拥有声望（prestige）与良好声誉（reputation）的学校，总能吸引优秀（excellent）的学子。校园（campus）里，杰出（outstanding）的学者（scholar）与聪颖（brilliant）的学生相映成趣，共同编织着成长的画卷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-003-brilliant",
+                                                  "canonicalWord":  "brilliant",
+                                                  "word":  "brilliant",
+                                                  "phonetic":  "ˈbrɪliənt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 聪颖的",
+                                                  "meanings":  [
+                                                                   "聪颖的"
+                                                               ],
+                                                  "englishContext":  "On the campus, outstanding scholars and brilliant students complement each other, jointly weaving a picture of growth.",
+                                                  "chineseContext":  "一所拥有声望（prestige）与良好声誉（reputation）的学校，总能吸引优秀（excellent）的学子。校园（campus）里，杰出（outstanding）的学者（scholar）与聪颖（brilliant）的学生相映成趣，共同编织着成长的画卷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-004-prestige",
+                                                  "canonicalWord":  "prestige",
+                                                  "word":  "prestige",
+                                                  "phonetic":  "preˈstiː ʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 声望",
+                                                  "meanings":  [
+                                                                   "声望"
+                                                               ],
+                                                  "englishContext":  "A school with prestige and a good reputation can always attract excellent students.",
+                                                  "chineseContext":  "一所拥有声望（prestige）与良好声誉（reputation）的学校，总能吸引优秀（excellent）的学子。校园（campus）里，杰出（outstanding）的学者（scholar）与聪颖（brilliant）的学生相映成趣，共同编织着成长的画卷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-005-reputation",
+                                                  "canonicalWord":  "reputation",
+                                                  "word":  "reputation",
+                                                  "phonetic":  "ˌrepjuˈteɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 声誉",
+                                                  "meanings":  [
+                                                                   "声誉"
+                                                               ],
+                                                  "englishContext":  "A school with prestige and a good reputation can always attract excellent students.",
+                                                  "chineseContext":  "一所拥有声望（prestige）与良好声誉（reputation）的学校，总能吸引优秀（excellent）的学子。校园（campus）里，杰出（outstanding）的学者（scholar）与聪颖（brilliant）的学生相映成趣，共同编织着成长的画卷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-006-mentor",
+                                                  "canonicalWord":  "mentor",
+                                                  "word":  "mentor",
+                                                  "phonetic":  "ˈmentɔː (r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 导师",
+                                                  "meanings":  [
+                                                                   "导师"
+                                                               ],
+                                                  "englishContext":  "Here, professors give lectures and solve doubts, lecturers share insights, mentors guide the way, assistants provide patient tutoring, and tutors help make up for gaps.",
+                                                  "chineseContext":  "入学时，新生（fresher）参加迎新会（orientation），在注册（register）后开启校园生活。宿舍（dorm）是休息的港湾，食堂（dining hall）飘着饭菜香，图书馆（library）与实验室 （laboratory）是探索知识的天地。在这里，教授（professor）授课解惑，讲师（lecturer）分享见解，导师（mentor）指引方向，助教（assistant）耐心辅导，家庭教师（tutor）查漏补缺，每位老师都在用爱与智慧陪伴学生成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-007-tutor",
+                                                  "canonicalWord":  "tutor",
+                                                  "word":  "tutor",
+                                                  "phonetic":  "ˈtjuː tə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 家庭教师",
+                                                  "meanings":  [
+                                                                   "家庭教师"
+                                                               ],
+                                                  "englishContext":  "Here, professors give lectures and solve doubts, lecturers share insights, mentors guide the way, assistants provide patient tutoring, and tutors help make up for gaps.",
+                                                  "chineseContext":  "入学时，新生（fresher）参加迎新会（orientation），在注册（register）后开启校园生活。宿舍（dorm）是休息的港湾，食堂（dining hall）飘着饭菜香，图书馆（library）与实验室 （laboratory）是探索知识的天地。在这里，教授（professor）授课解惑，讲师（lecturer）分享见解，导师（mentor）指引方向，助教（assistant）耐心辅导，家庭教师（tutor）查漏补缺，每位老师都在用爱与智慧陪伴学生成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-008-lecturer",
+                                                  "canonicalWord":  "lecturer",
+                                                  "word":  "lecturer",
+                                                  "phonetic":  "ˈlektʃərə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大学讲师",
+                                                  "meanings":  [
+                                                                   "大学讲师"
+                                                               ],
+                                                  "englishContext":  "Here, professors give lectures and solve doubts, lecturers share insights, mentors guide the way, assistants provide patient tutoring, and tutors help make up for gaps.",
+                                                  "chineseContext":  "入学时，新生（fresher）参加迎新会（orientation），在注册（register）后开启校园生活。宿舍（dorm）是休息的港湾，食堂（dining hall）飘着饭菜香，图书馆（library）与实验室 （laboratory）是探索知识的天地。在这里，教授（professor）授课解惑，讲师（lecturer）分享见解，导师（mentor）指引方向，助教（assistant）耐心辅导，家庭教师（tutor）查漏补缺，每位老师都在用爱与智慧陪伴学生成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-009-professor",
+                                                  "canonicalWord":  "professor",
+                                                  "word":  "professor",
+                                                  "phonetic":  "prəˈfesə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 教授",
+                                                  "meanings":  [
+                                                                   "教授"
+                                                               ],
+                                                  "englishContext":  "Here, professors give lectures and solve doubts, lecturers share insights, mentors guide the way, assistants provide patient tutoring, and tutors help make up for gaps.",
+                                                  "chineseContext":  "入学时，新生（fresher）参加迎新会（orientation），在注册（register）后开启校园生活。宿舍（dorm）是休息的港湾，食堂（dining hall）飘着饭菜香，图书馆（library）与实验室 （laboratory）是探索知识的天地。在这里，教授（professor）授课解惑，讲师（lecturer）分享见解，导师（mentor）指引方向，助教（assistant）耐心辅导，家庭教师（tutor）查漏补缺，每位老师都在用爱与智慧陪伴学生成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-010-scholar",
+                                                  "canonicalWord":  "scholar",
+                                                  "word":  "scholar",
+                                                  "phonetic":  "ˈskɒlə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 学者",
+                                                  "meanings":  [
+                                                                   "学者"
+                                                               ],
+                                                  "englishContext":  "On the campus, outstanding scholars and brilliant students complement each other, jointly weaving a picture of growth.",
+                                                  "chineseContext":  "一所拥有声望（prestige）与良好声誉（reputation）的学校，总能吸引优秀（excellent）的学子。校园（campus）里，杰出（outstanding）的学者（scholar）与聪颖（brilliant）的学生相映成趣，共同编织着成长的画卷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-011-diligent",
+                                                  "canonicalWord":  "diligent",
+                                                  "word":  "diligent",
+                                                  "phonetic":  "ˈdɪlɪdʒənt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 勤奋的",
+                                                  "meanings":  [
+                                                                   "勤奋的"
+                                                               ],
+                                                  "englishContext":  "Diligent students always bury themselves in study in the library.",
+                                                  "chineseContext":  "学生的成长分阶而上：大二（sophomore）适应节奏，大三（junior）深耕专业，大四（senior）备战毕业。勤奋（diligent）的学子总在图书馆伏案，他们注重技能（skill）提升，探索适合自己的学习方法（approach）。实验室里，实验（experiment）数据（data）记录着探索的足迹；讲台上，学生在平台（platform）上展现风采，锻炼着表达与思维。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-012-skill",
+                                                  "canonicalWord":  "skill",
+                                                  "word":  "skill",
+                                                  "phonetic":  "skɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 技能",
+                                                  "meanings":  [
+                                                                   "技能"
+                                                               ],
+                                                  "englishContext":  "They focus on skill improvement and explore learning approaches that suit themselves.",
+                                                  "chineseContext":  "学生的成长分阶而上：大二（sophomore）适应节奏，大三（junior）深耕专业，大四（senior）备战毕业。勤奋（diligent）的学子总在图书馆伏案，他们注重技能（skill）提升，探索适合自己的学习方法（approach）。实验室里，实验（experiment）数据（data）记录着探索的足迹；讲台上，学生在平台（platform）上展现风采，锻炼着表达与思维。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-013-approach",
+                                                  "canonicalWord":  "approach",
+                                                  "word":  "approach",
+                                                  "phonetic":  "əˈprəʊtʃ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 方法",
+                                                  "meanings":  [
+                                                                   "方法"
+                                                               ],
+                                                  "englishContext":  "They focus on skill improvement and explore learning approaches that suit themselves.",
+                                                  "chineseContext":  "学生的成长分阶而上：大二（sophomore）适应节奏，大三（junior）深耕专业，大四（senior）备战毕业。勤奋（diligent）的学子总在图书馆伏案，他们注重技能（skill）提升，探索适合自己的学习方法（approach）。实验室里，实验（experiment）数据（data）记录着探索的足迹；讲台上，学生在平台（platform）上展现风采，锻炼着表达与思维。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-014-campus",
+                                                  "canonicalWord":  "campus",
+                                                  "word":  "campus",
+                                                  "phonetic":  "ˈkæmpəs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 校园",
+                                                  "meanings":  [
+                                                                   "校园"
+                                                               ],
+                                                  "englishContext":  "On the campus, outstanding scholars and brilliant students complement each other, jointly weaving a picture of growth.",
+                                                  "chineseContext":  "一所拥有声望（prestige）与良好声誉（reputation）的学校，总能吸引优秀（excellent）的学子。校园（campus）里，杰出（outstanding）的学者（scholar）与聪颖（brilliant）的学生相映成趣，共同编织着成长的画卷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-015-fresher",
+                                                  "canonicalWord":  "fresher",
+                                                  "word":  "fresher",
+                                                  "phonetic":  "ˈfreʃə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 一年级新生",
+                                                  "meanings":  [
+                                                                   "一年级新生"
+                                                               ],
+                                                  "englishContext":  "When entering the school, freshers attend orientation and start their campus life after registration.",
+                                                  "chineseContext":  "入学时，新生（fresher）参加迎新会（orientation），在注册（register）后开启校园生活。宿舍（dorm）是休息的港湾，食堂（dining hall）飘着饭菜香，图书馆（library）与实验室 （laboratory）是探索知识的天地。在这里，教授（professor）授课解惑，讲师（lecturer）分享见解，导师（mentor）指引方向，助教（assistant）耐心辅导，家庭教师（tutor）查漏补缺，每位老师都在用爱与智慧陪伴学生成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-016-sophomore",
+                                                  "canonicalWord":  "sophomore",
+                                                  "word":  "sophomore",
+                                                  "phonetic":  "ˈsɒfəmɔː (r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大学二年级学生",
+                                                  "meanings":  [
+                                                                   "大学二年级学生"
+                                                               ],
+                                                  "englishContext":  "Students\u0027 growth progresses step by step: sophomores adapt to the rhythm, juniors delve into their majors, and seniors prepare for graduation.",
+                                                  "chineseContext":  "学生的成长分阶而上：大二（sophomore）适应节奏，大三（junior）深耕专业，大四（senior）备战毕业。勤奋（diligent）的学子总在图书馆伏案，他们注重技能（skill）提升，探索适合自己的学习方法（approach）。实验室里，实验（experiment）数据（data）记录着探索的足迹；讲台上，学生在平台（platform）上展现风采，锻炼着表达与思维。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-017-junior",
+                                                  "canonicalWord":  "junior",
+                                                  "word":  "junior",
+                                                  "phonetic":  "ˈdʒuː niə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大学三年级学生",
+                                                  "meanings":  [
+                                                                   "大学三年级学生"
+                                                               ],
+                                                  "englishContext":  "Students\u0027 growth progresses step by step: sophomores adapt to the rhythm, juniors delve into their majors, and seniors prepare for graduation.",
+                                                  "chineseContext":  "学生的成长分阶而上：大二（sophomore）适应节奏，大三（junior）深耕专业，大四（senior）备战毕业。勤奋（diligent）的学子总在图书馆伏案，他们注重技能（skill）提升，探索适合自己的学习方法（approach）。实验室里，实验（experiment）数据（data）记录着探索的足迹；讲台上，学生在平台（platform）上展现风采，锻炼着表达与思维。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-018-senior",
+                                                  "canonicalWord":  "senior",
+                                                  "word":  "senior",
+                                                  "phonetic":  "ˈsiː niə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大学毕业班学生",
+                                                  "meanings":  [
+                                                                   "大学毕业班学生"
+                                                               ],
+                                                  "englishContext":  "Students\u0027 growth progresses step by step: sophomores adapt to the rhythm, juniors delve into their majors, and seniors prepare for graduation.",
+                                                  "chineseContext":  "学生的成长分阶而上：大二（sophomore）适应节奏，大三（junior）深耕专业，大四（senior）备战毕业。勤奋（diligent）的学子总在图书馆伏案，他们注重技能（skill）提升，探索适合自己的学习方法（approach）。实验室里，实验（experiment）数据（data）记录着探索的足迹；讲台上，学生在平台（platform）上展现风采，锻炼着表达与思维。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-019-graduate",
+                                                  "canonicalWord":  "graduate",
+                                                  "word":  "graduate",
+                                                  "phonetic":  "ˈɡrædʒuət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大学毕业生",
+                                                  "meanings":  [
+                                                                   "大学毕业生"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-12-020-alumni",
+                                                  "canonicalWord":  "alumni",
+                                                  "word":  "alumni",
+                                                  "phonetic":  "əˈlʌmnaɪ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 校友",
+                                                  "meanings":  [
+                                                                   "校友"
+                                                               ],
+                                                  "englishContext":  "The former students become alumni, moving towards a broader world with the imprint of their alma mater.",
+                                                  "chineseContext":  "毕业季，毕业典礼（ceremony）庄重而热烈。学生们手持毕业文凭（diploma），获得学位 （degree）——学士（bachelor）、硕士（master），用多年的付出换来了资格认证（qualify）。校长（principal）、院长（dean）与系里的全体教员（faculty）为他们祝福，昔日的学子成为校友（alumni），带着母校的印记走向更广阔的天地。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-021-orientation",
+                                                  "canonicalWord":  "orientation",
+                                                  "word":  "orientation",
+                                                  "phonetic":  "ˌɔː riənˈteɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 迎新会",
+                                                  "meanings":  [
+                                                                   "迎新会"
+                                                               ],
+                                                  "englishContext":  "When entering the school, freshers attend orientation and start their campus life after registration.",
+                                                  "chineseContext":  "入学时，新生（fresher）参加迎新会（orientation），在注册（register）后开启校园生活。宿舍（dorm）是休息的港湾，食堂（dining hall）飘着饭菜香，图书馆（library）与实验室 （laboratory）是探索知识的天地。在这里，教授（professor）授课解惑，讲师（lecturer）分享见解，导师（mentor）指引方向，助教（assistant）耐心辅导，家庭教师（tutor）查漏补缺，每位老师都在用爱与智慧陪伴学生成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-022-register",
+                                                  "canonicalWord":  "register",
+                                                  "word":  "register",
+                                                  "phonetic":  "ˈredʒɪstə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 注册",
+                                                  "meanings":  [
+                                                                   "注册"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "入学时，新生（fresher）参加迎新会（orientation），在注册（register）后开启校园生活。宿舍（dorm）是休息的港湾，食堂（dining hall）飘着饭菜香，图书馆（library）与实验室 （laboratory）是探索知识的天地。在这里，教授（professor）授课解惑，讲师（lecturer）分享见解，导师（mentor）指引方向，助教（assistant）耐心辅导，家庭教师（tutor）查漏补缺，每位老师都在用爱与智慧陪伴学生成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-023-dorm",
+                                                  "canonicalWord":  "dorm",
+                                                  "word":  "dorm",
+                                                  "phonetic":  "dɔː m",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 宿舍",
+                                                  "meanings":  [
+                                                                   "宿舍"
+                                                               ],
+                                                  "englishContext":  "The dorm is a haven for rest, the dining hall is filled with the aroma of food, and the library and laboratory are places to explore knowledge.",
+                                                  "chineseContext":  "入学时，新生（fresher）参加迎新会（orientation），在注册（register）后开启校园生活。宿舍（dorm）是休息的港湾，食堂（dining hall）飘着饭菜香，图书馆（library）与实验室 （laboratory）是探索知识的天地。在这里，教授（professor）授课解惑，讲师（lecturer）分享见解，导师（mentor）指引方向，助教（assistant）耐心辅导，家庭教师（tutor）查漏补缺，每位老师都在用爱与智慧陪伴学生成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-024-dining-hall",
+                                                  "canonicalWord":  "dining hall",
+                                                  "word":  "dining hall",
+                                                  "phonetic":  "ˈdaɪnɪŋ hɔː l",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 食堂",
+                                                  "meanings":  [
+                                                                   "食堂"
+                                                               ],
+                                                  "englishContext":  "The dorm is a haven for rest, the dining hall is filled with the aroma of food, and the library and laboratory are places to explore knowledge.",
+                                                  "chineseContext":  "入学时，新生（fresher）参加迎新会（orientation），在注册（register）后开启校园生活。宿舍（dorm）是休息的港湾，食堂（dining hall）飘着饭菜香，图书馆（library）与实验室 （laboratory）是探索知识的天地。在这里，教授（professor）授课解惑，讲师（lecturer）分享见解，导师（mentor）指引方向，助教（assistant）耐心辅导，家庭教师（tutor）查漏补缺，每位老师都在用爱与智慧陪伴学生成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-025-library",
+                                                  "canonicalWord":  "library",
+                                                  "word":  "library",
+                                                  "phonetic":  "ˈlaɪbrəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 图书馆",
+                                                  "meanings":  [
+                                                                   "图书馆"
+                                                               ],
+                                                  "englishContext":  "The dorm is a haven for rest, the dining hall is filled with the aroma of food, and the library and laboratory are places to explore knowledge.",
+                                                  "chineseContext":  "入学时，新生（fresher）参加迎新会（orientation），在注册（register）后开启校园生活。宿舍（dorm）是休息的港湾，食堂（dining hall）飘着饭菜香，图书馆（library）与实验室 （laboratory）是探索知识的天地。在这里，教授（professor）授课解惑，讲师（lecturer）分享见解，导师（mentor）指引方向，助教（assistant）耐心辅导，家庭教师（tutor）查漏补缺，每位老师都在用爱与智慧陪伴学生成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-026-laboratory",
+                                                  "canonicalWord":  "laboratory",
+                                                  "word":  "laboratory",
+                                                  "phonetic":  "ləˈbɒrətri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 实验室",
+                                                  "meanings":  [
+                                                                   "实验室"
+                                                               ],
+                                                  "englishContext":  "The dorm is a haven for rest, the dining hall is filled with the aroma of food, and the library and laboratory are places to explore knowledge.",
+                                                  "chineseContext":  "入学时，新生（fresher）参加迎新会（orientation），在注册（register）后开启校园生活。宿舍（dorm）是休息的港湾，食堂（dining hall）飘着饭菜香，图书馆（library）与实验室 （laboratory）是探索知识的天地。在这里，教授（professor）授课解惑，讲师（lecturer）分享见解，导师（mentor）指引方向，助教（assistant）耐心辅导，家庭教师（tutor）查漏补缺，每位老师都在用爱与智慧陪伴学生成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-027-experiment",
+                                                  "canonicalWord":  "experiment",
+                                                  "word":  "experiment",
+                                                  "phonetic":  "ɪkˈsperɪmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 实验",
+                                                  "meanings":  [
+                                                                   "实验"
+                                                               ],
+                                                  "englishContext":  "In the laboratory, experimental data records the traces of exploration; on the podium, students show their talents on the platform, exercising their expression and thinking abilities.",
+                                                  "chineseContext":  "学生的成长分阶而上：大二（sophomore）适应节奏，大三（junior）深耕专业，大四（senior）备战毕业。勤奋（diligent）的学子总在图书馆伏案，他们注重技能（skill）提升，探索适合自己的学习方法（approach）。实验室里，实验（experiment）数据（data）记录着探索的足迹；讲台上，学生在平台（platform）上展现风采，锻炼着表达与思维。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-028-data",
+                                                  "canonicalWord":  "data",
+                                                  "word":  "data",
+                                                  "phonetic":  "ˈdeɪtə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 数据",
+                                                  "meanings":  [
+                                                                   "数据"
+                                                               ],
+                                                  "englishContext":  "In the laboratory, experimental data records the traces of exploration; on the podium, students show their talents on the platform, exercising their expression and thinking abilities.",
+                                                  "chineseContext":  "学生的成长分阶而上：大二（sophomore）适应节奏，大三（junior）深耕专业，大四（senior）备战毕业。勤奋（diligent）的学子总在图书馆伏案，他们注重技能（skill）提升，探索适合自己的学习方法（approach）。实验室里，实验（experiment）数据（data）记录着探索的足迹；讲台上，学生在平台（platform）上展现风采，锻炼着表达与思维。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-029-platform",
+                                                  "canonicalWord":  "platform",
+                                                  "word":  "platform",
+                                                  "phonetic":  "ˈplætfɔː m",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 讲台",
+                                                  "meanings":  [
+                                                                   "讲台"
+                                                               ],
+                                                  "englishContext":  "In the laboratory, experimental data records the traces of exploration; on the podium, students show their talents on the platform, exercising their expression and thinking abilities.",
+                                                  "chineseContext":  "学生的成长分阶而上：大二（sophomore）适应节奏，大三（junior）深耕专业，大四（senior）备战毕业。勤奋（diligent）的学子总在图书馆伏案，他们注重技能（skill）提升，探索适合自己的学习方法（approach）。实验室里，实验（experiment）数据（data）记录着探索的足迹；讲台上，学生在平台（platform）上展现风采，锻炼着表达与思维。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-030-degree",
+                                                  "canonicalWord":  "degree",
+                                                  "word":  "degree",
+                                                  "phonetic":  "dɪˈɡriː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 学位",
+                                                  "meanings":  [
+                                                                   "学位"
+                                                               ],
+                                                  "englishContext":  "Students hold their diplomas and obtain degrees — bachelor\u0027s, master\u0027s — earning qualification through years of efforts.",
+                                                  "chineseContext":  "毕业季，毕业典礼（ceremony）庄重而热烈。学生们手持毕业文凭（diploma），获得学位 （degree）——学士（bachelor）、硕士（master），用多年的付出换来了资格认证（qualify）。校长（principal）、院长（dean）与系里的全体教员（faculty）为他们祝福，昔日的学子成为校友（alumni），带着母校的印记走向更广阔的天地。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-031-diploma",
+                                                  "canonicalWord":  "diploma",
+                                                  "word":  "diploma",
+                                                  "phonetic":  "dɪˈpləʊmə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 毕业文凭",
+                                                  "meanings":  [
+                                                                   "毕业文凭"
+                                                               ],
+                                                  "englishContext":  "Students hold their diplomas and obtain degrees — bachelor\u0027s, master\u0027s — earning qualification through years of efforts.",
+                                                  "chineseContext":  "毕业季，毕业典礼（ceremony）庄重而热烈。学生们手持毕业文凭（diploma），获得学位 （degree）——学士（bachelor）、硕士（master），用多年的付出换来了资格认证（qualify）。校长（principal）、院长（dean）与系里的全体教员（faculty）为他们祝福，昔日的学子成为校友（alumni），带着母校的印记走向更广阔的天地。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-032-ceremony",
+                                                  "canonicalWord":  "ceremony",
+                                                  "word":  "ceremony",
+                                                  "phonetic":  "ˈserəməni",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 典礼",
+                                                  "meanings":  [
+                                                                   "典礼"
+                                                               ],
+                                                  "englishContext":  "During graduation season, the graduation ceremony is solemn and warm.",
+                                                  "chineseContext":  "毕业季，毕业典礼（ceremony）庄重而热烈。学生们手持毕业文凭（diploma），获得学位 （degree）——学士（bachelor）、硕士（master），用多年的付出换来了资格认证（qualify）。校长（principal）、院长（dean）与系里的全体教员（faculty）为他们祝福，昔日的学子成为校友（alumni），带着母校的印记走向更广阔的天地。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-033-principal",
+                                                  "canonicalWord":  "principal",
+                                                  "word":  "principal",
+                                                  "phonetic":  "ˈprɪnsəpl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大学校长",
+                                                  "meanings":  [
+                                                                   "大学校长"
+                                                               ],
+                                                  "englishContext":  "The principal, deans and all faculty members of the department bless them.",
+                                                  "chineseContext":  "毕业季，毕业典礼（ceremony）庄重而热烈。学生们手持毕业文凭（diploma），获得学位 （degree）——学士（bachelor）、硕士（master），用多年的付出换来了资格认证（qualify）。校长（principal）、院长（dean）与系里的全体教员（faculty）为他们祝福，昔日的学子成为校友（alumni），带着母校的印记走向更广阔的天地。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-034-dean",
+                                                  "canonicalWord":  "dean",
+                                                  "word":  "dean",
+                                                  "phonetic":  "diː n",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 学院院长",
+                                                  "meanings":  [
+                                                                   "学院院长"
+                                                               ],
+                                                  "englishContext":  "The principal, deans and all faculty members of the department bless them.",
+                                                  "chineseContext":  "毕业季，毕业典礼（ceremony）庄重而热烈。学生们手持毕业文凭（diploma），获得学位 （degree）——学士（bachelor）、硕士（master），用多年的付出换来了资格认证（qualify）。校长（principal）、院长（dean）与系里的全体教员（faculty）为他们祝福，昔日的学子成为校友（alumni），带着母校的印记走向更广阔的天地。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-035-faculty",
+                                                  "canonicalWord":  "faculty",
+                                                  "word":  "faculty",
+                                                  "phonetic":  "ˈfæklti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 全体教员",
+                                                  "meanings":  [
+                                                                   "全体教员"
+                                                               ],
+                                                  "englishContext":  "The principal, deans and all faculty members of the department bless them.",
+                                                  "chineseContext":  "毕业季，毕业典礼（ceremony）庄重而热烈。学生们手持毕业文凭（diploma），获得学位 （degree）——学士（bachelor）、硕士（master），用多年的付出换来了资格认证（qualify）。校长（principal）、院长（dean）与系里的全体教员（faculty）为他们祝福，昔日的学子成为校友（alumni），带着母校的印记走向更广阔的天地。"
+                                              },
+                                              {
+                                                  "id":  "source-day-12-036-respect",
+                                                  "canonicalWord":  "respect",
+                                                  "word":  "respect",
+                                                  "phonetic":  "rɪˈspekt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 尊重",
+                                                  "meanings":  [
+                                                                   "尊重"
+                                                               ],
+                                                  "englishContext":  "From freshers to alumni, every effort on campus deserves respect, and every growth shines with brilliance.",
+                                                  "chineseContext":  "从新生到校友，校园里的每一份努力都值得尊重（respect），每一次成长都闪耀着光芒。这里不仅培养能力，更孕育品格，让每一个人都能成为更好的自己。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

@@ -1,0 +1,308 @@
+{
+    "schemaVersion":  1,
+    "title":  "20天雅思阅读词汇辨认",
+    "studyDayCount":  20,
+    "sourceDayCount":  60,
+    "vocabularyOccurrenceCount":  2080,
+    "uniqueWordCount":  2030,
+    "studyDays":  [
+                      {
+                          "studyDay":  1,
+                          "sourceDayStart":  1,
+                          "sourceDayEnd":  3,
+                          "titles":  [
+                                         "地球家园",
+                                         "地理与气候",
+                                         "自然与地表"
+                                     ],
+                          "categories":  [
+                                             "地理"
+                                         ],
+                          "vocabularyCount":  99
+                      },
+                      {
+                          "studyDay":  2,
+                          "sourceDayStart":  4,
+                          "sourceDayEnd":  6,
+                          "titles":  [
+                                         "自然循环",
+                                         "植物与生态循环",
+                                         "森林生态"
+                                     ],
+                          "categories":  [
+                                             "地理",
+                                             "植物"
+                                         ],
+                          "vocabularyCount":  105
+                      },
+                      {
+                          "studyDay":  3,
+                          "sourceDayStart":  7,
+                          "sourceDayEnd":  9,
+                          "titles":  [
+                                         "生物世界",
+                                         "动物世界",
+                                         "动物生存"
+                                     ],
+                          "categories":  [
+                                             "动物"
+                                         ],
+                          "vocabularyCount":  112
+                      },
+                      {
+                          "studyDay":  4,
+                          "sourceDayStart":  10,
+                          "sourceDayEnd":  12,
+                          "titles":  [
+                                         "探索宇宙",
+                                         "教育英才",
+                                         "校园成长"
+                                     ],
+                          "categories":  [
+                                             "太空",
+                                             "教育",
+                                             "学校"
+                                         ],
+                          "vocabularyCount":  100
+                      },
+                      {
+                          "studyDay":  5,
+                          "sourceDayStart":  13,
+                          "sourceDayEnd":  15,
+                          "titles":  [
+                                         "文学与学科",
+                                         "数学世界",
+                                         "科学学习"
+                                     ],
+                          "categories":  [
+                                             "教育"
+                                         ],
+                          "vocabularyCount":  102
+                      },
+                      {
+                          "studyDay":  6,
+                          "sourceDayStart":  16,
+                          "sourceDayEnd":  18,
+                          "titles":  [
+                                         "读写思",
+                                         "学习中知与行",
+                                         "科技的创新"
+                                     ],
+                          "categories":  [
+                                             "教育",
+                                             "科技"
+                                         ],
+                          "vocabularyCount":  107
+                      },
+                      {
+                          "studyDay":  7,
+                          "sourceDayStart":  19,
+                          "sourceDayEnd":  21,
+                          "titles":  [
+                                         "数字科技",
+                                         "人类文明",
+                                         "语言"
+                                     ],
+                          "categories":  [
+                                             "科技",
+                                             "文化",
+                                             "语言"
+                                         ],
+                          "vocabularyCount":  122
+                      },
+                      {
+                          "studyDay":  8,
+                          "sourceDayStart":  22,
+                          "sourceDayEnd":  24,
+                          "titles":  [
+                                         "语言交流",
+                                         "多元艺术",
+                                         "运动"
+                                     ],
+                          "categories":  [
+                                             "语言",
+                                             "娱乐",
+                                             "运动"
+                                         ],
+                          "vocabularyCount":  100
+                      },
+                      {
+                          "studyDay":  9,
+                          "sourceDayStart":  25,
+                          "sourceDayEnd":  27,
+                          "titles":  [
+                                         "行走与环保",
+                                         "生活器物",
+                                         "器物与材料"
+                                     ],
+                          "categories":  [
+                                             "物品"
+                                         ],
+                          "vocabularyCount":  102
+                      },
+                      {
+                          "studyDay":  10,
+                          "sourceDayStart":  28,
+                          "sourceDayEnd":  30,
+                          "titles":  [
+                                         "时尚与服饰",
+                                         "衣物",
+                                         "饮食"
+                                     ],
+                          "categories":  [
+                                             "时尚",
+                                             "饮食"
+                                         ],
+                          "vocabularyCount":  111
+                      },
+                      {
+                          "studyDay":  11,
+                          "sourceDayStart":  31,
+                          "sourceDayEnd":  33,
+                          "titles":  [
+                                         "日常食材",
+                                         "烹饪的滋味",
+                                         "建筑与居所"
+                                     ],
+                          "categories":  [
+                                             "饮食",
+                                             "建筑"
+                                         ],
+                          "vocabularyCount":  108
+                      },
+                      {
+                          "studyDay":  12,
+                          "sourceDayStart":  34,
+                          "sourceDayEnd":  36,
+                          "titles":  [
+                                         "建筑与空间",
+                                         "建造与远行",
+                                         "旅途与交通"
+                                     ],
+                          "categories":  [
+                                             "建筑",
+                                             "交通"
+                                         ],
+                          "vocabularyCount":  115
+                      },
+                      {
+                          "studyDay":  13,
+                          "sourceDayStart":  37,
+                          "sourceDayEnd":  39,
+                          "titles":  [
+                                         "水陆通邮",
+                                         "政体与治理",
+                                         "家国与公民"
+                                     ],
+                          "categories":  [
+                                             "交通",
+                                             "政治"
+                                         ],
+                          "vocabularyCount":  110
+                      },
+                      {
+                          "studyDay":  14,
+                          "sourceDayStart":  40,
+                          "sourceDayEnd":  42,
+                          "titles":  [
+                                         "众声与共识",
+                                         "全球贸易",
+                                         "企业发展"
+                                     ],
+                          "categories":  [
+                                             "政治",
+                                             "经济",
+                                             "社会"
+                                         ],
+                          "vocabularyCount":  101
+                      },
+                      {
+                          "studyDay":  15,
+                          "sourceDayStart":  43,
+                          "sourceDayEnd":  45,
+                          "titles":  [
+                                         "规则与公正",
+                                         "法律体系",
+                                         "司法规范"
+                                     ],
+                          "categories":  [
+                                             "法规"
+                                         ],
+                          "vocabularyCount":  95
+                      },
+                      {
+                          "studyDay":  16,
+                          "sourceDayStart":  46,
+                          "sourceDayEnd":  48,
+                          "titles":  [
+                                         "冲突与防御",
+                                         "冲突与秩序",
+                                         "冲突与生存"
+                                     ],
+                          "categories":  [
+                                             "战争"
+                                         ],
+                          "vocabularyCount":  96
+                      },
+                      {
+                          "studyDay":  17,
+                          "sourceDayStart":  49,
+                          "sourceDayEnd":  51,
+                          "titles":  [
+                                         "传承荣耀",
+                                         "社区交际",
+                                         "言行与互动"
+                                     ],
+                          "categories":  [
+                                             "战争",
+                                             "关系",
+                                             "行为"
+                                         ],
+                          "vocabularyCount":  96
+                      },
+                      {
+                          "studyDay":  18,
+                          "sourceDayStart":  52,
+                          "sourceDayEnd":  54,
+                          "titles":  [
+                                         "动作与碰撞",
+                                         "逐梦",
+                                         "暴雨困境"
+                                     ],
+                          "categories":  [
+                                             "行为",
+                                             "动作"
+                                         ],
+                          "vocabularyCount":  96
+                      },
+                      {
+                          "studyDay":  19,
+                          "sourceDayStart":  55,
+                          "sourceDayEnd":  57,
+                          "titles":  [
+                                         "岁月流逝",
+                                         "身体",
+                                         "生命防线"
+                                     ],
+                          "categories":  [
+                                             "动作",
+                                             "健康"
+                                         ],
+                          "vocabularyCount":  107
+                      },
+                      {
+                          "studyDay":  20,
+                          "sourceDayStart":  58,
+                          "sourceDayEnd":  60,
+                          "titles":  [
+                                         "治愈",
+                                         "人心的温度",
+                                         "生命的韧性"
+                                     ],
+                          "categories":  [
+                                             "健康"
+                                         ],
+                          "vocabularyCount":  96
+                      }
+                  ]
+}

@@ -1,0 +1,1349 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  20,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-58",
+                           "originalDay":  58,
+                           "title":  "治愈",
+                           "category":  "健康",
+                           "chineseArticle":  [
+                                                  "连日加班让小林感到极度疲劳（fatigue），起初只是肩膀酸痛（sore），后来竟在地铁里险些晕倒（faint）。同事急忙把他送到诊所（clinic），医生检查后说：“这是过度劳累导致的虚弱（feeble），再拖可能引发慢性（chronic）问题。”",
+                                                  "诊所里总上演着相似的故事。靠窗的床位躺着位老人，患急性（acute）肺炎，正输着抗生素（antibiotic），护士定时来测量体温，记录治疗（treatment）进度。隔壁诊室，外科医生 （surgeon）刚结束一台手术（operation），额上还带着汗——他为一位患者做了骨折修复，接下来要靠漫长的康复（recovery）让肢体恢复功能。",
+                                                  "治疗（therapy）的方式有很多种。有人信赖西医，拿着处方（prescription）去药房（pharmacy）取药，按时服用药丸（pill）；有人更倾向中医，通过针灸（acupuncture）疏通经络，缓解疼痛；还有人在慢性病（chronic disease）的调理中，把运动和食疗变成了日常。就像患关节炎的张阿姨，坚持做康复操，配合药物，原本僵硬的关节慢慢灵活起来，这便是治愈（heal）的魔力。",
+                                                  "预防永远是最好的药方。学校会组织疫苗接种（vaccinate），减少传染病风险；医院的宣传栏写着“勤洗手、戴口罩”等卫生（hygiene）常识，这些都是简单却有效的预防措施 （precaution）。对慢性病患者来说，定期复诊、按医嘱（prescribe）用药，就是避免病情恶化的关键。",
+                                                  "康复过程往往充满挑战。有人因伤口疼痛（sore）彻夜难眠，有人在漫长治疗中感到厌烦 （weary）。但总有温暖的瞬间：护士递来的温水、家人熬的粥、医生鼓励的眼神，这些都能让人重新振作（refresh）。就像小林，在休息一周后，疲劳感渐渐消退，他终于明白：身体发出的每一个信号，都是在提醒自己放慢脚步。",
+                                                  "从生病（illness）到痊愈（cure），不仅需要药物的作用，更需要耐心和信念。那些战胜疾病的人，都懂得与身体和解——累了就休息，痛了就治疗，用积极（positive）的心态迎接每一个清晨。这或许就是治愈的终极意义：不仅修复身体的损伤，更教会我们珍惜健康的平凡。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Working overtime for days made Xiao Lin feel extreme fatigue. At first, it was just a sore shoulder, but later he almost fainted in the subway. Colleagues hurried to send him to the clinic. After examination, the doctor said, \"This is weakness caused by overwork. If you delay it, it may lead to chronic problems.\"",
+                                                  "Similar stories are always happening in the clinic. An old man lies on the bed by the window, suffering from acute pneumonia and receiving antibiotics. The nurse comes to take his temperature regularly and record the progress of treatment. In the next consulting room, the surgeon has just finished an operation, with sweat still on his forehead — he performed a fracture repair for a patient, and the next step is to rely on a long recovery to restore the function of the limb.",
+                                                  "There are many ways of therapy. Some people trust Western medicine, go to the pharmacy with a prescription to get medicine, and take pills on time; some prefer traditional Chinese medicine, relieving pain by unblocking meridians through acupuncture; others have made exercise and dietary therapy a daily routine in the conditioning of chronic diseases. Just like Aunt Zhang, who suffers from arthritis, she insists on doing rehabilitation exercises and takes medicine. Her originally stiff joints gradually become flexible, which is the magic of healing.",
+                                                  "Prevention is always the best prescription. Schools will organize vaccination to reduce the risk of infectious diseases; the publicity boards in hospitals have hygiene knowledge such as \"wash hands frequently and wear masks\", which are simple but effective precautions. For patients with chronic diseases, regular follow-up visits and taking medicine as prescribed by doctors are the key to avoiding the deterioration of their condition.",
+                                                  "The recovery process is often full of challenges. Some people can\u0027t sleep all night because of sore wounds, and some feel weary during the long treatment. But there are always warm moments: the warm water handed by nurses, the porridge cooked by family members, the encouraging eyes of doctors — all these can refresh people. Just like Xiao Lin, after resting for a week, the fatigue gradually faded. He finally understood that every signal from the body is a reminder to slow down.",
+                                                  "From illness to cure, it not only requires the effect of drugs, but also needs patience and faith. Those who have overcome diseases all know how to reconcile with their bodies — rest when tired, get treatment when in pain, and greet every morning with a positive attitude. This may be the ultimate meaning of healing: not only repairing physical damage, but also teaching us to cherish the ordinariness of health."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-58-001-fatigue",
+                                                  "canonicalWord":  "fatigue",
+                                                  "word":  "fatigue",
+                                                  "phonetic":  "fəˈtiː ɡ",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 疲劳；（使）疲劳",
+                                                  "meanings":  [
+                                                                   "疲劳",
+                                                                   "（使）疲劳"
+                                                               ],
+                                                  "englishContext":  "Working overtime for days made Xiao Lin feel extreme fatigue.",
+                                                  "chineseContext":  "连日加班让小林感到极度疲劳（fatigue），起初只是肩膀酸痛（sore），后来竟在地铁里险些晕倒（faint）。同事急忙把他送到诊所（clinic），医生检查后说：“这是过度劳累导致的虚弱（feeble），再拖可能引发慢性（chronic）问题。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-002-faint",
+                                                  "canonicalWord":  "faint",
+                                                  "word":  "faint",
+                                                  "phonetic":  "feɪnt",
+                                                  "partOfSpeech":  "adj/v.",
+                                                  "definition":  "adj/v. 模糊/虚弱的；晕倒",
+                                                  "meanings":  [
+                                                                   "模糊/虚弱的",
+                                                                   "晕倒"
+                                                               ],
+                                                  "englishContext":  "At first, it was just a sore shoulder, but later he almost fainted in the subway.",
+                                                  "chineseContext":  "连日加班让小林感到极度疲劳（fatigue），起初只是肩膀酸痛（sore），后来竟在地铁里险些晕倒（faint）。同事急忙把他送到诊所（clinic），医生检查后说：“这是过度劳累导致的虚弱（feeble），再拖可能引发慢性（chronic）问题。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-003-feeble",
+                                                  "canonicalWord":  "feeble",
+                                                  "word":  "feeble",
+                                                  "phonetic":  "ˈfiː bl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 虚弱的，无力的",
+                                                  "meanings":  [
+                                                                   "虚弱的，无力的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "连日加班让小林感到极度疲劳（fatigue），起初只是肩膀酸痛（sore），后来竟在地铁里险些晕倒（faint）。同事急忙把他送到诊所（clinic），医生检查后说：“这是过度劳累导致的虚弱（feeble），再拖可能引发慢性（chronic）问题。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-004-weary",
+                                                  "canonicalWord":  "weary",
+                                                  "word":  "weary",
+                                                  "phonetic":  "ˈwɪəri",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 厌烦的；be weary of 厌烦",
+                                                  "meanings":  [
+                                                                   "厌烦的",
+                                                                   "be weary of 厌烦"
+                                                               ],
+                                                  "englishContext":  "Some people can\u0027t sleep all night because of sore wounds, and some feel weary during the long treatment.",
+                                                  "chineseContext":  "康复过程往往充满挑战。有人因伤口疼痛（sore）彻夜难眠，有人在漫长治疗中感到厌烦 （weary）。但总有温暖的瞬间：护士递来的温水、家人熬的粥、医生鼓励的眼神，这些都能让人重新振作（refresh）。就像小林，在休息一周后，疲劳感渐渐消退，他终于明白：身体发出的每一个信号，都是在提醒自己放慢脚步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-005-clinic",
+                                                  "canonicalWord":  "clinic",
+                                                  "word":  "clinic",
+                                                  "phonetic":  "ˈklɪnɪk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 诊所，门诊部；clinical临床的",
+                                                  "meanings":  [
+                                                                   "诊所，门诊部",
+                                                                   "clinical临床的"
+                                                               ],
+                                                  "englishContext":  "Colleagues hurried to send him to the clinic.",
+                                                  "chineseContext":  "连日加班让小林感到极度疲劳（fatigue），起初只是肩膀酸痛（sore），后来竟在地铁里险些晕倒（faint）。同事急忙把他送到诊所（clinic），医生检查后说：“这是过度劳累导致的虚弱（feeble），再拖可能引发慢性（chronic）问题。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-006-physician",
+                                                  "canonicalWord":  "physician",
+                                                  "word":  "physician",
+                                                  "phonetic":  "fɪˈzɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 内科医生",
+                                                  "meanings":  [
+                                                                   "内科医生"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-58-007-surgeon",
+                                                  "canonicalWord":  "surgeon",
+                                                  "word":  "surgeon",
+                                                  "phonetic":  "ˈ sɜ ː dʒən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 外科医生； surgery 外科手术",
+                                                  "meanings":  [
+                                                                   "外科医生",
+                                                                   "surgery 外科手术"
+                                                               ],
+                                                  "englishContext":  "In the next consulting room, the surgeon has just finished an operation, with sweat still on his forehead — he performed a fracture repair for a patient, and the next step is to rely on a long recovery to restore the function of the limb.",
+                                                  "chineseContext":  "诊所里总上演着相似的故事。靠窗的床位躺着位老人，患急性（acute）肺炎，正输着抗生素（antibiotic），护士定时来测量体温，记录治疗（treatment）进度。隔壁诊室，外科医生 （surgeon）刚结束一台手术（operation），额上还带着汗——他为一位患者做了骨折修复，接下来要靠漫长的康复（recovery）让肢体恢复功能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-008-operation",
+                                                  "canonicalWord":  "operation",
+                                                  "word":  "operation",
+                                                  "phonetic":  "ˌɒpəˈreɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 手术；操作",
+                                                  "meanings":  [
+                                                                   "手术",
+                                                                   "操作"
+                                                               ],
+                                                  "englishContext":  "In the next consulting room, the surgeon has just finished an operation, with sweat still on his forehead — he performed a fracture repair for a patient, and the next step is to rely on a long recovery to restore the function of the limb.",
+                                                  "chineseContext":  "诊所里总上演着相似的故事。靠窗的床位躺着位老人，患急性（acute）肺炎，正输着抗生素（antibiotic），护士定时来测量体温，记录治疗（treatment）进度。隔壁诊室，外科医生 （surgeon）刚结束一台手术（operation），额上还带着汗——他为一位患者做了骨折修复，接下来要靠漫长的康复（recovery）让肢体恢复功能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-009-cure",
+                                                  "canonicalWord":  "cure",
+                                                  "word":  "cure",
+                                                  "phonetic":  "kjʊə(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 疗法；治好，治愈",
+                                                  "meanings":  [
+                                                                   "疗法",
+                                                                   "治好，治愈"
+                                                               ],
+                                                  "englishContext":  "From illness to cure, it not only requires the effect of drugs, but also needs patience and faith.",
+                                                  "chineseContext":  "从生病（illness）到痊愈（cure），不仅需要药物的作用，更需要耐心和信念。那些战胜疾病的人，都懂得与身体和解——累了就休息，痛了就治疗，用积极（positive）的心态迎接每一个清晨。这或许就是治愈的终极意义：不仅修复身体的损伤，更教会我们珍惜健康的平凡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-010-heal",
+                                                  "canonicalWord":  "heal",
+                                                  "word":  "heal",
+                                                  "phonetic":  "hiː l",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 治愈；heal-all n. 万能药",
+                                                  "meanings":  [
+                                                                   "治愈",
+                                                                   "heal-all n. 万能药"
+                                                               ],
+                                                  "englishContext":  "Her originally stiff joints gradually become flexible, which is the magic of healing.",
+                                                  "chineseContext":  "治疗（therapy）的方式有很多种。有人信赖西医，拿着处方（prescription）去药房（pharmacy）取药，按时服用药丸（pill）；有人更倾向中医，通过针灸（acupuncture）疏通经络，缓解疼痛；还有人在慢性病（chronic disease）的调理中，把运动和食疗变成了日常。就像患关节炎的张阿姨，坚持做康复操，配合药物，原本僵硬的关节慢慢灵活起来，这便是治愈（heal）的魔力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-011-treatment",
+                                                  "canonicalWord":  "treatment",
+                                                  "word":  "treatment",
+                                                  "phonetic":  "ˈtriː tmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 治疗，疗法",
+                                                  "meanings":  [
+                                                                   "治疗，疗法"
+                                                               ],
+                                                  "englishContext":  "The nurse comes to take his temperature regularly and record the progress of treatment.",
+                                                  "chineseContext":  "诊所里总上演着相似的故事。靠窗的床位躺着位老人，患急性（acute）肺炎，正输着抗生素（antibiotic），护士定时来测量体温，记录治疗（treatment）进度。隔壁诊室，外科医生 （surgeon）刚结束一台手术（operation），额上还带着汗——他为一位患者做了骨折修复，接下来要靠漫长的康复（recovery）让肢体恢复功能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-012-therapy",
+                                                  "canonicalWord":  "therapy",
+                                                  "word":  "therapy",
+                                                  "phonetic":  "ˈθerəpi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 治疗；therapist n. 治疗专家",
+                                                  "meanings":  [
+                                                                   "治疗",
+                                                                   "therapist n. 治疗专家"
+                                                               ],
+                                                  "englishContext":  "There are many ways of therapy.",
+                                                  "chineseContext":  "治疗（therapy）的方式有很多种。有人信赖西医，拿着处方（prescription）去药房（pharmacy）取药，按时服用药丸（pill）；有人更倾向中医，通过针灸（acupuncture）疏通经络，缓解疼痛；还有人在慢性病（chronic disease）的调理中，把运动和食疗变成了日常。就像患关节炎的张阿姨，坚持做康复操，配合药物，原本僵硬的关节慢慢灵活起来，这便是治愈（heal）的魔力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-013-prescription",
+                                                  "canonicalWord":  "prescription",
+                                                  "word":  "prescription",
+                                                  "phonetic":  "prɪˈskrɪpʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 处方，药方",
+                                                  "meanings":  [
+                                                                   "处方，药方"
+                                                               ],
+                                                  "englishContext":  "Some people trust Western medicine, go to the pharmacy with a prescription to get medicine, and take pills on time; some prefer traditional Chinese medicine, relieving pain by unblocking meridians through acupuncture; others have made exercise and dietary therapy a daily routine in the conditioning of chronic diseases.",
+                                                  "chineseContext":  "治疗（therapy）的方式有很多种。有人信赖西医，拿着处方（prescription）去药房（pharmacy）取药，按时服用药丸（pill）；有人更倾向中医，通过针灸（acupuncture）疏通经络，缓解疼痛；还有人在慢性病（chronic disease）的调理中，把运动和食疗变成了日常。就像患关节炎的张阿姨，坚持做康复操，配合药物，原本僵硬的关节慢慢灵活起来，这便是治愈（heal）的魔力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-014-prescribe",
+                                                  "canonicalWord":  "prescribe",
+                                                  "word":  "prescribe",
+                                                  "phonetic":  "prɪˈskraɪb",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 开处方，指示",
+                                                  "meanings":  [
+                                                                   "开处方，指示"
+                                                               ],
+                                                  "englishContext":  "For patients with chronic diseases, regular follow-up visits and taking medicine as prescribed by doctors are the key to avoiding the deterioration of their condition.",
+                                                  "chineseContext":  "预防永远是最好的药方。学校会组织疫苗接种（vaccinate），减少传染病风险；医院的宣传栏写着“勤洗手、戴口罩”等卫生（hygiene）常识，这些都是简单却有效的预防措施 （precaution）。对慢性病患者来说，定期复诊、按医嘱（prescribe）用药，就是避免病情恶化的关键。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-015-chronic",
+                                                  "canonicalWord":  "chronic",
+                                                  "word":  "chronic",
+                                                  "phonetic":  "ˈkrɒnɪk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 慢性的，长期的",
+                                                  "meanings":  [
+                                                                   "慢性的，长期的"
+                                                               ],
+                                                  "englishContext":  "If you delay it, it may lead to chronic problems.\"",
+                                                  "chineseContext":  "连日加班让小林感到极度疲劳（fatigue），起初只是肩膀酸痛（sore），后来竟在地铁里险些晕倒（faint）。同事急忙把他送到诊所（clinic），医生检查后说：“这是过度劳累导致的虚弱（feeble），再拖可能引发慢性（chronic）问题。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-016-acute",
+                                                  "canonicalWord":  "acute",
+                                                  "word":  "acute",
+                                                  "phonetic":  "əˈkjuː t",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 敏锐的，（疾病）急性的",
+                                                  "meanings":  [
+                                                                   "敏锐的，（疾病）急性的"
+                                                               ],
+                                                  "englishContext":  "An old man lies on the bed by the window, suffering from acute pneumonia and receiving antibiotics.",
+                                                  "chineseContext":  "诊所里总上演着相似的故事。靠窗的床位躺着位老人，患急性（acute）肺炎，正输着抗生素（antibiotic），护士定时来测量体温，记录治疗（treatment）进度。隔壁诊室，外科医生 （surgeon）刚结束一台手术（operation），额上还带着汗——他为一位患者做了骨折修复，接下来要靠漫长的康复（recovery）让肢体恢复功能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-017-sore",
+                                                  "canonicalWord":  "sore",
+                                                  "word":  "sore",
+                                                  "phonetic":  "sɔː (r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 疼痛的，恼火的",
+                                                  "meanings":  [
+                                                                   "疼痛的，恼火的"
+                                                               ],
+                                                  "englishContext":  "At first, it was just a sore shoulder, but later he almost fainted in the subway.",
+                                                  "chineseContext":  "连日加班让小林感到极度疲劳（fatigue），起初只是肩膀酸痛（sore），后来竟在地铁里险些晕倒（faint）。同事急忙把他送到诊所（clinic），医生检查后说：“这是过度劳累导致的虚弱（feeble），再拖可能引发慢性（chronic）问题。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-018-pill",
+                                                  "canonicalWord":  "pill",
+                                                  "word":  "pill",
+                                                  "phonetic":  "pɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 药丸，丸剂",
+                                                  "meanings":  [
+                                                                   "药丸，丸剂"
+                                                               ],
+                                                  "englishContext":  "Some people trust Western medicine, go to the pharmacy with a prescription to get medicine, and take pills on time; some prefer traditional Chinese medicine, relieving pain by unblocking meridians through acupuncture; others have made exercise and dietary therapy a daily routine in the conditioning of chronic diseases.",
+                                                  "chineseContext":  "治疗（therapy）的方式有很多种。有人信赖西医，拿着处方（prescription）去药房（pharmacy）取药，按时服用药丸（pill）；有人更倾向中医，通过针灸（acupuncture）疏通经络，缓解疼痛；还有人在慢性病（chronic disease）的调理中，把运动和食疗变成了日常。就像患关节炎的张阿姨，坚持做康复操，配合药物，原本僵硬的关节慢慢灵活起来，这便是治愈（heal）的魔力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-019-antibiotic",
+                                                  "canonicalWord":  "antibiotic",
+                                                  "word":  "antibiotic",
+                                                  "phonetic":  "ˌæntibaɪˈɒtɪk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 抗生素",
+                                                  "meanings":  [
+                                                                   "抗生素"
+                                                               ],
+                                                  "englishContext":  "An old man lies on the bed by the window, suffering from acute pneumonia and receiving antibiotics.",
+                                                  "chineseContext":  "诊所里总上演着相似的故事。靠窗的床位躺着位老人，患急性（acute）肺炎，正输着抗生素（antibiotic），护士定时来测量体温，记录治疗（treatment）进度。隔壁诊室，外科医生 （surgeon）刚结束一台手术（operation），额上还带着汗——他为一位患者做了骨折修复，接下来要靠漫长的康复（recovery）让肢体恢复功能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-020-acupuncture",
+                                                  "canonicalWord":  "acupuncture",
+                                                  "word":  "acupuncture",
+                                                  "phonetic":  "ˈ ækjupʌŋktʃə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 针刺疗法",
+                                                  "meanings":  [
+                                                                   "针刺疗法"
+                                                               ],
+                                                  "englishContext":  "Some people trust Western medicine, go to the pharmacy with a prescription to get medicine, and take pills on time; some prefer traditional Chinese medicine, relieving pain by unblocking meridians through acupuncture; others have made exercise and dietary therapy a daily routine in the conditioning of chronic diseases.",
+                                                  "chineseContext":  "治疗（therapy）的方式有很多种。有人信赖西医，拿着处方（prescription）去药房（pharmacy）取药，按时服用药丸（pill）；有人更倾向中医，通过针灸（acupuncture）疏通经络，缓解疼痛；还有人在慢性病（chronic disease）的调理中，把运动和食疗变成了日常。就像患关节炎的张阿姨，坚持做康复操，配合药物，原本僵硬的关节慢慢灵活起来，这便是治愈（heal）的魔力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-021-penicillin",
+                                                  "canonicalWord":  "penicillin",
+                                                  "word":  "penicillin",
+                                                  "phonetic":  "ˌpenɪˈsɪlɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 青霉素",
+                                                  "meanings":  [
+                                                                   "青霉素"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-58-022-dose",
+                                                  "canonicalWord":  "dose",
+                                                  "word":  "dose",
+                                                  "phonetic":  "dəʊs",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 一剂；给……服药",
+                                                  "meanings":  [
+                                                                   "一剂",
+                                                                   "给……服药"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-58-023-recovery",
+                                                  "canonicalWord":  "recovery",
+                                                  "word":  "recovery",
+                                                  "phonetic":  "rɪˈkʌvəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 恢复，痊愈",
+                                                  "meanings":  [
+                                                                   "恢复，痊愈"
+                                                               ],
+                                                  "englishContext":  "In the next consulting room, the surgeon has just finished an operation, with sweat still on his forehead — he performed a fracture repair for a patient, and the next step is to rely on a long recovery to restore the function of the limb.",
+                                                  "chineseContext":  "诊所里总上演着相似的故事。靠窗的床位躺着位老人，患急性（acute）肺炎，正输着抗生素（antibiotic），护士定时来测量体温，记录治疗（treatment）进度。隔壁诊室，外科医生 （surgeon）刚结束一台手术（operation），额上还带着汗——他为一位患者做了骨折修复，接下来要靠漫长的康复（recovery）让肢体恢复功能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-024-refresh",
+                                                  "canonicalWord":  "refresh",
+                                                  "word":  "refresh",
+                                                  "phonetic":  "rɪˈfreʃ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使恢复精神",
+                                                  "meanings":  [
+                                                                   "使恢复精神"
+                                                               ],
+                                                  "englishContext":  "But there are always warm moments: the warm water handed by nurses, the porridge cooked by family members, the encouraging eyes of doctors — all these can refresh people.",
+                                                  "chineseContext":  "康复过程往往充满挑战。有人因伤口疼痛（sore）彻夜难眠，有人在漫长治疗中感到厌烦 （weary）。但总有温暖的瞬间：护士递来的温水、家人熬的粥、医生鼓励的眼神，这些都能让人重新振作（refresh）。就像小林，在休息一周后，疲劳感渐渐消退，他终于明白：身体发出的每一个信号，都是在提醒自己放慢脚步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-025-relief",
+                                                  "canonicalWord":  "relief",
+                                                  "word":  "relief",
+                                                  "phonetic":  "rɪˈliː f",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 宽慰，减轻",
+                                                  "meanings":  [
+                                                                   "宽慰，减轻"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-58-026-relieve",
+                                                  "canonicalWord":  "relieve",
+                                                  "word":  "relieve",
+                                                  "phonetic":  "rɪˈliː v",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 救济，减轻",
+                                                  "meanings":  [
+                                                                   "救济，减轻"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-58-027-alleviate",
+                                                  "canonicalWord":  "alleviate",
+                                                  "word":  "alleviate",
+                                                  "phonetic":  "əˈliː vieɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 减轻（痛苦等）",
+                                                  "meanings":  [
+                                                                   "减轻（痛苦等）"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-58-028-resume",
+                                                  "canonicalWord":  "resume",
+                                                  "word":  "resume",
+                                                  "phonetic":  "rɪˈzjuː m",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 重新开始，（中断后）继续",
+                                                  "meanings":  [
+                                                                   "重新开始，（中断后）继续"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-58-029-vaccinate",
+                                                  "canonicalWord":  "vaccinate",
+                                                  "word":  "vaccinate",
+                                                  "phonetic":  "ˈvæksɪneɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 给……接种疫苗",
+                                                  "meanings":  [
+                                                                   "给……接种疫苗"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "预防永远是最好的药方。学校会组织疫苗接种（vaccinate），减少传染病风险；医院的宣传栏写着“勤洗手、戴口罩”等卫生（hygiene）常识，这些都是简单却有效的预防措施 （precaution）。对慢性病患者来说，定期复诊、按医嘱（prescribe）用药，就是避免病情恶化的关键。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-030-precaution",
+                                                  "canonicalWord":  "precaution",
+                                                  "word":  "precaution",
+                                                  "phonetic":  "prɪˈkɔː ʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 预防，警惕，预防措施",
+                                                  "meanings":  [
+                                                                   "预防，警惕，预防措施"
+                                                               ],
+                                                  "englishContext":  "Schools will organize vaccination to reduce the risk of infectious diseases; the publicity boards in hospitals have hygiene knowledge such as \"wash hands frequently and wear masks\", which are simple but effective precautions.",
+                                                  "chineseContext":  "预防永远是最好的药方。学校会组织疫苗接种（vaccinate），减少传染病风险；医院的宣传栏写着“勤洗手、戴口罩”等卫生（hygiene）常识，这些都是简单却有效的预防措施 （precaution）。对慢性病患者来说，定期复诊、按医嘱（prescribe）用药，就是避免病情恶化的关键。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-031-hygiene",
+                                                  "canonicalWord":  "hygiene",
+                                                  "word":  "hygiene",
+                                                  "phonetic":  "ˈhaɪdʒiː n",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 卫生（学），保健（学）",
+                                                  "meanings":  [
+                                                                   "卫生（学），保健（学）"
+                                                               ],
+                                                  "englishContext":  "Schools will organize vaccination to reduce the risk of infectious diseases; the publicity boards in hospitals have hygiene knowledge such as \"wash hands frequently and wear masks\", which are simple but effective precautions.",
+                                                  "chineseContext":  "预防永远是最好的药方。学校会组织疫苗接种（vaccinate），减少传染病风险；医院的宣传栏写着“勤洗手、戴口罩”等卫生（hygiene）常识，这些都是简单却有效的预防措施 （precaution）。对慢性病患者来说，定期复诊、按医嘱（prescribe）用药，就是避免病情恶化的关键。"
+                                              },
+                                              {
+                                                  "id":  "source-day-58-032-positive",
+                                                  "canonicalWord":  "positive",
+                                                  "word":  "positive",
+                                                  "phonetic":  "ˈpɒzətɪv",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 积极的，绝对的",
+                                                  "meanings":  [
+                                                                   "积极的，绝对的"
+                                                               ],
+                                                  "englishContext":  "Those who have overcome diseases all know how to reconcile with their bodies — rest when tired, get treatment when in pain, and greet every morning with a positive attitude.",
+                                                  "chineseContext":  "从生病（illness）到痊愈（cure），不仅需要药物的作用，更需要耐心和信念。那些战胜疾病的人，都懂得与身体和解——累了就休息，痛了就治疗，用积极（positive）的心态迎接每一个清晨。这或许就是治愈的终极意义：不仅修复身体的损伤，更教会我们珍惜健康的平凡。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-59",
+                           "originalDay":  59,
+                           "title":  "人心的温度",
+                           "category":  "健康",
+                           "chineseArticle":  [
+                                                  "小镇的集市总带着热闹的暖意。卖花的阿婆总笑着给顾客多塞一支玫瑰， 她的热情 （enthusiastic）像春日阳光，连最冷漠（indifferent）的人也会被感染。不远处，修鞋匠老周正认真（earnest）地缝补鞋底，有人急着赶路，他便加快速度，却从不说“麻烦”——这份周到（considerate），让每个来修鞋的人都觉得踏实。",
+                                                  "人与人的相处，藏着太多细微的善意。邻居张婶做了新点心，总会端来一碗，笑着说“尝尝看”；快递员小李送货时，看到老人会主动帮忙搬上楼，哪怕耽误了下一站的时间。这些举动不算惊天动地，却像溪流汇聚成河，让小镇充满温情。",
+                                                  "当然，生活也有不同的色彩。有人天生乐观（merry），总爱讲笑话（joke），让沉闷的场合变得活跃（lively）；有人性子直率（frank），说话不绕弯子，却总在关键时刻给出实在建议；还有人谦虚（humble）低调，默默帮了别人也从不宣扬。就像退休教师王姨，总说自己没做什么，却坚持免费给社区孩子辅导功课——她的善良，从不用言语标榜。",
+                                                  "情绪的波动也很寻常。收到礼物时的喜悦（joy），久别重逢时的激动（thrill），被误解时的委屈，这些都是人心的常态。重要的是，得意时不骄傲（proud），失意时不消极（negative）。就像开书店的小林，生意不好时也从不抱怨，而是在窗边摆上鲜花，写上“免费阅读”的牌子——他说：“日子总要有点盼头。”",
+                                                  "真诚（honesty）是最好的通行证。朋友间的坦白（frank），陌生人的礼貌（polite），甚至对手的尊重，都能化解隔阂。有次集市摊主们为摊位位置争执，最后老周说：“各让一步，谁也不亏。”大家听了都笑了——理性（rational）的沟通，远比争吵更有力量。",
+                                                  "人心就像多棱镜，有活泼（lively）的一面，也有严肃（serious）的一面；能因小事快乐（delight），也会为他人担忧（concern）。但正是这些真实的温度，让每个相遇都有意义。就像小镇的灯火，看似微弱，却能照亮每段回家的路。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The town\u0027s market is always filled with a lively warmth. The flower-selling granny always smiles and gives customers an extra rose. Her enthusiasm is like spring sunshine, which can even affect the most indifferent people. Not far away, Old Zhou, the shoemaker, is earnestly sewing and mending shoe soles. When someone is in a hurry to leave, he speeds up but never says \"it\u0027s a trouble\" — this considerate attitude makes everyone who comes to repair shoes feel at ease.",
+                                                  "In people\u0027s interactions, there are too many small acts of kindness. Aunt Zhang, the neighbor, always brings over a bowl of her new pastries, smiling and saying \"have a try\"; Xiao Li, the courier, takes the initiative to help the elderly carry packages upstairs when delivering goods, even if it delays the next stop. These actions are not earth-shattering, but they are like streams converging into a river, filling the town with warmth.",
+                                                  "Of course, life has different colors. Some people are naturally merry and always love to tell jokes, making dull occasions lively; some people are frank, speaking directly, but always giving practical advice at critical moments; others are humble and low-key, silently helping others without boasting. Take Aunt Wang, a retired teacher, for example. She always says she hasn\u0027t done much, but she insists on tutoring community children for free — her kindness never needs to be advertised with words.",
+                                                  "Emotional fluctuations are also common. The joy of receiving a gift, the thrill of reuniting after a long separation, the grievance of being misunderstood — these are all normal in people\u0027s hearts. What matters is not being proud when successful, and not being negative when frustrated. Just like Xiao Lin, who runs a bookstore. When business is bad, he never complains. Instead, he puts flowers by the window and writes a sign \"free reading\" — he says, \"Life always needs some hope.\"",
+                                                  "Honesty is the best passport. Frankness between friends, politeness from strangers, and even respect from opponents can resolve estrangement. Once, the vendors in the market argued over stall positions. Finally, Old Zhou said, \"Let\u0027s each give in a little, and no one will lose.\" Everyone laughed after hearing this — rational communication is far more powerful than quarreling.",
+                                                  "The human heart is like a prism, having a lively side and a serious side; it can delight in small things and concern about others. But it is these real warmth that make every encounter meaningful. Just like the lights of the town, seemingly faint, but able to light up every road home."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-59-001-negative",
+                                                  "canonicalWord":  "negative",
+                                                  "word":  "negative",
+                                                  "phonetic":  "ˈneɡətɪv",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 怀疑的，消极的",
+                                                  "meanings":  [
+                                                                   "怀疑的，消极的"
+                                                               ],
+                                                  "englishContext":  "What matters is not being proud when successful, and not being negative when frustrated.",
+                                                  "chineseContext":  "情绪的波动也很寻常。收到礼物时的喜悦（joy），久别重逢时的激动（thrill），被误解时的委屈，这些都是人心的常态。重要的是，得意时不骄傲（proud），失意时不消极（negative）。就像开书店的小林，生意不好时也从不抱怨，而是在窗边摆上鲜花，写上“免费阅读”的牌子——他说：“日子总要有点盼头。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-002-passive",
+                                                  "canonicalWord":  "passive",
+                                                  "word":  "passive",
+                                                  "phonetic":  "ˈpæsɪv",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 被动的，消极的",
+                                                  "meanings":  [
+                                                                   "被动的，消极的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-59-003-enthusiastic",
+                                                  "canonicalWord":  "enthusiastic",
+                                                  "word":  "enthusiastic",
+                                                  "phonetic":  "ɪnˌθjuː ziˈæstɪk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 热心的，热情的",
+                                                  "meanings":  [
+                                                                   "热心的，热情的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "小镇的集市总带着热闹的暖意。卖花的阿婆总笑着给顾客多塞一支玫瑰， 她的热情 （enthusiastic）像春日阳光，连最冷漠（indifferent）的人也会被感染。不远处，修鞋匠老周正认真（earnest）地缝补鞋底，有人急着赶路，他便加快速度，却从不说“麻烦”——这份周到（considerate），让每个来修鞋的人都觉得踏实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-004-indifferent",
+                                                  "canonicalWord":  "indifferent",
+                                                  "word":  "indifferent",
+                                                  "phonetic":  "ɪnˈdɪfrənt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 漠不关心的，无关紧要的",
+                                                  "meanings":  [
+                                                                   "漠不关心的，无关紧要的"
+                                                               ],
+                                                  "englishContext":  "Her enthusiasm is like spring sunshine, which can even affect the most indifferent people.",
+                                                  "chineseContext":  "小镇的集市总带着热闹的暖意。卖花的阿婆总笑着给顾客多塞一支玫瑰， 她的热情 （enthusiastic）像春日阳光，连最冷漠（indifferent）的人也会被感染。不远处，修鞋匠老周正认真（earnest）地缝补鞋底，有人急着赶路，他便加快速度，却从不说“麻烦”——这份周到（considerate），让每个来修鞋的人都觉得踏实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-005-delight",
+                                                  "canonicalWord":  "delight",
+                                                  "word":  "delight",
+                                                  "phonetic":  "dɪˈlaɪt",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 爱好；乐趣；~in以……为乐",
+                                                  "meanings":  [
+                                                                   "爱好",
+                                                                   "乐趣",
+                                                                   "~in以……为乐"
+                                                               ],
+                                                  "englishContext":  "The human heart is like a prism, having a lively side and a serious side; it can delight in small things and concern about others.",
+                                                  "chineseContext":  "人心就像多棱镜，有活泼（lively）的一面，也有严肃（serious）的一面；能因小事快乐（delight），也会为他人担忧（concern）。但正是这些真实的温度，让每个相遇都有意义。就像小镇的灯火，看似微弱，却能照亮每段回家的路。"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-006-merry",
+                                                  "canonicalWord":  "merry",
+                                                  "word":  "merry",
+                                                  "phonetic":  "ˈmeri",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 愉快的，欢乐的",
+                                                  "meanings":  [
+                                                                   "愉快的，欢乐的"
+                                                               ],
+                                                  "englishContext":  "Some people are naturally merry and always love to tell jokes, making dull occasions lively; some people are frank, speaking directly, but always giving practical advice at critical moments; others are humble and low-key, silently helping others without boasting.",
+                                                  "chineseContext":  "当然，生活也有不同的色彩。有人天生乐观（merry），总爱讲笑话（joke），让沉闷的场合变得活跃（lively）；有人性子直率（frank），说话不绕弯子，却总在关键时刻给出实在建议；还有人谦虚（humble）低调，默默帮了别人也从不宣扬。就像退休教师王姨，总说自己没做什么，却坚持免费给社区孩子辅导功课——她的善良，从不用言语标榜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-007-joke",
+                                                  "canonicalWord":  "joke",
+                                                  "word":  "joke",
+                                                  "phonetic":  "dʒəʊk",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 笑话，玩笑；说笑话",
+                                                  "meanings":  [
+                                                                   "笑话，玩笑",
+                                                                   "说笑话"
+                                                               ],
+                                                  "englishContext":  "Some people are naturally merry and always love to tell jokes, making dull occasions lively; some people are frank, speaking directly, but always giving practical advice at critical moments; others are humble and low-key, silently helping others without boasting.",
+                                                  "chineseContext":  "当然，生活也有不同的色彩。有人天生乐观（merry），总爱讲笑话（joke），让沉闷的场合变得活跃（lively）；有人性子直率（frank），说话不绕弯子，却总在关键时刻给出实在建议；还有人谦虚（humble）低调，默默帮了别人也从不宣扬。就像退休教师王姨，总说自己没做什么，却坚持免费给社区孩子辅导功课——她的善良，从不用言语标榜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-008-laughter",
+                                                  "canonicalWord":  "laughter",
+                                                  "word":  "laughter",
+                                                  "phonetic":  "ˈlɑː ftə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 笑，笑声",
+                                                  "meanings":  [
+                                                                   "笑，笑声"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-59-009-joy",
+                                                  "canonicalWord":  "joy",
+                                                  "word":  "joy",
+                                                  "phonetic":  "dʒɔɪ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 喜悦，乐趣；joyful adj. 愉快的",
+                                                  "meanings":  [
+                                                                   "喜悦，乐趣",
+                                                                   "joyful adj. 愉快的"
+                                                               ],
+                                                  "englishContext":  "The joy of receiving a gift, the thrill of reuniting after a long separation, the grievance of being misunderstood — these are all normal in people\u0027s hearts.",
+                                                  "chineseContext":  "情绪的波动也很寻常。收到礼物时的喜悦（joy），久别重逢时的激动（thrill），被误解时的委屈，这些都是人心的常态。重要的是，得意时不骄傲（proud），失意时不消极（negative）。就像开书店的小林，生意不好时也从不抱怨，而是在窗边摆上鲜花，写上“免费阅读”的牌子——他说：“日子总要有点盼头。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-010-thrill",
+                                                  "canonicalWord":  "thrill",
+                                                  "word":  "thrill",
+                                                  "phonetic":  "θrɪl",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 激动；（使）激动",
+                                                  "meanings":  [
+                                                                   "激动",
+                                                                   "（使）激动"
+                                                               ],
+                                                  "englishContext":  "The joy of receiving a gift, the thrill of reuniting after a long separation, the grievance of being misunderstood — these are all normal in people\u0027s hearts.",
+                                                  "chineseContext":  "情绪的波动也很寻常。收到礼物时的喜悦（joy），久别重逢时的激动（thrill），被误解时的委屈，这些都是人心的常态。重要的是，得意时不骄傲（proud），失意时不消极（negative）。就像开书店的小林，生意不好时也从不抱怨，而是在窗边摆上鲜花，写上“免费阅读”的牌子——他说：“日子总要有点盼头。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-011-cheer",
+                                                  "canonicalWord":  "cheer",
+                                                  "word":  "cheer",
+                                                  "phonetic":  "tʃɪə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使振作，欢呼",
+                                                  "meanings":  [
+                                                                   "使振作，欢呼"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-59-012-pleasure",
+                                                  "canonicalWord":  "pleasure",
+                                                  "word":  "pleasure",
+                                                  "phonetic":  "ˈpleʒə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 愉快，高兴",
+                                                  "meanings":  [
+                                                                   "愉快，高兴"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-59-013-exciting",
+                                                  "canonicalWord":  "exciting",
+                                                  "word":  "exciting",
+                                                  "phonetic":  "ɪkˈsaɪtɪŋ",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 令人兴奋的，使人激动的",
+                                                  "meanings":  [
+                                                                   "令人兴奋的，使人激动的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-59-014-keen",
+                                                  "canonicalWord":  "keen",
+                                                  "word":  "keen",
+                                                  "phonetic":  "kiː n",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 强烈的；敏锐的；渴望的",
+                                                  "meanings":  [
+                                                                   "强烈的",
+                                                                   "敏锐的",
+                                                                   "渴望的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-59-015-zeal",
+                                                  "canonicalWord":  "zeal",
+                                                  "word":  "zeal",
+                                                  "phonetic":  "ziː l",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 热情，热忱；zealous adj. 热心的",
+                                                  "meanings":  [
+                                                                   "热情，热忱",
+                                                                   "zealous adj. 热心的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-59-016-lively",
+                                                  "canonicalWord":  "lively",
+                                                  "word":  "lively",
+                                                  "phonetic":  "ˈlaɪvli",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 活泼的，活跃的",
+                                                  "meanings":  [
+                                                                   "活泼的，活跃的"
+                                                               ],
+                                                  "englishContext":  "The town\u0027s market is always filled with a lively warmth.",
+                                                  "chineseContext":  "当然，生活也有不同的色彩。有人天生乐观（merry），总爱讲笑话（joke），让沉闷的场合变得活跃（lively）；有人性子直率（frank），说话不绕弯子，却总在关键时刻给出实在建议；还有人谦虚（humble）低调，默默帮了别人也从不宣扬。就像退休教师王姨，总说自己没做什么，却坚持免费给社区孩子辅导功课——她的善良，从不用言语标榜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-017-surprising",
+                                                  "canonicalWord":  "surprising",
+                                                  "word":  "surprising",
+                                                  "phonetic":  "səˈpraɪzɪŋ",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 令人惊讶的",
+                                                  "meanings":  [
+                                                                   "令人惊讶的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-59-018-astound",
+                                                  "canonicalWord":  "astound",
+                                                  "word":  "astound",
+                                                  "phonetic":  "əˈstaʊnd",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使大吃一惊，使惊骇",
+                                                  "meanings":  [
+                                                                   "使大吃一惊，使惊骇"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-59-019-frank",
+                                                  "canonicalWord":  "frank",
+                                                  "word":  "frank",
+                                                  "phonetic":  "fræŋk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 坦白的，直率的",
+                                                  "meanings":  [
+                                                                   "坦白的，直率的"
+                                                               ],
+                                                  "englishContext":  "Some people are naturally merry and always love to tell jokes, making dull occasions lively; some people are frank, speaking directly, but always giving practical advice at critical moments; others are humble and low-key, silently helping others without boasting.",
+                                                  "chineseContext":  "当然，生活也有不同的色彩。有人天生乐观（merry），总爱讲笑话（joke），让沉闷的场合变得活跃（lively）；有人性子直率（frank），说话不绕弯子，却总在关键时刻给出实在建议；还有人谦虚（humble）低调，默默帮了别人也从不宣扬。就像退休教师王姨，总说自己没做什么，却坚持免费给社区孩子辅导功课——她的善良，从不用言语标榜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-020-humorous",
+                                                  "canonicalWord":  "humorous",
+                                                  "word":  "humorous",
+                                                  "phonetic":  "ˈhjuː mərəs",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 富于幽默感的，诙谐的",
+                                                  "meanings":  [
+                                                                   "富于幽默感的，诙谐的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-59-021-polite",
+                                                  "canonicalWord":  "polite",
+                                                  "word":  "polite",
+                                                  "phonetic":  "pəˈlaɪt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 有礼貌的，客气的",
+                                                  "meanings":  [
+                                                                   "有礼貌的，客气的"
+                                                               ],
+                                                  "englishContext":  "Frankness between friends, politeness from strangers, and even respect from opponents can resolve estrangement.",
+                                                  "chineseContext":  "真诚（honesty）是最好的通行证。朋友间的坦白（frank），陌生人的礼貌（polite），甚至对手的尊重，都能化解隔阂。有次集市摊主们为摊位位置争执，最后老周说：“各让一步，谁也不亏。”大家听了都笑了——理性（rational）的沟通，远比争吵更有力量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-022-daring",
+                                                  "canonicalWord":  "daring",
+                                                  "word":  "daring",
+                                                  "phonetic":  "ˈdeərɪŋ",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 勇敢的，大胆的",
+                                                  "meanings":  [
+                                                                   "勇敢的，大胆的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-59-023-direct",
+                                                  "canonicalWord":  "direct",
+                                                  "word":  "direct",
+                                                  "phonetic":  "dəˈrekt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 直接的，直率的",
+                                                  "meanings":  [
+                                                                   "直接的，直率的"
+                                                               ],
+                                                  "englishContext":  "Some people are naturally merry and always love to tell jokes, making dull occasions lively; some people are frank, speaking directly, but always giving practical advice at critical moments; others are humble and low-key, silently helping others without boasting.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-59-024-earnest",
+                                                  "canonicalWord":  "earnest",
+                                                  "word":  "earnest",
+                                                  "phonetic":  "ˈɜː nɪst",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 认真的，诚恳的",
+                                                  "meanings":  [
+                                                                   "认真的，诚恳的"
+                                                               ],
+                                                  "englishContext":  "Not far away, Old Zhou, the shoemaker, is earnestly sewing and mending shoe soles.",
+                                                  "chineseContext":  "小镇的集市总带着热闹的暖意。卖花的阿婆总笑着给顾客多塞一支玫瑰， 她的热情 （enthusiastic）像春日阳光，连最冷漠（indifferent）的人也会被感染。不远处，修鞋匠老周正认真（earnest）地缝补鞋底，有人急着赶路，他便加快速度，却从不说“麻烦”——这份周到（considerate），让每个来修鞋的人都觉得踏实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-025-honesty",
+                                                  "canonicalWord":  "honesty",
+                                                  "word":  "honesty",
+                                                  "phonetic":  "ˈɒnəsti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 诚实，正直",
+                                                  "meanings":  [
+                                                                   "诚实，正直"
+                                                               ],
+                                                  "englishContext":  "Honesty is the best passport.",
+                                                  "chineseContext":  "真诚（honesty）是最好的通行证。朋友间的坦白（frank），陌生人的礼貌（polite），甚至对手的尊重，都能化解隔阂。有次集市摊主们为摊位位置争执，最后老周说：“各让一步，谁也不亏。”大家听了都笑了——理性（rational）的沟通，远比争吵更有力量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-026-proud",
+                                                  "canonicalWord":  "proud",
+                                                  "word":  "proud",
+                                                  "phonetic":  "praʊd",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 骄傲的，自豪的",
+                                                  "meanings":  [
+                                                                   "骄傲的，自豪的"
+                                                               ],
+                                                  "englishContext":  "What matters is not being proud when successful, and not being negative when frustrated.",
+                                                  "chineseContext":  "情绪的波动也很寻常。收到礼物时的喜悦（joy），久别重逢时的激动（thrill），被误解时的委屈，这些都是人心的常态。重要的是，得意时不骄傲（proud），失意时不消极（negative）。就像开书店的小林，生意不好时也从不抱怨，而是在窗边摆上鲜花，写上“免费阅读”的牌子——他说：“日子总要有点盼头。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-027-rational",
+                                                  "canonicalWord":  "rational",
+                                                  "word":  "rational",
+                                                  "phonetic":  "ˈræʃnəl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 理性的，合理的",
+                                                  "meanings":  [
+                                                                   "理性的，合理的"
+                                                               ],
+                                                  "englishContext":  "Finally, Old Zhou said, \"Let\u0027s each give in a little, and no one will lose.\" Everyone laughed after hearing this — rational communication is far more powerful than quarreling.",
+                                                  "chineseContext":  "真诚（honesty）是最好的通行证。朋友间的坦白（frank），陌生人的礼貌（polite），甚至对手的尊重，都能化解隔阂。有次集市摊主们为摊位位置争执，最后老周说：“各让一步，谁也不亏。”大家听了都笑了——理性（rational）的沟通，远比争吵更有力量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-028-serious",
+                                                  "canonicalWord":  "serious",
+                                                  "word":  "serious",
+                                                  "phonetic":  "ˈsɪəriəs",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 严肃的，认真的，严重的",
+                                                  "meanings":  [
+                                                                   "严肃的，认真的，严重的"
+                                                               ],
+                                                  "englishContext":  "The human heart is like a prism, having a lively side and a serious side; it can delight in small things and concern about others.",
+                                                  "chineseContext":  "人心就像多棱镜，有活泼（lively）的一面，也有严肃（serious）的一面；能因小事快乐（delight），也会为他人担忧（concern）。但正是这些真实的温度，让每个相遇都有意义。就像小镇的灯火，看似微弱，却能照亮每段回家的路。"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-029-seriously",
+                                                  "canonicalWord":  "seriously",
+                                                  "word":  "seriously",
+                                                  "phonetic":  "ˈsɪəriəsli",
+                                                  "partOfSpeech":  "adv.",
+                                                  "definition":  "adv. 严肃地，认真地，严重地",
+                                                  "meanings":  [
+                                                                   "严肃地，认真地，严重地"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-59-030-concern",
+                                                  "canonicalWord":  "concern",
+                                                  "word":  "concern",
+                                                  "phonetic":  "kənˈsɜː n",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 忧虑；涉及， 使担忧",
+                                                  "meanings":  [
+                                                                   "忧虑",
+                                                                   "涉及， 使担忧"
+                                                               ],
+                                                  "englishContext":  "The human heart is like a prism, having a lively side and a serious side; it can delight in small things and concern about others.",
+                                                  "chineseContext":  "人心就像多棱镜，有活泼（lively）的一面，也有严肃（serious）的一面；能因小事快乐（delight），也会为他人担忧（concern）。但正是这些真实的温度，让每个相遇都有意义。就像小镇的灯火，看似微弱，却能照亮每段回家的路。"
+                                              },
+                                              {
+                                                  "id":  "source-day-59-031-confidence",
+                                                  "canonicalWord":  "confidence",
+                                                  "word":  "confidence",
+                                                  "phonetic":  "ˈkɒnfɪdəns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 自信",
+                                                  "meanings":  [
+                                                                   "自信"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-59-032-considerate",
+                                                  "canonicalWord":  "considerate",
+                                                  "word":  "considerate",
+                                                  "phonetic":  "kən ˈ sɪdərət",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 考虑周到的，体谅的",
+                                                  "meanings":  [
+                                                                   "考虑周到的，体谅的"
+                                                               ],
+                                                  "englishContext":  "When someone is in a hurry to leave, he speeds up but never says \"it\u0027s a trouble\" — this considerate attitude makes everyone who comes to repair shoes feel at ease.",
+                                                  "chineseContext":  "小镇的集市总带着热闹的暖意。卖花的阿婆总笑着给顾客多塞一支玫瑰， 她的热情 （enthusiastic）像春日阳光，连最冷漠（indifferent）的人也会被感染。不远处，修鞋匠老周正认真（earnest）地缝补鞋底，有人急着赶路，他便加快速度，却从不说“麻烦”——这份周到（considerate），让每个来修鞋的人都觉得踏实。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-60",
+                           "originalDay":  60,
+                           "title":  "生命的韧性",
+                           "category":  "健康",
+                           "chineseArticle":  [
+                                                  "村口的老槐树又发了新芽，像极了李婶的性子——看似柔弱，实则坚韧。去年她家果园遭了灾，看着满地落果，她没掉一滴泪，只是默默清理残枝，说：“明年再种。”这份坚强（tough），让邻里都心生敬佩（admire）。",
+                                                  "生活总藏着意外。有人突然遇挫，会陷入沮丧（gloomy）；有人遭遇不公，会感到悲痛（grief）。但更多时候，人们会像李婶这样，把难过（sadness）藏在心里，重新站起身。就像邮递员老王，雨天摔断了腿，养伤时总说“没事”，拆线第二天就背着邮包出了门——他的坚持 （steadfast），比任何语言都有力量。",
+                                                  "善意是困境中的光。李婶受灾时，村民们送来的不仅是慰问，还有种子和工具。张叔说：“都是街坊，帮一把应该的。”这份同情（sympathy），没有华丽的辞藻，却暖得让人落泪。还有次，镇上的小店收了假币，老板没骂街，只是叹口气说：“谁都有难的时候。”这份宽容 （mercy），比严厉（strict）的指责更有分量。",
+                                                  "人与人的联结，常藏在细节里。老教师退休后，学生们常来看他，有人带包茶叶，有人只是坐会儿聊聊——这些熟悉（familiar）的陪伴，比昂贵的礼物更珍贵。邻居家的孩子犯错，王姨不会厉声批评，而是温（tender）地讲道理，她说：“孩子嘛，要慢慢教。”这种温和 （temperate）的方式，反而让孩子更懂反思。",
+                                                  "真诚（sincere）能化解许多隔阂。朋友间有误会，一句道歉（apology）就能冰释前嫌；陌生人有摩擦，一个微笑便能缓和气氛。就像赶集时，两个摊主为摊位吵架，最后都红着脸说 “对不起”（apologise）——放下固执，反而赢得了尊重。",
+                                                  "生命的韧性，从不在于从不跌倒，而在于跌倒后能重新站起。就像老槐树，历经风雨仍年年开花，它的枝桠或许有伤痕，却始终向着阳光生长。人心也是如此，有过悲伤（sadness），有过疲惫，却总能在善意与坚持中，找到继续前行的力量。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The old locust tree at the village entrance has sprouted new buds again, much like Aunt Li\u0027s nature — seemingly weak, but actually tough. Last year, her orchard was hit by a disaster. Looking at the fallen fruits all over the ground, she didn\u0027t shed a single tear. She just silently cleaned up the broken branches and said, \"I\u0027ll plant again next year.\" This toughness made all the neighbors admire her.",
+                                                  "Life always hides accidents. Some people fall into gloom when suddenly encountering setbacks; some feel grief when facing injustice. But more often, people, like Aunt Li, hide their sadness in their hearts and stand up again. Just like Lao Wang, the postman. He broke his leg on a rainy day. While recovering, he always said \"it\u0027s okay\". The day after the stitches were removed, he went out with his mailbag on his back — his steadfastness is more powerful than any words.",
+                                                  "Kindness is the light in difficulties. When Aunt Li was hit by the disaster, the villagers brought not only condolences, but also seeds and tools. Uncle Zhang said, \"We\u0027re all neighbors. It\u0027s right to give a hand.\" This sympathy, without fancy words, is warm enough to make people cry. Another time, the small shop in the town received counterfeit money. The boss didn\u0027t shout abuses, just sighed and said, \"Everyone has hard times.\" This mercy is more significant than strict criticism.",
+                                                  "The connection between people is often hidden in details. After the old teacher retired, his students often came to visit him. Some brought a pack of tea, some just sat and chatted — this familiar company is more precious than expensive gifts. When the neighbor\u0027s child made a mistake, Aunt Wang didn\u0027t criticize sharply. Instead, she tenderly reasoned with the child, saying, \"Children need to be taught slowly.\" This temperate way makes the child reflect more.",
+                                                  "Sincerity can resolve many estrangements. When there is a misunderstanding between friends, an apology can clear up the past; when there is friction between strangers, a smile can ease the atmosphere. Just like at the market, two vendors quarreled over their stalls, and finally both blushed and apologised — letting go of stubbornness, they won respect instead.",
+                                                  "The resilience of life never lies in never falling, but in being able to stand up again after falling. Just like the old locust tree, which blooms every year despite wind and rain. Its branches may have scars, but they always grow towards the sun. The human heart is the same. It has experienced sadness and tiredness, but can always find the strength to move forward in kindness and persistence."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-60-001-sympathetic",
+                                                  "canonicalWord":  "sympathetic",
+                                                  "word":  "sympathetic",
+                                                  "phonetic":  "ˌsɪmpəˈθetɪk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 同情的，和谐的",
+                                                  "meanings":  [
+                                                                   "同情的，和谐的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-002-sympathy",
+                                                  "canonicalWord":  "sympathy",
+                                                  "word":  "sympathy",
+                                                  "phonetic":  "ˈsɪmpəθi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 同情，同情心",
+                                                  "meanings":  [
+                                                                   "同情，同情心"
+                                                               ],
+                                                  "englishContext":  "It\u0027s right to give a hand.\" This sympathy, without fancy words, is warm enough to make people cry.",
+                                                  "chineseContext":  "善意是困境中的光。李婶受灾时，村民们送来的不仅是慰问，还有种子和工具。张叔说：“都是街坊，帮一把应该的。”这份同情（sympathy），没有华丽的辞藻，却暖得让人落泪。还有次，镇上的小店收了假币，老板没骂街，只是叹口气说：“谁都有难的时候。”这份宽容 （mercy），比严厉（strict）的指责更有分量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-60-003-apologise",
+                                                  "canonicalWord":  "apologise",
+                                                  "word":  "apologise",
+                                                  "phonetic":  "əˈpɒlədʒaɪz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 道歉，赔罪",
+                                                  "meanings":  [
+                                                                   "道歉，赔罪"
+                                                               ],
+                                                  "englishContext":  "Just like at the market, two vendors quarreled over their stalls, and finally both blushed and apologised — letting go of stubbornness, they won respect instead.",
+                                                  "chineseContext":  "真诚（sincere）能化解许多隔阂。朋友间有误会，一句道歉（apology）就能冰释前嫌；陌生人有摩擦，一个微笑便能缓和气氛。就像赶集时，两个摊主为摊位吵架，最后都红着脸说 “对不起”（apologise）——放下固执，反而赢得了尊重。"
+                                              },
+                                              {
+                                                  "id":  "source-day-60-004-apology",
+                                                  "canonicalWord":  "apology",
+                                                  "word":  "apology",
+                                                  "phonetic":  "əˈpɒlədʒi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 道歉，辩解",
+                                                  "meanings":  [
+                                                                   "道歉，辩解"
+                                                               ],
+                                                  "englishContext":  "When there is a misunderstanding between friends, an apology can clear up the past; when there is friction between strangers, a smile can ease the atmosphere.",
+                                                  "chineseContext":  "真诚（sincere）能化解许多隔阂。朋友间有误会，一句道歉（apology）就能冰释前嫌；陌生人有摩擦，一个微笑便能缓和气氛。就像赶集时，两个摊主为摊位吵架，最后都红着脸说 “对不起”（apologise）——放下固执，反而赢得了尊重。"
+                                              },
+                                              {
+                                                  "id":  "source-day-60-005-mercy",
+                                                  "canonicalWord":  "mercy",
+                                                  "word":  "mercy",
+                                                  "phonetic":  "ˈmɜː si",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 仁慈，宽容，怜悯",
+                                                  "meanings":  [
+                                                                   "仁慈，宽容，怜悯"
+                                                               ],
+                                                  "englishContext":  "The boss didn\u0027t shout abuses, just sighed and said, \"Everyone has hard times.\" This mercy is more significant than strict criticism.",
+                                                  "chineseContext":  "善意是困境中的光。李婶受灾时，村民们送来的不仅是慰问，还有种子和工具。张叔说：“都是街坊，帮一把应该的。”这份同情（sympathy），没有华丽的辞藻，却暖得让人落泪。还有次，镇上的小店收了假币，老板没骂街，只是叹口气说：“谁都有难的时候。”这份宽容 （mercy），比严厉（strict）的指责更有分量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-60-006-admire",
+                                                  "canonicalWord":  "admire",
+                                                  "word":  "admire",
+                                                  "phonetic":  "ədˈmaɪə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 赞美，钦佩，仰慕",
+                                                  "meanings":  [
+                                                                   "赞美，钦佩，仰慕"
+                                                               ],
+                                                  "englishContext":  "She just silently cleaned up the broken branches and said, \"I\u0027ll plant again next year.\" This toughness made all the neighbors admire her.",
+                                                  "chineseContext":  "村口的老槐树又发了新芽，像极了李婶的性子——看似柔弱，实则坚韧。去年她家果园遭了灾，看着满地落果，她没掉一滴泪，只是默默清理残枝，说：“明年再种。”这份坚强（tough），让邻里都心生敬佩（admire）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-60-007-grateful",
+                                                  "canonicalWord":  "grateful",
+                                                  "word":  "grateful",
+                                                  "phonetic":  "ˈɡreɪtfl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 感激的",
+                                                  "meanings":  [
+                                                                   "感激的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-008-gratitude",
+                                                  "canonicalWord":  "gratitude",
+                                                  "word":  "gratitude",
+                                                  "phonetic":  "ˈɡrætɪtjuː d",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 感激，感谢",
+                                                  "meanings":  [
+                                                                   "感激，感谢"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-009-eager",
+                                                  "canonicalWord":  "eager",
+                                                  "word":  "eager",
+                                                  "phonetic":  "ˈiː ɡə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 渴望的，热切的",
+                                                  "meanings":  [
+                                                                   "渴望的，热切的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-010-promising",
+                                                  "canonicalWord":  "promising",
+                                                  "word":  "promising",
+                                                  "phonetic":  "ˈprɒmɪsɪŋ",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 大有希望的，有前途的",
+                                                  "meanings":  [
+                                                                   "大有希望的，有前途的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-011-tough",
+                                                  "canonicalWord":  "tough",
+                                                  "word":  "tough",
+                                                  "phonetic":  "tʌf",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 艰难的，坚强的",
+                                                  "meanings":  [
+                                                                   "艰难的，坚强的"
+                                                               ],
+                                                  "englishContext":  "The old locust tree at the village entrance has sprouted new buds again, much like Aunt Li\u0027s nature — seemingly weak, but actually tough.",
+                                                  "chineseContext":  "村口的老槐树又发了新芽，像极了李婶的性子——看似柔弱，实则坚韧。去年她家果园遭了灾，看着满地落果，她没掉一滴泪，只是默默清理残枝，说：“明年再种。”这份坚强（tough），让邻里都心生敬佩（admire）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-60-012-robust",
+                                                  "canonicalWord":  "robust",
+                                                  "word":  "robust",
+                                                  "phonetic":  "rəʊˈbʌst",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 强壮的，强健的",
+                                                  "meanings":  [
+                                                                   "强壮的，强健的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-013-sturdy",
+                                                  "canonicalWord":  "sturdy",
+                                                  "word":  "sturdy",
+                                                  "phonetic":  "ˈstɜː di",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 强健的，坚定的",
+                                                  "meanings":  [
+                                                                   "强健的，坚定的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-014-steadfast",
+                                                  "canonicalWord":  "steadfast",
+                                                  "word":  "steadfast",
+                                                  "phonetic":  "ˈstedfɑː st",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 坚定的",
+                                                  "meanings":  [
+                                                                   "坚定的"
+                                                               ],
+                                                  "englishContext":  "The day after the stitches were removed, he went out with his mailbag on his back — his steadfastness is more powerful than any words.",
+                                                  "chineseContext":  "生活总藏着意外。有人突然遇挫，会陷入沮丧（gloomy）；有人遭遇不公，会感到悲痛（grief）。但更多时候，人们会像李婶这样，把难过（sadness）藏在心里，重新站起身。就像邮递员老王，雨天摔断了腿，养伤时总说“没事”，拆线第二天就背着邮包出了门——他的坚持 （steadfast），比任何语言都有力量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-60-015-tender",
+                                                  "canonicalWord":  "tender",
+                                                  "word":  "tender",
+                                                  "phonetic":  "ˈtendə(r)",
+                                                  "partOfSpeech":  "adj/v.",
+                                                  "definition":  "adj/v. 脆弱的，温柔的；提出",
+                                                  "meanings":  [
+                                                                   "脆弱的，温柔的",
+                                                                   "提出"
+                                                               ],
+                                                  "englishContext":  "Instead, she tenderly reasoned with the child, saying, \"Children need to be taught slowly.\" This temperate way makes the child reflect more.",
+                                                  "chineseContext":  "人与人的联结，常藏在细节里。老教师退休后，学生们常来看他，有人带包茶叶，有人只是坐会儿聊聊——这些熟悉（familiar）的陪伴，比昂贵的礼物更珍贵。邻居家的孩子犯错，王姨不会厉声批评，而是温（tender）地讲道理，她说：“孩子嘛，要慢慢教。”这种温和 （temperate）的方式，反而让孩子更懂反思。"
+                                              },
+                                              {
+                                                  "id":  "source-day-60-016-temperate",
+                                                  "canonicalWord":  "temperate",
+                                                  "word":  "temperate",
+                                                  "phonetic":  "ˈtempərət",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 温和的，温带的",
+                                                  "meanings":  [
+                                                                   "温和的，温带的"
+                                                               ],
+                                                  "englishContext":  "Instead, she tenderly reasoned with the child, saying, \"Children need to be taught slowly.\" This temperate way makes the child reflect more.",
+                                                  "chineseContext":  "人与人的联结，常藏在细节里。老教师退休后，学生们常来看他，有人带包茶叶，有人只是坐会儿聊聊——这些熟悉（familiar）的陪伴，比昂贵的礼物更珍贵。邻居家的孩子犯错，王姨不会厉声批评，而是温（tender）地讲道理，她说：“孩子嘛，要慢慢教。”这种温和 （temperate）的方式，反而让孩子更懂反思。"
+                                              },
+                                              {
+                                                  "id":  "source-day-60-017-delicate",
+                                                  "canonicalWord":  "delicate",
+                                                  "word":  "delicate",
+                                                  "phonetic":  "ˈdelɪkət",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 精致的，微妙的",
+                                                  "meanings":  [
+                                                                   "精致的，微妙的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-018-sincere",
+                                                  "canonicalWord":  "sincere",
+                                                  "word":  "sincere",
+                                                  "phonetic":  "sɪnˈsɪə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 真诚的，诚挚的",
+                                                  "meanings":  [
+                                                                   "真诚的，诚挚的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "真诚（sincere）能化解许多隔阂。朋友间有误会，一句道歉（apology）就能冰释前嫌；陌生人有摩擦，一个微笑便能缓和气氛。就像赶集时，两个摊主为摊位吵架，最后都红着脸说 “对不起”（apologise）——放下固执，反而赢得了尊重。"
+                                              },
+                                              {
+                                                  "id":  "source-day-60-019-strict",
+                                                  "canonicalWord":  "strict",
+                                                  "word":  "strict",
+                                                  "phonetic":  "strɪkt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 严格的，严厉的",
+                                                  "meanings":  [
+                                                                   "严格的，严厉的"
+                                                               ],
+                                                  "englishContext":  "The boss didn\u0027t shout abuses, just sighed and said, \"Everyone has hard times.\" This mercy is more significant than strict criticism.",
+                                                  "chineseContext":  "善意是困境中的光。李婶受灾时，村民们送来的不仅是慰问，还有种子和工具。张叔说：“都是街坊，帮一把应该的。”这份同情（sympathy），没有华丽的辞藻，却暖得让人落泪。还有次，镇上的小店收了假币，老板没骂街，只是叹口气说：“谁都有难的时候。”这份宽容 （mercy），比严厉（strict）的指责更有分量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-60-020-severe",
+                                                  "canonicalWord":  "severe",
+                                                  "word":  "severe",
+                                                  "phonetic":  "sɪˈvɪə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 严厉的，十分严重的",
+                                                  "meanings":  [
+                                                                   "严厉的，十分严重的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-021-mutual",
+                                                  "canonicalWord":  "mutual",
+                                                  "word":  "mutual",
+                                                  "phonetic":  "ˈmjuː tʃuəl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 相互的，彼此的",
+                                                  "meanings":  [
+                                                                   "相互的，彼此的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-022-similar",
+                                                  "canonicalWord":  "similar",
+                                                  "word":  "similar",
+                                                  "phonetic":  "ˈ sɪmələ(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 相似的； be similar to 与……相似",
+                                                  "meanings":  [
+                                                                   "相似的",
+                                                                   "be similar to 与……相似"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-023-familiar",
+                                                  "canonicalWord":  "familiar",
+                                                  "word":  "familiar",
+                                                  "phonetic":  "fəˈmɪliə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 熟悉的",
+                                                  "meanings":  [
+                                                                   "熟悉的"
+                                                               ],
+                                                  "englishContext":  "Some brought a pack of tea, some just sat and chatted — this familiar company is more precious than expensive gifts.",
+                                                  "chineseContext":  "人与人的联结，常藏在细节里。老教师退休后，学生们常来看他，有人带包茶叶，有人只是坐会儿聊聊——这些熟悉（familiar）的陪伴，比昂贵的礼物更珍贵。邻居家的孩子犯错，王姨不会厉声批评，而是温（tender）地讲道理，她说：“孩子嘛，要慢慢教。”这种温和 （temperate）的方式，反而让孩子更懂反思。"
+                                              },
+                                              {
+                                                  "id":  "source-day-60-024-grief",
+                                                  "canonicalWord":  "grief",
+                                                  "word":  "grief",
+                                                  "phonetic":  "ɡriː f",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 极度悲伤",
+                                                  "meanings":  [
+                                                                   "极度悲伤"
+                                                               ],
+                                                  "englishContext":  "Some people fall into gloom when suddenly encountering setbacks; some feel grief when facing injustice.",
+                                                  "chineseContext":  "生活总藏着意外。有人突然遇挫，会陷入沮丧（gloomy）；有人遭遇不公，会感到悲痛（grief）。但更多时候，人们会像李婶这样，把难过（sadness）藏在心里，重新站起身。就像邮递员老王，雨天摔断了腿，养伤时总说“没事”，拆线第二天就背着邮包出了门——他的坚持 （steadfast），比任何语言都有力量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-60-025-grieve",
+                                                  "canonicalWord":  "grieve",
+                                                  "word":  "grieve",
+                                                  "phonetic":  "ɡriː v",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 悲痛",
+                                                  "meanings":  [
+                                                                   "悲痛"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-026-sadness",
+                                                  "canonicalWord":  "sadness",
+                                                  "word":  "sadness",
+                                                  "phonetic":  "ˈsædnəs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 悲痛，悲哀",
+                                                  "meanings":  [
+                                                                   "悲痛，悲哀"
+                                                               ],
+                                                  "englishContext":  "But more often, people, like Aunt Li, hide their sadness in their hearts and stand up again.",
+                                                  "chineseContext":  "生活总藏着意外。有人突然遇挫，会陷入沮丧（gloomy）；有人遭遇不公，会感到悲痛（grief）。但更多时候，人们会像李婶这样，把难过（sadness）藏在心里，重新站起身。就像邮递员老王，雨天摔断了腿，养伤时总说“没事”，拆线第二天就背着邮包出了门——他的坚持 （steadfast），比任何语言都有力量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-60-027-gloomy",
+                                                  "canonicalWord":  "gloomy",
+                                                  "word":  "gloomy",
+                                                  "phonetic":  "ˈɡluː mi",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 幽暗的，令人沮丧的",
+                                                  "meanings":  [
+                                                                   "幽暗的，令人沮丧的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "生活总藏着意外。有人突然遇挫，会陷入沮丧（gloomy）；有人遭遇不公，会感到悲痛（grief）。但更多时候，人们会像李婶这样，把难过（sadness）藏在心里，重新站起身。就像邮递员老王，雨天摔断了腿，养伤时总说“没事”，拆线第二天就背着邮包出了门——他的坚持 （steadfast），比任何语言都有力量。"
+                                              },
+                                              {
+                                                  "id":  "source-day-60-028-miserable",
+                                                  "canonicalWord":  "miserable",
+                                                  "word":  "miserable",
+                                                  "phonetic":  "ˈmɪzrəbl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 极不愉快的，痛苦的",
+                                                  "meanings":  [
+                                                                   "极不愉快的，痛苦的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-029-distress",
+                                                  "canonicalWord":  "distress",
+                                                  "word":  "distress",
+                                                  "phonetic":  "dɪˈstres",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 悲痛，穷困；使伤心",
+                                                  "meanings":  [
+                                                                   "悲痛，穷困",
+                                                                   "使伤心"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-030-wretched",
+                                                  "canonicalWord":  "wretched",
+                                                  "word":  "wretched",
+                                                  "phonetic":  "ˈretʃɪd",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 不幸的，可怜的",
+                                                  "meanings":  [
+                                                                   "不幸的，可怜的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-031-arduous",
+                                                  "canonicalWord":  "arduous",
+                                                  "word":  "arduous",
+                                                  "phonetic":  "ˈɑː djuəs",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 艰苦的，艰难的",
+                                                  "meanings":  [
+                                                                   "艰苦的，艰难的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-60-032-strenuous",
+                                                  "canonicalWord":  "strenuous",
+                                                  "word":  "strenuous",
+                                                  "phonetic":  "ˈstrenjuəs",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 发奋的；繁重的",
+                                                  "meanings":  [
+                                                                   "发奋的",
+                                                                   "繁重的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              }
+                                          ]
+                       }
+                   ]
+}

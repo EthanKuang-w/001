@@ -1,0 +1,1331 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  16,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-46",
+                           "originalDay":  46,
+                           "title":  "冲突与防御",
+                           "category":  "战争",
+                           "chineseArticle":  [
+                                                  "冲突（conflict）是人类社会中难以避免的现象，其形式多样且破坏力各异。小到个体间的争斗，大到群体间的战役（battle），都可能引发暴力（violence）。在激烈的对抗中，武器（weapon）往往成为焦点——手枪（pistol）射出子弹（bullet），步枪（rifle）瞄准目标（target），大炮（cannon）与导弹（missile）的爆炸（explosion）能造成巨大破坏，这些场景无不展现着冲突的残酷。",
+                                                  "古代与现代的作战方式虽有不同，却同样充满危险。士兵们曾手持剑（sword）、矛（spear）和斧（ax）冲锋，弓箭（bow and arrow）在远处致命；如今，火药（gunpowder）驱动的武器更具杀伤力，部署（deploy）装备精良的军队能快速发起攻击（attack）。无论何时，头盔（helmet）与盾牌（shield）都是保护士兵的重要装备（equip），能在一定程度上偏转（deflect）攻击。",
+                                                  "冲突的起因复杂，利益争夺、领土入侵（invade）是常见诱因。当一方非法侵入（trespass）他人领地，或违背（violate）约定时，矛盾容易激化。有时，一场突袭（raid）或罢工（strike）也可能升级为大规模对抗，让许多人陷入困境（dilemma）。",
+                                                  "面对威胁（threat），防御与准备（prepare）至关重要。人们需学会保护自己，避免陷入危险；社会则应建立机制，化解冲突而非任其升级。毕竟，战争带来的除了破坏，还有饥荒 （famine）与流离失所，唯有和平才是长久之计。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Conflict is an unavoidable phenomenon in human society, taking various forms with different degrees of destructiveness. From small fights between individuals to large battles between groups, all may lead to violence. In intense confrontations, weapons often become the focus—pistols fire bullets, rifles aim at targets, and the explosion of cannons and missiles can cause huge damage. These scenes all show the cruelty of conflict.",
+                                                  "Although the ways of fighting in ancient and modern times are different, they are equally dangerous. Soldiers once charged with swords, spears and axes, while bows and arrows were deadly from a distance. Today, weapons driven by gunpowder are more lethal, and deploying well-equipped armies can launch attacks quickly. At any time, helmets and shields are important equipment to protect soldiers, which can deflect attacks to a certain extent.",
+                                                  "The causes of conflict are complex. The struggle for interests and territorial invasion are common triggers. When one party illegally trespasses on others\u0027 territory or violates an agreement, contradictions can easily intensify. Sometimes, a raid or strike may also escalate into large-scale confrontation, putting many people in a dilemma.",
+                                                  "In the face of threats, defense and preparation are crucial. People need to learn to protect themselves and avoid danger; society should establish mechanisms to resolve conflicts rather than let them escalate. After all, war brings not only destruction but also famine and displacement. Only peace is a long-term solution."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-46-001-violence",
+                                                  "canonicalWord":  "violence",
+                                                  "word":  "violence",
+                                                  "phonetic":  "ˈvaɪələns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 暴力",
+                                                  "meanings":  [
+                                                                   "暴力"
+                                                               ],
+                                                  "englishContext":  "From small fights between individuals to large battles between groups, all may lead to violence.",
+                                                  "chineseContext":  "冲突（conflict）是人类社会中难以避免的现象，其形式多样且破坏力各异。小到个体间的争斗，大到群体间的战役（battle），都可能引发暴力（violence）。在激烈的对抗中，武器（weapon）往往成为焦点——手枪（pistol）射出子弹（bullet），步枪（rifle）瞄准目标（target），大炮（cannon）与导弹（missile）的爆炸（explosion）能造成巨大破坏，这些场景无不展现着冲突的残酷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-002-conflict",
+                                                  "canonicalWord":  "conflict",
+                                                  "word":  "conflict",
+                                                  "phonetic":  "ˈkɒnflɪkt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 斗争，冲突",
+                                                  "meanings":  [
+                                                                   "斗争，冲突"
+                                                               ],
+                                                  "englishContext":  "Conflict is an unavoidable phenomenon in human society, taking various forms with different degrees of destructiveness.",
+                                                  "chineseContext":  "冲突（conflict）是人类社会中难以避免的现象，其形式多样且破坏力各异。小到个体间的争斗，大到群体间的战役（battle），都可能引发暴力（violence）。在激烈的对抗中，武器（weapon）往往成为焦点——手枪（pistol）射出子弹（bullet），步枪（rifle）瞄准目标（target），大炮（cannon）与导弹（missile）的爆炸（explosion）能造成巨大破坏，这些场景无不展现着冲突的残酷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-003-raid",
+                                                  "canonicalWord":  "raid",
+                                                  "word":  "raid",
+                                                  "phonetic":  "reɪd",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 突袭，突然搜查",
+                                                  "meanings":  [
+                                                                   "突袭，突然搜查"
+                                                               ],
+                                                  "englishContext":  "Sometimes, a raid or strike may also escalate into large-scale confrontation, putting many people in a dilemma.",
+                                                  "chineseContext":  "冲突的起因复杂，利益争夺、领土入侵（invade）是常见诱因。当一方非法侵入（trespass）他人领地，或违背（violate）约定时，矛盾容易激化。有时，一场突袭（raid）或罢工（strike）也可能升级为大规模对抗，让许多人陷入困境（dilemma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-004-campaign",
+                                                  "canonicalWord":  "campaign",
+                                                  "word":  "campaign",
+                                                  "phonetic":  "kæmˈpeɪn",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 战役，运动",
+                                                  "meanings":  [
+                                                                   "战役，运动"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-46-005-battle",
+                                                  "canonicalWord":  "battle",
+                                                  "word":  "battle",
+                                                  "phonetic":  "ˈbætl",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 战斗，战役",
+                                                  "meanings":  [
+                                                                   "战斗，战役"
+                                                               ],
+                                                  "englishContext":  "From small fights between individuals to large battles between groups, all may lead to violence.",
+                                                  "chineseContext":  "冲突（conflict）是人类社会中难以避免的现象，其形式多样且破坏力各异。小到个体间的争斗，大到群体间的战役（battle），都可能引发暴力（violence）。在激烈的对抗中，武器（weapon）往往成为焦点——手枪（pistol）射出子弹（bullet），步枪（rifle）瞄准目标（target），大炮（cannon）与导弹（missile）的爆炸（explosion）能造成巨大破坏，这些场景无不展现着冲突的残酷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-006-struggle",
+                                                  "canonicalWord":  "struggle",
+                                                  "word":  "struggle",
+                                                  "phonetic":  "ˈstrʌɡl",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 挣扎，奋斗",
+                                                  "meanings":  [
+                                                                   "挣扎，奋斗"
+                                                               ],
+                                                  "englishContext":  "The struggle for interests and territorial invasion are common triggers.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-46-007-explosion",
+                                                  "canonicalWord":  "explosion",
+                                                  "word":  "explosion",
+                                                  "phonetic":  "ɪkˈspləʊʒn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 爆发，爆炸",
+                                                  "meanings":  [
+                                                                   "爆发，爆炸"
+                                                               ],
+                                                  "englishContext":  "In intense confrontations, weapons often become the focus—pistols fire bullets, rifles aim at targets, and the explosion of cannons and missiles can cause huge damage.",
+                                                  "chineseContext":  "冲突（conflict）是人类社会中难以避免的现象，其形式多样且破坏力各异。小到个体间的争斗，大到群体间的战役（battle），都可能引发暴力（violence）。在激烈的对抗中，武器（weapon）往往成为焦点——手枪（pistol）射出子弹（bullet），步枪（rifle）瞄准目标（target），大炮（cannon）与导弹（missile）的爆炸（explosion）能造成巨大破坏，这些场景无不展现着冲突的残酷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-008-explode",
+                                                  "canonicalWord":  "explode",
+                                                  "word":  "explode",
+                                                  "phonetic":  "ɪkˈspləʊd",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 爆炸，爆发",
+                                                  "meanings":  [
+                                                                   "爆炸，爆发"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-46-009-gunpowder",
+                                                  "canonicalWord":  "gunpowder",
+                                                  "word":  "gunpowder",
+                                                  "phonetic":  "ˈɡʌnpaʊdə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 火药",
+                                                  "meanings":  [
+                                                                   "火药"
+                                                               ],
+                                                  "englishContext":  "Today, weapons driven by gunpowder are more lethal, and deploying well-equipped armies can launch attacks quickly.",
+                                                  "chineseContext":  "古代与现代的作战方式虽有不同，却同样充满危险。士兵们曾手持剑（sword）、矛（spear）和斧（ax）冲锋，弓箭（bow and arrow）在远处致命；如今，火药（gunpowder）驱动的武器更具杀伤力，部署（deploy）装备精良的军队能快速发起攻击（attack）。无论何时，头盔（helmet）与盾牌（shield）都是保护士兵的重要装备（equip），能在一定程度上偏转（deflect）攻击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-010-cannon",
+                                                  "canonicalWord":  "cannon",
+                                                  "word":  "cannon",
+                                                  "phonetic":  "ˈkænən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大炮，加农炮",
+                                                  "meanings":  [
+                                                                   "大炮，加农炮"
+                                                               ],
+                                                  "englishContext":  "In intense confrontations, weapons often become the focus—pistols fire bullets, rifles aim at targets, and the explosion of cannons and missiles can cause huge damage.",
+                                                  "chineseContext":  "冲突（conflict）是人类社会中难以避免的现象，其形式多样且破坏力各异。小到个体间的争斗，大到群体间的战役（battle），都可能引发暴力（violence）。在激烈的对抗中，武器（weapon）往往成为焦点——手枪（pistol）射出子弹（bullet），步枪（rifle）瞄准目标（target），大炮（cannon）与导弹（missile）的爆炸（explosion）能造成巨大破坏，这些场景无不展现着冲突的残酷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-011-missile",
+                                                  "canonicalWord":  "missile",
+                                                  "word":  "missile",
+                                                  "phonetic":  "ˈmɪsaɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 导弹，投掷物",
+                                                  "meanings":  [
+                                                                   "导弹，投掷物"
+                                                               ],
+                                                  "englishContext":  "In intense confrontations, weapons often become the focus—pistols fire bullets, rifles aim at targets, and the explosion of cannons and missiles can cause huge damage.",
+                                                  "chineseContext":  "冲突（conflict）是人类社会中难以避免的现象，其形式多样且破坏力各异。小到个体间的争斗，大到群体间的战役（battle），都可能引发暴力（violence）。在激烈的对抗中，武器（weapon）往往成为焦点——手枪（pistol）射出子弹（bullet），步枪（rifle）瞄准目标（target），大炮（cannon）与导弹（missile）的爆炸（explosion）能造成巨大破坏，这些场景无不展现着冲突的残酷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-012-weapon",
+                                                  "canonicalWord":  "weapon",
+                                                  "word":  "weapon",
+                                                  "phonetic":  "ˈwepən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 兵器，手段",
+                                                  "meanings":  [
+                                                                   "兵器，手段"
+                                                               ],
+                                                  "englishContext":  "In intense confrontations, weapons often become the focus—pistols fire bullets, rifles aim at targets, and the explosion of cannons and missiles can cause huge damage.",
+                                                  "chineseContext":  "冲突（conflict）是人类社会中难以避免的现象，其形式多样且破坏力各异。小到个体间的争斗，大到群体间的战役（battle），都可能引发暴力（violence）。在激烈的对抗中，武器（weapon）往往成为焦点——手枪（pistol）射出子弹（bullet），步枪（rifle）瞄准目标（target），大炮（cannon）与导弹（missile）的爆炸（explosion）能造成巨大破坏，这些场景无不展现着冲突的残酷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-013-pistol",
+                                                  "canonicalWord":  "pistol",
+                                                  "word":  "pistol",
+                                                  "phonetic":  "ˈpɪstl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 手枪",
+                                                  "meanings":  [
+                                                                   "手枪"
+                                                               ],
+                                                  "englishContext":  "In intense confrontations, weapons often become the focus—pistols fire bullets, rifles aim at targets, and the explosion of cannons and missiles can cause huge damage.",
+                                                  "chineseContext":  "冲突（conflict）是人类社会中难以避免的现象，其形式多样且破坏力各异。小到个体间的争斗，大到群体间的战役（battle），都可能引发暴力（violence）。在激烈的对抗中，武器（weapon）往往成为焦点——手枪（pistol）射出子弹（bullet），步枪（rifle）瞄准目标（target），大炮（cannon）与导弹（missile）的爆炸（explosion）能造成巨大破坏，这些场景无不展现着冲突的残酷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-014-rifle",
+                                                  "canonicalWord":  "rifle",
+                                                  "word":  "rifle",
+                                                  "phonetic":  "ˈraɪfl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 步枪",
+                                                  "meanings":  [
+                                                                   "步枪"
+                                                               ],
+                                                  "englishContext":  "In intense confrontations, weapons often become the focus—pistols fire bullets, rifles aim at targets, and the explosion of cannons and missiles can cause huge damage.",
+                                                  "chineseContext":  "冲突（conflict）是人类社会中难以避免的现象，其形式多样且破坏力各异。小到个体间的争斗，大到群体间的战役（battle），都可能引发暴力（violence）。在激烈的对抗中，武器（weapon）往往成为焦点——手枪（pistol）射出子弹（bullet），步枪（rifle）瞄准目标（target），大炮（cannon）与导弹（missile）的爆炸（explosion）能造成巨大破坏，这些场景无不展现着冲突的残酷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-015-bullet",
+                                                  "canonicalWord":  "bullet",
+                                                  "word":  "bullet",
+                                                  "phonetic":  "ˈbʊlɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 子弹，枪弹",
+                                                  "meanings":  [
+                                                                   "子弹，枪弹"
+                                                               ],
+                                                  "englishContext":  "In intense confrontations, weapons often become the focus—pistols fire bullets, rifles aim at targets, and the explosion of cannons and missiles can cause huge damage.",
+                                                  "chineseContext":  "冲突（conflict）是人类社会中难以避免的现象，其形式多样且破坏力各异。小到个体间的争斗，大到群体间的战役（battle），都可能引发暴力（violence）。在激烈的对抗中，武器（weapon）往往成为焦点——手枪（pistol）射出子弹（bullet），步枪（rifle）瞄准目标（target），大炮（cannon）与导弹（missile）的爆炸（explosion）能造成巨大破坏，这些场景无不展现着冲突的残酷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-016-target",
+                                                  "canonicalWord":  "target",
+                                                  "word":  "target",
+                                                  "phonetic":  "ˈtɑː ɡɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 靶子，目标",
+                                                  "meanings":  [
+                                                                   "靶子，目标"
+                                                               ],
+                                                  "englishContext":  "In intense confrontations, weapons often become the focus—pistols fire bullets, rifles aim at targets, and the explosion of cannons and missiles can cause huge damage.",
+                                                  "chineseContext":  "冲突（conflict）是人类社会中难以避免的现象，其形式多样且破坏力各异。小到个体间的争斗，大到群体间的战役（battle），都可能引发暴力（violence）。在激烈的对抗中，武器（weapon）往往成为焦点——手枪（pistol）射出子弹（bullet），步枪（rifle）瞄准目标（target），大炮（cannon）与导弹（missile）的爆炸（explosion）能造成巨大破坏，这些场景无不展现着冲突的残酷。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-017-sword",
+                                                  "canonicalWord":  "sword",
+                                                  "word":  "sword",
+                                                  "phonetic":  "sɔː d",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 刀，剑",
+                                                  "meanings":  [
+                                                                   "刀，剑"
+                                                               ],
+                                                  "englishContext":  "Soldiers once charged with swords, spears and axes, while bows and arrows were deadly from a distance.",
+                                                  "chineseContext":  "古代与现代的作战方式虽有不同，却同样充满危险。士兵们曾手持剑（sword）、矛（spear）和斧（ax）冲锋，弓箭（bow and arrow）在远处致命；如今，火药（gunpowder）驱动的武器更具杀伤力，部署（deploy）装备精良的军队能快速发起攻击（attack）。无论何时，头盔（helmet）与盾牌（shield）都是保护士兵的重要装备（equip），能在一定程度上偏转（deflect）攻击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-018-spear",
+                                                  "canonicalWord":  "spear",
+                                                  "word":  "spear",
+                                                  "phonetic":  "spɪə(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 矛，标枪",
+                                                  "meanings":  [
+                                                                   "矛，标枪"
+                                                               ],
+                                                  "englishContext":  "Soldiers once charged with swords, spears and axes, while bows and arrows were deadly from a distance.",
+                                                  "chineseContext":  "古代与现代的作战方式虽有不同，却同样充满危险。士兵们曾手持剑（sword）、矛（spear）和斧（ax）冲锋，弓箭（bow and arrow）在远处致命；如今，火药（gunpowder）驱动的武器更具杀伤力，部署（deploy）装备精良的军队能快速发起攻击（attack）。无论何时，头盔（helmet）与盾牌（shield）都是保护士兵的重要装备（equip），能在一定程度上偏转（deflect）攻击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-019-ax",
+                                                  "canonicalWord":  "ax",
+                                                  "word":  "ax",
+                                                  "phonetic":  "æks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 斧子",
+                                                  "meanings":  [
+                                                                   "斧子"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "古代与现代的作战方式虽有不同，却同样充满危险。士兵们曾手持剑（sword）、矛（spear）和斧（ax）冲锋，弓箭（bow and arrow）在远处致命；如今，火药（gunpowder）驱动的武器更具杀伤力，部署（deploy）装备精良的军队能快速发起攻击（attack）。无论何时，头盔（helmet）与盾牌（shield）都是保护士兵的重要装备（equip），能在一定程度上偏转（deflect）攻击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-020-bow",
+                                                  "canonicalWord":  "bow",
+                                                  "word":  "bow",
+                                                  "phonetic":  "bəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 弓",
+                                                  "meanings":  [
+                                                                   "弓"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "古代与现代的作战方式虽有不同，却同样充满危险。士兵们曾手持剑（sword）、矛（spear）和斧（ax）冲锋，弓箭（bow and arrow）在远处致命；如今，火药（gunpowder）驱动的武器更具杀伤力，部署（deploy）装备精良的军队能快速发起攻击（attack）。无论何时，头盔（helmet）与盾牌（shield）都是保护士兵的重要装备（equip），能在一定程度上偏转（deflect）攻击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-021-arrow",
+                                                  "canonicalWord":  "arrow",
+                                                  "word":  "arrow",
+                                                  "phonetic":  "ˈærəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 箭",
+                                                  "meanings":  [
+                                                                   "箭"
+                                                               ],
+                                                  "englishContext":  "Soldiers once charged with swords, spears and axes, while bows and arrows were deadly from a distance.",
+                                                  "chineseContext":  "古代与现代的作战方式虽有不同，却同样充满危险。士兵们曾手持剑（sword）、矛（spear）和斧（ax）冲锋，弓箭（bow and arrow）在远处致命；如今，火药（gunpowder）驱动的武器更具杀伤力，部署（deploy）装备精良的军队能快速发起攻击（attack）。无论何时，头盔（helmet）与盾牌（shield）都是保护士兵的重要装备（equip），能在一定程度上偏转（deflect）攻击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-022-helmet",
+                                                  "canonicalWord":  "helmet",
+                                                  "word":  "helmet",
+                                                  "phonetic":  "ˈhelmɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 头盔，防护帽",
+                                                  "meanings":  [
+                                                                   "头盔，防护帽"
+                                                               ],
+                                                  "englishContext":  "At any time, helmets and shields are important equipment to protect soldiers, which can deflect attacks to a certain extent.",
+                                                  "chineseContext":  "古代与现代的作战方式虽有不同，却同样充满危险。士兵们曾手持剑（sword）、矛（spear）和斧（ax）冲锋，弓箭（bow and arrow）在远处致命；如今，火药（gunpowder）驱动的武器更具杀伤力，部署（deploy）装备精良的军队能快速发起攻击（attack）。无论何时，头盔（helmet）与盾牌（shield）都是保护士兵的重要装备（equip），能在一定程度上偏转（deflect）攻击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-023-shield",
+                                                  "canonicalWord":  "shield",
+                                                  "word":  "shield",
+                                                  "phonetic":  "ʃiː ld",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 盾，保护",
+                                                  "meanings":  [
+                                                                   "盾，保护"
+                                                               ],
+                                                  "englishContext":  "At any time, helmets and shields are important equipment to protect soldiers, which can deflect attacks to a certain extent.",
+                                                  "chineseContext":  "古代与现代的作战方式虽有不同，却同样充满危险。士兵们曾手持剑（sword）、矛（spear）和斧（ax）冲锋，弓箭（bow and arrow）在远处致命；如今，火药（gunpowder）驱动的武器更具杀伤力，部署（deploy）装备精良的军队能快速发起攻击（attack）。无论何时，头盔（helmet）与盾牌（shield）都是保护士兵的重要装备（equip），能在一定程度上偏转（deflect）攻击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-024-equip",
+                                                  "canonicalWord":  "equip",
+                                                  "word":  "equip",
+                                                  "phonetic":  "ɪˈkwɪp",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 配备，装备",
+                                                  "meanings":  [
+                                                                   "配备，装备"
+                                                               ],
+                                                  "englishContext":  "Today, weapons driven by gunpowder are more lethal, and deploying well-equipped armies can launch attacks quickly.",
+                                                  "chineseContext":  "古代与现代的作战方式虽有不同，却同样充满危险。士兵们曾手持剑（sword）、矛（spear）和斧（ax）冲锋，弓箭（bow and arrow）在远处致命；如今，火药（gunpowder）驱动的武器更具杀伤力，部署（deploy）装备精良的军队能快速发起攻击（attack）。无论何时，头盔（helmet）与盾牌（shield）都是保护士兵的重要装备（equip），能在一定程度上偏转（deflect）攻击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-025-attack",
+                                                  "canonicalWord":  "attack",
+                                                  "word":  "attack",
+                                                  "phonetic":  "əˈtæk",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 攻击，进攻",
+                                                  "meanings":  [
+                                                                   "攻击，进攻"
+                                                               ],
+                                                  "englishContext":  "Today, weapons driven by gunpowder are more lethal, and deploying well-equipped armies can launch attacks quickly.",
+                                                  "chineseContext":  "古代与现代的作战方式虽有不同，却同样充满危险。士兵们曾手持剑（sword）、矛（spear）和斧（ax）冲锋，弓箭（bow and arrow）在远处致命；如今，火药（gunpowder）驱动的武器更具杀伤力，部署（deploy）装备精良的军队能快速发起攻击（attack）。无论何时，头盔（helmet）与盾牌（shield）都是保护士兵的重要装备（equip），能在一定程度上偏转（deflect）攻击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-026-strike",
+                                                  "canonicalWord":  "strike",
+                                                  "word":  "strike",
+                                                  "phonetic":  "straɪk",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 罢工，打击",
+                                                  "meanings":  [
+                                                                   "罢工，打击"
+                                                               ],
+                                                  "englishContext":  "Sometimes, a raid or strike may also escalate into large-scale confrontation, putting many people in a dilemma.",
+                                                  "chineseContext":  "冲突的起因复杂，利益争夺、领土入侵（invade）是常见诱因。当一方非法侵入（trespass）他人领地，或违背（violate）约定时，矛盾容易激化。有时，一场突袭（raid）或罢工（strike）也可能升级为大规模对抗，让许多人陷入困境（dilemma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-027-threat",
+                                                  "canonicalWord":  "threat",
+                                                  "word":  "threat",
+                                                  "phonetic":  "θret",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 威胁，恐吓",
+                                                  "meanings":  [
+                                                                   "威胁，恐吓"
+                                                               ],
+                                                  "englishContext":  "In the face of threats, defense and preparation are crucial.",
+                                                  "chineseContext":  "面对威胁（threat），防御与准备（prepare）至关重要。人们需学会保护自己，避免陷入危险；社会则应建立机制，化解冲突而非任其升级。毕竟，战争带来的除了破坏，还有饥荒 （famine）与流离失所，唯有和平才是长久之计。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-028-invade",
+                                                  "canonicalWord":  "invade",
+                                                  "word":  "invade",
+                                                  "phonetic":  "ɪnˈveɪd",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 入侵，侵略",
+                                                  "meanings":  [
+                                                                   "入侵，侵略"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "冲突的起因复杂，利益争夺、领土入侵（invade）是常见诱因。当一方非法侵入（trespass）他人领地，或违背（violate）约定时，矛盾容易激化。有时，一场突袭（raid）或罢工（strike）也可能升级为大规模对抗，让许多人陷入困境（dilemma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-029-trespass",
+                                                  "canonicalWord":  "trespass",
+                                                  "word":  "trespass",
+                                                  "phonetic":  "ˈtrespəs",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 非法侵入",
+                                                  "meanings":  [
+                                                                   "非法侵入"
+                                                               ],
+                                                  "englishContext":  "When one party illegally trespasses on others\u0027 territory or violates an agreement, contradictions can easily intensify.",
+                                                  "chineseContext":  "冲突的起因复杂，利益争夺、领土入侵（invade）是常见诱因。当一方非法侵入（trespass）他人领地，或违背（violate）约定时，矛盾容易激化。有时，一场突袭（raid）或罢工（strike）也可能升级为大规模对抗，让许多人陷入困境（dilemma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-030-violate",
+                                                  "canonicalWord":  "violate",
+                                                  "word":  "violate",
+                                                  "phonetic":  "ˈvaɪəleɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 违反，侵犯",
+                                                  "meanings":  [
+                                                                   "违反，侵犯"
+                                                               ],
+                                                  "englishContext":  "When one party illegally trespasses on others\u0027 territory or violates an agreement, contradictions can easily intensify.",
+                                                  "chineseContext":  "冲突的起因复杂，利益争夺、领土入侵（invade）是常见诱因。当一方非法侵入（trespass）他人领地，或违背（violate）约定时，矛盾容易激化。有时，一场突袭（raid）或罢工（strike）也可能升级为大规模对抗，让许多人陷入困境（dilemma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-031-dilemma",
+                                                  "canonicalWord":  "dilemma",
+                                                  "word":  "dilemma",
+                                                  "phonetic":  "dɪˈlemə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 进退两难的困境",
+                                                  "meanings":  [
+                                                                   "进退两难的困境"
+                                                               ],
+                                                  "englishContext":  "Sometimes, a raid or strike may also escalate into large-scale confrontation, putting many people in a dilemma.",
+                                                  "chineseContext":  "冲突的起因复杂，利益争夺、领土入侵（invade）是常见诱因。当一方非法侵入（trespass）他人领地，或违背（violate）约定时，矛盾容易激化。有时，一场突袭（raid）或罢工（strike）也可能升级为大规模对抗，让许多人陷入困境（dilemma）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-46-032-famine",
+                                                  "canonicalWord":  "famine",
+                                                  "word":  "famine",
+                                                  "phonetic":  "ˈfæmɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 饥荒",
+                                                  "meanings":  [
+                                                                   "饥荒"
+                                                               ],
+                                                  "englishContext":  "After all, war brings not only destruction but also famine and displacement.",
+                                                  "chineseContext":  "面对威胁（threat），防御与准备（prepare）至关重要。人们需学会保护自己，避免陷入危险；社会则应建立机制，化解冲突而非任其升级。毕竟，战争带来的除了破坏，还有饥荒 （famine）与流离失所，唯有和平才是长久之计。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-47",
+                           "originalDay":  47,
+                           "title":  "冲突与秩序",
+                           "category":  "战争",
+                           "chineseArticle":  [
+                                                  "社会中，矛盾与对抗时常出现。一些好斗（aggressive）的行为可能冒犯（offend）他人，甚至升级为攻击（assault），这时责备（blame）与指责（reproach）容易引发更多冲突。证据 （evidence）是判断是非的关键，没有依据的争辩只会加剧紧张（tension）。",
+                                                  "竞争（compete）是社会的常态。竞争者（rival）在比（contest）中争夺目标，合理的竞争能推动进步，但不择手段的争夺可能违背规则。比如，背叛（betray）同伴的叛徒（traitor）会遭到唾弃，而坚守原则的爱国者（patriot）总能赢得尊重。",
+                                                  "规则是秩序的基石。法律禁止（forbid）和阻止（prevent）伤害他人的行为，也限制（limit）权力的滥用。越过边界（boundary）的行为会受到约束，就像用缰绳（rein）控制方向，这不是压迫（oppress），而是保护多数人的利益。",
+                                                  "面对动荡（turbulent），人们会有不同反应。有人选择反抗（revolt）不公，有人通过抗议 （protest）表达诉求，也有人寻求安慰（comfort）。明智的策略（strategy）是缓和（mitigate）矛盾，而非激化对抗——偶尔（occasionally）的暂停（pause）与沟通，往往能化解危机。",
+                                                  "维护秩序需要共同努力。每个人都应克制冲动，用理性代替冲突，让社会在规则与包容中稳步前行。"
+                                              ],
+                           "englishArticle":  [
+                                                  "In society, contradictions and confrontations often arise. Some aggressive behaviors may offend others, and even escalate into assault. At such times, blame and reproach can easily trigger more conflicts. Evidence is the key to judging right and wrong; arguments without basis will only intensify tension.",
+                                                  "Competition is a normal part of society. Rivals strive for goals in contests. Reasonable competition can promote progress, but unscrupulous struggles may violate rules. For example, traitors who betray their companions will be despised, while patriots who stick to principles will always win respect.",
+                                                  "Rules are the cornerstone of order. Laws forbid and prevent behaviors that harm others, and also limit the abuse of power. Behaviors that cross boundaries will be restrained, just like using reins to control direction. This is not oppression, but protection of the interests of the majority.",
+                                                  "In the face of turbulence, people have different reactions. Some choose to revolt against injustice, some express their demands through protests, and others seek comfort. A wise strategy is to mitigate contradictions rather than intensify confrontations—an occasional pause and communication can often resolve crises.",
+                                                  "Maintaining order requires joint efforts. Everyone should restrain impulses and replace conflicts with rationality, so that society can move forward steadily in rules and tolerance."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-47-001-offend",
+                                                  "canonicalWord":  "offend",
+                                                  "word":  "offend",
+                                                  "phonetic":  "əˈfend",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 冒犯，犯罪",
+                                                  "meanings":  [
+                                                                   "冒犯，犯罪"
+                                                               ],
+                                                  "englishContext":  "Some aggressive behaviors may offend others, and even escalate into assault.",
+                                                  "chineseContext":  "社会中，矛盾与对抗时常出现。一些好斗（aggressive）的行为可能冒犯（offend）他人，甚至升级为攻击（assault），这时责备（blame）与指责（reproach）容易引发更多冲突。证据 （evidence）是判断是非的关键，没有依据的争辩只会加剧紧张（tension）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-002-aggressive",
+                                                  "canonicalWord":  "aggressive",
+                                                  "word":  "aggressive",
+                                                  "phonetic":  "əˈɡresɪv",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 侵略的，好斗的",
+                                                  "meanings":  [
+                                                                   "侵略的，好斗的"
+                                                               ],
+                                                  "englishContext":  "Some aggressive behaviors may offend others, and even escalate into assault.",
+                                                  "chineseContext":  "社会中，矛盾与对抗时常出现。一些好斗（aggressive）的行为可能冒犯（offend）他人，甚至升级为攻击（assault），这时责备（blame）与指责（reproach）容易引发更多冲突。证据 （evidence）是判断是非的关键，没有依据的争辩只会加剧紧张（tension）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-003-assault",
+                                                  "canonicalWord":  "assault",
+                                                  "word":  "assault",
+                                                  "phonetic":  "əˈsɔː lt",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 猛攻，袭击",
+                                                  "meanings":  [
+                                                                   "猛攻，袭击"
+                                                               ],
+                                                  "englishContext":  "Some aggressive behaviors may offend others, and even escalate into assault.",
+                                                  "chineseContext":  "社会中，矛盾与对抗时常出现。一些好斗（aggressive）的行为可能冒犯（offend）他人，甚至升级为攻击（assault），这时责备（blame）与指责（reproach）容易引发更多冲突。证据 （evidence）是判断是非的关键，没有依据的争辩只会加剧紧张（tension）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-004-blame",
+                                                  "canonicalWord":  "blame",
+                                                  "word":  "blame",
+                                                  "phonetic":  "bleɪm",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 责备，责任",
+                                                  "meanings":  [
+                                                                   "责备，责任"
+                                                               ],
+                                                  "englishContext":  "At such times, blame and reproach can easily trigger more conflicts.",
+                                                  "chineseContext":  "社会中，矛盾与对抗时常出现。一些好斗（aggressive）的行为可能冒犯（offend）他人，甚至升级为攻击（assault），这时责备（blame）与指责（reproach）容易引发更多冲突。证据 （evidence）是判断是非的关键，没有依据的争辩只会加剧紧张（tension）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-005-reproach",
+                                                  "canonicalWord":  "reproach",
+                                                  "word":  "reproach",
+                                                  "phonetic":  "rɪˈprəʊtʃ",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 责备，指责",
+                                                  "meanings":  [
+                                                                   "责备，指责"
+                                                               ],
+                                                  "englishContext":  "At such times, blame and reproach can easily trigger more conflicts.",
+                                                  "chineseContext":  "社会中，矛盾与对抗时常出现。一些好斗（aggressive）的行为可能冒犯（offend）他人，甚至升级为攻击（assault），这时责备（blame）与指责（reproach）容易引发更多冲突。证据 （evidence）是判断是非的关键，没有依据的争辩只会加剧紧张（tension）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-006-evidence",
+                                                  "canonicalWord":  "evidence",
+                                                  "word":  "evidence",
+                                                  "phonetic":  "ˈevɪdəns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 证据，根据",
+                                                  "meanings":  [
+                                                                   "证据，根据"
+                                                               ],
+                                                  "englishContext":  "Evidence is the key to judging right and wrong; arguments without basis will only intensify tension.",
+                                                  "chineseContext":  "社会中，矛盾与对抗时常出现。一些好斗（aggressive）的行为可能冒犯（offend）他人，甚至升级为攻击（assault），这时责备（blame）与指责（reproach）容易引发更多冲突。证据 （evidence）是判断是非的关键，没有依据的争辩只会加剧紧张（tension）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-007-contest",
+                                                  "canonicalWord":  "contest",
+                                                  "word":  "contest",
+                                                  "phonetic":  "ˈkɒntest",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 争取，竞争",
+                                                  "meanings":  [
+                                                                   "争取，竞争"
+                                                               ],
+                                                  "englishContext":  "Rivals strive for goals in contests.",
+                                                  "chineseContext":  "竞争（compete）是社会的常态。竞争者（rival）在比（contest）中争夺目标，合理的竞争能推动进步，但不择手段的争夺可能违背规则。比如，背叛（betray）同伴的叛徒（traitor）会遭到唾弃，而坚守原则的爱国者（patriot）总能赢得尊重。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-008-rival",
+                                                  "canonicalWord":  "rival",
+                                                  "word":  "rival",
+                                                  "phonetic":  "ˈraɪvl",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 竞争者；与……匹敌",
+                                                  "meanings":  [
+                                                                   "竞争者",
+                                                                   "与……匹敌"
+                                                               ],
+                                                  "englishContext":  "Rivals strive for goals in contests.",
+                                                  "chineseContext":  "竞争（compete）是社会的常态。竞争者（rival）在比（contest）中争夺目标，合理的竞争能推动进步，但不择手段的争夺可能违背规则。比如，背叛（betray）同伴的叛徒（traitor）会遭到唾弃，而坚守原则的爱国者（patriot）总能赢得尊重。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-009-competitor",
+                                                  "canonicalWord":  "competitor",
+                                                  "word":  "competitor",
+                                                  "phonetic":  "kəmˈpetɪtə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 竞争者，对手",
+                                                  "meanings":  [
+                                                                   "竞争者，对手"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-47-010-compete",
+                                                  "canonicalWord":  "compete",
+                                                  "word":  "compete",
+                                                  "phonetic":  "kəmˈpiː t",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 竞争，参加",
+                                                  "meanings":  [
+                                                                   "竞争，参加"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "竞争（compete）是社会的常态。竞争者（rival）在比（contest）中争夺目标，合理的竞争能推动进步，但不择手段的争夺可能违背规则。比如，背叛（betray）同伴的叛徒（traitor）会遭到唾弃，而坚守原则的爱国者（patriot）总能赢得尊重。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-011-betray",
+                                                  "canonicalWord":  "betray",
+                                                  "word":  "betray",
+                                                  "phonetic":  "bɪˈtreɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 背叛，出卖",
+                                                  "meanings":  [
+                                                                   "背叛，出卖"
+                                                               ],
+                                                  "englishContext":  "For example, traitors who betray their companions will be despised, while patriots who stick to principles will always win respect.",
+                                                  "chineseContext":  "竞争（compete）是社会的常态。竞争者（rival）在比（contest）中争夺目标，合理的竞争能推动进步，但不择手段的争夺可能违背规则。比如，背叛（betray）同伴的叛徒（traitor）会遭到唾弃，而坚守原则的爱国者（patriot）总能赢得尊重。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-012-traitor",
+                                                  "canonicalWord":  "traitor",
+                                                  "word":  "traitor",
+                                                  "phonetic":  "ˈtreɪtə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 叛徒，卖国贼",
+                                                  "meanings":  [
+                                                                   "叛徒，卖国贼"
+                                                               ],
+                                                  "englishContext":  "For example, traitors who betray their companions will be despised, while patriots who stick to principles will always win respect.",
+                                                  "chineseContext":  "竞争（compete）是社会的常态。竞争者（rival）在比（contest）中争夺目标，合理的竞争能推动进步，但不择手段的争夺可能违背规则。比如，背叛（betray）同伴的叛徒（traitor）会遭到唾弃，而坚守原则的爱国者（patriot）总能赢得尊重。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-013-patriot",
+                                                  "canonicalWord":  "patriot",
+                                                  "word":  "patriot",
+                                                  "phonetic":  "ˈpætriət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 爱国者",
+                                                  "meanings":  [
+                                                                   "爱国者"
+                                                               ],
+                                                  "englishContext":  "For example, traitors who betray their companions will be despised, while patriots who stick to principles will always win respect.",
+                                                  "chineseContext":  "竞争（compete）是社会的常态。竞争者（rival）在比（contest）中争夺目标，合理的竞争能推动进步，但不择手段的争夺可能违背规则。比如，背叛（betray）同伴的叛徒（traitor）会遭到唾弃，而坚守原则的爱国者（patriot）总能赢得尊重。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-014-forbid",
+                                                  "canonicalWord":  "forbid",
+                                                  "word":  "forbid",
+                                                  "phonetic":  "fəˈbɪd",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 禁止，阻止",
+                                                  "meanings":  [
+                                                                   "禁止，阻止"
+                                                               ],
+                                                  "englishContext":  "Laws forbid and prevent behaviors that harm others, and also limit the abuse of power.",
+                                                  "chineseContext":  "规则是秩序的基石。法律禁止（forbid）和阻止（prevent）伤害他人的行为，也限制（limit）权力的滥用。越过边界（boundary）的行为会受到约束，就像用缰绳（rein）控制方向，这不是压迫（oppress），而是保护多数人的利益。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-015-prohibit",
+                                                  "canonicalWord":  "prohibit",
+                                                  "word":  "prohibit",
+                                                  "phonetic":  "prəˈhɪbɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 禁止",
+                                                  "meanings":  [
+                                                                   "禁止"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-47-016-prevent",
+                                                  "canonicalWord":  "prevent",
+                                                  "word":  "prevent",
+                                                  "phonetic":  "prɪˈvent",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 预防，阻止",
+                                                  "meanings":  [
+                                                                   "预防，阻止"
+                                                               ],
+                                                  "englishContext":  "Laws forbid and prevent behaviors that harm others, and also limit the abuse of power.",
+                                                  "chineseContext":  "规则是秩序的基石。法律禁止（forbid）和阻止（prevent）伤害他人的行为，也限制（limit）权力的滥用。越过边界（boundary）的行为会受到约束，就像用缰绳（rein）控制方向，这不是压迫（oppress），而是保护多数人的利益。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-017-limit",
+                                                  "canonicalWord":  "limit",
+                                                  "word":  "limit",
+                                                  "phonetic":  "ˈlɪmɪt",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 限度；限制",
+                                                  "meanings":  [
+                                                                   "限度",
+                                                                   "限制"
+                                                               ],
+                                                  "englishContext":  "Laws forbid and prevent behaviors that harm others, and also limit the abuse of power.",
+                                                  "chineseContext":  "规则是秩序的基石。法律禁止（forbid）和阻止（prevent）伤害他人的行为，也限制（limit）权力的滥用。越过边界（boundary）的行为会受到约束，就像用缰绳（rein）控制方向，这不是压迫（oppress），而是保护多数人的利益。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-018-boundary",
+                                                  "canonicalWord":  "boundary",
+                                                  "word":  "boundary",
+                                                  "phonetic":  "ˈbaʊndri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 分界线，边界",
+                                                  "meanings":  [
+                                                                   "分界线，边界"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "规则是秩序的基石。法律禁止（forbid）和阻止（prevent）伤害他人的行为，也限制（limit）权力的滥用。越过边界（boundary）的行为会受到约束，就像用缰绳（rein）控制方向，这不是压迫（oppress），而是保护多数人的利益。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-019-rein",
+                                                  "canonicalWord":  "rein",
+                                                  "word":  "rein",
+                                                  "phonetic":  "reɪn",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 缰绳；管束",
+                                                  "meanings":  [
+                                                                   "缰绳",
+                                                                   "管束"
+                                                               ],
+                                                  "englishContext":  "Behaviors that cross boundaries will be restrained, just like using reins to control direction.",
+                                                  "chineseContext":  "规则是秩序的基石。法律禁止（forbid）和阻止（prevent）伤害他人的行为，也限制（limit）权力的滥用。越过边界（boundary）的行为会受到约束，就像用缰绳（rein）控制方向，这不是压迫（oppress），而是保护多数人的利益。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-020-oppress",
+                                                  "canonicalWord":  "oppress",
+                                                  "word":  "oppress",
+                                                  "phonetic":  "əˈpres",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 压迫，压制",
+                                                  "meanings":  [
+                                                                   "压迫，压制"
+                                                               ],
+                                                  "englishContext":  "This is not oppression, but protection of the interests of the majority.",
+                                                  "chineseContext":  "规则是秩序的基石。法律禁止（forbid）和阻止（prevent）伤害他人的行为，也限制（limit）权力的滥用。越过边界（boundary）的行为会受到约束，就像用缰绳（rein）控制方向，这不是压迫（oppress），而是保护多数人的利益。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-021-revolt",
+                                                  "canonicalWord":  "revolt",
+                                                  "word":  "revolt",
+                                                  "phonetic":  "rɪˈvəʊlt",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 叛乱，反抗",
+                                                  "meanings":  [
+                                                                   "叛乱，反抗"
+                                                               ],
+                                                  "englishContext":  "Some choose to revolt against injustice, some express their demands through protests, and others seek comfort.",
+                                                  "chineseContext":  "面对动荡（turbulent），人们会有不同反应。有人选择反抗（revolt）不公，有人通过抗议 （protest）表达诉求，也有人寻求安慰（comfort）。明智的策略（strategy）是缓和（mitigate）矛盾，而非激化对抗——偶尔（occasionally）的暂停（pause）与沟通，往往能化解危机。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-022-protest",
+                                                  "canonicalWord":  "protest",
+                                                  "word":  "protest",
+                                                  "phonetic":  "ˈprətest",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 抗议",
+                                                  "meanings":  [
+                                                                   "抗议"
+                                                               ],
+                                                  "englishContext":  "Some choose to revolt against injustice, some express their demands through protests, and others seek comfort.",
+                                                  "chineseContext":  "面对动荡（turbulent），人们会有不同反应。有人选择反抗（revolt）不公，有人通过抗议 （protest）表达诉求，也有人寻求安慰（comfort）。明智的策略（strategy）是缓和（mitigate）矛盾，而非激化对抗——偶尔（occasionally）的暂停（pause）与沟通，往往能化解危机。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-023-comfort",
+                                                  "canonicalWord":  "comfort",
+                                                  "word":  "comfort",
+                                                  "phonetic":  "ˈkʌmfət",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 安慰，舒适",
+                                                  "meanings":  [
+                                                                   "安慰，舒适"
+                                                               ],
+                                                  "englishContext":  "Some choose to revolt against injustice, some express their demands through protests, and others seek comfort.",
+                                                  "chineseContext":  "面对动荡（turbulent），人们会有不同反应。有人选择反抗（revolt）不公，有人通过抗议 （protest）表达诉求，也有人寻求安慰（comfort）。明智的策略（strategy）是缓和（mitigate）矛盾，而非激化对抗——偶尔（occasionally）的暂停（pause）与沟通，往往能化解危机。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-024-strategy",
+                                                  "canonicalWord":  "strategy",
+                                                  "word":  "strategy",
+                                                  "phonetic":  "ˈstrætədʒi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 策略，战略",
+                                                  "meanings":  [
+                                                                   "策略，战略"
+                                                               ],
+                                                  "englishContext":  "A wise strategy is to mitigate contradictions rather than intensify confrontations—an occasional pause and communication can often resolve crises.",
+                                                  "chineseContext":  "面对动荡（turbulent），人们会有不同反应。有人选择反抗（revolt）不公，有人通过抗议 （protest）表达诉求，也有人寻求安慰（comfort）。明智的策略（strategy）是缓和（mitigate）矛盾，而非激化对抗——偶尔（occasionally）的暂停（pause）与沟通，往往能化解危机。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-025-mitigate",
+                                                  "canonicalWord":  "mitigate",
+                                                  "word":  "mitigate",
+                                                  "phonetic":  "ˈmɪtɪɡeɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 减轻，缓和",
+                                                  "meanings":  [
+                                                                   "减轻，缓和"
+                                                               ],
+                                                  "englishContext":  "A wise strategy is to mitigate contradictions rather than intensify confrontations—an occasional pause and communication can often resolve crises.",
+                                                  "chineseContext":  "面对动荡（turbulent），人们会有不同反应。有人选择反抗（revolt）不公，有人通过抗议 （protest）表达诉求，也有人寻求安慰（comfort）。明智的策略（strategy）是缓和（mitigate）矛盾，而非激化对抗——偶尔（occasionally）的暂停（pause）与沟通，往往能化解危机。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-026-occasion",
+                                                  "canonicalWord":  "occasion",
+                                                  "word":  "occasion",
+                                                  "phonetic":  "əˈkeɪʒn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 场合，时机",
+                                                  "meanings":  [
+                                                                   "场合，时机"
+                                                               ],
+                                                  "englishContext":  "A wise strategy is to mitigate contradictions rather than intensify confrontations—an occasional pause and communication can often resolve crises.",
+                                                  "chineseContext":  "面对动荡（turbulent），人们会有不同反应。有人选择反抗（revolt）不公，有人通过抗议 （protest）表达诉求，也有人寻求安慰（comfort）。明智的策略（strategy）是缓和（mitigate）矛盾，而非激化对抗——偶尔（occasionally）的暂停（pause）与沟通，往往能化解危机。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-027-occasionally",
+                                                  "canonicalWord":  "occasionally",
+                                                  "word":  "occasionally",
+                                                  "phonetic":  "əˈkeɪʒnəli",
+                                                  "partOfSpeech":  "adv.",
+                                                  "definition":  "adv. 偶尔，时而",
+                                                  "meanings":  [
+                                                                   "偶尔，时而"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "面对动荡（turbulent），人们会有不同反应。有人选择反抗（revolt）不公，有人通过抗议 （protest）表达诉求，也有人寻求安慰（comfort）。明智的策略（strategy）是缓和（mitigate）矛盾，而非激化对抗——偶尔（occasionally）的暂停（pause）与沟通，往往能化解危机。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-028-pause",
+                                                  "canonicalWord":  "pause",
+                                                  "word":  "pause",
+                                                  "phonetic":  "pɔː z",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 暂停，停顿",
+                                                  "meanings":  [
+                                                                   "暂停，停顿"
+                                                               ],
+                                                  "englishContext":  "A wise strategy is to mitigate contradictions rather than intensify confrontations—an occasional pause and communication can often resolve crises.",
+                                                  "chineseContext":  "面对动荡（turbulent），人们会有不同反应。有人选择反抗（revolt）不公，有人通过抗议 （protest）表达诉求，也有人寻求安慰（comfort）。明智的策略（strategy）是缓和（mitigate）矛盾，而非激化对抗——偶尔（occasionally）的暂停（pause）与沟通，往往能化解危机。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-029-turbulent",
+                                                  "canonicalWord":  "turbulent",
+                                                  "word":  "turbulent",
+                                                  "phonetic":  "ˈtɜː bjələnt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 动荡的，混乱的",
+                                                  "meanings":  [
+                                                                   "动荡的，混乱的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "面对动荡（turbulent），人们会有不同反应。有人选择反抗（revolt）不公，有人通过抗议 （protest）表达诉求，也有人寻求安慰（comfort）。明智的策略（strategy）是缓和（mitigate）矛盾，而非激化对抗——偶尔（occasionally）的暂停（pause）与沟通，往往能化解危机。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-030-tension",
+                                                  "canonicalWord":  "tension",
+                                                  "word":  "tension",
+                                                  "phonetic":  "ˈtenʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 紧张，拉紧状态",
+                                                  "meanings":  [
+                                                                   "紧张，拉紧状态"
+                                                               ],
+                                                  "englishContext":  "Evidence is the key to judging right and wrong; arguments without basis will only intensify tension.",
+                                                  "chineseContext":  "社会中，矛盾与对抗时常出现。一些好斗（aggressive）的行为可能冒犯（offend）他人，甚至升级为攻击（assault），这时责备（blame）与指责（reproach）容易引发更多冲突。证据 （evidence）是判断是非的关键，没有依据的争辩只会加剧紧张（tension）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-47-031-oppose",
+                                                  "canonicalWord":  "oppose",
+                                                  "word":  "oppose",
+                                                  "phonetic":  "əˈpəʊz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 反对，抵制",
+                                                  "meanings":  [
+                                                                   "反对，抵制"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-47-032-force",
+                                                  "canonicalWord":  "force",
+                                                  "word":  "force",
+                                                  "phonetic":  "fɔː s",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 力量；强迫",
+                                                  "meanings":  [
+                                                                   "力量",
+                                                                   "强迫"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-48",
+                           "originalDay":  48,
+                           "title":  "冲突与生存",
+                           "category":  "战争",
+                           "chineseArticle":  [
+                                                  "世间的纷争与灾难，常以猝不及防的方式发生（occur）。凶猛（fierce）的冲突中，野蛮（savage）的攻击与鲁莽（reckless）的行为会造成大量伤亡（casualty），就像海上舰队（fleet）遭遇突袭，海军（naval）士兵在登陆（landing）时面临生死考验，每一件事（matter）都关乎存亡。",
+                                                  "邪恶（evil）的行为往往带来毁灭性后果。毒物（poison）的伤害（damage）、核武器（nuclear）的威胁，这些有害（harmful）的力量若被滥用，会将世界拖入地狱（hell）。施暴者或许会受到惩罚（punishment），但逝去的生命无法挽回，坟墓（grave）与葬礼（funeral）成为苦难的见证。",
+                                                  "面对危险，人们的选择各不相同。有人选择抵抗（resist）与防御（defend），用保护措施 （safeguard）守护家园；有人被迫撤退（retreat）或逃离（escape），在困境中挣扎求生。也有人选择牺牲（sacrifice），用生命换取他人的安全，这种勇气远超对死亡的恐惧。",
+                                                  "灾难后的重建同样艰难。废墟中，人们既要承受失去的痛苦，也要避免被误导（mislead）而陷入新的冲突。修复（damage）创伤、抚平伤痛，需要的不仅是力量，更是团结与希望 ——就像船只在风暴后重新起航，生活总要继续前行（proceed）。",
+                                                  "敬畏生命、远离暴力，才是人类避免重蹈覆辙的根本。唯有珍惜和平，才能让地狱般的苦难不再重现。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Disputes and disasters in the world often occur in unexpected ways. In fierce conflicts, savage attacks and reckless behaviors cause a large number of casualties—just like a fleet at sea encountering a surprise attack, where naval soldiers face life-or-death tests during landing. Every matter is about survival.",
+                                                  "Evil acts often bring destructive consequences. The damage from poison, the threat of nuclear weapons—if these harmful forces are abused, they will drag the world into hell. Perpetrators may receive punishment, but lost lives can never be recovered. Graves and funerals become witnesses to suffering.",
+                                                  "In the face of danger, people make different choices. Some choose to resist and defend, using safeguards to protect their homes; some are forced to retreat or escape, struggling to survive in difficulties. Others choose to sacrifice, exchanging their lives for the safety of others. This courage is far greater than the fear of death.",
+                                                  "Reconstruction after disasters is equally difficult. Among the ruins, people must not only bear the pain of loss but also avoid being misled into new conflicts. Repairing wounds and healing pains require not only strength but also unity and hope—just like a ship setting sail again after a storm, life must proceed.",
+                                                  "Revering life and staying away from violence is the fundamental way for humans to avoid repeating past mistakes. Only by cherishing peace can hellish sufferings never reappear."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-48-001-matter",
+                                                  "canonicalWord":  "matter",
+                                                  "word":  "matter",
+                                                  "phonetic":  "ˈmætə(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 事情；要紧",
+                                                  "meanings":  [
+                                                                   "事情",
+                                                                   "要紧"
+                                                               ],
+                                                  "englishContext":  "Every matter is about survival.",
+                                                  "chineseContext":  "世间的纷争与灾难，常以猝不及防的方式发生（occur）。凶猛（fierce）的冲突中，野蛮（savage）的攻击与鲁莽（reckless）的行为会造成大量伤亡（casualty），就像海上舰队（fleet）遭遇突袭，海军（naval）士兵在登陆（landing）时面临生死考验，每一件事（matter）都关乎存亡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-002-occur",
+                                                  "canonicalWord":  "occur",
+                                                  "word":  "occur",
+                                                  "phonetic":  "əˈkɜː (r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 发生，出现",
+                                                  "meanings":  [
+                                                                   "发生，出现"
+                                                               ],
+                                                  "englishContext":  "Disputes and disasters in the world often occur in unexpected ways.",
+                                                  "chineseContext":  "世间的纷争与灾难，常以猝不及防的方式发生（occur）。凶猛（fierce）的冲突中，野蛮（savage）的攻击与鲁莽（reckless）的行为会造成大量伤亡（casualty），就像海上舰队（fleet）遭遇突袭，海军（naval）士兵在登陆（landing）时面临生死考验，每一件事（matter）都关乎存亡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-003-savage",
+                                                  "canonicalWord":  "savage",
+                                                  "word":  "savage",
+                                                  "phonetic":  "ˈsævɪdʒ",
+                                                  "partOfSpeech":  "adj/n/v.",
+                                                  "definition":  "adj/n/v. 野蛮的；野蛮人；凶狠攻击",
+                                                  "meanings":  [
+                                                                   "野蛮的",
+                                                                   "野蛮人",
+                                                                   "凶狠攻击"
+                                                               ],
+                                                  "englishContext":  "In fierce conflicts, savage attacks and reckless behaviors cause a large number of casualties—just like a fleet at sea encountering a surprise attack, where naval soldiers face life-or-death tests during landing.",
+                                                  "chineseContext":  "世间的纷争与灾难，常以猝不及防的方式发生（occur）。凶猛（fierce）的冲突中，野蛮（savage）的攻击与鲁莽（reckless）的行为会造成大量伤亡（casualty），就像海上舰队（fleet）遭遇突袭，海军（naval）士兵在登陆（landing）时面临生死考验，每一件事（matter）都关乎存亡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-004-reckless",
+                                                  "canonicalWord":  "reckless",
+                                                  "word":  "reckless",
+                                                  "phonetic":  "ˈrekləs",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 鲁莽的，不计后果的",
+                                                  "meanings":  [
+                                                                   "鲁莽的，不计后果的"
+                                                               ],
+                                                  "englishContext":  "In fierce conflicts, savage attacks and reckless behaviors cause a large number of casualties—just like a fleet at sea encountering a surprise attack, where naval soldiers face life-or-death tests during landing.",
+                                                  "chineseContext":  "世间的纷争与灾难，常以猝不及防的方式发生（occur）。凶猛（fierce）的冲突中，野蛮（savage）的攻击与鲁莽（reckless）的行为会造成大量伤亡（casualty），就像海上舰队（fleet）遭遇突袭，海军（naval）士兵在登陆（landing）时面临生死考验，每一件事（matter）都关乎存亡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-005-fierce",
+                                                  "canonicalWord":  "fierce",
+                                                  "word":  "fierce",
+                                                  "phonetic":  "fɪəs",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 凶猛的，猛烈的",
+                                                  "meanings":  [
+                                                                   "凶猛的，猛烈的"
+                                                               ],
+                                                  "englishContext":  "In fierce conflicts, savage attacks and reckless behaviors cause a large number of casualties—just like a fleet at sea encountering a surprise attack, where naval soldiers face life-or-death tests during landing.",
+                                                  "chineseContext":  "世间的纷争与灾难，常以猝不及防的方式发生（occur）。凶猛（fierce）的冲突中，野蛮（savage）的攻击与鲁莽（reckless）的行为会造成大量伤亡（casualty），就像海上舰队（fleet）遭遇突袭，海军（naval）士兵在登陆（landing）时面临生死考验，每一件事（matter）都关乎存亡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-006-evil",
+                                                  "canonicalWord":  "evil",
+                                                  "word":  "evil",
+                                                  "phonetic":  "ˈiː vl",
+                                                  "partOfSpeech":  "adj/n.",
+                                                  "definition":  "adj/n. 邪恶的；祸害",
+                                                  "meanings":  [
+                                                                   "邪恶的",
+                                                                   "祸害"
+                                                               ],
+                                                  "englishContext":  "Evil acts often bring destructive consequences.",
+                                                  "chineseContext":  "邪恶（evil）的行为往往带来毁灭性后果。毒物（poison）的伤害（damage）、核武器（nuclear）的威胁，这些有害（harmful）的力量若被滥用，会将世界拖入地狱（hell）。施暴者或许会受到惩罚（punishment），但逝去的生命无法挽回，坟墓（grave）与葬礼（funeral）成为苦难的见证。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-007-punishment",
+                                                  "canonicalWord":  "punishment",
+                                                  "word":  "punishment",
+                                                  "phonetic":  "ˈpʌnɪʃmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 惩罚，处罚",
+                                                  "meanings":  [
+                                                                   "惩罚，处罚"
+                                                               ],
+                                                  "englishContext":  "Perpetrators may receive punishment, but lost lives can never be recovered.",
+                                                  "chineseContext":  "邪恶（evil）的行为往往带来毁灭性后果。毒物（poison）的伤害（damage）、核武器（nuclear）的威胁，这些有害（harmful）的力量若被滥用，会将世界拖入地狱（hell）。施暴者或许会受到惩罚（punishment），但逝去的生命无法挽回，坟墓（grave）与葬礼（funeral）成为苦难的见证。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-008-sacrifice",
+                                                  "canonicalWord":  "sacrifice",
+                                                  "word":  "sacrifice",
+                                                  "phonetic":  "ˈsækrɪfaɪs",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 牺牲；献祭",
+                                                  "meanings":  [
+                                                                   "牺牲",
+                                                                   "献祭"
+                                                               ],
+                                                  "englishContext":  "Others choose to sacrifice, exchanging their lives for the safety of others.",
+                                                  "chineseContext":  "面对危险，人们的选择各不相同。有人选择抵抗（resist）与防御（defend），用保护措施 （safeguard）守护家园；有人被迫撤退（retreat）或逃离（escape），在困境中挣扎求生。也有人选择牺牲（sacrifice），用生命换取他人的安全，这种勇气远超对死亡的恐惧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-009-casualty",
+                                                  "canonicalWord":  "casualty",
+                                                  "word":  "casualty",
+                                                  "phonetic":  "ˈkæʒuəlti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 伤亡人员",
+                                                  "meanings":  [
+                                                                   "伤亡人员"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "世间的纷争与灾难，常以猝不及防的方式发生（occur）。凶猛（fierce）的冲突中，野蛮（savage）的攻击与鲁莽（reckless）的行为会造成大量伤亡（casualty），就像海上舰队（fleet）遭遇突袭，海军（naval）士兵在登陆（landing）时面临生死考验，每一件事（matter）都关乎存亡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-010-bury",
+                                                  "canonicalWord":  "bury",
+                                                  "word":  "bury",
+                                                  "phonetic":  "ˈberi",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 埋藏，安葬",
+                                                  "meanings":  [
+                                                                   "埋藏，安葬"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-48-011-funeral",
+                                                  "canonicalWord":  "funeral",
+                                                  "word":  "funeral",
+                                                  "phonetic":  "ˈfjuː nərəl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 葬礼",
+                                                  "meanings":  [
+                                                                   "葬礼"
+                                                               ],
+                                                  "englishContext":  "Graves and funerals become witnesses to suffering.",
+                                                  "chineseContext":  "邪恶（evil）的行为往往带来毁灭性后果。毒物（poison）的伤害（damage）、核武器（nuclear）的威胁，这些有害（harmful）的力量若被滥用，会将世界拖入地狱（hell）。施暴者或许会受到惩罚（punishment），但逝去的生命无法挽回，坟墓（grave）与葬礼（funeral）成为苦难的见证。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-012-grave",
+                                                  "canonicalWord":  "grave",
+                                                  "word":  "grave",
+                                                  "phonetic":  "ɡreɪv",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 坟墓；庄重的",
+                                                  "meanings":  [
+                                                                   "坟墓",
+                                                                   "庄重的"
+                                                               ],
+                                                  "englishContext":  "Graves and funerals become witnesses to suffering.",
+                                                  "chineseContext":  "邪恶（evil）的行为往往带来毁灭性后果。毒物（poison）的伤害（damage）、核武器（nuclear）的威胁，这些有害（harmful）的力量若被滥用，会将世界拖入地狱（hell）。施暴者或许会受到惩罚（punishment），但逝去的生命无法挽回，坟墓（grave）与葬礼（funeral）成为苦难的见证。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-013-hell",
+                                                  "canonicalWord":  "hell",
+                                                  "word":  "hell",
+                                                  "phonetic":  "hel",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 地狱，苦境",
+                                                  "meanings":  [
+                                                                   "地狱，苦境"
+                                                               ],
+                                                  "englishContext":  "The damage from poison, the threat of nuclear weapons—if these harmful forces are abused, they will drag the world into hell.",
+                                                  "chineseContext":  "邪恶（evil）的行为往往带来毁灭性后果。毒物（poison）的伤害（damage）、核武器（nuclear）的威胁，这些有害（harmful）的力量若被滥用，会将世界拖入地狱（hell）。施暴者或许会受到惩罚（punishment），但逝去的生命无法挽回，坟墓（grave）与葬礼（funeral）成为苦难的见证。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-014-maritime",
+                                                  "canonicalWord":  "maritime",
+                                                  "word":  "maritime",
+                                                  "phonetic":  "ˈmærɪtaɪm",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 海的，海事的",
+                                                  "meanings":  [
+                                                                   "海的，海事的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-48-015-naval",
+                                                  "canonicalWord":  "naval",
+                                                  "word":  "naval",
+                                                  "phonetic":  "ˈneɪvl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 海军的",
+                                                  "meanings":  [
+                                                                   "海军的"
+                                                               ],
+                                                  "englishContext":  "In fierce conflicts, savage attacks and reckless behaviors cause a large number of casualties—just like a fleet at sea encountering a surprise attack, where naval soldiers face life-or-death tests during landing.",
+                                                  "chineseContext":  "世间的纷争与灾难，常以猝不及防的方式发生（occur）。凶猛（fierce）的冲突中，野蛮（savage）的攻击与鲁莽（reckless）的行为会造成大量伤亡（casualty），就像海上舰队（fleet）遭遇突袭，海军（naval）士兵在登陆（landing）时面临生死考验，每一件事（matter）都关乎存亡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-016-fleet",
+                                                  "canonicalWord":  "fleet",
+                                                  "word":  "fleet",
+                                                  "phonetic":  "fliː t",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 舰队，船队",
+                                                  "meanings":  [
+                                                                   "舰队，船队"
+                                                               ],
+                                                  "englishContext":  "In fierce conflicts, savage attacks and reckless behaviors cause a large number of casualties—just like a fleet at sea encountering a surprise attack, where naval soldiers face life-or-death tests during landing.",
+                                                  "chineseContext":  "世间的纷争与灾难，常以猝不及防的方式发生（occur）。凶猛（fierce）的冲突中，野蛮（savage）的攻击与鲁莽（reckless）的行为会造成大量伤亡（casualty），就像海上舰队（fleet）遭遇突袭，海军（naval）士兵在登陆（landing）时面临生死考验，每一件事（matter）都关乎存亡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-017-troop",
+                                                  "canonicalWord":  "troop",
+                                                  "word":  "troop",
+                                                  "phonetic":  "truː p",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 一群，军队；结队前行",
+                                                  "meanings":  [
+                                                                   "一群，军队",
+                                                                   "结队前行"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-48-018-landing",
+                                                  "canonicalWord":  "landing",
+                                                  "word":  "landing",
+                                                  "phonetic":  "ˈlændɪŋ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 着陆，登陆",
+                                                  "meanings":  [
+                                                                   "着陆，登陆"
+                                                               ],
+                                                  "englishContext":  "In fierce conflicts, savage attacks and reckless behaviors cause a large number of casualties—just like a fleet at sea encountering a surprise attack, where naval soldiers face life-or-death tests during landing.",
+                                                  "chineseContext":  "世间的纷争与灾难，常以猝不及防的方式发生（occur）。凶猛（fierce）的冲突中，野蛮（savage）的攻击与鲁莽（reckless）的行为会造成大量伤亡（casualty），就像海上舰队（fleet）遭遇突袭，海军（naval）士兵在登陆（landing）时面临生死考验，每一件事（matter）都关乎存亡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-019-nuclear",
+                                                  "canonicalWord":  "nuclear",
+                                                  "word":  "nuclear",
+                                                  "phonetic":  "ˈnjuː kliə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 原子核的，核能的",
+                                                  "meanings":  [
+                                                                   "原子核的，核能的"
+                                                               ],
+                                                  "englishContext":  "The damage from poison, the threat of nuclear weapons—if these harmful forces are abused, they will drag the world into hell.",
+                                                  "chineseContext":  "邪恶（evil）的行为往往带来毁灭性后果。毒物（poison）的伤害（damage）、核武器（nuclear）的威胁，这些有害（harmful）的力量若被滥用，会将世界拖入地狱（hell）。施暴者或许会受到惩罚（punishment），但逝去的生命无法挽回，坟墓（grave）与葬礼（funeral）成为苦难的见证。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-020-poison",
+                                                  "canonicalWord":  "poison",
+                                                  "word":  "poison",
+                                                  "phonetic":  "ˈpɔɪzn",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 毒物；毒害",
+                                                  "meanings":  [
+                                                                   "毒物",
+                                                                   "毒害"
+                                                               ],
+                                                  "englishContext":  "The damage from poison, the threat of nuclear weapons—if these harmful forces are abused, they will drag the world into hell.",
+                                                  "chineseContext":  "邪恶（evil）的行为往往带来毁灭性后果。毒物（poison）的伤害（damage）、核武器（nuclear）的威胁，这些有害（harmful）的力量若被滥用，会将世界拖入地狱（hell）。施暴者或许会受到惩罚（punishment），但逝去的生命无法挽回，坟墓（grave）与葬礼（funeral）成为苦难的见证。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-021-devastate",
+                                                  "canonicalWord":  "devastate",
+                                                  "word":  "devastate",
+                                                  "phonetic":  "ˈdevəsteɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 摧毁",
+                                                  "meanings":  [
+                                                                   "摧毁"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-48-022-risk",
+                                                  "canonicalWord":  "risk",
+                                                  "word":  "risk",
+                                                  "phonetic":  "rɪsk",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 危险；冒……风险",
+                                                  "meanings":  [
+                                                                   "危险",
+                                                                   "冒……风险"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-48-023-peril",
+                                                  "canonicalWord":  "peril",
+                                                  "word":  "peril",
+                                                  "phonetic":  "ˈperəl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 重大危险，险情",
+                                                  "meanings":  [
+                                                                   "重大危险，险情"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-48-024-catastrophe",
+                                                  "canonicalWord":  "catastrophe",
+                                                  "word":  "catastrophe",
+                                                  "phonetic":  "kəˈtæstrəfi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 重大灾难，大祸",
+                                                  "meanings":  [
+                                                                   "重大灾难，大祸"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-48-025-damage",
+                                                  "canonicalWord":  "damage",
+                                                  "word":  "damage",
+                                                  "phonetic":  "ˈdæmɪdʒ",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 损害，伤害",
+                                                  "meanings":  [
+                                                                   "损害，伤害"
+                                                               ],
+                                                  "englishContext":  "The damage from poison, the threat of nuclear weapons—if these harmful forces are abused, they will drag the world into hell.",
+                                                  "chineseContext":  "邪恶（evil）的行为往往带来毁灭性后果。毒物（poison）的伤害（damage）、核武器（nuclear）的威胁，这些有害（harmful）的力量若被滥用，会将世界拖入地狱（hell）。施暴者或许会受到惩罚（punishment），但逝去的生命无法挽回，坟墓（grave）与葬礼（funeral）成为苦难的见证。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-026-harmful",
+                                                  "canonicalWord":  "harmful",
+                                                  "word":  "harmful",
+                                                  "phonetic":  "ˈhɑː mfl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 有害的",
+                                                  "meanings":  [
+                                                                   "有害的"
+                                                               ],
+                                                  "englishContext":  "The damage from poison, the threat of nuclear weapons—if these harmful forces are abused, they will drag the world into hell.",
+                                                  "chineseContext":  "邪恶（evil）的行为往往带来毁灭性后果。毒物（poison）的伤害（damage）、核武器（nuclear）的威胁，这些有害（harmful）的力量若被滥用，会将世界拖入地狱（hell）。施暴者或许会受到惩罚（punishment），但逝去的生命无法挽回，坟墓（grave）与葬礼（funeral）成为苦难的见证。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-027-mislead",
+                                                  "canonicalWord":  "mislead",
+                                                  "word":  "mislead",
+                                                  "phonetic":  "ˌmɪsˈliː d",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 误导，欺骗",
+                                                  "meanings":  [
+                                                                   "误导，欺骗"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "灾难后的重建同样艰难。废墟中，人们既要承受失去的痛苦，也要避免被误导（mislead）而陷入新的冲突。修复（damage）创伤、抚平伤痛，需要的不仅是力量，更是团结与希望 ——就像船只在风暴后重新起航，生活总要继续前行（proceed）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-028-proceed",
+                                                  "canonicalWord":  "proceed",
+                                                  "word":  "proceed",
+                                                  "phonetic":  "prəˈsiː d",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 继续进行，行进",
+                                                  "meanings":  [
+                                                                   "继续进行，行进"
+                                                               ],
+                                                  "englishContext":  "Repairing wounds and healing pains require not only strength but also unity and hope—just like a ship setting sail again after a storm, life must proceed.",
+                                                  "chineseContext":  "灾难后的重建同样艰难。废墟中，人们既要承受失去的痛苦，也要避免被误导（mislead）而陷入新的冲突。修复（damage）创伤、抚平伤痛，需要的不仅是力量，更是团结与希望 ——就像船只在风暴后重新起航，生活总要继续前行（proceed）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-029-retreat",
+                                                  "canonicalWord":  "retreat",
+                                                  "word":  "retreat",
+                                                  "phonetic":  "rɪˈtriː t",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 撤退，退避",
+                                                  "meanings":  [
+                                                                   "撤退，退避"
+                                                               ],
+                                                  "englishContext":  "Some choose to resist and defend, using safeguards to protect their homes; some are forced to retreat or escape, struggling to survive in difficulties.",
+                                                  "chineseContext":  "面对危险，人们的选择各不相同。有人选择抵抗（resist）与防御（defend），用保护措施 （safeguard）守护家园；有人被迫撤退（retreat）或逃离（escape），在困境中挣扎求生。也有人选择牺牲（sacrifice），用生命换取他人的安全，这种勇气远超对死亡的恐惧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-030-escape",
+                                                  "canonicalWord":  "escape",
+                                                  "word":  "escape",
+                                                  "phonetic":  "ɪˈskeɪp",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 逃跑，逃脱",
+                                                  "meanings":  [
+                                                                   "逃跑，逃脱"
+                                                               ],
+                                                  "englishContext":  "Some choose to resist and defend, using safeguards to protect their homes; some are forced to retreat or escape, struggling to survive in difficulties.",
+                                                  "chineseContext":  "面对危险，人们的选择各不相同。有人选择抵抗（resist）与防御（defend），用保护措施 （safeguard）守护家园；有人被迫撤退（retreat）或逃离（escape），在困境中挣扎求生。也有人选择牺牲（sacrifice），用生命换取他人的安全，这种勇气远超对死亡的恐惧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-031-defend",
+                                                  "canonicalWord":  "defend",
+                                                  "word":  "defend",
+                                                  "phonetic":  "dɪˈfend",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 防御，保护",
+                                                  "meanings":  [
+                                                                   "防御，保护"
+                                                               ],
+                                                  "englishContext":  "Some choose to resist and defend, using safeguards to protect their homes; some are forced to retreat or escape, struggling to survive in difficulties.",
+                                                  "chineseContext":  "面对危险，人们的选择各不相同。有人选择抵抗（resist）与防御（defend），用保护措施 （safeguard）守护家园；有人被迫撤退（retreat）或逃离（escape），在困境中挣扎求生。也有人选择牺牲（sacrifice），用生命换取他人的安全，这种勇气远超对死亡的恐惧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-48-032-resist",
+                                                  "canonicalWord":  "resist",
+                                                  "word":  "resist",
+                                                  "phonetic":  "rɪˈzɪst",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 抵御，忍住",
+                                                  "meanings":  [
+                                                                   "抵御，忍住"
+                                                               ],
+                                                  "englishContext":  "Some choose to resist and defend, using safeguards to protect their homes; some are forced to retreat or escape, struggling to survive in difficulties.",
+                                                  "chineseContext":  "面对危险，人们的选择各不相同。有人选择抵抗（resist）与防御（defend），用保护措施 （safeguard）守护家园；有人被迫撤退（retreat）或逃离（escape），在困境中挣扎求生。也有人选择牺牲（sacrifice），用生命换取他人的安全，这种勇气远超对死亡的恐惧。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

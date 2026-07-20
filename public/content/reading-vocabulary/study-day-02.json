@@ -1,0 +1,1472 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  2,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-04",
+                           "originalDay":  4,
+                           "title":  "自然循环",
+                           "category":  "地理",
+                           "chineseArticle":  [
+                                                  "地球的自然系统如同精密的网络，交织着地质运动与生态循环。地壳板块（plate）的缓慢移动，有时会引发地表裂缝（crack），岩石残骸（debris）随地质活动散落，形成独特的地貌。从壮丽（magnificent）的山脉到广袤的荒野（wilderness），自然的鬼斧神工从不缺乏戏剧性（dramatic）的呈现——日出（sunrise）时的金光洒满大地，日落（sunset）的晚霞（sunset glow）染红天际，日食（solar eclipse）与月食（lunar eclipse）则是天空的神秘演出，这些景象让日历（calendar）上的每一天都充满惊喜。",
+                                                  "水循环是自然的血脉：清晨的露水（dew）凝结在草叶，泉水（spring）从岩缝中涌出，汇成溪流，最终坠入瀑布（waterfall），水花飞溅如喷泉（fountain）。水汽（vapour）在阳光下蒸发（evaporate），升入高空凝结（precipitate）成雨，雨水倾泻（pour）而下，或渗入土壤滋养肥沃（fertile）的田野，或汇入水库（reservoir）。多余的水分经排水（drain）系统流走，点滴（drip）回归自然，完成循环（circulate）。",
+                                                  "生态的平衡藏着微妙的对比：沙漠（desert）的贫瘠（barren）与农田的肥沃（fertile），源于土壤与气候的差异。人类曾因毁林（deforest）导致土地荒漠化（desertification），让肥沃之地沦为荒野；而合理施肥（fertilise）则能让土地重焕生机。阳光（sunshine）是万物生长的能量源，树荫（shade）与影子（shadow）为生命提供庇护，密集（dense）的植被与稀疏的荒漠，共同构成地球的多样面貌。",
+                                                  "自然的馈赠需要珍惜：从天然气（gas）到石油（petrol），这些资源并非无限；人造（artificial）与合成（synthetic）物虽便利，却不及自然（natural）的馈赠和谐。破坏自然（nature）会打破环境（environment）平衡，让周围（surrounding）的生态陷入困境。唯有尊重自然规律，才能让裂缝（crack）中的生机、循环中的活水、荒野中的壮美，永远成为地球的骄傲。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Earth\u0027s natural systems are like an intricate network, interweaving geological movements and ecological cycles. The slow movement of crustal plates can sometimes cause cracks in the Earth\u0027s surface, and rock debris scatters with geological activities, forming unique landforms. From magnificent mountain ranges to vast wildernesses, nature\u0027s extraordinary craftsmanship is never short of dramatic displays — the golden light of sunrise spreads across the land, the sunset glow tints the sky red at dusk, and solar eclipses and lunar eclipses are mysterious performances in the sky. These scenes make every day on the calendar full of surprises.",
+                                                  "The water cycle is the lifeblood of nature: early morning dew condenses on grass leaves, springs gush out from rock crevices, converge into streams, and finally plunge into waterfalls, with splashing water like fountains. Water vapour evaporates in the sunlight, rises high into the sky, and precipitates into rain. The rain pours down, either seeping into the soil to nourish fertile fields or flowing into reservoirs. Excess water is drained away through drainage systems, dripping back to nature to complete the circulation.",
+                                                  "The balance of ecology hides subtle contrasts: the barrenness of deserts and the fertility of farmlands stem from differences in soil and climate. Humans once caused desertification by deforesting, turning fertile land into wilderness; while reasonable fertilisation can revitalise the land. Sunshine is the energy source for all things to grow, shade and shadow provide shelter for life, and dense vegetation and sparse deserts together form the diverse features of the Earth.",
+                                                  "Nature\u0027s gifts need to be cherished: from natural gas to petrol, these resources are not unlimited; although artificial and synthetic substances are convenient, they are not as harmonious as natural gifts. Destroying nature will break the balance of the environment and put the surrounding ecology in trouble. Only by respecting the laws of nature can the vitality in cracks, the flowing water in cycles, and the grandeur in wilderness forever be the pride of the Earth."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-04-001-plate",
+                                                  "canonicalWord":  "plate",
+                                                  "word":  "plate",
+                                                  "phonetic":  "pleɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 地壳板块；盘",
+                                                  "meanings":  [
+                                                                   "地壳板块",
+                                                                   "盘"
+                                                               ],
+                                                  "englishContext":  "The slow movement of crustal plates can sometimes cause cracks in the Earth\u0027s surface, and rock debris scatters with geological activities, forming unique landforms.",
+                                                  "chineseContext":  "地球的自然系统如同精密的网络，交织着地质运动与生态循环。地壳板块（plate）的缓慢移动，有时会引发地表裂缝（crack），岩石残骸（debris）随地质活动散落，形成独特的地貌。从壮丽（magnificent）的山脉到广袤的荒野（wilderness），自然的鬼斧神工从不缺乏戏剧性（dramatic）的呈现——日出（sunrise）时的金光洒满大地，日落（sunset）的晚霞（sunset glow）染红天际，日食（solar eclipse）与月食（lunar eclipse）则是天空的神秘演出，这些景象让日历（calendar）上的每一天都充满惊喜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-002-crack",
+                                                  "canonicalWord":  "crack",
+                                                  "word":  "crack",
+                                                  "phonetic":  "kræk",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 破裂；裂缝",
+                                                  "meanings":  [
+                                                                   "破裂",
+                                                                   "裂缝"
+                                                               ],
+                                                  "englishContext":  "The slow movement of crustal plates can sometimes cause cracks in the Earth\u0027s surface, and rock debris scatters with geological activities, forming unique landforms.",
+                                                  "chineseContext":  "地球的自然系统如同精密的网络，交织着地质运动与生态循环。地壳板块（plate）的缓慢移动，有时会引发地表裂缝（crack），岩石残骸（debris）随地质活动散落，形成独特的地貌。从壮丽（magnificent）的山脉到广袤的荒野（wilderness），自然的鬼斧神工从不缺乏戏剧性（dramatic）的呈现——日出（sunrise）时的金光洒满大地，日落（sunset）的晚霞（sunset glow）染红天际，日食（solar eclipse）与月食（lunar eclipse）则是天空的神秘演出，这些景象让日历（calendar）上的每一天都充满惊喜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-003-debris",
+                                                  "canonicalWord":  "debris",
+                                                  "word":  "debris",
+                                                  "phonetic":  "ˈdebriː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 残骸",
+                                                  "meanings":  [
+                                                                   "残骸"
+                                                               ],
+                                                  "englishContext":  "The slow movement of crustal plates can sometimes cause cracks in the Earth\u0027s surface, and rock debris scatters with geological activities, forming unique landforms.",
+                                                  "chineseContext":  "地球的自然系统如同精密的网络，交织着地质运动与生态循环。地壳板块（plate）的缓慢移动，有时会引发地表裂缝（crack），岩石残骸（debris）随地质活动散落，形成独特的地貌。从壮丽（magnificent）的山脉到广袤的荒野（wilderness），自然的鬼斧神工从不缺乏戏剧性（dramatic）的呈现——日出（sunrise）时的金光洒满大地，日落（sunset）的晚霞（sunset glow）染红天际，日食（solar eclipse）与月食（lunar eclipse）则是天空的神秘演出，这些景象让日历（calendar）上的每一天都充满惊喜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-004-wilderness",
+                                                  "canonicalWord":  "wilderness",
+                                                  "word":  "wilderness",
+                                                  "phonetic":  "ˈwɪldənəs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 荒野",
+                                                  "meanings":  [
+                                                                   "荒野"
+                                                               ],
+                                                  "englishContext":  "Humans once caused desertification by deforesting, turning fertile land into wilderness; while reasonable fertilisation can revitalise the land.",
+                                                  "chineseContext":  "地球的自然系统如同精密的网络，交织着地质运动与生态循环。地壳板块（plate）的缓慢移动，有时会引发地表裂缝（crack），岩石残骸（debris）随地质活动散落，形成独特的地貌。从壮丽（magnificent）的山脉到广袤的荒野（wilderness），自然的鬼斧神工从不缺乏戏剧性（dramatic）的呈现——日出（sunrise）时的金光洒满大地，日落（sunset）的晚霞（sunset glow）染红天际，日食（solar eclipse）与月食（lunar eclipse）则是天空的神秘演出，这些景象让日历（calendar）上的每一天都充满惊喜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-005-dramatic",
+                                                  "canonicalWord":  "dramatic",
+                                                  "word":  "dramatic",
+                                                  "phonetic":  "drəˈmætɪk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 戏剧性的",
+                                                  "meanings":  [
+                                                                   "戏剧性的"
+                                                               ],
+                                                  "englishContext":  "From magnificent mountain ranges to vast wildernesses, nature\u0027s extraordinary craftsmanship is never short of dramatic displays — the golden light of sunrise spreads across the land, the sunset glow tints the sky red at dusk, and solar eclipses and lunar eclipses are mysterious performances in the sky.",
+                                                  "chineseContext":  "地球的自然系统如同精密的网络，交织着地质运动与生态循环。地壳板块（plate）的缓慢移动，有时会引发地表裂缝（crack），岩石残骸（debris）随地质活动散落，形成独特的地貌。从壮丽（magnificent）的山脉到广袤的荒野（wilderness），自然的鬼斧神工从不缺乏戏剧性（dramatic）的呈现——日出（sunrise）时的金光洒满大地，日落（sunset）的晚霞（sunset glow）染红天际，日食（solar eclipse）与月食（lunar eclipse）则是天空的神秘演出，这些景象让日历（calendar）上的每一天都充满惊喜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-006-sunrise",
+                                                  "canonicalWord":  "sunrise",
+                                                  "word":  "sunrise",
+                                                  "phonetic":  "ˈsʌnraɪz",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 日出",
+                                                  "meanings":  [
+                                                                   "日出"
+                                                               ],
+                                                  "englishContext":  "From magnificent mountain ranges to vast wildernesses, nature\u0027s extraordinary craftsmanship is never short of dramatic displays — the golden light of sunrise spreads across the land, the sunset glow tints the sky red at dusk, and solar eclipses and lunar eclipses are mysterious performances in the sky.",
+                                                  "chineseContext":  "地球的自然系统如同精密的网络，交织着地质运动与生态循环。地壳板块（plate）的缓慢移动，有时会引发地表裂缝（crack），岩石残骸（debris）随地质活动散落，形成独特的地貌。从壮丽（magnificent）的山脉到广袤的荒野（wilderness），自然的鬼斧神工从不缺乏戏剧性（dramatic）的呈现——日出（sunrise）时的金光洒满大地，日落（sunset）的晚霞（sunset glow）染红天际，日食（solar eclipse）与月食（lunar eclipse）则是天空的神秘演出，这些景象让日历（calendar）上的每一天都充满惊喜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-007-sunset",
+                                                  "canonicalWord":  "sunset",
+                                                  "word":  "sunset",
+                                                  "phonetic":  "ˈsʌnset",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 日落",
+                                                  "meanings":  [
+                                                                   "日落"
+                                                               ],
+                                                  "englishContext":  "From magnificent mountain ranges to vast wildernesses, nature\u0027s extraordinary craftsmanship is never short of dramatic displays — the golden light of sunrise spreads across the land, the sunset glow tints the sky red at dusk, and solar eclipses and lunar eclipses are mysterious performances in the sky.",
+                                                  "chineseContext":  "地球的自然系统如同精密的网络，交织着地质运动与生态循环。地壳板块（plate）的缓慢移动，有时会引发地表裂缝（crack），岩石残骸（debris）随地质活动散落，形成独特的地貌。从壮丽（magnificent）的山脉到广袤的荒野（wilderness），自然的鬼斧神工从不缺乏戏剧性（dramatic）的呈现——日出（sunrise）时的金光洒满大地，日落（sunset）的晚霞（sunset glow）染红天际，日食（solar eclipse）与月食（lunar eclipse）则是天空的神秘演出，这些景象让日历（calendar）上的每一天都充满惊喜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-008-eclipse",
+                                                  "canonicalWord":  "eclipse",
+                                                  "word":  "eclipse",
+                                                  "phonetic":  "ɪˈklɪps",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 日食； 月食（ solar eclipse 日食；lunar eclipse 月食）",
+                                                  "meanings":  [
+                                                                   "日食",
+                                                                   "月食（ solar eclipse 日食",
+                                                                   "lunar eclipse 月食）"
+                                                               ],
+                                                  "englishContext":  "From magnificent mountain ranges to vast wildernesses, nature\u0027s extraordinary craftsmanship is never short of dramatic displays — the golden light of sunrise spreads across the land, the sunset glow tints the sky red at dusk, and solar eclipses and lunar eclipses are mysterious performances in the sky.",
+                                                  "chineseContext":  "地球的自然系统如同精密的网络，交织着地质运动与生态循环。地壳板块（plate）的缓慢移动，有时会引发地表裂缝（crack），岩石残骸（debris）随地质活动散落，形成独特的地貌。从壮丽（magnificent）的山脉到广袤的荒野（wilderness），自然的鬼斧神工从不缺乏戏剧性（dramatic）的呈现——日出（sunrise）时的金光洒满大地，日落（sunset）的晚霞（sunset glow）染红天际，日食（solar eclipse）与月食（lunar eclipse）则是天空的神秘演出，这些景象让日历（calendar）上的每一天都充满惊喜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-009-calendar",
+                                                  "canonicalWord":  "calendar",
+                                                  "word":  "calendar",
+                                                  "phonetic":  "ˈkælɪndə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 历法；日历",
+                                                  "meanings":  [
+                                                                   "历法",
+                                                                   "日历"
+                                                               ],
+                                                  "englishContext":  "These scenes make every day on the calendar full of surprises.",
+                                                  "chineseContext":  "地球的自然系统如同精密的网络，交织着地质运动与生态循环。地壳板块（plate）的缓慢移动，有时会引发地表裂缝（crack），岩石残骸（debris）随地质活动散落，形成独特的地貌。从壮丽（magnificent）的山脉到广袤的荒野（wilderness），自然的鬼斧神工从不缺乏戏剧性（dramatic）的呈现——日出（sunrise）时的金光洒满大地，日落（sunset）的晚霞（sunset glow）染红天际，日食（solar eclipse）与月食（lunar eclipse）则是天空的神秘演出，这些景象让日历（calendar）上的每一天都充满惊喜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-010-solar",
+                                                  "canonicalWord":  "solar",
+                                                  "word":  "solar",
+                                                  "phonetic":  "ˈsəʊlə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 太阳的",
+                                                  "meanings":  [
+                                                                   "太阳的"
+                                                               ],
+                                                  "englishContext":  "From magnificent mountain ranges to vast wildernesses, nature\u0027s extraordinary craftsmanship is never short of dramatic displays — the golden light of sunrise spreads across the land, the sunset glow tints the sky red at dusk, and solar eclipses and lunar eclipses are mysterious performances in the sky.",
+                                                  "chineseContext":  "地球的自然系统如同精密的网络，交织着地质运动与生态循环。地壳板块（plate）的缓慢移动，有时会引发地表裂缝（crack），岩石残骸（debris）随地质活动散落，形成独特的地貌。从壮丽（magnificent）的山脉到广袤的荒野（wilderness），自然的鬼斧神工从不缺乏戏剧性（dramatic）的呈现——日出（sunrise）时的金光洒满大地，日落（sunset）的晚霞（sunset glow）染红天际，日食（solar eclipse）与月食（lunar eclipse）则是天空的神秘演出，这些景象让日历（calendar）上的每一天都充满惊喜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-011-lunar",
+                                                  "canonicalWord":  "lunar",
+                                                  "word":  "lunar",
+                                                  "phonetic":  "ˈluːnə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 月亮的",
+                                                  "meanings":  [
+                                                                   "月亮的"
+                                                               ],
+                                                  "englishContext":  "From magnificent mountain ranges to vast wildernesses, nature\u0027s extraordinary craftsmanship is never short of dramatic displays — the golden light of sunrise spreads across the land, the sunset glow tints the sky red at dusk, and solar eclipses and lunar eclipses are mysterious performances in the sky.",
+                                                  "chineseContext":  "地球的自然系统如同精密的网络，交织着地质运动与生态循环。地壳板块（plate）的缓慢移动，有时会引发地表裂缝（crack），岩石残骸（debris）随地质活动散落，形成独特的地貌。从壮丽（magnificent）的山脉到广袤的荒野（wilderness），自然的鬼斧神工从不缺乏戏剧性（dramatic）的呈现——日出（sunrise）时的金光洒满大地，日落（sunset）的晚霞（sunset glow）染红天际，日食（solar eclipse）与月食（lunar eclipse）则是天空的神秘演出，这些景象让日历（calendar）上的每一天都充满惊喜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-012-dew",
+                                                  "canonicalWord":  "dew",
+                                                  "word":  "dew",
+                                                  "phonetic":  "djuː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 露水",
+                                                  "meanings":  [
+                                                                   "露水"
+                                                               ],
+                                                  "englishContext":  "The water cycle is the lifeblood of nature: early morning dew condenses on grass leaves, springs gush out from rock crevices, converge into streams, and finally plunge into waterfalls, with splashing water like fountains.",
+                                                  "chineseContext":  "水循环是自然的血脉：清晨的露水（dew）凝结在草叶，泉水（spring）从岩缝中涌出，汇成溪流，最终坠入瀑布（waterfall），水花飞溅如喷泉（fountain）。水汽（vapour）在阳光下蒸发（evaporate），升入高空凝结（precipitate）成雨，雨水倾泻（pour）而下，或渗入土壤滋养肥沃（fertile）的田野，或汇入水库（reservoir）。多余的水分经排水（drain）系统流走，点滴（drip）回归自然，完成循环（circulate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-013-spring",
+                                                  "canonicalWord":  "spring",
+                                                  "word":  "spring",
+                                                  "phonetic":  "sprɪŋ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 泉水；春天",
+                                                  "meanings":  [
+                                                                   "泉水",
+                                                                   "春天"
+                                                               ],
+                                                  "englishContext":  "The water cycle is the lifeblood of nature: early morning dew condenses on grass leaves, springs gush out from rock crevices, converge into streams, and finally plunge into waterfalls, with splashing water like fountains.",
+                                                  "chineseContext":  "水循环是自然的血脉：清晨的露水（dew）凝结在草叶，泉水（spring）从岩缝中涌出，汇成溪流，最终坠入瀑布（waterfall），水花飞溅如喷泉（fountain）。水汽（vapour）在阳光下蒸发（evaporate），升入高空凝结（precipitate）成雨，雨水倾泻（pour）而下，或渗入土壤滋养肥沃（fertile）的田野，或汇入水库（reservoir）。多余的水分经排水（drain）系统流走，点滴（drip）回归自然，完成循环（circulate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-014-waterfall",
+                                                  "canonicalWord":  "waterfall",
+                                                  "word":  "waterfall",
+                                                  "phonetic":  "ˈwɔːtəfɔːl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 瀑布",
+                                                  "meanings":  [
+                                                                   "瀑布"
+                                                               ],
+                                                  "englishContext":  "The water cycle is the lifeblood of nature: early morning dew condenses on grass leaves, springs gush out from rock crevices, converge into streams, and finally plunge into waterfalls, with splashing water like fountains.",
+                                                  "chineseContext":  "水循环是自然的血脉：清晨的露水（dew）凝结在草叶，泉水（spring）从岩缝中涌出，汇成溪流，最终坠入瀑布（waterfall），水花飞溅如喷泉（fountain）。水汽（vapour）在阳光下蒸发（evaporate），升入高空凝结（precipitate）成雨，雨水倾泻（pour）而下，或渗入土壤滋养肥沃（fertile）的田野，或汇入水库（reservoir）。多余的水分经排水（drain）系统流走，点滴（drip）回归自然，完成循环（circulate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-015-fountain",
+                                                  "canonicalWord":  "fountain",
+                                                  "word":  "fountain",
+                                                  "phonetic":  "ˈfaʊntən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 喷泉；源泉",
+                                                  "meanings":  [
+                                                                   "喷泉",
+                                                                   "源泉"
+                                                               ],
+                                                  "englishContext":  "The water cycle is the lifeblood of nature: early morning dew condenses on grass leaves, springs gush out from rock crevices, converge into streams, and finally plunge into waterfalls, with splashing water like fountains.",
+                                                  "chineseContext":  "水循环是自然的血脉：清晨的露水（dew）凝结在草叶，泉水（spring）从岩缝中涌出，汇成溪流，最终坠入瀑布（waterfall），水花飞溅如喷泉（fountain）。水汽（vapour）在阳光下蒸发（evaporate），升入高空凝结（precipitate）成雨，雨水倾泻（pour）而下，或渗入土壤滋养肥沃（fertile）的田野，或汇入水库（reservoir）。多余的水分经排水（drain）系统流走，点滴（drip）回归自然，完成循环（circulate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-016-vapour",
+                                                  "canonicalWord":  "vapour",
+                                                  "word":  "vapour",
+                                                  "phonetic":  "ˈveɪpə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 蒸气；水汽",
+                                                  "meanings":  [
+                                                                   "蒸气",
+                                                                   "水汽"
+                                                               ],
+                                                  "englishContext":  "Water vapour evaporates in the sunlight, rises high into the sky, and precipitates into rain.",
+                                                  "chineseContext":  "水循环是自然的血脉：清晨的露水（dew）凝结在草叶，泉水（spring）从岩缝中涌出，汇成溪流，最终坠入瀑布（waterfall），水花飞溅如喷泉（fountain）。水汽（vapour）在阳光下蒸发（evaporate），升入高空凝结（precipitate）成雨，雨水倾泻（pour）而下，或渗入土壤滋养肥沃（fertile）的田野，或汇入水库（reservoir）。多余的水分经排水（drain）系统流走，点滴（drip）回归自然，完成循环（circulate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-017-evaporate",
+                                                  "canonicalWord":  "evaporate",
+                                                  "word":  "evaporate",
+                                                  "phonetic":  "ɪˈvæpəreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 蒸发",
+                                                  "meanings":  [
+                                                                   "蒸发"
+                                                               ],
+                                                  "englishContext":  "Water vapour evaporates in the sunlight, rises high into the sky, and precipitates into rain.",
+                                                  "chineseContext":  "水循环是自然的血脉：清晨的露水（dew）凝结在草叶，泉水（spring）从岩缝中涌出，汇成溪流，最终坠入瀑布（waterfall），水花飞溅如喷泉（fountain）。水汽（vapour）在阳光下蒸发（evaporate），升入高空凝结（precipitate）成雨，雨水倾泻（pour）而下，或渗入土壤滋养肥沃（fertile）的田野，或汇入水库（reservoir）。多余的水分经排水（drain）系统流走，点滴（drip）回归自然，完成循环（circulate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-018-precipitate",
+                                                  "canonicalWord":  "precipitate",
+                                                  "word":  "precipitate",
+                                                  "phonetic":  "prɪˈsɪpɪteɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 凝结；沉淀",
+                                                  "meanings":  [
+                                                                   "凝结",
+                                                                   "沉淀"
+                                                               ],
+                                                  "englishContext":  "Water vapour evaporates in the sunlight, rises high into the sky, and precipitates into rain.",
+                                                  "chineseContext":  "水循环是自然的血脉：清晨的露水（dew）凝结在草叶，泉水（spring）从岩缝中涌出，汇成溪流，最终坠入瀑布（waterfall），水花飞溅如喷泉（fountain）。水汽（vapour）在阳光下蒸发（evaporate），升入高空凝结（precipitate）成雨，雨水倾泻（pour）而下，或渗入土壤滋养肥沃（fertile）的田野，或汇入水库（reservoir）。多余的水分经排水（drain）系统流走，点滴（drip）回归自然，完成循环（circulate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-019-pour",
+                                                  "canonicalWord":  "pour",
+                                                  "word":  "pour",
+                                                  "phonetic":  "pɔː(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 倾泻",
+                                                  "meanings":  [
+                                                                   "倾泻"
+                                                               ],
+                                                  "englishContext":  "Water vapour evaporates in the sunlight, rises high into the sky, and precipitates into rain.",
+                                                  "chineseContext":  "水循环是自然的血脉：清晨的露水（dew）凝结在草叶，泉水（spring）从岩缝中涌出，汇成溪流，最终坠入瀑布（waterfall），水花飞溅如喷泉（fountain）。水汽（vapour）在阳光下蒸发（evaporate），升入高空凝结（precipitate）成雨，雨水倾泻（pour）而下，或渗入土壤滋养肥沃（fertile）的田野，或汇入水库（reservoir）。多余的水分经排水（drain）系统流走，点滴（drip）回归自然，完成循环（circulate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-020-reservoir",
+                                                  "canonicalWord":  "reservoir",
+                                                  "word":  "reservoir",
+                                                  "phonetic":  "ˈrezəvwɑː(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 水库",
+                                                  "meanings":  [
+                                                                   "水库"
+                                                               ],
+                                                  "englishContext":  "The rain pours down, either seeping into the soil to nourish fertile fields or flowing into reservoirs.",
+                                                  "chineseContext":  "水循环是自然的血脉：清晨的露水（dew）凝结在草叶，泉水（spring）从岩缝中涌出，汇成溪流，最终坠入瀑布（waterfall），水花飞溅如喷泉（fountain）。水汽（vapour）在阳光下蒸发（evaporate），升入高空凝结（precipitate）成雨，雨水倾泻（pour）而下，或渗入土壤滋养肥沃（fertile）的田野，或汇入水库（reservoir）。多余的水分经排水（drain）系统流走，点滴（drip）回归自然，完成循环（circulate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-021-drain",
+                                                  "canonicalWord":  "drain",
+                                                  "word":  "drain",
+                                                  "phonetic":  "dreɪn",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 排空；排水",
+                                                  "meanings":  [
+                                                                   "排空",
+                                                                   "排水"
+                                                               ],
+                                                  "englishContext":  "Excess water is drained away through drainage systems, dripping back to nature to complete the circulation.",
+                                                  "chineseContext":  "水循环是自然的血脉：清晨的露水（dew）凝结在草叶，泉水（spring）从岩缝中涌出，汇成溪流，最终坠入瀑布（waterfall），水花飞溅如喷泉（fountain）。水汽（vapour）在阳光下蒸发（evaporate），升入高空凝结（precipitate）成雨，雨水倾泻（pour）而下，或渗入土壤滋养肥沃（fertile）的田野，或汇入水库（reservoir）。多余的水分经排水（drain）系统流走，点滴（drip）回归自然，完成循环（circulate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-022-drip",
+                                                  "canonicalWord":  "drip",
+                                                  "word":  "drip",
+                                                  "phonetic":  "drɪp",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 滴出",
+                                                  "meanings":  [
+                                                                   "滴出"
+                                                               ],
+                                                  "englishContext":  "Excess water is drained away through drainage systems, dripping back to nature to complete the circulation.",
+                                                  "chineseContext":  "水循环是自然的血脉：清晨的露水（dew）凝结在草叶，泉水（spring）从岩缝中涌出，汇成溪流，最终坠入瀑布（waterfall），水花飞溅如喷泉（fountain）。水汽（vapour）在阳光下蒸发（evaporate），升入高空凝结（precipitate）成雨，雨水倾泻（pour）而下，或渗入土壤滋养肥沃（fertile）的田野，或汇入水库（reservoir）。多余的水分经排水（drain）系统流走，点滴（drip）回归自然，完成循环（circulate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-023-circulate",
+                                                  "canonicalWord":  "circulate",
+                                                  "word":  "circulate",
+                                                  "phonetic":  "ˈsɜːkjəleɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 循环",
+                                                  "meanings":  [
+                                                                   "循环"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "水循环是自然的血脉：清晨的露水（dew）凝结在草叶，泉水（spring）从岩缝中涌出，汇成溪流，最终坠入瀑布（waterfall），水花飞溅如喷泉（fountain）。水汽（vapour）在阳光下蒸发（evaporate），升入高空凝结（precipitate）成雨，雨水倾泻（pour）而下，或渗入土壤滋养肥沃（fertile）的田野，或汇入水库（reservoir）。多余的水分经排水（drain）系统流走，点滴（drip）回归自然，完成循环（circulate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-024-desert",
+                                                  "canonicalWord":  "desert",
+                                                  "word":  "desert",
+                                                  "phonetic":  "ˈdezət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 沙漠；[dɪˈzɜːt] v. 离弃",
+                                                  "meanings":  [
+                                                                   "沙漠",
+                                                                   "[dɪˈzɜːt] v. 离弃"
+                                                               ],
+                                                  "englishContext":  "The balance of ecology hides subtle contrasts: the barrenness of deserts and the fertility of farmlands stem from differences in soil and climate.",
+                                                  "chineseContext":  "生态的平衡藏着微妙的对比：沙漠（desert）的贫瘠（barren）与农田的肥沃（fertile），源于土壤与气候的差异。人类曾因毁林（deforest）导致土地荒漠化（desertification），让肥沃之地沦为荒野；而合理施肥（fertilise）则能让土地重焕生机。阳光（sunshine）是万物生长的能量源，树荫（shade）与影子（shadow）为生命提供庇护，密集（dense）的植被与稀疏的荒漠，共同构成地球的多样面貌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-025-barren",
+                                                  "canonicalWord":  "barren",
+                                                  "word":  "barren",
+                                                  "phonetic":  "ˈbærən",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 贫瘠的",
+                                                  "meanings":  [
+                                                                   "贫瘠的"
+                                                               ],
+                                                  "englishContext":  "The balance of ecology hides subtle contrasts: the barrenness of deserts and the fertility of farmlands stem from differences in soil and climate.",
+                                                  "chineseContext":  "生态的平衡藏着微妙的对比：沙漠（desert）的贫瘠（barren）与农田的肥沃（fertile），源于土壤与气候的差异。人类曾因毁林（deforest）导致土地荒漠化（desertification），让肥沃之地沦为荒野；而合理施肥（fertilise）则能让土地重焕生机。阳光（sunshine）是万物生长的能量源，树荫（shade）与影子（shadow）为生命提供庇护，密集（dense）的植被与稀疏的荒漠，共同构成地球的多样面貌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-026-fertile",
+                                                  "canonicalWord":  "fertile",
+                                                  "word":  "fertile",
+                                                  "phonetic":  "ˈfɜːtaɪl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 肥沃的",
+                                                  "meanings":  [
+                                                                   "肥沃的"
+                                                               ],
+                                                  "englishContext":  "The rain pours down, either seeping into the soil to nourish fertile fields or flowing into reservoirs.",
+                                                  "chineseContext":  "水循环是自然的血脉：清晨的露水（dew）凝结在草叶，泉水（spring）从岩缝中涌出，汇成溪流，最终坠入瀑布（waterfall），水花飞溅如喷泉（fountain）。水汽（vapour）在阳光下蒸发（evaporate），升入高空凝结（precipitate）成雨，雨水倾泻（pour）而下，或渗入土壤滋养肥沃（fertile）的田野，或汇入水库（reservoir）。多余的水分经排水（drain）系统流走，点滴（drip）回归自然，完成循环（circulate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-027-fertilise",
+                                                  "canonicalWord":  "fertilise",
+                                                  "word":  "fertilise",
+                                                  "phonetic":  "ˈfɜːtəlaɪz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 施肥",
+                                                  "meanings":  [
+                                                                   "施肥"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "生态的平衡藏着微妙的对比：沙漠（desert）的贫瘠（barren）与农田的肥沃（fertile），源于土壤与气候的差异。人类曾因毁林（deforest）导致土地荒漠化（desertification），让肥沃之地沦为荒野；而合理施肥（fertilise）则能让土地重焕生机。阳光（sunshine）是万物生长的能量源，树荫（shade）与影子（shadow）为生命提供庇护，密集（dense）的植被与稀疏的荒漠，共同构成地球的多样面貌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-028-deforest",
+                                                  "canonicalWord":  "deforest",
+                                                  "word":  "deforest",
+                                                  "phonetic":  "ˌdiːˈfɒrɪst",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 毁掉森林",
+                                                  "meanings":  [
+                                                                   "毁掉森林"
+                                                               ],
+                                                  "englishContext":  "Humans once caused desertification by deforesting, turning fertile land into wilderness; while reasonable fertilisation can revitalise the land.",
+                                                  "chineseContext":  "生态的平衡藏着微妙的对比：沙漠（desert）的贫瘠（barren）与农田的肥沃（fertile），源于土壤与气候的差异。人类曾因毁林（deforest）导致土地荒漠化（desertification），让肥沃之地沦为荒野；而合理施肥（fertilise）则能让土地重焕生机。阳光（sunshine）是万物生长的能量源，树荫（shade）与影子（shadow）为生命提供庇护，密集（dense）的植被与稀疏的荒漠，共同构成地球的多样面貌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-029-sunshine",
+                                                  "canonicalWord":  "sunshine",
+                                                  "word":  "sunshine",
+                                                  "phonetic":  "ˈsʌnʃaɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 阳光",
+                                                  "meanings":  [
+                                                                   "阳光"
+                                                               ],
+                                                  "englishContext":  "Sunshine is the energy source for all things to grow, shade and shadow provide shelter for life, and dense vegetation and sparse deserts together form the diverse features of the Earth.",
+                                                  "chineseContext":  "生态的平衡藏着微妙的对比：沙漠（desert）的贫瘠（barren）与农田的肥沃（fertile），源于土壤与气候的差异。人类曾因毁林（deforest）导致土地荒漠化（desertification），让肥沃之地沦为荒野；而合理施肥（fertilise）则能让土地重焕生机。阳光（sunshine）是万物生长的能量源，树荫（shade）与影子（shadow）为生命提供庇护，密集（dense）的植被与稀疏的荒漠，共同构成地球的多样面貌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-030-shade",
+                                                  "canonicalWord":  "shade",
+                                                  "word":  "shade",
+                                                  "phonetic":  "ʃeɪd",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 阴影；遮光",
+                                                  "meanings":  [
+                                                                   "阴影",
+                                                                   "遮光"
+                                                               ],
+                                                  "englishContext":  "Sunshine is the energy source for all things to grow, shade and shadow provide shelter for life, and dense vegetation and sparse deserts together form the diverse features of the Earth.",
+                                                  "chineseContext":  "生态的平衡藏着微妙的对比：沙漠（desert）的贫瘠（barren）与农田的肥沃（fertile），源于土壤与气候的差异。人类曾因毁林（deforest）导致土地荒漠化（desertification），让肥沃之地沦为荒野；而合理施肥（fertilise）则能让土地重焕生机。阳光（sunshine）是万物生长的能量源，树荫（shade）与影子（shadow）为生命提供庇护，密集（dense）的植被与稀疏的荒漠，共同构成地球的多样面貌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-031-shadow",
+                                                  "canonicalWord":  "shadow",
+                                                  "word":  "shadow",
+                                                  "phonetic":  "ˈʃædəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 影子；阴影",
+                                                  "meanings":  [
+                                                                   "影子",
+                                                                   "阴影"
+                                                               ],
+                                                  "englishContext":  "Sunshine is the energy source for all things to grow, shade and shadow provide shelter for life, and dense vegetation and sparse deserts together form the diverse features of the Earth.",
+                                                  "chineseContext":  "生态的平衡藏着微妙的对比：沙漠（desert）的贫瘠（barren）与农田的肥沃（fertile），源于土壤与气候的差异。人类曾因毁林（deforest）导致土地荒漠化（desertification），让肥沃之地沦为荒野；而合理施肥（fertilise）则能让土地重焕生机。阳光（sunshine）是万物生长的能量源，树荫（shade）与影子（shadow）为生命提供庇护，密集（dense）的植被与稀疏的荒漠，共同构成地球的多样面貌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-032-dense",
+                                                  "canonicalWord":  "dense",
+                                                  "word":  "dense",
+                                                  "phonetic":  "dens",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 密集的",
+                                                  "meanings":  [
+                                                                   "密集的"
+                                                               ],
+                                                  "englishContext":  "Sunshine is the energy source for all things to grow, shade and shadow provide shelter for life, and dense vegetation and sparse deserts together form the diverse features of the Earth.",
+                                                  "chineseContext":  "生态的平衡藏着微妙的对比：沙漠（desert）的贫瘠（barren）与农田的肥沃（fertile），源于土壤与气候的差异。人类曾因毁林（deforest）导致土地荒漠化（desertification），让肥沃之地沦为荒野；而合理施肥（fertilise）则能让土地重焕生机。阳光（sunshine）是万物生长的能量源，树荫（shade）与影子（shadow）为生命提供庇护，密集（dense）的植被与稀疏的荒漠，共同构成地球的多样面貌。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-033-nature",
+                                                  "canonicalWord":  "nature",
+                                                  "word":  "nature",
+                                                  "phonetic":  "ˈneɪtʃə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 自然",
+                                                  "meanings":  [
+                                                                   "自然"
+                                                               ],
+                                                  "englishContext":  "From magnificent mountain ranges to vast wildernesses, nature\u0027s extraordinary craftsmanship is never short of dramatic displays — the golden light of sunrise spreads across the land, the sunset glow tints the sky red at dusk, and solar eclipses and lunar eclipses are mysterious performances in the sky.",
+                                                  "chineseContext":  "自然的馈赠需要珍惜：从天然气（gas）到石油（petrol），这些资源并非无限；人造（artificial）与合成（synthetic）物虽便利，却不及自然（natural）的馈赠和谐。破坏自然（nature）会打破环境（environment）平衡，让周围（surrounding）的生态陷入困境。唯有尊重自然规律，才能让裂缝（crack）中的生机、循环中的活水、荒野中的壮美，永远成为地球的骄傲。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-034-natural",
+                                                  "canonicalWord":  "natural",
+                                                  "word":  "natural",
+                                                  "phonetic":  "ˈnætʃrəl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 自然的",
+                                                  "meanings":  [
+                                                                   "自然的"
+                                                               ],
+                                                  "englishContext":  "Earth\u0027s natural systems are like an intricate network, interweaving geological movements and ecological cycles.",
+                                                  "chineseContext":  "自然的馈赠需要珍惜：从天然气（gas）到石油（petrol），这些资源并非无限；人造（artificial）与合成（synthetic）物虽便利，却不及自然（natural）的馈赠和谐。破坏自然（nature）会打破环境（environment）平衡，让周围（surrounding）的生态陷入困境。唯有尊重自然规律，才能让裂缝（crack）中的生机、循环中的活水、荒野中的壮美，永远成为地球的骄傲。"
+                                              },
+                                              {
+                                                  "id":  "source-day-04-035-environment",
+                                                  "canonicalWord":  "environment",
+                                                  "word":  "environment",
+                                                  "phonetic":  "ɪnˈvaɪrənmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 环境",
+                                                  "meanings":  [
+                                                                   "环境"
+                                                               ],
+                                                  "englishContext":  "Destroying nature will break the balance of the environment and put the surrounding ecology in trouble.",
+                                                  "chineseContext":  "自然的馈赠需要珍惜：从天然气（gas）到石油（petrol），这些资源并非无限；人造（artificial）与合成（synthetic）物虽便利，却不及自然（natural）的馈赠和谐。破坏自然（nature）会打破环境（environment）平衡，让周围（surrounding）的生态陷入困境。唯有尊重自然规律，才能让裂缝（crack）中的生机、循环中的活水、荒野中的壮美，永远成为地球的骄傲。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-05",
+                           "originalDay":  5,
+                           "title":  "植物与生态循环",
+                           "category":  "植物",
+                           "chineseArticle":  [
+                                                  "植物是地球生态系统的基石， 其生存与繁衍遵循着精妙的自然规律。 光合作用 （photosynthesis）是植物的核心能量来源，它们吸收二氧化碳（dioxide），释放氧气， 而呼吸（respire）作用则与之互补，维持着气体平衡。植被（vegetation）的多样性（diversity）令人惊叹：多年生植物（perennial）在四季轮回中生生不息，香草（herb）散发着独特香气，这些都属于植物学（botany）的研究范畴。",
+                                                  "生态学（ecology）揭示了植物与环境的关联：每个生态系统（ecosystem）都是有机体 （organism）的共同体，遗传学（genetics）与突变（mutation）推动着植物进化（evolve） ——有的发展出耐阴（shade-tolerant）特性，有的适应了短日照（short-day）环境。植物通过繁殖（reproduce）延续种群，从种子（seed）发芽（germinate）到新芽（bud）舒展，再到开花（flower）、绽放（blossom），每一步都充满生命力。",
+                                                  "园艺学（horticulture）将自然规律转化为人类实践：在可耕种（arable）的土地上，人们用犁（plough）翻土、用铲子（spade）整地，播种（sow）希望。阳光（sunlight）是生长的催化剂，经过精心培育（cultivate），作物会结出果实（fruit），在成熟（ripen）时迎来收获（harvest）。镰刀收割的作物被捆成束（bundle）、堆成垛（stack），它们的产量（yield）不仅滋养人类，也为其他生物提供能量。 Horticulture translates natural laws into human practices: on arable land, people turn the soil with ploughs, prepare the land with spades, and sow seeds of hope. Sunlight is a catalyst for growth. Through careful cultivation, crops bear fruit and 迎来 harvest when they ripen. Crops harvested with sickles are tied into bundles and stacked into piles. Their yield not only nourishes humans but also provides energy for other organisms. 植物的生命周期闭环完整：枯萎（wither）的枝叶会分解（decompose），或腐烂（rot）、或衰败（decay），最终回归土壤，成为新生命的养分。真菌（fungus）与霉菌（mould）在分解中扮演重要角色，而花粉（pollen）的传播则为下一轮开花（bloom）埋下伏笔。",
+                                                  "生态友好（eco-friendly）的理念愈发重要：保护植物多样性，维护生态平衡，才能让光合作用持续进行，让每个有机体在生态系统中各得其所，让自然的循环生生不息。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Plants are the cornerstone of Earth\u0027s ecosystem, and their survival and reproduction follow delicate natural laws. Photosynthesis is the core energy source for plants. They absorb carbon dioxide and release oxygen, while respiration complements this process, maintaining gas balance. The diversity of vegetation is astonishing: perennials thrive through the cycles of the four seasons, and herbs emit unique fragrances — all of which fall within the scope of botany.",
+                                                  "Ecology reveals the connection between plants and the environment: every ecosystem is a community of organisms. Genetics and mutations drive plants to evolve — some develop shade-tolerant characteristics, and others adapt to short-day environments. Plants continue their species through reproduction. From the germination of seeds to the unfurling of buds, and then to flowering and blossoming, every step is full of vitality.",
+                                                  "The life cycle of plants forms a complete closed loop: Withered branches and leaves decompose, either rotting or decaying, and eventually return to the soil, becoming nutrients for new life. Fungi and mould play important roles in decomposition, while the spread of pollen paves the way for the next round of blooming.",
+                                                  "The concept of being eco-friendly is becoming increasingly important: protecting plant diversity and maintaining ecological balance can ensure that photosynthesis continues, allowing every organism to find its place in the ecosystem, and keeping the cycle of nature alive forever."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-05-001-photosynthesis",
+                                                  "canonicalWord":  "photosynthesis",
+                                                  "word":  "photosynthesis",
+                                                  "phonetic":  "ˌfəʊtəʊˈsɪnθəsɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 光合作用",
+                                                  "meanings":  [
+                                                                   "光合作用"
+                                                               ],
+                                                  "englishContext":  "Photosynthesis is the core energy source for plants.",
+                                                  "chineseContext":  "植物是地球生态系统的基石， 其生存与繁衍遵循着精妙的自然规律。 光合作用 （photosynthesis）是植物的核心能量来源，它们吸收二氧化碳（dioxide），释放氧气， 而呼吸（respire）作用则与之互补，维持着气体平衡。植被（vegetation）的多样性（diversity）令人惊叹：多年生植物（perennial）在四季轮回中生生不息，香草（herb）散发着独特香气，这些都属于植物学（botany）的研究范畴。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-002-respire",
+                                                  "canonicalWord":  "respire",
+                                                  "word":  "respire",
+                                                  "phonetic":  "rɪˈspaɪə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 呼吸； respiratory [rɪˈspɪrətri] adj. 呼吸的",
+                                                  "meanings":  [
+                                                                   "呼吸",
+                                                                   "respiratory [rɪˈspɪrətri] adj. 呼吸的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "植物是地球生态系统的基石， 其生存与繁衍遵循着精妙的自然规律。 光合作用 （photosynthesis）是植物的核心能量来源，它们吸收二氧化碳（dioxide），释放氧气， 而呼吸（respire）作用则与之互补，维持着气体平衡。植被（vegetation）的多样性（diversity）令人惊叹：多年生植物（perennial）在四季轮回中生生不息，香草（herb）散发着独特香气，这些都属于植物学（botany）的研究范畴。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-003-dioxide",
+                                                  "canonicalWord":  "dioxide",
+                                                  "word":  "dioxide",
+                                                  "phonetic":  "daɪˈɒksaɪd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 二氧化物",
+                                                  "meanings":  [
+                                                                   "二氧化物"
+                                                               ],
+                                                  "englishContext":  "They absorb carbon dioxide and release oxygen, while respiration complements this process, maintaining gas balance.",
+                                                  "chineseContext":  "植物是地球生态系统的基石， 其生存与繁衍遵循着精妙的自然规律。 光合作用 （photosynthesis）是植物的核心能量来源，它们吸收二氧化碳（dioxide），释放氧气， 而呼吸（respire）作用则与之互补，维持着气体平衡。植被（vegetation）的多样性（diversity）令人惊叹：多年生植物（perennial）在四季轮回中生生不息，香草（herb）散发着独特香气，这些都属于植物学（botany）的研究范畴。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-004-vegetation",
+                                                  "canonicalWord":  "vegetation",
+                                                  "word":  "vegetation",
+                                                  "phonetic":  "ˌvedʒəˈteɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 植物，草木",
+                                                  "meanings":  [
+                                                                   "植物，草木"
+                                                               ],
+                                                  "englishContext":  "The diversity of vegetation is astonishing: perennials thrive through the cycles of the four seasons, and herbs emit unique fragrances — all of which fall within the scope of botany.",
+                                                  "chineseContext":  "植物是地球生态系统的基石， 其生存与繁衍遵循着精妙的自然规律。 光合作用 （photosynthesis）是植物的核心能量来源，它们吸收二氧化碳（dioxide），释放氧气， 而呼吸（respire）作用则与之互补，维持着气体平衡。植被（vegetation）的多样性（diversity）令人惊叹：多年生植物（perennial）在四季轮回中生生不息，香草（herb）散发着独特香气，这些都属于植物学（botany）的研究范畴。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-005-herb",
+                                                  "canonicalWord":  "herb",
+                                                  "word":  "herb",
+                                                  "phonetic":  "hɜːb",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 香草",
+                                                  "meanings":  [
+                                                                   "香草"
+                                                               ],
+                                                  "englishContext":  "The diversity of vegetation is astonishing: perennials thrive through the cycles of the four seasons, and herbs emit unique fragrances — all of which fall within the scope of botany.",
+                                                  "chineseContext":  "植物是地球生态系统的基石， 其生存与繁衍遵循着精妙的自然规律。 光合作用 （photosynthesis）是植物的核心能量来源，它们吸收二氧化碳（dioxide），释放氧气， 而呼吸（respire）作用则与之互补，维持着气体平衡。植被（vegetation）的多样性（diversity）令人惊叹：多年生植物（perennial）在四季轮回中生生不息，香草（herb）散发着独特香气，这些都属于植物学（botany）的研究范畴。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-006-perennial",
+                                                  "canonicalWord":  "perennial",
+                                                  "word":  "perennial",
+                                                  "phonetic":  "pəˈreniəl",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 多年生植物；长期的",
+                                                  "meanings":  [
+                                                                   "多年生植物",
+                                                                   "长期的"
+                                                               ],
+                                                  "englishContext":  "The diversity of vegetation is astonishing: perennials thrive through the cycles of the four seasons, and herbs emit unique fragrances — all of which fall within the scope of botany.",
+                                                  "chineseContext":  "植物是地球生态系统的基石， 其生存与繁衍遵循着精妙的自然规律。 光合作用 （photosynthesis）是植物的核心能量来源，它们吸收二氧化碳（dioxide），释放氧气， 而呼吸（respire）作用则与之互补，维持着气体平衡。植被（vegetation）的多样性（diversity）令人惊叹：多年生植物（perennial）在四季轮回中生生不息，香草（herb）散发着独特香气，这些都属于植物学（botany）的研究范畴。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-007-botany",
+                                                  "canonicalWord":  "botany",
+                                                  "word":  "botany",
+                                                  "phonetic":  "ˈbɒtəni",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 植物学",
+                                                  "meanings":  [
+                                                                   "植物学"
+                                                               ],
+                                                  "englishContext":  "The diversity of vegetation is astonishing: perennials thrive through the cycles of the four seasons, and herbs emit unique fragrances — all of which fall within the scope of botany.",
+                                                  "chineseContext":  "植物是地球生态系统的基石， 其生存与繁衍遵循着精妙的自然规律。 光合作用 （photosynthesis）是植物的核心能量来源，它们吸收二氧化碳（dioxide），释放氧气， 而呼吸（respire）作用则与之互补，维持着气体平衡。植被（vegetation）的多样性（diversity）令人惊叹：多年生植物（perennial）在四季轮回中生生不息，香草（herb）散发着独特香气，这些都属于植物学（botany）的研究范畴。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-008-ecology",
+                                                  "canonicalWord":  "ecology",
+                                                  "word":  "ecology",
+                                                  "phonetic":  "iˈkɒlədʒi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 生态学； ecological [ˌiːkəˈlɒdʒɪkl] adj. 生态的",
+                                                  "meanings":  [
+                                                                   "生态学",
+                                                                   "ecological [ˌiːkəˈlɒdʒɪkl] adj. 生态的"
+                                                               ],
+                                                  "englishContext":  "Ecology reveals the connection between plants and the environment: every ecosystem is a community of organisms.",
+                                                  "chineseContext":  "生态学（ecology）揭示了植物与环境的关联：每个生态系统（ecosystem）都是有机体 （organism）的共同体，遗传学（genetics）与突变（mutation）推动着植物进化（evolve） ——有的发展出耐阴（shade-tolerant）特性，有的适应了短日照（short-day）环境。植物通过繁殖（reproduce）延续种群，从种子（seed）发芽（germinate）到新芽（bud）舒展，再到开花（flower）、绽放（blossom），每一步都充满生命力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-009-ecosystem",
+                                                  "canonicalWord":  "ecosystem",
+                                                  "word":  "ecosystem",
+                                                  "phonetic":  "ˈiːkəʊsɪstəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 生态系统",
+                                                  "meanings":  [
+                                                                   "生态系统"
+                                                               ],
+                                                  "englishContext":  "Plants are the cornerstone of Earth\u0027s ecosystem, and their survival and reproduction follow delicate natural laws.",
+                                                  "chineseContext":  "生态学（ecology）揭示了植物与环境的关联：每个生态系统（ecosystem）都是有机体 （organism）的共同体，遗传学（genetics）与突变（mutation）推动着植物进化（evolve） ——有的发展出耐阴（shade-tolerant）特性，有的适应了短日照（short-day）环境。植物通过繁殖（reproduce）延续种群，从种子（seed）发芽（germinate）到新芽（bud）舒展，再到开花（flower）、绽放（blossom），每一步都充满生命力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-010-horticulture",
+                                                  "canonicalWord":  "horticulture",
+                                                  "word":  "horticulture",
+                                                  "phonetic":  "ˈhɔːtɪkʌltʃə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 园艺学",
+                                                  "meanings":  [
+                                                                   "园艺学"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "园艺学（horticulture）将自然规律转化为人类实践：在可耕种（arable）的土地上，人们用犁（plough）翻土、用铲子（spade）整地，播种（sow）希望。阳光（sunlight）是生长的催化剂，经过精心培育（cultivate），作物会结出果实（fruit），在成熟（ripen）时迎来收获（harvest）。镰刀收割的作物被捆成束（bundle）、堆成垛（stack），它们的产量（yield）不仅滋养人类，也为其他生物提供能量。 Horticulture translates natural laws into human practices: on arable land, people turn the soil with ploughs, prepare the land with spades, and sow seeds of hope. Sunlight is a catalyst for growth. Through careful cultivation, crops bear fruit and 迎来 harvest when they ripen. Crops harvested with sickles are tied into bundles and stacked into piles. Their yield not only nourishes humans but also provides energy for other organisms. 植物的生命周期闭环完整：枯萎（wither）的枝叶会分解（decompose），或腐烂（rot）、或衰败（decay），最终回归土壤，成为新生命的养分。真菌（fungus）与霉菌（mould）在分解中扮演重要角色，而花粉（pollen）的传播则为下一轮开花（bloom）埋下伏笔。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-011-organism",
+                                                  "canonicalWord":  "organism",
+                                                  "word":  "organism",
+                                                  "phonetic":  "ˈɔːɡənɪzəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 有机体，生物",
+                                                  "meanings":  [
+                                                                   "有机体，生物"
+                                                               ],
+                                                  "englishContext":  "The concept of being eco-friendly is becoming increasingly important: protecting plant diversity and maintaining ecological balance can ensure that photosynthesis continues, allowing every organism to find its place in the ecosystem, and keeping the cycle of nature alive forever.",
+                                                  "chineseContext":  "生态学（ecology）揭示了植物与环境的关联：每个生态系统（ecosystem）都是有机体 （organism）的共同体，遗传学（genetics）与突变（mutation）推动着植物进化（evolve） ——有的发展出耐阴（shade-tolerant）特性，有的适应了短日照（short-day）环境。植物通过繁殖（reproduce）延续种群，从种子（seed）发芽（germinate）到新芽（bud）舒展，再到开花（flower）、绽放（blossom），每一步都充满生命力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-012-genetics",
+                                                  "canonicalWord":  "genetics",
+                                                  "word":  "genetics",
+                                                  "phonetic":  "dʒəˈnetɪks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 遗传学； genetic [dʒəˈnetɪk] adj. 基因的",
+                                                  "meanings":  [
+                                                                   "遗传学",
+                                                                   "genetic [dʒəˈnetɪk] adj. 基因的"
+                                                               ],
+                                                  "englishContext":  "Genetics and mutations drive plants to evolve — some develop shade-tolerant characteristics, and others adapt to short-day environments.",
+                                                  "chineseContext":  "生态学（ecology）揭示了植物与环境的关联：每个生态系统（ecosystem）都是有机体 （organism）的共同体，遗传学（genetics）与突变（mutation）推动着植物进化（evolve） ——有的发展出耐阴（shade-tolerant）特性，有的适应了短日照（short-day）环境。植物通过繁殖（reproduce）延续种群，从种子（seed）发芽（germinate）到新芽（bud）舒展，再到开花（flower）、绽放（blossom），每一步都充满生命力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-013-mutation",
+                                                  "canonicalWord":  "mutation",
+                                                  "word":  "mutation",
+                                                  "phonetic":  "mjuːˈteɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 突变",
+                                                  "meanings":  [
+                                                                   "突变"
+                                                               ],
+                                                  "englishContext":  "Genetics and mutations drive plants to evolve — some develop shade-tolerant characteristics, and others adapt to short-day environments.",
+                                                  "chineseContext":  "生态学（ecology）揭示了植物与环境的关联：每个生态系统（ecosystem）都是有机体 （organism）的共同体，遗传学（genetics）与突变（mutation）推动着植物进化（evolve） ——有的发展出耐阴（shade-tolerant）特性，有的适应了短日照（short-day）环境。植物通过繁殖（reproduce）延续种群，从种子（seed）发芽（germinate）到新芽（bud）舒展，再到开花（flower）、绽放（blossom），每一步都充满生命力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-014-diversity",
+                                                  "canonicalWord":  "diversity",
+                                                  "word":  "diversity",
+                                                  "phonetic":  "daɪˈvɜːsəti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 多样性",
+                                                  "meanings":  [
+                                                                   "多样性"
+                                                               ],
+                                                  "englishContext":  "The diversity of vegetation is astonishing: perennials thrive through the cycles of the four seasons, and herbs emit unique fragrances — all of which fall within the scope of botany.",
+                                                  "chineseContext":  "植物是地球生态系统的基石， 其生存与繁衍遵循着精妙的自然规律。 光合作用 （photosynthesis）是植物的核心能量来源，它们吸收二氧化碳（dioxide），释放氧气， 而呼吸（respire）作用则与之互补，维持着气体平衡。植被（vegetation）的多样性（diversity）令人惊叹：多年生植物（perennial）在四季轮回中生生不息，香草（herb）散发着独特香气，这些都属于植物学（botany）的研究范畴。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-015-reproduce",
+                                                  "canonicalWord":  "reproduce",
+                                                  "word":  "reproduce",
+                                                  "phonetic":  "ˌriːprəˈdjuːs",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 繁殖",
+                                                  "meanings":  [
+                                                                   "繁殖"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "生态学（ecology）揭示了植物与环境的关联：每个生态系统（ecosystem）都是有机体 （organism）的共同体，遗传学（genetics）与突变（mutation）推动着植物进化（evolve） ——有的发展出耐阴（shade-tolerant）特性，有的适应了短日照（short-day）环境。植物通过繁殖（reproduce）延续种群，从种子（seed）发芽（germinate）到新芽（bud）舒展，再到开花（flower）、绽放（blossom），每一步都充满生命力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-016-evolve",
+                                                  "canonicalWord":  "evolve",
+                                                  "word":  "evolve",
+                                                  "phonetic":  "iˈvɒlv",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 进化，发展",
+                                                  "meanings":  [
+                                                                   "进化，发展"
+                                                               ],
+                                                  "englishContext":  "Genetics and mutations drive plants to evolve — some develop shade-tolerant characteristics, and others adapt to short-day environments.",
+                                                  "chineseContext":  "生态学（ecology）揭示了植物与环境的关联：每个生态系统（ecosystem）都是有机体 （organism）的共同体，遗传学（genetics）与突变（mutation）推动着植物进化（evolve） ——有的发展出耐阴（shade-tolerant）特性，有的适应了短日照（short-day）环境。植物通过繁殖（reproduce）延续种群，从种子（seed）发芽（germinate）到新芽（bud）舒展，再到开花（flower）、绽放（blossom），每一步都充满生命力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-017-cultivate",
+                                                  "canonicalWord":  "cultivate",
+                                                  "word":  "cultivate",
+                                                  "phonetic":  "ˈkʌltɪveɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 耕作，培养",
+                                                  "meanings":  [
+                                                                   "耕作，培养"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "园艺学（horticulture）将自然规律转化为人类实践：在可耕种（arable）的土地上，人们用犁（plough）翻土、用铲子（spade）整地，播种（sow）希望。阳光（sunlight）是生长的催化剂，经过精心培育（cultivate），作物会结出果实（fruit），在成熟（ripen）时迎来收获（harvest）。镰刀收割的作物被捆成束（bundle）、堆成垛（stack），它们的产量（yield）不仅滋养人类，也为其他生物提供能量。 Horticulture translates natural laws into human practices: on arable land, people turn the soil with ploughs, prepare the land with spades, and sow seeds of hope. Sunlight is a catalyst for growth. Through careful cultivation, crops bear fruit and 迎来 harvest when they ripen. Crops harvested with sickles are tied into bundles and stacked into piles. Their yield not only nourishes humans but also provides energy for other organisms. 植物的生命周期闭环完整：枯萎（wither）的枝叶会分解（decompose），或腐烂（rot）、或衰败（decay），最终回归土壤，成为新生命的养分。真菌（fungus）与霉菌（mould）在分解中扮演重要角色，而花粉（pollen）的传播则为下一轮开花（bloom）埋下伏笔。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-018-sow",
+                                                  "canonicalWord":  "sow",
+                                                  "word":  "sow",
+                                                  "phonetic":  "səʊ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 播种",
+                                                  "meanings":  [
+                                                                   "播种"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "园艺学（horticulture）将自然规律转化为人类实践：在可耕种（arable）的土地上，人们用犁（plough）翻土、用铲子（spade）整地，播种（sow）希望。阳光（sunlight）是生长的催化剂，经过精心培育（cultivate），作物会结出果实（fruit），在成熟（ripen）时迎来收获（harvest）。镰刀收割的作物被捆成束（bundle）、堆成垛（stack），它们的产量（yield）不仅滋养人类，也为其他生物提供能量。 Horticulture translates natural laws into human practices: on arable land, people turn the soil with ploughs, prepare the land with spades, and sow seeds of hope. Sunlight is a catalyst for growth. Through careful cultivation, crops bear fruit and 迎来 harvest when they ripen. Crops harvested with sickles are tied into bundles and stacked into piles. Their yield not only nourishes humans but also provides energy for other organisms. 植物的生命周期闭环完整：枯萎（wither）的枝叶会分解（decompose），或腐烂（rot）、或衰败（decay），最终回归土壤，成为新生命的养分。真菌（fungus）与霉菌（mould）在分解中扮演重要角色，而花粉（pollen）的传播则为下一轮开花（bloom）埋下伏笔。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-019-harvest",
+                                                  "canonicalWord":  "harvest",
+                                                  "word":  "harvest",
+                                                  "phonetic":  "ˈhɑːvɪst",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 收割；收获",
+                                                  "meanings":  [
+                                                                   "收割",
+                                                                   "收获"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "园艺学（horticulture）将自然规律转化为人类实践：在可耕种（arable）的土地上，人们用犁（plough）翻土、用铲子（spade）整地，播种（sow）希望。阳光（sunlight）是生长的催化剂，经过精心培育（cultivate），作物会结出果实（fruit），在成熟（ripen）时迎来收获（harvest）。镰刀收割的作物被捆成束（bundle）、堆成垛（stack），它们的产量（yield）不仅滋养人类，也为其他生物提供能量。 Horticulture translates natural laws into human practices: on arable land, people turn the soil with ploughs, prepare the land with spades, and sow seeds of hope. Sunlight is a catalyst for growth. Through careful cultivation, crops bear fruit and 迎来 harvest when they ripen. Crops harvested with sickles are tied into bundles and stacked into piles. Their yield not only nourishes humans but also provides energy for other organisms. 植物的生命周期闭环完整：枯萎（wither）的枝叶会分解（decompose），或腐烂（rot）、或衰败（decay），最终回归土壤，成为新生命的养分。真菌（fungus）与霉菌（mould）在分解中扮演重要角色，而花粉（pollen）的传播则为下一轮开花（bloom）埋下伏笔。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-020-yield",
+                                                  "canonicalWord":  "yield",
+                                                  "word":  "yield",
+                                                  "phonetic":  "jiːld",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 生产；产量",
+                                                  "meanings":  [
+                                                                   "生产",
+                                                                   "产量"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "园艺学（horticulture）将自然规律转化为人类实践：在可耕种（arable）的土地上，人们用犁（plough）翻土、用铲子（spade）整地，播种（sow）希望。阳光（sunlight）是生长的催化剂，经过精心培育（cultivate），作物会结出果实（fruit），在成熟（ripen）时迎来收获（harvest）。镰刀收割的作物被捆成束（bundle）、堆成垛（stack），它们的产量（yield）不仅滋养人类，也为其他生物提供能量。 Horticulture translates natural laws into human practices: on arable land, people turn the soil with ploughs, prepare the land with spades, and sow seeds of hope. Sunlight is a catalyst for growth. Through careful cultivation, crops bear fruit and 迎来 harvest when they ripen. Crops harvested with sickles are tied into bundles and stacked into piles. Their yield not only nourishes humans but also provides energy for other organisms. 植物的生命周期闭环完整：枯萎（wither）的枝叶会分解（decompose），或腐烂（rot）、或衰败（decay），最终回归土壤，成为新生命的养分。真菌（fungus）与霉菌（mould）在分解中扮演重要角色，而花粉（pollen）的传播则为下一轮开花（bloom）埋下伏笔。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-021-arable",
+                                                  "canonicalWord":  "arable",
+                                                  "word":  "arable",
+                                                  "phonetic":  "ˈærəbl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 适于耕种的",
+                                                  "meanings":  [
+                                                                   "适于耕种的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "园艺学（horticulture）将自然规律转化为人类实践：在可耕种（arable）的土地上，人们用犁（plough）翻土、用铲子（spade）整地，播种（sow）希望。阳光（sunlight）是生长的催化剂，经过精心培育（cultivate），作物会结出果实（fruit），在成熟（ripen）时迎来收获（harvest）。镰刀收割的作物被捆成束（bundle）、堆成垛（stack），它们的产量（yield）不仅滋养人类，也为其他生物提供能量。 Horticulture translates natural laws into human practices: on arable land, people turn the soil with ploughs, prepare the land with spades, and sow seeds of hope. Sunlight is a catalyst for growth. Through careful cultivation, crops bear fruit and 迎来 harvest when they ripen. Crops harvested with sickles are tied into bundles and stacked into piles. Their yield not only nourishes humans but also provides energy for other organisms. 植物的生命周期闭环完整：枯萎（wither）的枝叶会分解（decompose），或腐烂（rot）、或衰败（decay），最终回归土壤，成为新生命的养分。真菌（fungus）与霉菌（mould）在分解中扮演重要角色，而花粉（pollen）的传播则为下一轮开花（bloom）埋下伏笔。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-022-plough",
+                                                  "canonicalWord":  "plough",
+                                                  "word":  "plough",
+                                                  "phonetic":  "plaʊ",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 犁；耕",
+                                                  "meanings":  [
+                                                                   "犁",
+                                                                   "耕"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "园艺学（horticulture）将自然规律转化为人类实践：在可耕种（arable）的土地上，人们用犁（plough）翻土、用铲子（spade）整地，播种（sow）希望。阳光（sunlight）是生长的催化剂，经过精心培育（cultivate），作物会结出果实（fruit），在成熟（ripen）时迎来收获（harvest）。镰刀收割的作物被捆成束（bundle）、堆成垛（stack），它们的产量（yield）不仅滋养人类，也为其他生物提供能量。 Horticulture translates natural laws into human practices: on arable land, people turn the soil with ploughs, prepare the land with spades, and sow seeds of hope. Sunlight is a catalyst for growth. Through careful cultivation, crops bear fruit and 迎来 harvest when they ripen. Crops harvested with sickles are tied into bundles and stacked into piles. Their yield not only nourishes humans but also provides energy for other organisms. 植物的生命周期闭环完整：枯萎（wither）的枝叶会分解（decompose），或腐烂（rot）、或衰败（decay），最终回归土壤，成为新生命的养分。真菌（fungus）与霉菌（mould）在分解中扮演重要角色，而花粉（pollen）的传播则为下一轮开花（bloom）埋下伏笔。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-023-spade",
+                                                  "canonicalWord":  "spade",
+                                                  "word":  "spade",
+                                                  "phonetic":  "speɪd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 铲，锹",
+                                                  "meanings":  [
+                                                                   "铲，锹"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "园艺学（horticulture）将自然规律转化为人类实践：在可耕种（arable）的土地上，人们用犁（plough）翻土、用铲子（spade）整地，播种（sow）希望。阳光（sunlight）是生长的催化剂，经过精心培育（cultivate），作物会结出果实（fruit），在成熟（ripen）时迎来收获（harvest）。镰刀收割的作物被捆成束（bundle）、堆成垛（stack），它们的产量（yield）不仅滋养人类，也为其他生物提供能量。 Horticulture translates natural laws into human practices: on arable land, people turn the soil with ploughs, prepare the land with spades, and sow seeds of hope. Sunlight is a catalyst for growth. Through careful cultivation, crops bear fruit and 迎来 harvest when they ripen. Crops harvested with sickles are tied into bundles and stacked into piles. Their yield not only nourishes humans but also provides energy for other organisms. 植物的生命周期闭环完整：枯萎（wither）的枝叶会分解（decompose），或腐烂（rot）、或衰败（decay），最终回归土壤，成为新生命的养分。真菌（fungus）与霉菌（mould）在分解中扮演重要角色，而花粉（pollen）的传播则为下一轮开花（bloom）埋下伏笔。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-024-sunlight",
+                                                  "canonicalWord":  "sunlight",
+                                                  "word":  "sunlight",
+                                                  "phonetic":  "ˈsʌnlaɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 阳光",
+                                                  "meanings":  [
+                                                                   "阳光"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "园艺学（horticulture）将自然规律转化为人类实践：在可耕种（arable）的土地上，人们用犁（plough）翻土、用铲子（spade）整地，播种（sow）希望。阳光（sunlight）是生长的催化剂，经过精心培育（cultivate），作物会结出果实（fruit），在成熟（ripen）时迎来收获（harvest）。镰刀收割的作物被捆成束（bundle）、堆成垛（stack），它们的产量（yield）不仅滋养人类，也为其他生物提供能量。 Horticulture translates natural laws into human practices: on arable land, people turn the soil with ploughs, prepare the land with spades, and sow seeds of hope. Sunlight is a catalyst for growth. Through careful cultivation, crops bear fruit and 迎来 harvest when they ripen. Crops harvested with sickles are tied into bundles and stacked into piles. Their yield not only nourishes humans but also provides energy for other organisms. 植物的生命周期闭环完整：枯萎（wither）的枝叶会分解（decompose），或腐烂（rot）、或衰败（decay），最终回归土壤，成为新生命的养分。真菌（fungus）与霉菌（mould）在分解中扮演重要角色，而花粉（pollen）的传播则为下一轮开花（bloom）埋下伏笔。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-025-seed",
+                                                  "canonicalWord":  "seed",
+                                                  "word":  "seed",
+                                                  "phonetic":  "siːd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 种子",
+                                                  "meanings":  [
+                                                                   "种子"
+                                                               ],
+                                                  "englishContext":  "From the germination of seeds to the unfurling of buds, and then to flowering and blossoming, every step is full of vitality.",
+                                                  "chineseContext":  "生态学（ecology）揭示了植物与环境的关联：每个生态系统（ecosystem）都是有机体 （organism）的共同体，遗传学（genetics）与突变（mutation）推动着植物进化（evolve） ——有的发展出耐阴（shade-tolerant）特性，有的适应了短日照（short-day）环境。植物通过繁殖（reproduce）延续种群，从种子（seed）发芽（germinate）到新芽（bud）舒展，再到开花（flower）、绽放（blossom），每一步都充满生命力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-026-germinate",
+                                                  "canonicalWord":  "germinate",
+                                                  "word":  "germinate",
+                                                  "phonetic":  "ˈdʒɜːmɪneɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 发芽",
+                                                  "meanings":  [
+                                                                   "发芽"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "生态学（ecology）揭示了植物与环境的关联：每个生态系统（ecosystem）都是有机体 （organism）的共同体，遗传学（genetics）与突变（mutation）推动着植物进化（evolve） ——有的发展出耐阴（shade-tolerant）特性，有的适应了短日照（short-day）环境。植物通过繁殖（reproduce）延续种群，从种子（seed）发芽（germinate）到新芽（bud）舒展，再到开花（flower）、绽放（blossom），每一步都充满生命力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-027-bud",
+                                                  "canonicalWord":  "bud",
+                                                  "word":  "bud",
+                                                  "phonetic":  "bʌd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 芽，苞",
+                                                  "meanings":  [
+                                                                   "芽，苞"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "生态学（ecology）揭示了植物与环境的关联：每个生态系统（ecosystem）都是有机体 （organism）的共同体，遗传学（genetics）与突变（mutation）推动着植物进化（evolve） ——有的发展出耐阴（shade-tolerant）特性，有的适应了短日照（short-day）环境。植物通过繁殖（reproduce）延续种群，从种子（seed）发芽（germinate）到新芽（bud）舒展，再到开花（flower）、绽放（blossom），每一步都充满生命力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-028-flower",
+                                                  "canonicalWord":  "flower",
+                                                  "word":  "flower",
+                                                  "phonetic":  "ˈflaʊə(r)",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 开花；花朵",
+                                                  "meanings":  [
+                                                                   "开花",
+                                                                   "花朵"
+                                                               ],
+                                                  "englishContext":  "From the germination of seeds to the unfurling of buds, and then to flowering and blossoming, every step is full of vitality.",
+                                                  "chineseContext":  "生态学（ecology）揭示了植物与环境的关联：每个生态系统（ecosystem）都是有机体 （organism）的共同体，遗传学（genetics）与突变（mutation）推动着植物进化（evolve） ——有的发展出耐阴（shade-tolerant）特性，有的适应了短日照（short-day）环境。植物通过繁殖（reproduce）延续种群，从种子（seed）发芽（germinate）到新芽（bud）舒展，再到开花（flower）、绽放（blossom），每一步都充满生命力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-029-blossom",
+                                                  "canonicalWord":  "blossom",
+                                                  "word":  "blossom",
+                                                  "phonetic":  "ˈblɒsəm",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 开花；花朵",
+                                                  "meanings":  [
+                                                                   "开花",
+                                                                   "花朵"
+                                                               ],
+                                                  "englishContext":  "From the germination of seeds to the unfurling of buds, and then to flowering and blossoming, every step is full of vitality.",
+                                                  "chineseContext":  "生态学（ecology）揭示了植物与环境的关联：每个生态系统（ecosystem）都是有机体 （organism）的共同体，遗传学（genetics）与突变（mutation）推动着植物进化（evolve） ——有的发展出耐阴（shade-tolerant）特性，有的适应了短日照（short-day）环境。植物通过繁殖（reproduce）延续种群，从种子（seed）发芽（germinate）到新芽（bud）舒展，再到开花（flower）、绽放（blossom），每一步都充满生命力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-030-ripen",
+                                                  "canonicalWord":  "ripen",
+                                                  "word":  "ripen",
+                                                  "phonetic":  "ˈraɪpən",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使成熟",
+                                                  "meanings":  [
+                                                                   "使成熟"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "园艺学（horticulture）将自然规律转化为人类实践：在可耕种（arable）的土地上，人们用犁（plough）翻土、用铲子（spade）整地，播种（sow）希望。阳光（sunlight）是生长的催化剂，经过精心培育（cultivate），作物会结出果实（fruit），在成熟（ripen）时迎来收获（harvest）。镰刀收割的作物被捆成束（bundle）、堆成垛（stack），它们的产量（yield）不仅滋养人类，也为其他生物提供能量。 Horticulture translates natural laws into human practices: on arable land, people turn the soil with ploughs, prepare the land with spades, and sow seeds of hope. Sunlight is a catalyst for growth. Through careful cultivation, crops bear fruit and 迎来 harvest when they ripen. Crops harvested with sickles are tied into bundles and stacked into piles. Their yield not only nourishes humans but also provides energy for other organisms. 植物的生命周期闭环完整：枯萎（wither）的枝叶会分解（decompose），或腐烂（rot）、或衰败（decay），最终回归土壤，成为新生命的养分。真菌（fungus）与霉菌（mould）在分解中扮演重要角色，而花粉（pollen）的传播则为下一轮开花（bloom）埋下伏笔。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-031-fruit",
+                                                  "canonicalWord":  "fruit",
+                                                  "word":  "fruit",
+                                                  "phonetic":  "fruːt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 结果实；n. 果实",
+                                                  "meanings":  [
+                                                                   "结果实",
+                                                                   "n. 果实"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "园艺学（horticulture）将自然规律转化为人类实践：在可耕种（arable）的土地上，人们用犁（plough）翻土、用铲子（spade）整地，播种（sow）希望。阳光（sunlight）是生长的催化剂，经过精心培育（cultivate），作物会结出果实（fruit），在成熟（ripen）时迎来收获（harvest）。镰刀收割的作物被捆成束（bundle）、堆成垛（stack），它们的产量（yield）不仅滋养人类，也为其他生物提供能量。 Horticulture translates natural laws into human practices: on arable land, people turn the soil with ploughs, prepare the land with spades, and sow seeds of hope. Sunlight is a catalyst for growth. Through careful cultivation, crops bear fruit and 迎来 harvest when they ripen. Crops harvested with sickles are tied into bundles and stacked into piles. Their yield not only nourishes humans but also provides energy for other organisms. 植物的生命周期闭环完整：枯萎（wither）的枝叶会分解（decompose），或腐烂（rot）、或衰败（decay），最终回归土壤，成为新生命的养分。真菌（fungus）与霉菌（mould）在分解中扮演重要角色，而花粉（pollen）的传播则为下一轮开花（bloom）埋下伏笔。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-032-wither",
+                                                  "canonicalWord":  "wither",
+                                                  "word":  "wither",
+                                                  "phonetic":  "ˈwɪðə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 枯萎",
+                                                  "meanings":  [
+                                                                   "枯萎"
+                                                               ],
+                                                  "englishContext":  "The life cycle of plants forms a complete closed loop: Withered branches and leaves decompose, either rotting or decaying, and eventually return to the soil, becoming nutrients for new life.",
+                                                  "chineseContext":  "园艺学（horticulture）将自然规律转化为人类实践：在可耕种（arable）的土地上，人们用犁（plough）翻土、用铲子（spade）整地，播种（sow）希望。阳光（sunlight）是生长的催化剂，经过精心培育（cultivate），作物会结出果实（fruit），在成熟（ripen）时迎来收获（harvest）。镰刀收割的作物被捆成束（bundle）、堆成垛（stack），它们的产量（yield）不仅滋养人类，也为其他生物提供能量。 Horticulture translates natural laws into human practices: on arable land, people turn the soil with ploughs, prepare the land with spades, and sow seeds of hope. Sunlight is a catalyst for growth. Through careful cultivation, crops bear fruit and 迎来 harvest when they ripen. Crops harvested with sickles are tied into bundles and stacked into piles. Their yield not only nourishes humans but also provides energy for other organisms. 植物的生命周期闭环完整：枯萎（wither）的枝叶会分解（decompose），或腐烂（rot）、或衰败（decay），最终回归土壤，成为新生命的养分。真菌（fungus）与霉菌（mould）在分解中扮演重要角色，而花粉（pollen）的传播则为下一轮开花（bloom）埋下伏笔。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-033-decompose",
+                                                  "canonicalWord":  "decompose",
+                                                  "word":  "decompose",
+                                                  "phonetic":  "ˌdiːkəmˈpəʊz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 分解，腐烂",
+                                                  "meanings":  [
+                                                                   "分解，腐烂"
+                                                               ],
+                                                  "englishContext":  "The life cycle of plants forms a complete closed loop: Withered branches and leaves decompose, either rotting or decaying, and eventually return to the soil, becoming nutrients for new life.",
+                                                  "chineseContext":  "园艺学（horticulture）将自然规律转化为人类实践：在可耕种（arable）的土地上，人们用犁（plough）翻土、用铲子（spade）整地，播种（sow）希望。阳光（sunlight）是生长的催化剂，经过精心培育（cultivate），作物会结出果实（fruit），在成熟（ripen）时迎来收获（harvest）。镰刀收割的作物被捆成束（bundle）、堆成垛（stack），它们的产量（yield）不仅滋养人类，也为其他生物提供能量。 Horticulture translates natural laws into human practices: on arable land, people turn the soil with ploughs, prepare the land with spades, and sow seeds of hope. Sunlight is a catalyst for growth. Through careful cultivation, crops bear fruit and 迎来 harvest when they ripen. Crops harvested with sickles are tied into bundles and stacked into piles. Their yield not only nourishes humans but also provides energy for other organisms. 植物的生命周期闭环完整：枯萎（wither）的枝叶会分解（decompose），或腐烂（rot）、或衰败（decay），最终回归土壤，成为新生命的养分。真菌（fungus）与霉菌（mould）在分解中扮演重要角色，而花粉（pollen）的传播则为下一轮开花（bloom）埋下伏笔。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-034-rot",
+                                                  "canonicalWord":  "rot",
+                                                  "word":  "rot",
+                                                  "phonetic":  "rɒt",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 腐烂",
+                                                  "meanings":  [
+                                                                   "腐烂"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "园艺学（horticulture）将自然规律转化为人类实践：在可耕种（arable）的土地上，人们用犁（plough）翻土、用铲子（spade）整地，播种（sow）希望。阳光（sunlight）是生长的催化剂，经过精心培育（cultivate），作物会结出果实（fruit），在成熟（ripen）时迎来收获（harvest）。镰刀收割的作物被捆成束（bundle）、堆成垛（stack），它们的产量（yield）不仅滋养人类，也为其他生物提供能量。 Horticulture translates natural laws into human practices: on arable land, people turn the soil with ploughs, prepare the land with spades, and sow seeds of hope. Sunlight is a catalyst for growth. Through careful cultivation, crops bear fruit and 迎来 harvest when they ripen. Crops harvested with sickles are tied into bundles and stacked into piles. Their yield not only nourishes humans but also provides energy for other organisms. 植物的生命周期闭环完整：枯萎（wither）的枝叶会分解（decompose），或腐烂（rot）、或衰败（decay），最终回归土壤，成为新生命的养分。真菌（fungus）与霉菌（mould）在分解中扮演重要角色，而花粉（pollen）的传播则为下一轮开花（bloom）埋下伏笔。"
+                                              },
+                                              {
+                                                  "id":  "source-day-05-035-eco-friendly",
+                                                  "canonicalWord":  "eco-friendly",
+                                                  "word":  "eco-friendly",
+                                                  "phonetic":  "ˌiːkəʊ ˈfrendli",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 对生态友好的",
+                                                  "meanings":  [
+                                                                   "对生态友好的"
+                                                               ],
+                                                  "englishContext":  "The concept of being eco-friendly is becoming increasingly important: protecting plant diversity and maintaining ecological balance can ensure that photosynthesis continues, allowing every organism to find its place in the ecosystem, and keeping the cycle of nature alive forever.",
+                                                  "chineseContext":  "生态友好（eco-friendly）的理念愈发重要：保护植物多样性，维护生态平衡，才能让光合作用持续进行，让每个有机体在生态系统中各得其所，让自然的循环生生不息。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-06",
+                           "originalDay":  6,
+                           "title":  "森林生态",
+                           "category":  "植物",
+                           "chineseArticle":  [
+                                                  "地球的绿色宝藏中，森林生态系统承载着丰富的生命与平衡。雨林（rainforest）里藤蔓缠绕，丛林（jungle）中荆棘（thorn）与蕨类共生，这些区域的植物从树根（root）到树枝 （branch）、从树干（trunk）到大树枝（bough），每一部分都在参与生态循环。林业（forestry）研究告诉我们，森林不仅提供木材（timber）、原木（log）和木炭（charcoal），更维系着全球的呼吸。",
+                                                  "人工种植与自然生长交织成多样景观：种植园（plantation）里整齐的作物、梯田（terrace）上层级分明的农田、田野（field）里摇曳的禾苗，与草地（meadow）、草坪（lawn）共同构成人类与自然的过渡带。植物世界各有其位：橄榄树（olive）的枝叶舒展，松树（pine）四季常青，葡萄藤（vine）攀爬生长，堇菜（violet）、郁金香（tulip）在草丛中绽放，薄荷（mint）散发清凉气息，芦苇（reed）在水边摇曳。",
+                                                  "森林的生态机制（mechanism）精密而脆弱：植物吸收（absorb）二氧化碳，释放（release）氧气，其根系固定土壤，枝叶缓冲雨水。但人类活动正打破这种平衡：林区大火（bush fire）需及时扑灭（extinguish），过度砍伐导致木材（timber）资源枯竭，排放（emission）的污染物超出环境承载，这些都在破坏（undermine）生态系统，甚至加速物种灭绝（extinction）。",
+                                                  "守护自然刻不容缓：保护（preserve）雨林保护区，推动自然保护（conservation），用平衡（counterbalance）机制调节开发与保护的关系。只有尊重自然规律，才能让森林继续为地球提供养分（nutrient）循环、气候调节等服务，避免毁灭（ruin）与消亡（perish）的结局。"
+                                              ],
+                           "englishArticle":  [
+                                                  "In the green treasures of the Earth, forest ecosystems carry abundant life and balance. In rainforests, vines twist and turn; in jungles, thorns and ferns coexist. Every part of the plants in these areas, from roots to branches, from trunks to boughs, participates in the ecological cycle. Forestry research tells us that forests not only provide timber, logs and charcoal, but also maintain the global breath.",
+                                                  "Artificial planting and natural growth interweave into diverse landscapes: neat crops in plantations, hierarchical farmland on terraces, swaying seedlings in fields, together with meadows and lawns, form the transition zone between humans and nature. Every plant in the plant world has its place: olive trees stretch their branches and leaves, pine trees stay green all year round, vines climb and grow, violets and tulips bloom in the grass, mint gives off a cool fragrance, and reeds sway by the water.",
+                                                  "The ecological mechanism of forests is precise and fragile: plants absorb carbon dioxide and release oxygen; their root systems fix the soil, and their branches and leaves buffer rainwater. However, human activities are breaking this balance: bush fires in forest areas need to be extinguished in time; over-cutting leads to the depletion of timber resources; emissions of pollutants exceed the environmental carrying capacity. All these are undermining the ecosystem and even accelerating species extinction.",
+                                                  "Protecting nature is urgent: preserve rainforest reserves, promote nature conservation, and use counterbalance mechanisms to adjust the relationship between development and protection. Only by respecting the laws of nature can forests continue to provide services such as nutrient cycling and climate regulation for the Earth, avoiding the fate of ruin and perishing."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-06-001-rainforest",
+                                                  "canonicalWord":  "rainforest",
+                                                  "word":  "rainforest",
+                                                  "phonetic":  "ˈreɪnfɒrɪst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 雨林",
+                                                  "meanings":  [
+                                                                   "雨林"
+                                                               ],
+                                                  "englishContext":  "Protecting nature is urgent: preserve rainforest reserves, promote nature conservation, and use counterbalance mechanisms to adjust the relationship between development and protection.",
+                                                  "chineseContext":  "地球的绿色宝藏中，森林生态系统承载着丰富的生命与平衡。雨林（rainforest）里藤蔓缠绕，丛林（jungle）中荆棘（thorn）与蕨类共生，这些区域的植物从树根（root）到树枝 （branch）、从树干（trunk）到大树枝（bough），每一部分都在参与生态循环。林业（forestry）研究告诉我们，森林不仅提供木材（timber）、原木（log）和木炭（charcoal），更维系着全球的呼吸。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-002-jungle",
+                                                  "canonicalWord":  "jungle",
+                                                  "word":  "jungle",
+                                                  "phonetic":  "ˈdʒʌŋɡl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 丛林",
+                                                  "meanings":  [
+                                                                   "丛林"
+                                                               ],
+                                                  "englishContext":  "In rainforests, vines twist and turn; in jungles, thorns and ferns coexist.",
+                                                  "chineseContext":  "地球的绿色宝藏中，森林生态系统承载着丰富的生命与平衡。雨林（rainforest）里藤蔓缠绕，丛林（jungle）中荆棘（thorn）与蕨类共生，这些区域的植物从树根（root）到树枝 （branch）、从树干（trunk）到大树枝（bough），每一部分都在参与生态循环。林业（forestry）研究告诉我们，森林不仅提供木材（timber）、原木（log）和木炭（charcoal），更维系着全球的呼吸。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-003-forestry",
+                                                  "canonicalWord":  "forestry",
+                                                  "word":  "forestry",
+                                                  "phonetic":  "ˈfɒrɪstri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 林学；林业",
+                                                  "meanings":  [
+                                                                   "林学",
+                                                                   "林业"
+                                                               ],
+                                                  "englishContext":  "Forestry research tells us that forests not only provide timber, logs and charcoal, but also maintain the global breath.",
+                                                  "chineseContext":  "地球的绿色宝藏中，森林生态系统承载着丰富的生命与平衡。雨林（rainforest）里藤蔓缠绕，丛林（jungle）中荆棘（thorn）与蕨类共生，这些区域的植物从树根（root）到树枝 （branch）、从树干（trunk）到大树枝（bough），每一部分都在参与生态循环。林业（forestry）研究告诉我们，森林不仅提供木材（timber）、原木（log）和木炭（charcoal），更维系着全球的呼吸。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-004-timber",
+                                                  "canonicalWord":  "timber",
+                                                  "word":  "timber",
+                                                  "phonetic":  "ˈtɪmbə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 木材",
+                                                  "meanings":  [
+                                                                   "木材"
+                                                               ],
+                                                  "englishContext":  "Forestry research tells us that forests not only provide timber, logs and charcoal, but also maintain the global breath.",
+                                                  "chineseContext":  "地球的绿色宝藏中，森林生态系统承载着丰富的生命与平衡。雨林（rainforest）里藤蔓缠绕，丛林（jungle）中荆棘（thorn）与蕨类共生，这些区域的植物从树根（root）到树枝 （branch）、从树干（trunk）到大树枝（bough），每一部分都在参与生态循环。林业（forestry）研究告诉我们，森林不仅提供木材（timber）、原木（log）和木炭（charcoal），更维系着全球的呼吸。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-005-log",
+                                                  "canonicalWord":  "log",
+                                                  "word":  "log",
+                                                  "phonetic":  "lɒɡ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 原木；航海日志",
+                                                  "meanings":  [
+                                                                   "原木",
+                                                                   "航海日志"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地球的绿色宝藏中，森林生态系统承载着丰富的生命与平衡。雨林（rainforest）里藤蔓缠绕，丛林（jungle）中荆棘（thorn）与蕨类共生，这些区域的植物从树根（root）到树枝 （branch）、从树干（trunk）到大树枝（bough），每一部分都在参与生态循环。林业（forestry）研究告诉我们，森林不仅提供木材（timber）、原木（log）和木炭（charcoal），更维系着全球的呼吸。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-006-charcoal",
+                                                  "canonicalWord":  "charcoal",
+                                                  "word":  "charcoal",
+                                                  "phonetic":  "ˈtʃɑːkəʊl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 木炭",
+                                                  "meanings":  [
+                                                                   "木炭"
+                                                               ],
+                                                  "englishContext":  "Forestry research tells us that forests not only provide timber, logs and charcoal, but also maintain the global breath.",
+                                                  "chineseContext":  "地球的绿色宝藏中，森林生态系统承载着丰富的生命与平衡。雨林（rainforest）里藤蔓缠绕，丛林（jungle）中荆棘（thorn）与蕨类共生，这些区域的植物从树根（root）到树枝 （branch）、从树干（trunk）到大树枝（bough），每一部分都在参与生态循环。林业（forestry）研究告诉我们，森林不仅提供木材（timber）、原木（log）和木炭（charcoal），更维系着全球的呼吸。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-007-plantation",
+                                                  "canonicalWord":  "plantation",
+                                                  "word":  "plantation",
+                                                  "phonetic":  "ˌplænˈteɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 种植园；栽植",
+                                                  "meanings":  [
+                                                                   "种植园",
+                                                                   "栽植"
+                                                               ],
+                                                  "englishContext":  "Artificial planting and natural growth interweave into diverse landscapes: neat crops in plantations, hierarchical farmland on terraces, swaying seedlings in fields, together with meadows and lawns, form the transition zone between humans and nature.",
+                                                  "chineseContext":  "人工种植与自然生长交织成多样景观：种植园（plantation）里整齐的作物、梯田（terrace）上层级分明的农田、田野（field）里摇曳的禾苗，与草地（meadow）、草坪（lawn）共同构成人类与自然的过渡带。植物世界各有其位：橄榄树（olive）的枝叶舒展，松树（pine）四季常青，葡萄藤（vine）攀爬生长，堇菜（violet）、郁金香（tulip）在草丛中绽放，薄荷（mint）散发清凉气息，芦苇（reed）在水边摇曳。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-008-terrace",
+                                                  "canonicalWord":  "terrace",
+                                                  "word":  "terrace",
+                                                  "phonetic":  "ˈterəs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 梯田",
+                                                  "meanings":  [
+                                                                   "梯田"
+                                                               ],
+                                                  "englishContext":  "Artificial planting and natural growth interweave into diverse landscapes: neat crops in plantations, hierarchical farmland on terraces, swaying seedlings in fields, together with meadows and lawns, form the transition zone between humans and nature.",
+                                                  "chineseContext":  "人工种植与自然生长交织成多样景观：种植园（plantation）里整齐的作物、梯田（terrace）上层级分明的农田、田野（field）里摇曳的禾苗，与草地（meadow）、草坪（lawn）共同构成人类与自然的过渡带。植物世界各有其位：橄榄树（olive）的枝叶舒展，松树（pine）四季常青，葡萄藤（vine）攀爬生长，堇菜（violet）、郁金香（tulip）在草丛中绽放，薄荷（mint）散发清凉气息，芦苇（reed）在水边摇曳。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-009-field",
+                                                  "canonicalWord":  "field",
+                                                  "word":  "field",
+                                                  "phonetic":  "fiːld",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 田野；野外",
+                                                  "meanings":  [
+                                                                   "田野",
+                                                                   "野外"
+                                                               ],
+                                                  "englishContext":  "Artificial planting and natural growth interweave into diverse landscapes: neat crops in plantations, hierarchical farmland on terraces, swaying seedlings in fields, together with meadows and lawns, form the transition zone between humans and nature.",
+                                                  "chineseContext":  "人工种植与自然生长交织成多样景观：种植园（plantation）里整齐的作物、梯田（terrace）上层级分明的农田、田野（field）里摇曳的禾苗，与草地（meadow）、草坪（lawn）共同构成人类与自然的过渡带。植物世界各有其位：橄榄树（olive）的枝叶舒展，松树（pine）四季常青，葡萄藤（vine）攀爬生长，堇菜（violet）、郁金香（tulip）在草丛中绽放，薄荷（mint）散发清凉气息，芦苇（reed）在水边摇曳。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-010-meadow",
+                                                  "canonicalWord":  "meadow",
+                                                  "word":  "meadow",
+                                                  "phonetic":  "ˈmedəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 草地；牧场",
+                                                  "meanings":  [
+                                                                   "草地",
+                                                                   "牧场"
+                                                               ],
+                                                  "englishContext":  "Artificial planting and natural growth interweave into diverse landscapes: neat crops in plantations, hierarchical farmland on terraces, swaying seedlings in fields, together with meadows and lawns, form the transition zone between humans and nature.",
+                                                  "chineseContext":  "人工种植与自然生长交织成多样景观：种植园（plantation）里整齐的作物、梯田（terrace）上层级分明的农田、田野（field）里摇曳的禾苗，与草地（meadow）、草坪（lawn）共同构成人类与自然的过渡带。植物世界各有其位：橄榄树（olive）的枝叶舒展，松树（pine）四季常青，葡萄藤（vine）攀爬生长，堇菜（violet）、郁金香（tulip）在草丛中绽放，薄荷（mint）散发清凉气息，芦苇（reed）在水边摇曳。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-011-lawn",
+                                                  "canonicalWord":  "lawn",
+                                                  "word":  "lawn",
+                                                  "phonetic":  "lɔːn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 草坪；草地",
+                                                  "meanings":  [
+                                                                   "草坪",
+                                                                   "草地"
+                                                               ],
+                                                  "englishContext":  "Artificial planting and natural growth interweave into diverse landscapes: neat crops in plantations, hierarchical farmland on terraces, swaying seedlings in fields, together with meadows and lawns, form the transition zone between humans and nature.",
+                                                  "chineseContext":  "人工种植与自然生长交织成多样景观：种植园（plantation）里整齐的作物、梯田（terrace）上层级分明的农田、田野（field）里摇曳的禾苗，与草地（meadow）、草坪（lawn）共同构成人类与自然的过渡带。植物世界各有其位：橄榄树（olive）的枝叶舒展，松树（pine）四季常青，葡萄藤（vine）攀爬生长，堇菜（violet）、郁金香（tulip）在草丛中绽放，薄荷（mint）散发清凉气息，芦苇（reed）在水边摇曳。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-012-branch",
+                                                  "canonicalWord":  "branch",
+                                                  "word":  "branch",
+                                                  "phonetic":  "brɑːntʃ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 树枝；分支",
+                                                  "meanings":  [
+                                                                   "树枝",
+                                                                   "分支"
+                                                               ],
+                                                  "englishContext":  "Every part of the plants in these areas, from roots to branches, from trunks to boughs, participates in the ecological cycle.",
+                                                  "chineseContext":  "地球的绿色宝藏中，森林生态系统承载着丰富的生命与平衡。雨林（rainforest）里藤蔓缠绕，丛林（jungle）中荆棘（thorn）与蕨类共生，这些区域的植物从树根（root）到树枝 （branch）、从树干（trunk）到大树枝（bough），每一部分都在参与生态循环。林业（forestry）研究告诉我们，森林不仅提供木材（timber）、原木（log）和木炭（charcoal），更维系着全球的呼吸。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-013-trunk",
+                                                  "canonicalWord":  "trunk",
+                                                  "word":  "trunk",
+                                                  "phonetic":  "trʌŋk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 树干；躯干",
+                                                  "meanings":  [
+                                                                   "树干",
+                                                                   "躯干"
+                                                               ],
+                                                  "englishContext":  "Every part of the plants in these areas, from roots to branches, from trunks to boughs, participates in the ecological cycle.",
+                                                  "chineseContext":  "地球的绿色宝藏中，森林生态系统承载着丰富的生命与平衡。雨林（rainforest）里藤蔓缠绕，丛林（jungle）中荆棘（thorn）与蕨类共生，这些区域的植物从树根（root）到树枝 （branch）、从树干（trunk）到大树枝（bough），每一部分都在参与生态循环。林业（forestry）研究告诉我们，森林不仅提供木材（timber）、原木（log）和木炭（charcoal），更维系着全球的呼吸。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-014-bough",
+                                                  "canonicalWord":  "bough",
+                                                  "word":  "bough",
+                                                  "phonetic":  "baʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大树枝",
+                                                  "meanings":  [
+                                                                   "大树枝"
+                                                               ],
+                                                  "englishContext":  "Every part of the plants in these areas, from roots to branches, from trunks to boughs, participates in the ecological cycle.",
+                                                  "chineseContext":  "地球的绿色宝藏中，森林生态系统承载着丰富的生命与平衡。雨林（rainforest）里藤蔓缠绕，丛林（jungle）中荆棘（thorn）与蕨类共生，这些区域的植物从树根（root）到树枝 （branch）、从树干（trunk）到大树枝（bough），每一部分都在参与生态循环。林业（forestry）研究告诉我们，森林不仅提供木材（timber）、原木（log）和木炭（charcoal），更维系着全球的呼吸。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-015-root",
+                                                  "canonicalWord":  "root",
+                                                  "word":  "root",
+                                                  "phonetic":  "ruːt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 根；v. 生根",
+                                                  "meanings":  [
+                                                                   "根",
+                                                                   "v. 生根"
+                                                               ],
+                                                  "englishContext":  "The ecological mechanism of forests is precise and fragile: plants absorb carbon dioxide and release oxygen; their root systems fix the soil, and their branches and leaves buffer rainwater.",
+                                                  "chineseContext":  "地球的绿色宝藏中，森林生态系统承载着丰富的生命与平衡。雨林（rainforest）里藤蔓缠绕，丛林（jungle）中荆棘（thorn）与蕨类共生，这些区域的植物从树根（root）到树枝 （branch）、从树干（trunk）到大树枝（bough），每一部分都在参与生态循环。林业（forestry）研究告诉我们，森林不仅提供木材（timber）、原木（log）和木炭（charcoal），更维系着全球的呼吸。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-016-thorn",
+                                                  "canonicalWord":  "thorn",
+                                                  "word":  "thorn",
+                                                  "phonetic":  "θɔːn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 刺；荆棘",
+                                                  "meanings":  [
+                                                                   "刺",
+                                                                   "荆棘"
+                                                               ],
+                                                  "englishContext":  "In rainforests, vines twist and turn; in jungles, thorns and ferns coexist.",
+                                                  "chineseContext":  "地球的绿色宝藏中，森林生态系统承载着丰富的生命与平衡。雨林（rainforest）里藤蔓缠绕，丛林（jungle）中荆棘（thorn）与蕨类共生，这些区域的植物从树根（root）到树枝 （branch）、从树干（trunk）到大树枝（bough），每一部分都在参与生态循环。林业（forestry）研究告诉我们，森林不仅提供木材（timber）、原木（log）和木炭（charcoal），更维系着全球的呼吸。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-017-olive",
+                                                  "canonicalWord":  "olive",
+                                                  "word":  "olive",
+                                                  "phonetic":  "ˈɒlɪv",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 橄榄树",
+                                                  "meanings":  [
+                                                                   "橄榄树"
+                                                               ],
+                                                  "englishContext":  "Every plant in the plant world has its place: olive trees stretch their branches and leaves, pine trees stay green all year round, vines climb and grow, violets and tulips bloom in the grass, mint gives off a cool fragrance, and reeds sway by the water.",
+                                                  "chineseContext":  "人工种植与自然生长交织成多样景观：种植园（plantation）里整齐的作物、梯田（terrace）上层级分明的农田、田野（field）里摇曳的禾苗，与草地（meadow）、草坪（lawn）共同构成人类与自然的过渡带。植物世界各有其位：橄榄树（olive）的枝叶舒展，松树（pine）四季常青，葡萄藤（vine）攀爬生长，堇菜（violet）、郁金香（tulip）在草丛中绽放，薄荷（mint）散发清凉气息，芦苇（reed）在水边摇曳。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-018-pine",
+                                                  "canonicalWord":  "pine",
+                                                  "word":  "pine",
+                                                  "phonetic":  "paɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 松树；松木",
+                                                  "meanings":  [
+                                                                   "松树",
+                                                                   "松木"
+                                                               ],
+                                                  "englishContext":  "Every plant in the plant world has its place: olive trees stretch their branches and leaves, pine trees stay green all year round, vines climb and grow, violets and tulips bloom in the grass, mint gives off a cool fragrance, and reeds sway by the water.",
+                                                  "chineseContext":  "人工种植与自然生长交织成多样景观：种植园（plantation）里整齐的作物、梯田（terrace）上层级分明的农田、田野（field）里摇曳的禾苗，与草地（meadow）、草坪（lawn）共同构成人类与自然的过渡带。植物世界各有其位：橄榄树（olive）的枝叶舒展，松树（pine）四季常青，葡萄藤（vine）攀爬生长，堇菜（violet）、郁金香（tulip）在草丛中绽放，薄荷（mint）散发清凉气息，芦苇（reed）在水边摇曳。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-019-vine",
+                                                  "canonicalWord":  "vine",
+                                                  "word":  "vine",
+                                                  "phonetic":  "vaɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 葡萄藤",
+                                                  "meanings":  [
+                                                                   "葡萄藤"
+                                                               ],
+                                                  "englishContext":  "In rainforests, vines twist and turn; in jungles, thorns and ferns coexist.",
+                                                  "chineseContext":  "人工种植与自然生长交织成多样景观：种植园（plantation）里整齐的作物、梯田（terrace）上层级分明的农田、田野（field）里摇曳的禾苗，与草地（meadow）、草坪（lawn）共同构成人类与自然的过渡带。植物世界各有其位：橄榄树（olive）的枝叶舒展，松树（pine）四季常青，葡萄藤（vine）攀爬生长，堇菜（violet）、郁金香（tulip）在草丛中绽放，薄荷（mint）散发清凉气息，芦苇（reed）在水边摇曳。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-020-violet",
+                                                  "canonicalWord":  "violet",
+                                                  "word":  "violet",
+                                                  "phonetic":  "ˈvaɪələt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 堇菜",
+                                                  "meanings":  [
+                                                                   "堇菜"
+                                                               ],
+                                                  "englishContext":  "Every plant in the plant world has its place: olive trees stretch their branches and leaves, pine trees stay green all year round, vines climb and grow, violets and tulips bloom in the grass, mint gives off a cool fragrance, and reeds sway by the water.",
+                                                  "chineseContext":  "人工种植与自然生长交织成多样景观：种植园（plantation）里整齐的作物、梯田（terrace）上层级分明的农田、田野（field）里摇曳的禾苗，与草地（meadow）、草坪（lawn）共同构成人类与自然的过渡带。植物世界各有其位：橄榄树（olive）的枝叶舒展，松树（pine）四季常青，葡萄藤（vine）攀爬生长，堇菜（violet）、郁金香（tulip）在草丛中绽放，薄荷（mint）散发清凉气息，芦苇（reed）在水边摇曳。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-021-tulip",
+                                                  "canonicalWord":  "tulip",
+                                                  "word":  "tulip",
+                                                  "phonetic":  "ˈtjuːlɪp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 郁金香",
+                                                  "meanings":  [
+                                                                   "郁金香"
+                                                               ],
+                                                  "englishContext":  "Every plant in the plant world has its place: olive trees stretch their branches and leaves, pine trees stay green all year round, vines climb and grow, violets and tulips bloom in the grass, mint gives off a cool fragrance, and reeds sway by the water.",
+                                                  "chineseContext":  "人工种植与自然生长交织成多样景观：种植园（plantation）里整齐的作物、梯田（terrace）上层级分明的农田、田野（field）里摇曳的禾苗，与草地（meadow）、草坪（lawn）共同构成人类与自然的过渡带。植物世界各有其位：橄榄树（olive）的枝叶舒展，松树（pine）四季常青，葡萄藤（vine）攀爬生长，堇菜（violet）、郁金香（tulip）在草丛中绽放，薄荷（mint）散发清凉气息，芦苇（reed）在水边摇曳。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-022-mint",
+                                                  "canonicalWord":  "mint",
+                                                  "word":  "mint",
+                                                  "phonetic":  "mɪnt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 薄荷",
+                                                  "meanings":  [
+                                                                   "薄荷"
+                                                               ],
+                                                  "englishContext":  "Every plant in the plant world has its place: olive trees stretch their branches and leaves, pine trees stay green all year round, vines climb and grow, violets and tulips bloom in the grass, mint gives off a cool fragrance, and reeds sway by the water.",
+                                                  "chineseContext":  "人工种植与自然生长交织成多样景观：种植园（plantation）里整齐的作物、梯田（terrace）上层级分明的农田、田野（field）里摇曳的禾苗，与草地（meadow）、草坪（lawn）共同构成人类与自然的过渡带。植物世界各有其位：橄榄树（olive）的枝叶舒展，松树（pine）四季常青，葡萄藤（vine）攀爬生长，堇菜（violet）、郁金香（tulip）在草丛中绽放，薄荷（mint）散发清凉气息，芦苇（reed）在水边摇曳。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-023-reed",
+                                                  "canonicalWord":  "reed",
+                                                  "word":  "reed",
+                                                  "phonetic":  "riːd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 芦苇",
+                                                  "meanings":  [
+                                                                   "芦苇"
+                                                               ],
+                                                  "englishContext":  "Every plant in the plant world has its place: olive trees stretch their branches and leaves, pine trees stay green all year round, vines climb and grow, violets and tulips bloom in the grass, mint gives off a cool fragrance, and reeds sway by the water.",
+                                                  "chineseContext":  "人工种植与自然生长交织成多样景观：种植园（plantation）里整齐的作物、梯田（terrace）上层级分明的农田、田野（field）里摇曳的禾苗，与草地（meadow）、草坪（lawn）共同构成人类与自然的过渡带。植物世界各有其位：橄榄树（olive）的枝叶舒展，松树（pine）四季常青，葡萄藤（vine）攀爬生长，堇菜（violet）、郁金香（tulip）在草丛中绽放，薄荷（mint）散发清凉气息，芦苇（reed）在水边摇曳。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-024-bush-fire",
+                                                  "canonicalWord":  "bush fire",
+                                                  "word":  "bush fire",
+                                                  "phonetic":  "bʊʃ ˈfaɪə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 林区大火",
+                                                  "meanings":  [
+                                                                   "林区大火"
+                                                               ],
+                                                  "englishContext":  "However, human activities are breaking this balance: bush fires in forest areas need to be extinguished in time; over-cutting leads to the depletion of timber resources; emissions of pollutants exceed the environmental carrying capacity.",
+                                                  "chineseContext":  "森林的生态机制（mechanism）精密而脆弱：植物吸收（absorb）二氧化碳，释放（release）氧气，其根系固定土壤，枝叶缓冲雨水。但人类活动正打破这种平衡：林区大火（bush fire）需及时扑灭（extinguish），过度砍伐导致木材（timber）资源枯竭，排放（emission）的污染物超出环境承载，这些都在破坏（undermine）生态系统，甚至加速物种灭绝（extinction）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-025-extinguish",
+                                                  "canonicalWord":  "extinguish",
+                                                  "word":  "extinguish",
+                                                  "phonetic":  "ɪkˈstɪŋɡwɪʃ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 扑灭；破灭",
+                                                  "meanings":  [
+                                                                   "扑灭",
+                                                                   "破灭"
+                                                               ],
+                                                  "englishContext":  "However, human activities are breaking this balance: bush fires in forest areas need to be extinguished in time; over-cutting leads to the depletion of timber resources; emissions of pollutants exceed the environmental carrying capacity.",
+                                                  "chineseContext":  "森林的生态机制（mechanism）精密而脆弱：植物吸收（absorb）二氧化碳，释放（release）氧气，其根系固定土壤，枝叶缓冲雨水。但人类活动正打破这种平衡：林区大火（bush fire）需及时扑灭（extinguish），过度砍伐导致木材（timber）资源枯竭，排放（emission）的污染物超出环境承载，这些都在破坏（undermine）生态系统，甚至加速物种灭绝（extinction）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-026-emission",
+                                                  "canonicalWord":  "emission",
+                                                  "word":  "emission",
+                                                  "phonetic":  "iˈmɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 排放；排放物",
+                                                  "meanings":  [
+                                                                   "排放",
+                                                                   "排放物"
+                                                               ],
+                                                  "englishContext":  "However, human activities are breaking this balance: bush fires in forest areas need to be extinguished in time; over-cutting leads to the depletion of timber resources; emissions of pollutants exceed the environmental carrying capacity.",
+                                                  "chineseContext":  "森林的生态机制（mechanism）精密而脆弱：植物吸收（absorb）二氧化碳，释放（release）氧气，其根系固定土壤，枝叶缓冲雨水。但人类活动正打破这种平衡：林区大火（bush fire）需及时扑灭（extinguish），过度砍伐导致木材（timber）资源枯竭，排放（emission）的污染物超出环境承载，这些都在破坏（undermine）生态系统，甚至加速物种灭绝（extinction）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-027-absorb",
+                                                  "canonicalWord":  "absorb",
+                                                  "word":  "absorb",
+                                                  "phonetic":  "əbˈzɔːb",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 吸收；吸引注意",
+                                                  "meanings":  [
+                                                                   "吸收",
+                                                                   "吸引注意"
+                                                               ],
+                                                  "englishContext":  "The ecological mechanism of forests is precise and fragile: plants absorb carbon dioxide and release oxygen; their root systems fix the soil, and their branches and leaves buffer rainwater.",
+                                                  "chineseContext":  "森林的生态机制（mechanism）精密而脆弱：植物吸收（absorb）二氧化碳，释放（release）氧气，其根系固定土壤，枝叶缓冲雨水。但人类活动正打破这种平衡：林区大火（bush fire）需及时扑灭（extinguish），过度砍伐导致木材（timber）资源枯竭，排放（emission）的污染物超出环境承载，这些都在破坏（undermine）生态系统，甚至加速物种灭绝（extinction）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-028-release",
+                                                  "canonicalWord":  "release",
+                                                  "word":  "release",
+                                                  "phonetic":  "rɪˈliːs",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 释放；发布",
+                                                  "meanings":  [
+                                                                   "释放",
+                                                                   "发布"
+                                                               ],
+                                                  "englishContext":  "The ecological mechanism of forests is precise and fragile: plants absorb carbon dioxide and release oxygen; their root systems fix the soil, and their branches and leaves buffer rainwater.",
+                                                  "chineseContext":  "森林的生态机制（mechanism）精密而脆弱：植物吸收（absorb）二氧化碳，释放（release）氧气，其根系固定土壤，枝叶缓冲雨水。但人类活动正打破这种平衡：林区大火（bush fire）需及时扑灭（extinguish），过度砍伐导致木材（timber）资源枯竭，排放（emission）的污染物超出环境承载，这些都在破坏（undermine）生态系统，甚至加速物种灭绝（extinction）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-029-preserve",
+                                                  "canonicalWord":  "preserve",
+                                                  "word":  "preserve",
+                                                  "phonetic":  "prɪˈzɜːv",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 保护；维持原状",
+                                                  "meanings":  [
+                                                                   "保护",
+                                                                   "维持原状"
+                                                               ],
+                                                  "englishContext":  "Protecting nature is urgent: preserve rainforest reserves, promote nature conservation, and use counterbalance mechanisms to adjust the relationship between development and protection.",
+                                                  "chineseContext":  "守护自然刻不容缓：保护（preserve）雨林保护区，推动自然保护（conservation），用平衡（counterbalance）机制调节开发与保护的关系。只有尊重自然规律，才能让森林继续为地球提供养分（nutrient）循环、气候调节等服务，避免毁灭（ruin）与消亡（perish）的结局。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-030-conservation",
+                                                  "canonicalWord":  "conservation",
+                                                  "word":  "conservation",
+                                                  "phonetic":  "ˌkɒnsəˈveɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. （对环境的）保护",
+                                                  "meanings":  [
+                                                                   "（对环境的）保护"
+                                                               ],
+                                                  "englishContext":  "Protecting nature is urgent: preserve rainforest reserves, promote nature conservation, and use counterbalance mechanisms to adjust the relationship between development and protection.",
+                                                  "chineseContext":  "守护自然刻不容缓：保护（preserve）雨林保护区，推动自然保护（conservation），用平衡（counterbalance）机制调节开发与保护的关系。只有尊重自然规律，才能让森林继续为地球提供养分（nutrient）循环、气候调节等服务，避免毁灭（ruin）与消亡（perish）的结局。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-031-counterbalance",
+                                                  "canonicalWord":  "counterbalance",
+                                                  "word":  "counterbalance",
+                                                  "phonetic":  "ˌkaʊntəˈbæləns",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 平衡作用；抵消",
+                                                  "meanings":  [
+                                                                   "平衡作用",
+                                                                   "抵消"
+                                                               ],
+                                                  "englishContext":  "Protecting nature is urgent: preserve rainforest reserves, promote nature conservation, and use counterbalance mechanisms to adjust the relationship between development and protection.",
+                                                  "chineseContext":  "守护自然刻不容缓：保护（preserve）雨林保护区，推动自然保护（conservation），用平衡（counterbalance）机制调节开发与保护的关系。只有尊重自然规律，才能让森林继续为地球提供养分（nutrient）循环、气候调节等服务，避免毁灭（ruin）与消亡（perish）的结局。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-032-mechanism",
+                                                  "canonicalWord":  "mechanism",
+                                                  "word":  "mechanism",
+                                                  "phonetic":  "ˈmekənɪzəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 机制",
+                                                  "meanings":  [
+                                                                   "机制"
+                                                               ],
+                                                  "englishContext":  "The ecological mechanism of forests is precise and fragile: plants absorb carbon dioxide and release oxygen; their root systems fix the soil, and their branches and leaves buffer rainwater.",
+                                                  "chineseContext":  "森林的生态机制（mechanism）精密而脆弱：植物吸收（absorb）二氧化碳，释放（release）氧气，其根系固定土壤，枝叶缓冲雨水。但人类活动正打破这种平衡：林区大火（bush fire）需及时扑灭（extinguish），过度砍伐导致木材（timber）资源枯竭，排放（emission）的污染物超出环境承载，这些都在破坏（undermine）生态系统，甚至加速物种灭绝（extinction）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-033-nutrient",
+                                                  "canonicalWord":  "nutrient",
+                                                  "word":  "nutrient",
+                                                  "phonetic":  "ˈnjuːtriənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 营养物",
+                                                  "meanings":  [
+                                                                   "营养物"
+                                                               ],
+                                                  "englishContext":  "Only by respecting the laws of nature can forests continue to provide services such as nutrient cycling and climate regulation for the Earth, avoiding the fate of ruin and perishing.",
+                                                  "chineseContext":  "守护自然刻不容缓：保护（preserve）雨林保护区，推动自然保护（conservation），用平衡（counterbalance）机制调节开发与保护的关系。只有尊重自然规律，才能让森林继续为地球提供养分（nutrient）循环、气候调节等服务，避免毁灭（ruin）与消亡（perish）的结局。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-034-extinction",
+                                                  "canonicalWord":  "extinction",
+                                                  "word":  "extinction",
+                                                  "phonetic":  "ɪkˈstɪŋkʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 灭绝",
+                                                  "meanings":  [
+                                                                   "灭绝"
+                                                               ],
+                                                  "englishContext":  "All these are undermining the ecosystem and even accelerating species extinction.",
+                                                  "chineseContext":  "森林的生态机制（mechanism）精密而脆弱：植物吸收（absorb）二氧化碳，释放（release）氧气，其根系固定土壤，枝叶缓冲雨水。但人类活动正打破这种平衡：林区大火（bush fire）需及时扑灭（extinguish），过度砍伐导致木材（timber）资源枯竭，排放（emission）的污染物超出环境承载，这些都在破坏（undermine）生态系统，甚至加速物种灭绝（extinction）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-06-035-ruin",
+                                                  "canonicalWord":  "ruin",
+                                                  "word":  "ruin",
+                                                  "phonetic":  "ruːɪn",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 毁坏；毁灭",
+                                                  "meanings":  [
+                                                                   "毁坏",
+                                                                   "毁灭"
+                                                               ],
+                                                  "englishContext":  "Only by respecting the laws of nature can forests continue to provide services such as nutrient cycling and climate regulation for the Earth, avoiding the fate of ruin and perishing.",
+                                                  "chineseContext":  "守护自然刻不容缓：保护（preserve）雨林保护区，推动自然保护（conservation），用平衡（counterbalance）机制调节开发与保护的关系。只有尊重自然规律，才能让森林继续为地球提供养分（nutrient）循环、气候调节等服务，避免毁灭（ruin）与消亡（perish）的结局。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

@@ -1,0 +1,1393 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  14,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-40",
+                           "originalDay":  40,
+                           "title":  "众声与共识",
+                           "category":  "政治",
+                           "chineseArticle":  [
+                                                  "选举（elect）的日子总是充满期待。人们带着选票（vote）走向 polling 站，有人投票反对 （vote against），有人投赞成票，每张票都藏着对未来的期待。调查（poll）机构忙着收集数据，调查对象（respondent）的意见被仔细记录，组织者（conduct）则严谨地把控着整个过程。被提名（nominate）的候选人带着雄心（ambition），承诺改善社会福利（welfare），让大众的康乐（well-being）更有保障。",
+                                                  "观点（perspective）从来不是单一的。有人从景观（perspective）里看趋势，有人用视角 （viewpoint）谈问题，不同立场（standpoint）碰撞出火花。展望（outlook）未来时，有人乐观，有人审慎，但指导方针（guideline）总能为讨论划个边界。建议（suggest）与劝告（advise）不断涌现，提议（proposal）在讨论中逐渐清晰，就像迷雾被澄清（clarify）。",
+                                                  "共识的达成离不开协作。有人协助（assist）整理意见，有人提供救助（aid）支持弱势群体，鼓励（encourage）大家多说多听。计划（proposal）确定后，便要实施（implement），监控（monitor）每一步进展，确保不偏离初衷。声明（declare）成果时，有人断言（affirm）效果显著，有人宣称（proclaim）仍需努力，这些陈述（state）都被认真记录成声明（statement）。",
+                                                  "多元的声音让社会更丰富。非洲人（African）的热情、欧洲人（European）的严谨，还有拉丁人（Latin）的活力，不同背景的人（admit）彼此接纳。和谐（harmony）不是消除差异，而是让不同声音在协作中找到共鸣。当每个人的努力都能促成成功（succeed），当前景 （prospect）在共识中愈发清晰，社会便会稳步向前。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Election days are always full of expectations. People walk to polling stations with their votes—some vote against, some vote for, and each vote holds hopes for the future. Polling institutions are busy collecting data, respondents\u0027 opinions are carefully recorded, and conductors strictly control the entire process. Nominated candidates, with ambition, promise to improve social welfare and better safeguard the public\u0027s well-being.",
+                                                  "Perspectives are never single. Some observe trends from a landscape perspective, some discuss issues from their own viewpoints, and different standpoints spark collisions. When looking into the outlook for the future, some are optimistic, some are cautious, but guidelines can always set boundaries for discussions. Suggestions and advice keep emerging, and proposals become clearer in discussions, just like fog being clarified.",
+                                                  "Reaching consensus cannot do without collaboration. Some assist in organizing opinions, some provide aid to support vulnerable groups, and encourage everyone to speak more and listen more. Once a proposal is confirmed, it needs to be implemented, and each step of progress is monitored to ensure it does not deviate from the original intention. When declaring achievements, some affirm that the effects are remarkable, some proclaim that more efforts are still needed—all these statements are carefully recorded as official statements.",
+                                                  "Diverse voices make society richer. The enthusiasm of Africans, the prudence of Europeans, and the vitality of Latins—people from different backgrounds admit and accept each other. Harmony is not about eliminating differences, but about finding resonance among different voices through collaboration. When everyone\u0027s efforts can lead to success, and when prospects become clearer in consensus, society will move forward steadily."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-40-001-vote",
+                                                  "canonicalWord":  "vote",
+                                                  "word":  "vote",
+                                                  "phonetic":  "vəʊt",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 选举权/投票；表决",
+                                                  "meanings":  [
+                                                                   "选举权/投票",
+                                                                   "表决"
+                                                               ],
+                                                  "englishContext":  "People walk to polling stations with their votes—some vote against, some vote for, and each vote holds hopes for the future.",
+                                                  "chineseContext":  "选举（elect）的日子总是充满期待。人们带着选票（vote）走向 polling 站，有人投票反对 （vote against），有人投赞成票，每张票都藏着对未来的期待。调查（poll）机构忙着收集数据，调查对象（respondent）的意见被仔细记录，组织者（conduct）则严谨地把控着整个过程。被提名（nominate）的候选人带着雄心（ambition），承诺改善社会福利（welfare），让大众的康乐（well-being）更有保障。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-002-elect",
+                                                  "canonicalWord":  "elect",
+                                                  "word":  "elect",
+                                                  "phonetic":  "ɪˈlekt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 选举，选择",
+                                                  "meanings":  [
+                                                                   "选举，选择"
+                                                               ],
+                                                  "englishContext":  "Election days are always full of expectations.",
+                                                  "chineseContext":  "选举（elect）的日子总是充满期待。人们带着选票（vote）走向 polling 站，有人投票反对 （vote against），有人投赞成票，每张票都藏着对未来的期待。调查（poll）机构忙着收集数据，调查对象（respondent）的意见被仔细记录，组织者（conduct）则严谨地把控着整个过程。被提名（nominate）的候选人带着雄心（ambition），承诺改善社会福利（welfare），让大众的康乐（well-being）更有保障。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-003-respondent",
+                                                  "canonicalWord":  "respondent",
+                                                  "word":  "respondent",
+                                                  "phonetic":  "rɪˈspɒndənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 调查对象",
+                                                  "meanings":  [
+                                                                   "调查对象"
+                                                               ],
+                                                  "englishContext":  "Polling institutions are busy collecting data, respondents\u0027 opinions are carefully recorded, and conductors strictly control the entire process.",
+                                                  "chineseContext":  "选举（elect）的日子总是充满期待。人们带着选票（vote）走向 polling 站，有人投票反对 （vote against），有人投赞成票，每张票都藏着对未来的期待。调查（poll）机构忙着收集数据，调查对象（respondent）的意见被仔细记录，组织者（conduct）则严谨地把控着整个过程。被提名（nominate）的候选人带着雄心（ambition），承诺改善社会福利（welfare），让大众的康乐（well-being）更有保障。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-004-poll",
+                                                  "canonicalWord":  "poll",
+                                                  "word":  "poll",
+                                                  "phonetic":  "pəʊl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 民意调查/投票数",
+                                                  "meanings":  [
+                                                                   "民意调查/投票数"
+                                                               ],
+                                                  "englishContext":  "People walk to polling stations with their votes—some vote against, some vote for, and each vote holds hopes for the future.",
+                                                  "chineseContext":  "选举（elect）的日子总是充满期待。人们带着选票（vote）走向 polling 站，有人投票反对 （vote against），有人投赞成票，每张票都藏着对未来的期待。调查（poll）机构忙着收集数据，调查对象（respondent）的意见被仔细记录，组织者（conduct）则严谨地把控着整个过程。被提名（nominate）的候选人带着雄心（ambition），承诺改善社会福利（welfare），让大众的康乐（well-being）更有保障。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-005-conduct",
+                                                  "canonicalWord":  "conduct",
+                                                  "word":  "conduct",
+                                                  "phonetic":  "kənˈdʌkt",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 组织安排/实施；行为/管理方法",
+                                                  "meanings":  [
+                                                                   "组织安排/实施",
+                                                                   "行为/管理方法"
+                                                               ],
+                                                  "englishContext":  "Polling institutions are busy collecting data, respondents\u0027 opinions are carefully recorded, and conductors strictly control the entire process.",
+                                                  "chineseContext":  "选举（elect）的日子总是充满期待。人们带着选票（vote）走向 polling 站，有人投票反对 （vote against），有人投赞成票，每张票都藏着对未来的期待。调查（poll）机构忙着收集数据，调查对象（respondent）的意见被仔细记录，组织者（conduct）则严谨地把控着整个过程。被提名（nominate）的候选人带着雄心（ambition），承诺改善社会福利（welfare），让大众的康乐（well-being）更有保障。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-006-ambition",
+                                                  "canonicalWord":  "ambition",
+                                                  "word":  "ambition",
+                                                  "phonetic":  "æmˈbɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 雄心，抱负",
+                                                  "meanings":  [
+                                                                   "雄心，抱负"
+                                                               ],
+                                                  "englishContext":  "Nominated candidates, with ambition, promise to improve social welfare and better safeguard the public\u0027s well-being.",
+                                                  "chineseContext":  "选举（elect）的日子总是充满期待。人们带着选票（vote）走向 polling 站，有人投票反对 （vote against），有人投赞成票，每张票都藏着对未来的期待。调查（poll）机构忙着收集数据，调查对象（respondent）的意见被仔细记录，组织者（conduct）则严谨地把控着整个过程。被提名（nominate）的候选人带着雄心（ambition），承诺改善社会福利（welfare），让大众的康乐（well-being）更有保障。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-007-nominate",
+                                                  "canonicalWord":  "nominate",
+                                                  "word":  "nominate",
+                                                  "phonetic":  "ˈnɒmɪneɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 提名/任命",
+                                                  "meanings":  [
+                                                                   "提名/任命"
+                                                               ],
+                                                  "englishContext":  "Nominated candidates, with ambition, promise to improve social welfare and better safeguard the public\u0027s well-being.",
+                                                  "chineseContext":  "选举（elect）的日子总是充满期待。人们带着选票（vote）走向 polling 站，有人投票反对 （vote against），有人投赞成票，每张票都藏着对未来的期待。调查（poll）机构忙着收集数据，调查对象（respondent）的意见被仔细记录，组织者（conduct）则严谨地把控着整个过程。被提名（nominate）的候选人带着雄心（ambition），承诺改善社会福利（welfare），让大众的康乐（well-being）更有保障。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-008-welfare",
+                                                  "canonicalWord":  "welfare",
+                                                  "word":  "welfare",
+                                                  "phonetic":  "ˈwelfeə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 健康/幸福",
+                                                  "meanings":  [
+                                                                   "健康/幸福"
+                                                               ],
+                                                  "englishContext":  "Nominated candidates, with ambition, promise to improve social welfare and better safeguard the public\u0027s well-being.",
+                                                  "chineseContext":  "选举（elect）的日子总是充满期待。人们带着选票（vote）走向 polling 站，有人投票反对 （vote against），有人投赞成票，每张票都藏着对未来的期待。调查（poll）机构忙着收集数据，调查对象（respondent）的意见被仔细记录，组织者（conduct）则严谨地把控着整个过程。被提名（nominate）的候选人带着雄心（ambition），承诺改善社会福利（welfare），让大众的康乐（well-being）更有保障。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-009-well-being",
+                                                  "canonicalWord":  "well-being",
+                                                  "word":  "well-being",
+                                                  "phonetic":  "ˌwel ˈbiː ɪŋ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 康乐，安宁",
+                                                  "meanings":  [
+                                                                   "康乐，安宁"
+                                                               ],
+                                                  "englishContext":  "Nominated candidates, with ambition, promise to improve social welfare and better safeguard the public\u0027s well-being.",
+                                                  "chineseContext":  "选举（elect）的日子总是充满期待。人们带着选票（vote）走向 polling 站，有人投票反对 （vote against），有人投赞成票，每张票都藏着对未来的期待。调查（poll）机构忙着收集数据，调查对象（respondent）的意见被仔细记录，组织者（conduct）则严谨地把控着整个过程。被提名（nominate）的候选人带着雄心（ambition），承诺改善社会福利（welfare），让大众的康乐（well-being）更有保障。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-010-harmony",
+                                                  "canonicalWord":  "harmony",
+                                                  "word":  "harmony",
+                                                  "phonetic":  "ˈhɑː məni",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 协调/和谐/融洽",
+                                                  "meanings":  [
+                                                                   "协调/和谐/融洽"
+                                                               ],
+                                                  "englishContext":  "Harmony is not about eliminating differences, but about finding resonance among different voices through collaboration.",
+                                                  "chineseContext":  "多元的声音让社会更丰富。非洲人（African）的热情、欧洲人（European）的严谨，还有拉丁人（Latin）的活力，不同背景的人（admit）彼此接纳。和谐（harmony）不是消除差异，而是让不同声音在协作中找到共鸣。当每个人的努力都能促成成功（succeed），当前景 （prospect）在共识中愈发清晰，社会便会稳步向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-011-succeed",
+                                                  "canonicalWord":  "succeed",
+                                                  "word":  "succeed",
+                                                  "phonetic":  "səkˈsiː d",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 成功",
+                                                  "meanings":  [
+                                                                   "成功"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "多元的声音让社会更丰富。非洲人（African）的热情、欧洲人（European）的严谨，还有拉丁人（Latin）的活力，不同背景的人（admit）彼此接纳。和谐（harmony）不是消除差异，而是让不同声音在协作中找到共鸣。当每个人的努力都能促成成功（succeed），当前景 （prospect）在共识中愈发清晰，社会便会稳步向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-012-prospect",
+                                                  "canonicalWord":  "prospect",
+                                                  "word":  "prospect",
+                                                  "phonetic":  "ˈprɒspekt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 希望，可能性，风景",
+                                                  "meanings":  [
+                                                                   "希望，可能性，风景"
+                                                               ],
+                                                  "englishContext":  "When everyone\u0027s efforts can lead to success, and when prospects become clearer in consensus, society will move forward steadily.",
+                                                  "chineseContext":  "多元的声音让社会更丰富。非洲人（African）的热情、欧洲人（European）的严谨，还有拉丁人（Latin）的活力，不同背景的人（admit）彼此接纳。和谐（harmony）不是消除差异，而是让不同声音在协作中找到共鸣。当每个人的努力都能促成成功（succeed），当前景 （prospect）在共识中愈发清晰，社会便会稳步向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-013-perspective",
+                                                  "canonicalWord":  "perspective",
+                                                  "word":  "perspective",
+                                                  "phonetic":  "pəˈspektɪv",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 景观，观点",
+                                                  "meanings":  [
+                                                                   "景观，观点"
+                                                               ],
+                                                  "englishContext":  "Some observe trends from a landscape perspective, some discuss issues from their own viewpoints, and different standpoints spark collisions.",
+                                                  "chineseContext":  "观点（perspective）从来不是单一的。有人从景观（perspective）里看趋势，有人用视角 （viewpoint）谈问题，不同立场（standpoint）碰撞出火花。展望（outlook）未来时，有人乐观，有人审慎，但指导方针（guideline）总能为讨论划个边界。建议（suggest）与劝告（advise）不断涌现，提议（proposal）在讨论中逐渐清晰，就像迷雾被澄清（clarify）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-014-viewpoint",
+                                                  "canonicalWord":  "viewpoint",
+                                                  "word":  "viewpoint",
+                                                  "phonetic":  "ˈvjuː pɔɪnt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 观点，看法；视角",
+                                                  "meanings":  [
+                                                                   "观点，看法",
+                                                                   "视角"
+                                                               ],
+                                                  "englishContext":  "Some observe trends from a landscape perspective, some discuss issues from their own viewpoints, and different standpoints spark collisions.",
+                                                  "chineseContext":  "观点（perspective）从来不是单一的。有人从景观（perspective）里看趋势，有人用视角 （viewpoint）谈问题，不同立场（standpoint）碰撞出火花。展望（outlook）未来时，有人乐观，有人审慎，但指导方针（guideline）总能为讨论划个边界。建议（suggest）与劝告（advise）不断涌现，提议（proposal）在讨论中逐渐清晰，就像迷雾被澄清（clarify）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-015-standpoint",
+                                                  "canonicalWord":  "standpoint",
+                                                  "word":  "standpoint",
+                                                  "phonetic":  "ˈstændpɔɪnt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 立场",
+                                                  "meanings":  [
+                                                                   "立场"
+                                                               ],
+                                                  "englishContext":  "Some observe trends from a landscape perspective, some discuss issues from their own viewpoints, and different standpoints spark collisions.",
+                                                  "chineseContext":  "观点（perspective）从来不是单一的。有人从景观（perspective）里看趋势，有人用视角 （viewpoint）谈问题，不同立场（standpoint）碰撞出火花。展望（outlook）未来时，有人乐观，有人审慎，但指导方针（guideline）总能为讨论划个边界。建议（suggest）与劝告（advise）不断涌现，提议（proposal）在讨论中逐渐清晰，就像迷雾被澄清（clarify）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-016-outlook",
+                                                  "canonicalWord":  "outlook",
+                                                  "word":  "outlook",
+                                                  "phonetic":  "ˈaʊtlʊk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 观点，展望，前景",
+                                                  "meanings":  [
+                                                                   "观点，展望，前景"
+                                                               ],
+                                                  "englishContext":  "When looking into the outlook for the future, some are optimistic, some are cautious, but guidelines can always set boundaries for discussions.",
+                                                  "chineseContext":  "观点（perspective）从来不是单一的。有人从景观（perspective）里看趋势，有人用视角 （viewpoint）谈问题，不同立场（standpoint）碰撞出火花。展望（outlook）未来时，有人乐观，有人审慎，但指导方针（guideline）总能为讨论划个边界。建议（suggest）与劝告（advise）不断涌现，提议（proposal）在讨论中逐渐清晰，就像迷雾被澄清（clarify）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-017-guideline",
+                                                  "canonicalWord":  "guideline",
+                                                  "word":  "guideline",
+                                                  "phonetic":  "ˈɡaɪdlaɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 指导方针",
+                                                  "meanings":  [
+                                                                   "指导方针"
+                                                               ],
+                                                  "englishContext":  "When looking into the outlook for the future, some are optimistic, some are cautious, but guidelines can always set boundaries for discussions.",
+                                                  "chineseContext":  "观点（perspective）从来不是单一的。有人从景观（perspective）里看趋势，有人用视角 （viewpoint）谈问题，不同立场（standpoint）碰撞出火花。展望（outlook）未来时，有人乐观，有人审慎，但指导方针（guideline）总能为讨论划个边界。建议（suggest）与劝告（advise）不断涌现，提议（proposal）在讨论中逐渐清晰，就像迷雾被澄清（clarify）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-018-suggest",
+                                                  "canonicalWord":  "suggest",
+                                                  "word":  "suggest",
+                                                  "phonetic":  "səˈdʒest",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 建议/暗示",
+                                                  "meanings":  [
+                                                                   "建议/暗示"
+                                                               ],
+                                                  "englishContext":  "Suggestions and advice keep emerging, and proposals become clearer in discussions, just like fog being clarified.",
+                                                  "chineseContext":  "观点（perspective）从来不是单一的。有人从景观（perspective）里看趋势，有人用视角 （viewpoint）谈问题，不同立场（standpoint）碰撞出火花。展望（outlook）未来时，有人乐观，有人审慎，但指导方针（guideline）总能为讨论划个边界。建议（suggest）与劝告（advise）不断涌现，提议（proposal）在讨论中逐渐清晰，就像迷雾被澄清（clarify）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-019-advise",
+                                                  "canonicalWord":  "advise",
+                                                  "word":  "advise",
+                                                  "phonetic":  "ədˈvaɪz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 劝告/建议",
+                                                  "meanings":  [
+                                                                   "劝告/建议"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "观点（perspective）从来不是单一的。有人从景观（perspective）里看趋势，有人用视角 （viewpoint）谈问题，不同立场（standpoint）碰撞出火花。展望（outlook）未来时，有人乐观，有人审慎，但指导方针（guideline）总能为讨论划个边界。建议（suggest）与劝告（advise）不断涌现，提议（proposal）在讨论中逐渐清晰，就像迷雾被澄清（clarify）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-020-proposal",
+                                                  "canonicalWord":  "proposal",
+                                                  "word":  "proposal",
+                                                  "phonetic":  "prəˈpəʊzl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 提议，建议",
+                                                  "meanings":  [
+                                                                   "提议，建议"
+                                                               ],
+                                                  "englishContext":  "Once a proposal is confirmed, it needs to be implemented, and each step of progress is monitored to ensure it does not deviate from the original intention.",
+                                                  "chineseContext":  "观点（perspective）从来不是单一的。有人从景观（perspective）里看趋势，有人用视角 （viewpoint）谈问题，不同立场（standpoint）碰撞出火花。展望（outlook）未来时，有人乐观，有人审慎，但指导方针（guideline）总能为讨论划个边界。建议（suggest）与劝告（advise）不断涌现，提议（proposal）在讨论中逐渐清晰，就像迷雾被澄清（clarify）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-021-declare",
+                                                  "canonicalWord":  "declare",
+                                                  "word":  "declare",
+                                                  "phonetic":  "dɪˈkleə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 宣/宣告",
+                                                  "meanings":  [
+                                                                   "宣/宣告"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "共识的达成离不开协作。有人协助（assist）整理意见，有人提供救助（aid）支持弱势群体，鼓励（encourage）大家多说多听。计划（proposal）确定后，便要实施（implement），监控（monitor）每一步进展，确保不偏离初衷。声明（declare）成果时，有人断言（affirm）效果显著，有人宣称（proclaim）仍需努力，这些陈述（state）都被认真记录成声明（statement）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-022-affirm",
+                                                  "canonicalWord":  "affirm",
+                                                  "word":  "affirm",
+                                                  "phonetic":  "əˈfɜː m",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 断言/声称/证实",
+                                                  "meanings":  [
+                                                                   "断言/声称/证实"
+                                                               ],
+                                                  "englishContext":  "When declaring achievements, some affirm that the effects are remarkable, some proclaim that more efforts are still needed—all these statements are carefully recorded as official statements.",
+                                                  "chineseContext":  "共识的达成离不开协作。有人协助（assist）整理意见，有人提供救助（aid）支持弱势群体，鼓励（encourage）大家多说多听。计划（proposal）确定后，便要实施（implement），监控（monitor）每一步进展，确保不偏离初衷。声明（declare）成果时，有人断言（affirm）效果显著，有人宣称（proclaim）仍需努力，这些陈述（state）都被认真记录成声明（statement）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-023-proclaim",
+                                                  "canonicalWord":  "proclaim",
+                                                  "word":  "proclaim",
+                                                  "phonetic":  "prəˈkleɪm",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 声明，清楚地表明",
+                                                  "meanings":  [
+                                                                   "声明，清楚地表明"
+                                                               ],
+                                                  "englishContext":  "When declaring achievements, some affirm that the effects are remarkable, some proclaim that more efforts are still needed—all these statements are carefully recorded as official statements.",
+                                                  "chineseContext":  "共识的达成离不开协作。有人协助（assist）整理意见，有人提供救助（aid）支持弱势群体，鼓励（encourage）大家多说多听。计划（proposal）确定后，便要实施（implement），监控（monitor）每一步进展，确保不偏离初衷。声明（declare）成果时，有人断言（affirm）效果显著，有人宣称（proclaim）仍需努力，这些陈述（state）都被认真记录成声明（statement）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-024-state",
+                                                  "canonicalWord":  "state",
+                                                  "word":  "state",
+                                                  "phonetic":  "steɪt",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 陈述/说明；国家/州",
+                                                  "meanings":  [
+                                                                   "陈述/说明",
+                                                                   "国家/州"
+                                                               ],
+                                                  "englishContext":  "When declaring achievements, some affirm that the effects are remarkable, some proclaim that more efforts are still needed—all these statements are carefully recorded as official statements.",
+                                                  "chineseContext":  "共识的达成离不开协作。有人协助（assist）整理意见，有人提供救助（aid）支持弱势群体，鼓励（encourage）大家多说多听。计划（proposal）确定后，便要实施（implement），监控（monitor）每一步进展，确保不偏离初衷。声明（declare）成果时，有人断言（affirm）效果显著，有人宣称（proclaim）仍需努力，这些陈述（state）都被认真记录成声明（statement）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-025-announce",
+                                                  "canonicalWord":  "announce",
+                                                  "word":  "announce",
+                                                  "phonetic":  "əˈnaʊns",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 宣布/通知",
+                                                  "meanings":  [
+                                                                   "宣布/通知"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-40-026-clarify",
+                                                  "canonicalWord":  "clarify",
+                                                  "word":  "clarify",
+                                                  "phonetic":  "ˈklærɪfaɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 澄清/阐明",
+                                                  "meanings":  [
+                                                                   "澄清/阐明"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "观点（perspective）从来不是单一的。有人从景观（perspective）里看趋势，有人用视角 （viewpoint）谈问题，不同立场（standpoint）碰撞出火花。展望（outlook）未来时，有人乐观，有人审慎，但指导方针（guideline）总能为讨论划个边界。建议（suggest）与劝告（advise）不断涌现，提议（proposal）在讨论中逐渐清晰，就像迷雾被澄清（clarify）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-027-assist",
+                                                  "canonicalWord":  "assist",
+                                                  "word":  "assist",
+                                                  "phonetic":  "əˈsɪst",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 帮助/协助",
+                                                  "meanings":  [
+                                                                   "帮助/协助"
+                                                               ],
+                                                  "englishContext":  "Some assist in organizing opinions, some provide aid to support vulnerable groups, and encourage everyone to speak more and listen more.",
+                                                  "chineseContext":  "共识的达成离不开协作。有人协助（assist）整理意见，有人提供救助（aid）支持弱势群体，鼓励（encourage）大家多说多听。计划（proposal）确定后，便要实施（implement），监控（monitor）每一步进展，确保不偏离初衷。声明（declare）成果时，有人断言（affirm）效果显著，有人宣称（proclaim）仍需努力，这些陈述（state）都被认真记录成声明（statement）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-028-aid",
+                                                  "canonicalWord":  "aid",
+                                                  "word":  "aid",
+                                                  "phonetic":  "eɪd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 救援物资/救助",
+                                                  "meanings":  [
+                                                                   "救援物资/救助"
+                                                               ],
+                                                  "englishContext":  "Some assist in organizing opinions, some provide aid to support vulnerable groups, and encourage everyone to speak more and listen more.",
+                                                  "chineseContext":  "共识的达成离不开协作。有人协助（assist）整理意见，有人提供救助（aid）支持弱势群体，鼓励（encourage）大家多说多听。计划（proposal）确定后，便要实施（implement），监控（monitor）每一步进展，确保不偏离初衷。声明（declare）成果时，有人断言（affirm）效果显著，有人宣称（proclaim）仍需努力，这些陈述（state）都被认真记录成声明（statement）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-029-encourage",
+                                                  "canonicalWord":  "encourage",
+                                                  "word":  "encourage",
+                                                  "phonetic":  "ɪnˈkʌrɪdʒ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 鼓励/怂恿",
+                                                  "meanings":  [
+                                                                   "鼓励/怂恿"
+                                                               ],
+                                                  "englishContext":  "Some assist in organizing opinions, some provide aid to support vulnerable groups, and encourage everyone to speak more and listen more.",
+                                                  "chineseContext":  "共识的达成离不开协作。有人协助（assist）整理意见，有人提供救助（aid）支持弱势群体，鼓励（encourage）大家多说多听。计划（proposal）确定后，便要实施（implement），监控（monitor）每一步进展，确保不偏离初衷。声明（declare）成果时，有人断言（affirm）效果显著，有人宣称（proclaim）仍需努力，这些陈述（state）都被认真记录成声明（statement）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-030-implement",
+                                                  "canonicalWord":  "implement",
+                                                  "word":  "implement",
+                                                  "phonetic":  "ˈ ɪmplɪment",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 实施/ 执行；器具",
+                                                  "meanings":  [
+                                                                   "实施/ 执行",
+                                                                   "器具"
+                                                               ],
+                                                  "englishContext":  "Once a proposal is confirmed, it needs to be implemented, and each step of progress is monitored to ensure it does not deviate from the original intention.",
+                                                  "chineseContext":  "共识的达成离不开协作。有人协助（assist）整理意见，有人提供救助（aid）支持弱势群体，鼓励（encourage）大家多说多听。计划（proposal）确定后，便要实施（implement），监控（monitor）每一步进展，确保不偏离初衷。声明（declare）成果时，有人断言（affirm）效果显著，有人宣称（proclaim）仍需努力，这些陈述（state）都被认真记录成声明（statement）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-031-monitor",
+                                                  "canonicalWord":  "monitor",
+                                                  "word":  "monitor",
+                                                  "phonetic":  "ˈmɒnɪtə(r)",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 监视/听；监控器",
+                                                  "meanings":  [
+                                                                   "监视/听",
+                                                                   "监控器"
+                                                               ],
+                                                  "englishContext":  "Once a proposal is confirmed, it needs to be implemented, and each step of progress is monitored to ensure it does not deviate from the original intention.",
+                                                  "chineseContext":  "共识的达成离不开协作。有人协助（assist）整理意见，有人提供救助（aid）支持弱势群体，鼓励（encourage）大家多说多听。计划（proposal）确定后，便要实施（implement），监控（monitor）每一步进展，确保不偏离初衷。声明（declare）成果时，有人断言（affirm）效果显著，有人宣称（proclaim）仍需努力，这些陈述（state）都被认真记录成声明（statement）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-032-admit",
+                                                  "canonicalWord":  "admit",
+                                                  "word":  "admit",
+                                                  "phonetic":  "ədˈmɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 供认/承认",
+                                                  "meanings":  [
+                                                                   "供认/承认"
+                                                               ],
+                                                  "englishContext":  "The enthusiasm of Africans, the prudence of Europeans, and the vitality of Latins—people from different backgrounds admit and accept each other.",
+                                                  "chineseContext":  "多元的声音让社会更丰富。非洲人（African）的热情、欧洲人（European）的严谨，还有拉丁人（Latin）的活力，不同背景的人（admit）彼此接纳。和谐（harmony）不是消除差异，而是让不同声音在协作中找到共鸣。当每个人的努力都能促成成功（succeed），当前景 （prospect）在共识中愈发清晰，社会便会稳步向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-033-african",
+                                                  "canonicalWord":  "african",
+                                                  "word":  "African",
+                                                  "phonetic":  "ˈæfrɪkən",
+                                                  "partOfSpeech":  "adj/n.",
+                                                  "definition":  "adj/n. 非洲的；非洲人",
+                                                  "meanings":  [
+                                                                   "非洲的",
+                                                                   "非洲人"
+                                                               ],
+                                                  "englishContext":  "The enthusiasm of Africans, the prudence of Europeans, and the vitality of Latins—people from different backgrounds admit and accept each other.",
+                                                  "chineseContext":  "多元的声音让社会更丰富。非洲人（African）的热情、欧洲人（European）的严谨，还有拉丁人（Latin）的活力，不同背景的人（admit）彼此接纳。和谐（harmony）不是消除差异，而是让不同声音在协作中找到共鸣。当每个人的努力都能促成成功（succeed），当前景 （prospect）在共识中愈发清晰，社会便会稳步向前。"
+                                              },
+                                              {
+                                                  "id":  "source-day-40-034-european",
+                                                  "canonicalWord":  "european",
+                                                  "word":  "European",
+                                                  "phonetic":  "ˌjʊərəˈpiː ən",
+                                                  "partOfSpeech":  "adj/n.",
+                                                  "definition":  "adj/n. 欧洲的；欧洲人",
+                                                  "meanings":  [
+                                                                   "欧洲的",
+                                                                   "欧洲人"
+                                                               ],
+                                                  "englishContext":  "The enthusiasm of Africans, the prudence of Europeans, and the vitality of Latins—people from different backgrounds admit and accept each other.",
+                                                  "chineseContext":  "多元的声音让社会更丰富。非洲人（African）的热情、欧洲人（European）的严谨，还有拉丁人（Latin）的活力，不同背景的人（admit）彼此接纳。和谐（harmony）不是消除差异，而是让不同声音在协作中找到共鸣。当每个人的努力都能促成成功（succeed），当前景 （prospect）在共识中愈发清晰，社会便会稳步向前。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-41",
+                           "originalDay":  41,
+                           "title":  "全球贸易",
+                           "category":  "经济",
+                           "chineseArticle":  [
+                                                  "全球贸易是一张连接世界的大网。印度（India）的棉织品、澳大利亚（Australia）的矿产、新西兰（New Zealand）的牛羊肉，从各自的产地出发，经过不列颠（Britain）的港口、法国 （France）的集市、德国（Germany）的仓库，最终抵达不同的市场（market）。这张网的核心是贸易（trade），它推动着全球经济（economy）的运转，也让不同国家的产业（industry）紧密相连。",
+                                                  "产业（industry）强弱决定贸易地位。一个国家工业化（industrialise）程度越高，能参与贸易的商品就越丰富。德国（Germany）的汽车、法国（France）的奢侈品，都是凭借强大的产业（industry）在全球市场（market）占据一席之地。这些商品进入市场（market）前，还需经过关税（tariff）这一关——应纳税的（dutiable）商品要缴纳关税（duty），政府也会对部分商品征收（impose）税款（tax）或征税（levy），这些收入构成了税收（revenue）的一部分。",
+                                                  "零售（retail）是贸易的“最后一环”。连锁店（chain）、食品杂货店（grocery）里，折扣 （discount）、促销（promotion）是常见手段，代金券（voucher）和优惠券（coupon）能让商品更实惠，让更多人负担得起（afford）。零售商（retailer）通过这些方式刺激消费 （consume），带动消费（consumption）增长。人们花费（spend）时间和金钱选购商品，商品的成本（cost）决定售价，日常花费（expense）累积成生活账单，而商家的税收（revenue）正源于此。",
+                                                  "经济从非一成不变。经济衰退（recession）会让市场降温，危机（crisis）可能引发波动，赤字（deficit）和通货膨胀（inflation）考验着应对能力。但贸易的韧性总能带来平衡——货币 （currency）在兑换（exchange）中流通，交换（swap）让资源互补，贸易始终是连接世界的重要纽带。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Global trade is a big network connecting the world. Cotton products from India, minerals from Australia, beef and mutton from New Zealand—starting from their respective places of origin, they pass through ports in Britain, markets in France, and warehouses in Germany, finally reaching different markets. At the core of this network is trade, which drives the operation of the global economy and also closely links industries of different countries.",
+                                                  "The strength of an industry determines its position in trade. The higher the degree of industrialisation of a country, the more abundant the commodities that can participate in trade. German automobiles and French luxury goods all occupy a place in the global market by virtue of their strong industries. Before these commodities enter the market, they need to go through tariffs—dutiable goods have to pay duties, and the government will also impose taxes or levy on some commodities. These incomes form part of the revenue.",
+                                                  "Retail is the \"last link\" of trade. In chain stores and grocery stores, discounts and promotions are common methods. Vouchers and coupons can make commodities more affordable, allowing more people to afford them. Retailers stimulate consumption through these ways, driving the growth of consumption. People spend time and money choosing and buying commodities. The cost of commodities determines the selling price. Daily expenses add up to living bills, and the revenue of businesses comes from this.",
+                                                  "The economy is never static. Economic recession can cool down the market, crises may cause fluctuations, and deficits and inflation test the ability to respond. But the resilience of trade can always bring balance—currencies circulate in exchange, swaps make resources complementary, and trade has always been an important link connecting the world."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-41-001-india",
+                                                  "canonicalWord":  "india",
+                                                  "word":  "India",
+                                                  "phonetic":  "ˈɪndiə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 印度",
+                                                  "meanings":  [
+                                                                   "印度"
+                                                               ],
+                                                  "englishContext":  "Cotton products from India, minerals from Australia, beef and mutton from New Zealand—starting from their respective places of origin, they pass through ports in Britain, markets in France, and warehouses in Germany, finally reaching different markets.",
+                                                  "chineseContext":  "全球贸易是一张连接世界的大网。印度（India）的棉织品、澳大利亚（Australia）的矿产、新西兰（New Zealand）的牛羊肉，从各自的产地出发，经过不列颠（Britain）的港口、法国 （France）的集市、德国（Germany）的仓库，最终抵达不同的市场（market）。这张网的核心是贸易（trade），它推动着全球经济（economy）的运转，也让不同国家的产业（industry）紧密相连。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-002-australia",
+                                                  "canonicalWord":  "australia",
+                                                  "word":  "Australia",
+                                                  "phonetic":  "ɒˈstreɪliə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 澳大利亚",
+                                                  "meanings":  [
+                                                                   "澳大利亚"
+                                                               ],
+                                                  "englishContext":  "Cotton products from India, minerals from Australia, beef and mutton from New Zealand—starting from their respective places of origin, they pass through ports in Britain, markets in France, and warehouses in Germany, finally reaching different markets.",
+                                                  "chineseContext":  "全球贸易是一张连接世界的大网。印度（India）的棉织品、澳大利亚（Australia）的矿产、新西兰（New Zealand）的牛羊肉，从各自的产地出发，经过不列颠（Britain）的港口、法国 （France）的集市、德国（Germany）的仓库，最终抵达不同的市场（market）。这张网的核心是贸易（trade），它推动着全球经济（economy）的运转，也让不同国家的产业（industry）紧密相连。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-003-new-zealand",
+                                                  "canonicalWord":  "new zealand",
+                                                  "word":  "New Zealand",
+                                                  "phonetic":  "njuːˈziː lənd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 新西兰",
+                                                  "meanings":  [
+                                                                   "新西兰"
+                                                               ],
+                                                  "englishContext":  "Cotton products from India, minerals from Australia, beef and mutton from New Zealand—starting from their respective places of origin, they pass through ports in Britain, markets in France, and warehouses in Germany, finally reaching different markets.",
+                                                  "chineseContext":  "全球贸易是一张连接世界的大网。印度（India）的棉织品、澳大利亚（Australia）的矿产、新西兰（New Zealand）的牛羊肉，从各自的产地出发，经过不列颠（Britain）的港口、法国 （France）的集市、德国（Germany）的仓库，最终抵达不同的市场（market）。这张网的核心是贸易（trade），它推动着全球经济（economy）的运转，也让不同国家的产业（industry）紧密相连。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-004-britain",
+                                                  "canonicalWord":  "britain",
+                                                  "word":  "Britain",
+                                                  "phonetic":  "ˈbrɪtn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 不列颠",
+                                                  "meanings":  [
+                                                                   "不列颠"
+                                                               ],
+                                                  "englishContext":  "Cotton products from India, minerals from Australia, beef and mutton from New Zealand—starting from their respective places of origin, they pass through ports in Britain, markets in France, and warehouses in Germany, finally reaching different markets.",
+                                                  "chineseContext":  "全球贸易是一张连接世界的大网。印度（India）的棉织品、澳大利亚（Australia）的矿产、新西兰（New Zealand）的牛羊肉，从各自的产地出发，经过不列颠（Britain）的港口、法国 （France）的集市、德国（Germany）的仓库，最终抵达不同的市场（market）。这张网的核心是贸易（trade），它推动着全球经济（economy）的运转，也让不同国家的产业（industry）紧密相连。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-005-france",
+                                                  "canonicalWord":  "france",
+                                                  "word":  "France",
+                                                  "phonetic":  "frɑː ns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 法国",
+                                                  "meanings":  [
+                                                                   "法国"
+                                                               ],
+                                                  "englishContext":  "Cotton products from India, minerals from Australia, beef and mutton from New Zealand—starting from their respective places of origin, they pass through ports in Britain, markets in France, and warehouses in Germany, finally reaching different markets.",
+                                                  "chineseContext":  "全球贸易是一张连接世界的大网。印度（India）的棉织品、澳大利亚（Australia）的矿产、新西兰（New Zealand）的牛羊肉，从各自的产地出发，经过不列颠（Britain）的港口、法国 （France）的集市、德国（Germany）的仓库，最终抵达不同的市场（market）。这张网的核心是贸易（trade），它推动着全球经济（economy）的运转，也让不同国家的产业（industry）紧密相连。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-006-germany",
+                                                  "canonicalWord":  "germany",
+                                                  "word":  "Germany",
+                                                  "phonetic":  "ˈdʒɜː məni",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 德国",
+                                                  "meanings":  [
+                                                                   "德国"
+                                                               ],
+                                                  "englishContext":  "Cotton products from India, minerals from Australia, beef and mutton from New Zealand—starting from their respective places of origin, they pass through ports in Britain, markets in France, and warehouses in Germany, finally reaching different markets.",
+                                                  "chineseContext":  "全球贸易是一张连接世界的大网。印度（India）的棉织品、澳大利亚（Australia）的矿产、新西兰（New Zealand）的牛羊肉，从各自的产地出发，经过不列颠（Britain）的港口、法国 （France）的集市、德国（Germany）的仓库，最终抵达不同的市场（market）。这张网的核心是贸易（trade），它推动着全球经济（economy）的运转，也让不同国家的产业（industry）紧密相连。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-007-economy",
+                                                  "canonicalWord":  "economy",
+                                                  "word":  "economy",
+                                                  "phonetic":  "ɪˈkɒnəmi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 经济",
+                                                  "meanings":  [
+                                                                   "经济"
+                                                               ],
+                                                  "englishContext":  "At the core of this network is trade, which drives the operation of the global economy and also closely links industries of different countries.",
+                                                  "chineseContext":  "全球贸易是一张连接世界的大网。印度（India）的棉织品、澳大利亚（Australia）的矿产、新西兰（New Zealand）的牛羊肉，从各自的产地出发，经过不列颠（Britain）的港口、法国 （France）的集市、德国（Germany）的仓库，最终抵达不同的市场（market）。这张网的核心是贸易（trade），它推动着全球经济（economy）的运转，也让不同国家的产业（industry）紧密相连。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-008-trade",
+                                                  "canonicalWord":  "trade",
+                                                  "word":  "trade",
+                                                  "phonetic":  "treɪd",
+                                                  "partOfSpeech":  "n./v.",
+                                                  "definition":  "n./v. 贸易",
+                                                  "meanings":  [
+                                                                   "贸易"
+                                                               ],
+                                                  "englishContext":  "Global trade is a big network connecting the world.",
+                                                  "chineseContext":  "全球贸易是一张连接世界的大网。印度（India）的棉织品、澳大利亚（Australia）的矿产、新西兰（New Zealand）的牛羊肉，从各自的产地出发，经过不列颠（Britain）的港口、法国 （France）的集市、德国（Germany）的仓库，最终抵达不同的市场（market）。这张网的核心是贸易（trade），它推动着全球经济（economy）的运转，也让不同国家的产业（industry）紧密相连。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-009-market",
+                                                  "canonicalWord":  "market",
+                                                  "word":  "market",
+                                                  "phonetic":  "ˈmɑː kɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 市场",
+                                                  "meanings":  [
+                                                                   "市场"
+                                                               ],
+                                                  "englishContext":  "German automobiles and French luxury goods all occupy a place in the global market by virtue of their strong industries.",
+                                                  "chineseContext":  "全球贸易是一张连接世界的大网。印度（India）的棉织品、澳大利亚（Australia）的矿产、新西兰（New Zealand）的牛羊肉，从各自的产地出发，经过不列颠（Britain）的港口、法国 （France）的集市、德国（Germany）的仓库，最终抵达不同的市场（market）。这张网的核心是贸易（trade），它推动着全球经济（economy）的运转，也让不同国家的产业（industry）紧密相连。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-010-industry",
+                                                  "canonicalWord":  "industry",
+                                                  "word":  "industry",
+                                                  "phonetic":  "ˈɪndəstri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 产业",
+                                                  "meanings":  [
+                                                                   "产业"
+                                                               ],
+                                                  "englishContext":  "The strength of an industry determines its position in trade.",
+                                                  "chineseContext":  "全球贸易是一张连接世界的大网。印度（India）的棉织品、澳大利亚（Australia）的矿产、新西兰（New Zealand）的牛羊肉，从各自的产地出发，经过不列颠（Britain）的港口、法国 （France）的集市、德国（Germany）的仓库，最终抵达不同的市场（market）。这张网的核心是贸易（trade），它推动着全球经济（economy）的运转，也让不同国家的产业（industry）紧密相连。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-011-industrialise",
+                                                  "canonicalWord":  "industrialise",
+                                                  "word":  "industrialise",
+                                                  "phonetic":  "ɪnˈdʌstriəlaɪz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使工业化",
+                                                  "meanings":  [
+                                                                   "使工业化"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "产业（industry）强弱决定贸易地位。一个国家工业化（industrialise）程度越高，能参与贸易的商品就越丰富。德国（Germany）的汽车、法国（France）的奢侈品，都是凭借强大的产业（industry）在全球市场（market）占据一席之地。这些商品进入市场（market）前，还需经过关税（tariff）这一关——应纳税的（dutiable）商品要缴纳关税（duty），政府也会对部分商品征收（impose）税款（tax）或征税（levy），这些收入构成了税收（revenue）的一部分。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-012-tariff",
+                                                  "canonicalWord":  "tariff",
+                                                  "word":  "tariff",
+                                                  "phonetic":  "ˈtærɪf",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 关税",
+                                                  "meanings":  [
+                                                                   "关税"
+                                                               ],
+                                                  "englishContext":  "Before these commodities enter the market, they need to go through tariffs—dutiable goods have to pay duties, and the government will also impose taxes or levy on some commodities.",
+                                                  "chineseContext":  "产业（industry）强弱决定贸易地位。一个国家工业化（industrialise）程度越高，能参与贸易的商品就越丰富。德国（Germany）的汽车、法国（France）的奢侈品，都是凭借强大的产业（industry）在全球市场（market）占据一席之地。这些商品进入市场（market）前，还需经过关税（tariff）这一关——应纳税的（dutiable）商品要缴纳关税（duty），政府也会对部分商品征收（impose）税款（tax）或征税（levy），这些收入构成了税收（revenue）的一部分。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-013-duty",
+                                                  "canonicalWord":  "duty",
+                                                  "word":  "duty",
+                                                  "phonetic":  "ˈdjuː ti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 关税",
+                                                  "meanings":  [
+                                                                   "关税"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "产业（industry）强弱决定贸易地位。一个国家工业化（industrialise）程度越高，能参与贸易的商品就越丰富。德国（Germany）的汽车、法国（France）的奢侈品，都是凭借强大的产业（industry）在全球市场（market）占据一席之地。这些商品进入市场（market）前，还需经过关税（tariff）这一关——应纳税的（dutiable）商品要缴纳关税（duty），政府也会对部分商品征收（impose）税款（tax）或征税（levy），这些收入构成了税收（revenue）的一部分。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-014-dutiable",
+                                                  "canonicalWord":  "dutiable",
+                                                  "word":  "dutiable",
+                                                  "phonetic":  "ˈdjuː tiəbl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 应纳税的",
+                                                  "meanings":  [
+                                                                   "应纳税的"
+                                                               ],
+                                                  "englishContext":  "Before these commodities enter the market, they need to go through tariffs—dutiable goods have to pay duties, and the government will also impose taxes or levy on some commodities.",
+                                                  "chineseContext":  "产业（industry）强弱决定贸易地位。一个国家工业化（industrialise）程度越高，能参与贸易的商品就越丰富。德国（Germany）的汽车、法国（France）的奢侈品，都是凭借强大的产业（industry）在全球市场（market）占据一席之地。这些商品进入市场（market）前，还需经过关税（tariff）这一关——应纳税的（dutiable）商品要缴纳关税（duty），政府也会对部分商品征收（impose）税款（tax）或征税（levy），这些收入构成了税收（revenue）的一部分。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-015-impose",
+                                                  "canonicalWord":  "impose",
+                                                  "word":  "impose",
+                                                  "phonetic":  "ɪmˈpəʊz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 征收",
+                                                  "meanings":  [
+                                                                   "征收"
+                                                               ],
+                                                  "englishContext":  "Before these commodities enter the market, they need to go through tariffs—dutiable goods have to pay duties, and the government will also impose taxes or levy on some commodities.",
+                                                  "chineseContext":  "产业（industry）强弱决定贸易地位。一个国家工业化（industrialise）程度越高，能参与贸易的商品就越丰富。德国（Germany）的汽车、法国（France）的奢侈品，都是凭借强大的产业（industry）在全球市场（market）占据一席之地。这些商品进入市场（market）前，还需经过关税（tariff）这一关——应纳税的（dutiable）商品要缴纳关税（duty），政府也会对部分商品征收（impose）税款（tax）或征税（levy），这些收入构成了税收（revenue）的一部分。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-016-tax",
+                                                  "canonicalWord":  "tax",
+                                                  "word":  "tax",
+                                                  "phonetic":  "tæks",
+                                                  "partOfSpeech":  "n./v.",
+                                                  "definition":  "n./v. 税；征税",
+                                                  "meanings":  [
+                                                                   "税",
+                                                                   "征税"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "产业（industry）强弱决定贸易地位。一个国家工业化（industrialise）程度越高，能参与贸易的商品就越丰富。德国（Germany）的汽车、法国（France）的奢侈品，都是凭借强大的产业（industry）在全球市场（market）占据一席之地。这些商品进入市场（market）前，还需经过关税（tariff）这一关——应纳税的（dutiable）商品要缴纳关税（duty），政府也会对部分商品征收（impose）税款（tax）或征税（levy），这些收入构成了税收（revenue）的一部分。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-017-levy",
+                                                  "canonicalWord":  "levy",
+                                                  "word":  "levy",
+                                                  "phonetic":  "ˈlevi",
+                                                  "partOfSpeech":  "n./v.",
+                                                  "definition":  "n./v. 税款；征收",
+                                                  "meanings":  [
+                                                                   "税款",
+                                                                   "征收"
+                                                               ],
+                                                  "englishContext":  "Before these commodities enter the market, they need to go through tariffs—dutiable goods have to pay duties, and the government will also impose taxes or levy on some commodities.",
+                                                  "chineseContext":  "产业（industry）强弱决定贸易地位。一个国家工业化（industrialise）程度越高，能参与贸易的商品就越丰富。德国（Germany）的汽车、法国（France）的奢侈品，都是凭借强大的产业（industry）在全球市场（market）占据一席之地。这些商品进入市场（market）前，还需经过关税（tariff）这一关——应纳税的（dutiable）商品要缴纳关税（duty），政府也会对部分商品征收（impose）税款（tax）或征税（levy），这些收入构成了税收（revenue）的一部分。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-018-revenue",
+                                                  "canonicalWord":  "revenue",
+                                                  "word":  "revenue",
+                                                  "phonetic":  "ˈrevənjuː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 税收",
+                                                  "meanings":  [
+                                                                   "税收"
+                                                               ],
+                                                  "englishContext":  "These incomes form part of the revenue.",
+                                                  "chineseContext":  "产业（industry）强弱决定贸易地位。一个国家工业化（industrialise）程度越高，能参与贸易的商品就越丰富。德国（Germany）的汽车、法国（France）的奢侈品，都是凭借强大的产业（industry）在全球市场（market）占据一席之地。这些商品进入市场（market）前，还需经过关税（tariff）这一关——应纳税的（dutiable）商品要缴纳关税（duty），政府也会对部分商品征收（impose）税款（tax）或征税（levy），这些收入构成了税收（revenue）的一部分。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-019-retail",
+                                                  "canonicalWord":  "retail",
+                                                  "word":  "retail",
+                                                  "phonetic":  "ˈriː teɪl",
+                                                  "partOfSpeech":  "v./n.",
+                                                  "definition":  "v./n. 零售",
+                                                  "meanings":  [
+                                                                   "零售"
+                                                               ],
+                                                  "englishContext":  "Retail is the \"last link\" of trade.",
+                                                  "chineseContext":  "零售（retail）是贸易的“最后一环”。连锁店（chain）、食品杂货店（grocery）里，折扣 （discount）、促销（promotion）是常见手段，代金券（voucher）和优惠券（coupon）能让商品更实惠，让更多人负担得起（afford）。零售商（retailer）通过这些方式刺激消费 （consume），带动消费（consumption）增长。人们花费（spend）时间和金钱选购商品，商品的成本（cost）决定售价，日常花费（expense）累积成生活账单，而商家的税收（revenue）正源于此。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-020-chain",
+                                                  "canonicalWord":  "chain",
+                                                  "word":  "chain",
+                                                  "phonetic":  "tʃeɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 连锁店",
+                                                  "meanings":  [
+                                                                   "连锁店"
+                                                               ],
+                                                  "englishContext":  "In chain stores and grocery stores, discounts and promotions are common methods.",
+                                                  "chineseContext":  "零售（retail）是贸易的“最后一环”。连锁店（chain）、食品杂货店（grocery）里，折扣 （discount）、促销（promotion）是常见手段，代金券（voucher）和优惠券（coupon）能让商品更实惠，让更多人负担得起（afford）。零售商（retailer）通过这些方式刺激消费 （consume），带动消费（consumption）增长。人们花费（spend）时间和金钱选购商品，商品的成本（cost）决定售价，日常花费（expense）累积成生活账单，而商家的税收（revenue）正源于此。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-021-grocery",
+                                                  "canonicalWord":  "grocery",
+                                                  "word":  "grocery",
+                                                  "phonetic":  "ˈɡrəʊsəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 食品杂货店",
+                                                  "meanings":  [
+                                                                   "食品杂货店"
+                                                               ],
+                                                  "englishContext":  "In chain stores and grocery stores, discounts and promotions are common methods.",
+                                                  "chineseContext":  "零售（retail）是贸易的“最后一环”。连锁店（chain）、食品杂货店（grocery）里，折扣 （discount）、促销（promotion）是常见手段，代金券（voucher）和优惠券（coupon）能让商品更实惠，让更多人负担得起（afford）。零售商（retailer）通过这些方式刺激消费 （consume），带动消费（consumption）增长。人们花费（spend）时间和金钱选购商品，商品的成本（cost）决定售价，日常花费（expense）累积成生活账单，而商家的税收（revenue）正源于此。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-022-discount",
+                                                  "canonicalWord":  "discount",
+                                                  "word":  "discount",
+                                                  "phonetic":  "ˈdɪskaʊnt",
+                                                  "partOfSpeech":  "n./v.",
+                                                  "definition":  "n./v. 折扣",
+                                                  "meanings":  [
+                                                                   "折扣"
+                                                               ],
+                                                  "englishContext":  "In chain stores and grocery stores, discounts and promotions are common methods.",
+                                                  "chineseContext":  "零售（retail）是贸易的“最后一环”。连锁店（chain）、食品杂货店（grocery）里，折扣 （discount）、促销（promotion）是常见手段，代金券（voucher）和优惠券（coupon）能让商品更实惠，让更多人负担得起（afford）。零售商（retailer）通过这些方式刺激消费 （consume），带动消费（consumption）增长。人们花费（spend）时间和金钱选购商品，商品的成本（cost）决定售价，日常花费（expense）累积成生活账单，而商家的税收（revenue）正源于此。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-023-promotion",
+                                                  "canonicalWord":  "promotion",
+                                                  "word":  "promotion",
+                                                  "phonetic":  "prəˈməʊʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 促销",
+                                                  "meanings":  [
+                                                                   "促销"
+                                                               ],
+                                                  "englishContext":  "In chain stores and grocery stores, discounts and promotions are common methods.",
+                                                  "chineseContext":  "零售（retail）是贸易的“最后一环”。连锁店（chain）、食品杂货店（grocery）里，折扣 （discount）、促销（promotion）是常见手段，代金券（voucher）和优惠券（coupon）能让商品更实惠，让更多人负担得起（afford）。零售商（retailer）通过这些方式刺激消费 （consume），带动消费（consumption）增长。人们花费（spend）时间和金钱选购商品，商品的成本（cost）决定售价，日常花费（expense）累积成生活账单，而商家的税收（revenue）正源于此。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-024-voucher",
+                                                  "canonicalWord":  "voucher",
+                                                  "word":  "voucher",
+                                                  "phonetic":  "ˈvaʊtʃə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 代金券",
+                                                  "meanings":  [
+                                                                   "代金券"
+                                                               ],
+                                                  "englishContext":  "Vouchers and coupons can make commodities more affordable, allowing more people to afford them.",
+                                                  "chineseContext":  "零售（retail）是贸易的“最后一环”。连锁店（chain）、食品杂货店（grocery）里，折扣 （discount）、促销（promotion）是常见手段，代金券（voucher）和优惠券（coupon）能让商品更实惠，让更多人负担得起（afford）。零售商（retailer）通过这些方式刺激消费 （consume），带动消费（consumption）增长。人们花费（spend）时间和金钱选购商品，商品的成本（cost）决定售价，日常花费（expense）累积成生活账单，而商家的税收（revenue）正源于此。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-025-coupon",
+                                                  "canonicalWord":  "coupon",
+                                                  "word":  "coupon",
+                                                  "phonetic":  "ˈkuː pɒn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 优惠券",
+                                                  "meanings":  [
+                                                                   "优惠券"
+                                                               ],
+                                                  "englishContext":  "Vouchers and coupons can make commodities more affordable, allowing more people to afford them.",
+                                                  "chineseContext":  "零售（retail）是贸易的“最后一环”。连锁店（chain）、食品杂货店（grocery）里，折扣 （discount）、促销（promotion）是常见手段，代金券（voucher）和优惠券（coupon）能让商品更实惠，让更多人负担得起（afford）。零售商（retailer）通过这些方式刺激消费 （consume），带动消费（consumption）增长。人们花费（spend）时间和金钱选购商品，商品的成本（cost）决定售价，日常花费（expense）累积成生活账单，而商家的税收（revenue）正源于此。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-026-afford",
+                                                  "canonicalWord":  "afford",
+                                                  "word":  "afford",
+                                                  "phonetic":  "əˈfɔː d",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 负担得起",
+                                                  "meanings":  [
+                                                                   "负担得起"
+                                                               ],
+                                                  "englishContext":  "Vouchers and coupons can make commodities more affordable, allowing more people to afford them.",
+                                                  "chineseContext":  "零售（retail）是贸易的“最后一环”。连锁店（chain）、食品杂货店（grocery）里，折扣 （discount）、促销（promotion）是常见手段，代金券（voucher）和优惠券（coupon）能让商品更实惠，让更多人负担得起（afford）。零售商（retailer）通过这些方式刺激消费 （consume），带动消费（consumption）增长。人们花费（spend）时间和金钱选购商品，商品的成本（cost）决定售价，日常花费（expense）累积成生活账单，而商家的税收（revenue）正源于此。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-027-consume",
+                                                  "canonicalWord":  "consume",
+                                                  "word":  "consume",
+                                                  "phonetic":  "kənˈsjuː m",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 消耗",
+                                                  "meanings":  [
+                                                                   "消耗"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "零售（retail）是贸易的“最后一环”。连锁店（chain）、食品杂货店（grocery）里，折扣 （discount）、促销（promotion）是常见手段，代金券（voucher）和优惠券（coupon）能让商品更实惠，让更多人负担得起（afford）。零售商（retailer）通过这些方式刺激消费 （consume），带动消费（consumption）增长。人们花费（spend）时间和金钱选购商品，商品的成本（cost）决定售价，日常花费（expense）累积成生活账单，而商家的税收（revenue）正源于此。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-028-consumption",
+                                                  "canonicalWord":  "consumption",
+                                                  "word":  "consumption",
+                                                  "phonetic":  "kənˈsʌmpʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 消费",
+                                                  "meanings":  [
+                                                                   "消费"
+                                                               ],
+                                                  "englishContext":  "Retailers stimulate consumption through these ways, driving the growth of consumption.",
+                                                  "chineseContext":  "零售（retail）是贸易的“最后一环”。连锁店（chain）、食品杂货店（grocery）里，折扣 （discount）、促销（promotion）是常见手段，代金券（voucher）和优惠券（coupon）能让商品更实惠，让更多人负担得起（afford）。零售商（retailer）通过这些方式刺激消费 （consume），带动消费（consumption）增长。人们花费（spend）时间和金钱选购商品，商品的成本（cost）决定售价，日常花费（expense）累积成生活账单，而商家的税收（revenue）正源于此。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-029-spend",
+                                                  "canonicalWord":  "spend",
+                                                  "word":  "spend",
+                                                  "phonetic":  "spend",
+                                                  "partOfSpeech":  "v./n.",
+                                                  "definition":  "v./n. 花费",
+                                                  "meanings":  [
+                                                                   "花费"
+                                                               ],
+                                                  "englishContext":  "People spend time and money choosing and buying commodities.",
+                                                  "chineseContext":  "零售（retail）是贸易的“最后一环”。连锁店（chain）、食品杂货店（grocery）里，折扣 （discount）、促销（promotion）是常见手段，代金券（voucher）和优惠券（coupon）能让商品更实惠，让更多人负担得起（afford）。零售商（retailer）通过这些方式刺激消费 （consume），带动消费（consumption）增长。人们花费（spend）时间和金钱选购商品，商品的成本（cost）决定售价，日常花费（expense）累积成生活账单，而商家的税收（revenue）正源于此。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-030-cost",
+                                                  "canonicalWord":  "cost",
+                                                  "word":  "cost",
+                                                  "phonetic":  "kɒst",
+                                                  "partOfSpeech":  "v./n.",
+                                                  "definition":  "v./n. 费用",
+                                                  "meanings":  [
+                                                                   "费用"
+                                                               ],
+                                                  "englishContext":  "The cost of commodities determines the selling price.",
+                                                  "chineseContext":  "零售（retail）是贸易的“最后一环”。连锁店（chain）、食品杂货店（grocery）里，折扣 （discount）、促销（promotion）是常见手段，代金券（voucher）和优惠券（coupon）能让商品更实惠，让更多人负担得起（afford）。零售商（retailer）通过这些方式刺激消费 （consume），带动消费（consumption）增长。人们花费（spend）时间和金钱选购商品，商品的成本（cost）决定售价，日常花费（expense）累积成生活账单，而商家的税收（revenue）正源于此。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-031-expense",
+                                                  "canonicalWord":  "expense",
+                                                  "word":  "expense",
+                                                  "phonetic":  "ɪkˈspens",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 花费",
+                                                  "meanings":  [
+                                                                   "花费"
+                                                               ],
+                                                  "englishContext":  "Daily expenses add up to living bills, and the revenue of businesses comes from this.",
+                                                  "chineseContext":  "零售（retail）是贸易的“最后一环”。连锁店（chain）、食品杂货店（grocery）里，折扣 （discount）、促销（promotion）是常见手段，代金券（voucher）和优惠券（coupon）能让商品更实惠，让更多人负担得起（afford）。零售商（retailer）通过这些方式刺激消费 （consume），带动消费（consumption）增长。人们花费（spend）时间和金钱选购商品，商品的成本（cost）决定售价，日常花费（expense）累积成生活账单，而商家的税收（revenue）正源于此。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-032-recession",
+                                                  "canonicalWord":  "recession",
+                                                  "word":  "recession",
+                                                  "phonetic":  "rɪˈseʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 经济衰退",
+                                                  "meanings":  [
+                                                                   "经济衰退"
+                                                               ],
+                                                  "englishContext":  "Economic recession can cool down the market, crises may cause fluctuations, and deficits and inflation test the ability to respond.",
+                                                  "chineseContext":  "经济从非一成不变。经济衰退（recession）会让市场降温，危机（crisis）可能引发波动，赤字（deficit）和通货膨胀（inflation）考验着应对能力。但贸易的韧性总能带来平衡——货币 （currency）在兑换（exchange）中流通，交换（swap）让资源互补，贸易始终是连接世界的重要纽带。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-033-crisis",
+                                                  "canonicalWord":  "crisis",
+                                                  "word":  "crisis",
+                                                  "phonetic":  "ˈkraɪsɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 危机",
+                                                  "meanings":  [
+                                                                   "危机"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "经济从非一成不变。经济衰退（recession）会让市场降温，危机（crisis）可能引发波动，赤字（deficit）和通货膨胀（inflation）考验着应对能力。但贸易的韧性总能带来平衡——货币 （currency）在兑换（exchange）中流通，交换（swap）让资源互补，贸易始终是连接世界的重要纽带。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-034-deficit",
+                                                  "canonicalWord":  "deficit",
+                                                  "word":  "deficit",
+                                                  "phonetic":  "ˈdefɪsɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 赤字",
+                                                  "meanings":  [
+                                                                   "赤字"
+                                                               ],
+                                                  "englishContext":  "Economic recession can cool down the market, crises may cause fluctuations, and deficits and inflation test the ability to respond.",
+                                                  "chineseContext":  "经济从非一成不变。经济衰退（recession）会让市场降温，危机（crisis）可能引发波动，赤字（deficit）和通货膨胀（inflation）考验着应对能力。但贸易的韧性总能带来平衡——货币 （currency）在兑换（exchange）中流通，交换（swap）让资源互补，贸易始终是连接世界的重要纽带。"
+                                              },
+                                              {
+                                                  "id":  "source-day-41-035-inflation",
+                                                  "canonicalWord":  "inflation",
+                                                  "word":  "inflation",
+                                                  "phonetic":  "ɪnˈfleɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 通货膨胀",
+                                                  "meanings":  [
+                                                                   "通货膨胀"
+                                                               ],
+                                                  "englishContext":  "Economic recession can cool down the market, crises may cause fluctuations, and deficits and inflation test the ability to respond.",
+                                                  "chineseContext":  "经济从非一成不变。经济衰退（recession）会让市场降温，危机（crisis）可能引发波动，赤字（deficit）和通货膨胀（inflation）考验着应对能力。但贸易的韧性总能带来平衡——货币 （currency）在兑换（exchange）中流通，交换（swap）让资源互补，贸易始终是连接世界的重要纽带。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-42",
+                           "originalDay":  42,
+                           "title":  "企业发展",
+                           "category":  "社会",
+                           "chineseArticle":  [
+                                                  "企业是经济活动的重要载体。公司（company）、商行（firm）、企业（enterprise）形态各异，背后都有企业家（entrepreneur）的规划与付出。有的专注本地市场，有的着眼全球，从初创到成熟，增长（growth）是共同的追求。",
+                                                  "投资（invest）是企业发展的引擎。投资者（investor）注入资金，投资（investment）转化为投入（input）——设备、技术、人力，最终产出产品（product）与商品（goods）。生产 （produce）高效的企业，能让产出（output）满足市场需求，货物（cargo）通过出口（export）走向世界，或进口（import）稀缺资源补充供给，在交易中实现价值。",
+                                                  "交易是企业的命脉。谈判（negotiation）促成交易（deal），每笔业务（transaction）都影响营业额（turnover）。拍卖（auction）中，出价（bid）高低考验策略；股份（share）与股票（stock）的流转，反映市场信心，股息（dividend）是对投资者的回报。可靠（reliable）的合作、担保（guarantee）的承诺，让交易更稳固。",
+                                                  "企业发展有起有伏。增长（growth）可能是逐步（gradual）的，也可能因扩张（expand）而加速；若需求下降（decline），销量可能减少（decrease），这时需缩减（reduce）成本，甚至精简（downsize）人员。充足（sufficient）的储备、合格（adequate）的应对，能帮企业渡过难关。",
+                                                  "并购（acquisition）可快速扩大规模，份额（share）提升带来优势；出口（export）配额（quota）、进口（import）成本需精细计算。效益（benefit）的增长，既来自产量（production）提升，也源于每笔交易的积累。",
+                                                  "必背词汇："
+                                              ],
+                           "englishArticle":  [
+                                                  "Enterprises are important carriers of economic activities. Companies, firms, and enterprises come in various forms, all backed by the planning and efforts of entrepreneurs. Some focus on local markets, others set their sights on the global stage. From start-ups to mature entities, growth is a common pursuit.",
+                                                  "Investment is the engine of enterprise development. Investors inject funds, and investments are transformed into inputs—equipment, technology, and human resources—ultimately producing products and goods. Enterprises with efficient production can make their output meet market demand. Cargoes go global through exports, or scarce resources are imported to supplement supply, realizing value in transactions.",
+                                                  "Transactions are the lifeblood of enterprises. Negotiations facilitate deals, and each transaction affects turnover. In auctions, the level of bids tests strategies; the flow of shares and stocks reflects market confidence, and dividends are rewards for investors. Reliable cooperation and guaranteed commitments make transactions more stable.",
+                                                  "Enterprise development has its ups and downs. Growth may be gradual, or it may accelerate due to expansion. If demand declines, sales volume may decrease. At such times, it is necessary to reduce costs and even downsize staff. Sufficient reserves and adequate responses can help enterprises get through difficult times.",
+                                                  "Acquisitions can quickly expand scale, and increased market share brings advantages. Export quotas and import costs need careful calculation. The growth of benefits comes both from increased production and the accumulation of each transaction."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-42-001-company",
+                                                  "canonicalWord":  "company",
+                                                  "word":  "company",
+                                                  "phonetic":  "ˈkʌmpəni",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 公司",
+                                                  "meanings":  [
+                                                                   "公司"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "企业是经济活动的重要载体。公司（company）、商行（firm）、企业（enterprise）形态各异，背后都有企业家（entrepreneur）的规划与付出。有的专注本地市场，有的着眼全球，从初创到成熟，增长（growth）是共同的追求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-002-firm",
+                                                  "canonicalWord":  "firm",
+                                                  "word":  "firm",
+                                                  "phonetic":  "fɜː m",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 商行；adj. 坚定的",
+                                                  "meanings":  [
+                                                                   "商行",
+                                                                   "adj. 坚定的"
+                                                               ],
+                                                  "englishContext":  "Companies, firms, and enterprises come in various forms, all backed by the planning and efforts of entrepreneurs.",
+                                                  "chineseContext":  "企业是经济活动的重要载体。公司（company）、商行（firm）、企业（enterprise）形态各异，背后都有企业家（entrepreneur）的规划与付出。有的专注本地市场，有的着眼全球，从初创到成熟，增长（growth）是共同的追求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-003-enterprise",
+                                                  "canonicalWord":  "enterprise",
+                                                  "word":  "enterprise",
+                                                  "phonetic":  "ˈentəpraɪz",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 企业",
+                                                  "meanings":  [
+                                                                   "企业"
+                                                               ],
+                                                  "englishContext":  "Investment is the engine of enterprise development.",
+                                                  "chineseContext":  "企业是经济活动的重要载体。公司（company）、商行（firm）、企业（enterprise）形态各异，背后都有企业家（entrepreneur）的规划与付出。有的专注本地市场，有的着眼全球，从初创到成熟，增长（growth）是共同的追求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-004-entrepreneur",
+                                                  "canonicalWord":  "entrepreneur",
+                                                  "word":  "entrepreneur",
+                                                  "phonetic":  "ˌɒntrəprəˈnɜː (r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 企业家",
+                                                  "meanings":  [
+                                                                   "企业家"
+                                                               ],
+                                                  "englishContext":  "Companies, firms, and enterprises come in various forms, all backed by the planning and efforts of entrepreneurs.",
+                                                  "chineseContext":  "企业是经济活动的重要载体。公司（company）、商行（firm）、企业（enterprise）形态各异，背后都有企业家（entrepreneur）的规划与付出。有的专注本地市场，有的着眼全球，从初创到成熟，增长（growth）是共同的追求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-005-invest",
+                                                  "canonicalWord":  "invest",
+                                                  "word":  "invest",
+                                                  "phonetic":  "ɪnˈvest",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 投资",
+                                                  "meanings":  [
+                                                                   "投资"
+                                                               ],
+                                                  "englishContext":  "Investment is the engine of enterprise development.",
+                                                  "chineseContext":  "投资（invest）是企业发展的引擎。投资者（investor）注入资金，投资（investment）转化为投入（input）——设备、技术、人力，最终产出产品（product）与商品（goods）。生产 （produce）高效的企业，能让产出（output）满足市场需求，货物（cargo）通过出口（export）走向世界，或进口（import）稀缺资源补充供给，在交易中实现价值。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-006-investor",
+                                                  "canonicalWord":  "investor",
+                                                  "word":  "investor",
+                                                  "phonetic":  "ɪnˈvestə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 投资者",
+                                                  "meanings":  [
+                                                                   "投资者"
+                                                               ],
+                                                  "englishContext":  "Investors inject funds, and investments are transformed into inputs—equipment, technology, and human resources—ultimately producing products and goods.",
+                                                  "chineseContext":  "投资（invest）是企业发展的引擎。投资者（investor）注入资金，投资（investment）转化为投入（input）——设备、技术、人力，最终产出产品（product）与商品（goods）。生产 （produce）高效的企业，能让产出（output）满足市场需求，货物（cargo）通过出口（export）走向世界，或进口（import）稀缺资源补充供给，在交易中实现价值。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-007-investment",
+                                                  "canonicalWord":  "investment",
+                                                  "word":  "investment",
+                                                  "phonetic":  "ɪnˈvestmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 投资",
+                                                  "meanings":  [
+                                                                   "投资"
+                                                               ],
+                                                  "englishContext":  "Investment is the engine of enterprise development.",
+                                                  "chineseContext":  "投资（invest）是企业发展的引擎。投资者（investor）注入资金，投资（investment）转化为投入（input）——设备、技术、人力，最终产出产品（product）与商品（goods）。生产 （produce）高效的企业，能让产出（output）满足市场需求，货物（cargo）通过出口（export）走向世界，或进口（import）稀缺资源补充供给，在交易中实现价值。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-008-product",
+                                                  "canonicalWord":  "product",
+                                                  "word":  "product",
+                                                  "phonetic":  "ˈprɒdʌkt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 产品",
+                                                  "meanings":  [
+                                                                   "产品"
+                                                               ],
+                                                  "englishContext":  "Investors inject funds, and investments are transformed into inputs—equipment, technology, and human resources—ultimately producing products and goods.",
+                                                  "chineseContext":  "投资（invest）是企业发展的引擎。投资者（investor）注入资金，投资（investment）转化为投入（input）——设备、技术、人力，最终产出产品（product）与商品（goods）。生产 （produce）高效的企业，能让产出（output）满足市场需求，货物（cargo）通过出口（export）走向世界，或进口（import）稀缺资源补充供给，在交易中实现价值。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-009-goods",
+                                                  "canonicalWord":  "goods",
+                                                  "word":  "goods",
+                                                  "phonetic":  "ɡʊdz",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 商品",
+                                                  "meanings":  [
+                                                                   "商品"
+                                                               ],
+                                                  "englishContext":  "Investors inject funds, and investments are transformed into inputs—equipment, technology, and human resources—ultimately producing products and goods.",
+                                                  "chineseContext":  "投资（invest）是企业发展的引擎。投资者（investor）注入资金，投资（investment）转化为投入（input）——设备、技术、人力，最终产出产品（product）与商品（goods）。生产 （produce）高效的企业，能让产出（output）满足市场需求，货物（cargo）通过出口（export）走向世界，或进口（import）稀缺资源补充供给，在交易中实现价值。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-010-export",
+                                                  "canonicalWord":  "export",
+                                                  "word":  "export",
+                                                  "phonetic":  "ɪkˈspɔː t",
+                                                  "partOfSpeech":  "v./n.",
+                                                  "definition":  "v./n. 出口",
+                                                  "meanings":  [
+                                                                   "出口"
+                                                               ],
+                                                  "englishContext":  "Export quotas and import costs need careful calculation.",
+                                                  "chineseContext":  "投资（invest）是企业发展的引擎。投资者（investor）注入资金，投资（investment）转化为投入（input）——设备、技术、人力，最终产出产品（product）与商品（goods）。生产 （produce）高效的企业，能让产出（output）满足市场需求，货物（cargo）通过出口（export）走向世界，或进口（import）稀缺资源补充供给，在交易中实现价值。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-011-import",
+                                                  "canonicalWord":  "import",
+                                                  "word":  "import",
+                                                  "phonetic":  "ˈɪmpɔː t",
+                                                  "partOfSpeech":  "v./n.",
+                                                  "definition":  "v./n. 进口",
+                                                  "meanings":  [
+                                                                   "进口"
+                                                               ],
+                                                  "englishContext":  "Export quotas and import costs need careful calculation.",
+                                                  "chineseContext":  "投资（invest）是企业发展的引擎。投资者（investor）注入资金，投资（investment）转化为投入（input）——设备、技术、人力，最终产出产品（product）与商品（goods）。生产 （produce）高效的企业，能让产出（output）满足市场需求，货物（cargo）通过出口（export）走向世界，或进口（import）稀缺资源补充供给，在交易中实现价值。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-012-deal",
+                                                  "canonicalWord":  "deal",
+                                                  "word":  "deal",
+                                                  "phonetic":  "diː l",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 交易",
+                                                  "meanings":  [
+                                                                   "交易"
+                                                               ],
+                                                  "englishContext":  "Negotiations facilitate deals, and each transaction affects turnover.",
+                                                  "chineseContext":  "交易是企业的命脉。谈判（negotiation）促成交易（deal），每笔业务（transaction）都影响营业额（turnover）。拍卖（auction）中，出价（bid）高低考验策略；股份（share）与股票（stock）的流转，反映市场信心，股息（dividend）是对投资者的回报。可靠（reliable）的合作、担保（guarantee）的承诺，让交易更稳固。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-013-transaction",
+                                                  "canonicalWord":  "transaction",
+                                                  "word":  "transaction",
+                                                  "phonetic":  "trænˈzækʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 业务",
+                                                  "meanings":  [
+                                                                   "业务"
+                                                               ],
+                                                  "englishContext":  "Negotiations facilitate deals, and each transaction affects turnover.",
+                                                  "chineseContext":  "交易是企业的命脉。谈判（negotiation）促成交易（deal），每笔业务（transaction）都影响营业额（turnover）。拍卖（auction）中，出价（bid）高低考验策略；股份（share）与股票（stock）的流转，反映市场信心，股息（dividend）是对投资者的回报。可靠（reliable）的合作、担保（guarantee）的承诺，让交易更稳固。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-014-auction",
+                                                  "canonicalWord":  "auction",
+                                                  "word":  "auction",
+                                                  "phonetic":  "ˈɔː kʃn",
+                                                  "partOfSpeech":  "v./n.",
+                                                  "definition":  "v./n. 拍卖",
+                                                  "meanings":  [
+                                                                   "拍卖"
+                                                               ],
+                                                  "englishContext":  "In auctions, the level of bids tests strategies; the flow of shares and stocks reflects market confidence, and dividends are rewards for investors.",
+                                                  "chineseContext":  "交易是企业的命脉。谈判（negotiation）促成交易（deal），每笔业务（transaction）都影响营业额（turnover）。拍卖（auction）中，出价（bid）高低考验策略；股份（share）与股票（stock）的流转，反映市场信心，股息（dividend）是对投资者的回报。可靠（reliable）的合作、担保（guarantee）的承诺，让交易更稳固。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-015-bid",
+                                                  "canonicalWord":  "bid",
+                                                  "word":  "bid",
+                                                  "phonetic":  "bɪd",
+                                                  "partOfSpeech":  "v./n.",
+                                                  "definition":  "v./n. 出价",
+                                                  "meanings":  [
+                                                                   "出价"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "交易是企业的命脉。谈判（negotiation）促成交易（deal），每笔业务（transaction）都影响营业额（turnover）。拍卖（auction）中，出价（bid）高低考验策略；股份（share）与股票（stock）的流转，反映市场信心，股息（dividend）是对投资者的回报。可靠（reliable）的合作、担保（guarantee）的承诺，让交易更稳固。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-016-negotiation",
+                                                  "canonicalWord":  "negotiation",
+                                                  "word":  "negotiation",
+                                                  "phonetic":  "nɪˌɡəʊʃiˈeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 谈判",
+                                                  "meanings":  [
+                                                                   "谈判"
+                                                               ],
+                                                  "englishContext":  "Negotiations facilitate deals, and each transaction affects turnover.",
+                                                  "chineseContext":  "交易是企业的命脉。谈判（negotiation）促成交易（deal），每笔业务（transaction）都影响营业额（turnover）。拍卖（auction）中，出价（bid）高低考验策略；股份（share）与股票（stock）的流转，反映市场信心，股息（dividend）是对投资者的回报。可靠（reliable）的合作、担保（guarantee）的承诺，让交易更稳固。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-017-growth",
+                                                  "canonicalWord":  "growth",
+                                                  "word":  "growth",
+                                                  "phonetic":  "ɡrəʊθ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 增长",
+                                                  "meanings":  [
+                                                                   "增长"
+                                                               ],
+                                                  "englishContext":  "From start-ups to mature entities, growth is a common pursuit.",
+                                                  "chineseContext":  "企业是经济活动的重要载体。公司（company）、商行（firm）、企业（enterprise）形态各异，背后都有企业家（entrepreneur）的规划与付出。有的专注本地市场，有的着眼全球，从初创到成熟，增长（growth）是共同的追求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-018-increase",
+                                                  "canonicalWord":  "increase",
+                                                  "word":  "increase",
+                                                  "phonetic":  "ɪnˈkriː s",
+                                                  "partOfSpeech":  "v./n.",
+                                                  "definition":  "v./n. 增加",
+                                                  "meanings":  [
+                                                                   "增加"
+                                                               ],
+                                                  "englishContext":  "Acquisitions can quickly expand scale, and increased market share brings advantages.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-42-019-decrease",
+                                                  "canonicalWord":  "decrease",
+                                                  "word":  "decrease",
+                                                  "phonetic":  "dɪˈkriː s",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 减少",
+                                                  "meanings":  [
+                                                                   "减少"
+                                                               ],
+                                                  "englishContext":  "If demand declines, sales volume may decrease.",
+                                                  "chineseContext":  "企业发展有起有伏。增长（growth）可能是逐步（gradual）的，也可能因扩张（expand）而加速；若需求下降（decline），销量可能减少（decrease），这时需缩减（reduce）成本，甚至精简（downsize）人员。充足（sufficient）的储备、合格（adequate）的应对，能帮企业渡过难关。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-020-decline",
+                                                  "canonicalWord":  "decline",
+                                                  "word":  "decline",
+                                                  "phonetic":  "dɪˈklaɪn",
+                                                  "partOfSpeech":  "v./n.",
+                                                  "definition":  "v./n. 下降",
+                                                  "meanings":  [
+                                                                   "下降"
+                                                               ],
+                                                  "englishContext":  "If demand declines, sales volume may decrease.",
+                                                  "chineseContext":  "企业发展有起有伏。增长（growth）可能是逐步（gradual）的，也可能因扩张（expand）而加速；若需求下降（decline），销量可能减少（decrease），这时需缩减（reduce）成本，甚至精简（downsize）人员。充足（sufficient）的储备、合格（adequate）的应对，能帮企业渡过难关。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-021-reduce",
+                                                  "canonicalWord":  "reduce",
+                                                  "word":  "reduce",
+                                                  "phonetic":  "rɪˈdjuː s",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 缩减",
+                                                  "meanings":  [
+                                                                   "缩减"
+                                                               ],
+                                                  "englishContext":  "At such times, it is necessary to reduce costs and even downsize staff.",
+                                                  "chineseContext":  "企业发展有起有伏。增长（growth）可能是逐步（gradual）的，也可能因扩张（expand）而加速；若需求下降（decline），销量可能减少（decrease），这时需缩减（reduce）成本，甚至精简（downsize）人员。充足（sufficient）的储备、合格（adequate）的应对，能帮企业渡过难关。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-022-expand",
+                                                  "canonicalWord":  "expand",
+                                                  "word":  "expand",
+                                                  "phonetic":  "ɪkˈspænd",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 扩张",
+                                                  "meanings":  [
+                                                                   "扩张"
+                                                               ],
+                                                  "englishContext":  "Acquisitions can quickly expand scale, and increased market share brings advantages.",
+                                                  "chineseContext":  "企业发展有起有伏。增长（growth）可能是逐步（gradual）的，也可能因扩张（expand）而加速；若需求下降（decline），销量可能减少（decrease），这时需缩减（reduce）成本，甚至精简（downsize）人员。充足（sufficient）的储备、合格（adequate）的应对，能帮企业渡过难关。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-023-benefit",
+                                                  "canonicalWord":  "benefit",
+                                                  "word":  "benefit",
+                                                  "phonetic":  "ˈbenɪfɪt",
+                                                  "partOfSpeech":  "n./v.",
+                                                  "definition":  "n./v. 效益",
+                                                  "meanings":  [
+                                                                   "效益"
+                                                               ],
+                                                  "englishContext":  "The growth of benefits comes both from increased production and the accumulation of each transaction.",
+                                                  "chineseContext":  "并购（acquisition）可快速扩大规模，份额（share）提升带来优势；出口（export）配额（quota）、进口（import）成本需精细计算。效益（benefit）的增长，既来自产量（production）提升，也源于每笔交易的积累。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-024-share",
+                                                  "canonicalWord":  "share",
+                                                  "word":  "share",
+                                                  "phonetic":  "ʃeə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 股份",
+                                                  "meanings":  [
+                                                                   "股份"
+                                                               ],
+                                                  "englishContext":  "Acquisitions can quickly expand scale, and increased market share brings advantages.",
+                                                  "chineseContext":  "交易是企业的命脉。谈判（negotiation）促成交易（deal），每笔业务（transaction）都影响营业额（turnover）。拍卖（auction）中，出价（bid）高低考验策略；股份（share）与股票（stock）的流转，反映市场信心，股息（dividend）是对投资者的回报。可靠（reliable）的合作、担保（guarantee）的承诺，让交易更稳固。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-025-stock",
+                                                  "canonicalWord":  "stock",
+                                                  "word":  "stock",
+                                                  "phonetic":  "stɒk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 股票",
+                                                  "meanings":  [
+                                                                   "股票"
+                                                               ],
+                                                  "englishContext":  "In auctions, the level of bids tests strategies; the flow of shares and stocks reflects market confidence, and dividends are rewards for investors.",
+                                                  "chineseContext":  "交易是企业的命脉。谈判（negotiation）促成交易（deal），每笔业务（transaction）都影响营业额（turnover）。拍卖（auction）中，出价（bid）高低考验策略；股份（share）与股票（stock）的流转，反映市场信心，股息（dividend）是对投资者的回报。可靠（reliable）的合作、担保（guarantee）的承诺，让交易更稳固。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-026-dividend",
+                                                  "canonicalWord":  "dividend",
+                                                  "word":  "dividend",
+                                                  "phonetic":  "ˈdɪvɪdend",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 股息",
+                                                  "meanings":  [
+                                                                   "股息"
+                                                               ],
+                                                  "englishContext":  "In auctions, the level of bids tests strategies; the flow of shares and stocks reflects market confidence, and dividends are rewards for investors.",
+                                                  "chineseContext":  "交易是企业的命脉。谈判（negotiation）促成交易（deal），每笔业务（transaction）都影响营业额（turnover）。拍卖（auction）中，出价（bid）高低考验策略；股份（share）与股票（stock）的流转，反映市场信心，股息（dividend）是对投资者的回报。可靠（reliable）的合作、担保（guarantee）的承诺，让交易更稳固。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-027-guarantee",
+                                                  "canonicalWord":  "guarantee",
+                                                  "word":  "guarantee",
+                                                  "phonetic":  "ˌɡærənˈtiː",
+                                                  "partOfSpeech":  "v./n.",
+                                                  "definition":  "v./n. 担保",
+                                                  "meanings":  [
+                                                                   "担保"
+                                                               ],
+                                                  "englishContext":  "Reliable cooperation and guaranteed commitments make transactions more stable.",
+                                                  "chineseContext":  "交易是企业的命脉。谈判（negotiation）促成交易（deal），每笔业务（transaction）都影响营业额（turnover）。拍卖（auction）中，出价（bid）高低考验策略；股份（share）与股票（stock）的流转，反映市场信心，股息（dividend）是对投资者的回报。可靠（reliable）的合作、担保（guarantee）的承诺，让交易更稳固。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-028-reliable",
+                                                  "canonicalWord":  "reliable",
+                                                  "word":  "reliable",
+                                                  "phonetic":  "rɪˈlaɪəbl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 可靠的",
+                                                  "meanings":  [
+                                                                   "可靠的"
+                                                               ],
+                                                  "englishContext":  "Reliable cooperation and guaranteed commitments make transactions more stable.",
+                                                  "chineseContext":  "交易是企业的命脉。谈判（negotiation）促成交易（deal），每笔业务（transaction）都影响营业额（turnover）。拍卖（auction）中，出价（bid）高低考验策略；股份（share）与股票（stock）的流转，反映市场信心，股息（dividend）是对投资者的回报。可靠（reliable）的合作、担保（guarantee）的承诺，让交易更稳固。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-029-sufficient",
+                                                  "canonicalWord":  "sufficient",
+                                                  "word":  "sufficient",
+                                                  "phonetic":  "səˈfɪʃnt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 充足的",
+                                                  "meanings":  [
+                                                                   "充足的"
+                                                               ],
+                                                  "englishContext":  "Sufficient reserves and adequate responses can help enterprises get through difficult times.",
+                                                  "chineseContext":  "企业发展有起有伏。增长（growth）可能是逐步（gradual）的，也可能因扩张（expand）而加速；若需求下降（decline），销量可能减少（decrease），这时需缩减（reduce）成本，甚至精简（downsize）人员。充足（sufficient）的储备、合格（adequate）的应对，能帮企业渡过难关。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-030-adequate",
+                                                  "canonicalWord":  "adequate",
+                                                  "word":  "adequate",
+                                                  "phonetic":  "ˈædɪkwət",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 合格的",
+                                                  "meanings":  [
+                                                                   "合格的"
+                                                               ],
+                                                  "englishContext":  "Sufficient reserves and adequate responses can help enterprises get through difficult times.",
+                                                  "chineseContext":  "企业发展有起有伏。增长（growth）可能是逐步（gradual）的，也可能因扩张（expand）而加速；若需求下降（decline），销量可能减少（decrease），这时需缩减（reduce）成本，甚至精简（downsize）人员。充足（sufficient）的储备、合格（adequate）的应对，能帮企业渡过难关。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-031-turnover",
+                                                  "canonicalWord":  "turnover",
+                                                  "word":  "turnover",
+                                                  "phonetic":  "ˈtɜː nəʊvə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 营业额",
+                                                  "meanings":  [
+                                                                   "营业额"
+                                                               ],
+                                                  "englishContext":  "Negotiations facilitate deals, and each transaction affects turnover.",
+                                                  "chineseContext":  "交易是企业的命脉。谈判（negotiation）促成交易（deal），每笔业务（transaction）都影响营业额（turnover）。拍卖（auction）中，出价（bid）高低考验策略；股份（share）与股票（stock）的流转，反映市场信心，股息（dividend）是对投资者的回报。可靠（reliable）的合作、担保（guarantee）的承诺，让交易更稳固。"
+                                              },
+                                              {
+                                                  "id":  "source-day-42-032-acquisition",
+                                                  "canonicalWord":  "acquisition",
+                                                  "word":  "acquisition",
+                                                  "phonetic":  "ˌækwɪˈzɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 并购",
+                                                  "meanings":  [
+                                                                   "并购"
+                                                               ],
+                                                  "englishContext":  "Acquisitions can quickly expand scale, and increased market share brings advantages.",
+                                                  "chineseContext":  "并购（acquisition）可快速扩大规模，份额（share）提升带来优势；出口（export）配额（quota）、进口（import）成本需精细计算。效益（benefit）的增长，既来自产量（production）提升，也源于每笔交易的积累。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

@@ -1,0 +1,1518 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  3,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-07",
+                           "originalDay":  7,
+                           "title":  "生物世界",
+                           "category":  "动物",
+                           "chineseArticle":  [
+                                                  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。",
+                                                  "然而，残酷的（cruel）破坏让大量的（considerable）物种濒危。生物学家（biologist）、动物学家（zoologist）与生态学家（ecologist）呼吁保护：需有效的（efficient）措施维持植物群（flora）繁茂，高效的（effective）办法守护野生生物（wildlife）。从微小的（minimal）个体到庞大的（massive）群体，生物遵循最佳的（optimal）生存法则，让我们共同守护这巨大的（immense）生命网络。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The continuation of living things depends on reproduction. Productive species can proliferate quickly, and breeding is a key link. Some will interbreed to produce hybrids. There is often courtship before mating. After that, birds will lay eggs, bees can hatch, and herds protect the brood and offspring as they grow. Herdsmen take care of the herd, feeding them specific food to ensure they mature.",
+                                                  "However, cruel destruction has put a considerable number of species in danger. Biologists, zoologists and ecologists call for protection: efficient measures are needed to maintain the prosperity of flora, and effective methods to safeguard wildlife. From minimal individuals to massive groups, living things follow the optimal survival rules. Let us work together to protect this immense network of life."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-07-001-fauna",
+                                                  "canonicalWord":  "fauna",
+                                                  "word":  "fauna",
+                                                  "phonetic":  "ˈfɔː nə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 动物群",
+                                                  "meanings":  [
+                                                                   "动物群"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-002-flora",
+                                                  "canonicalWord":  "flora",
+                                                  "word":  "flora",
+                                                  "phonetic":  "ˈflɔː rə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 植物群",
+                                                  "meanings":  [
+                                                                   "植物群"
+                                                               ],
+                                                  "englishContext":  "Biologists, zoologists and ecologists call for protection: efficient measures are needed to maintain the prosperity of flora, and effective methods to safeguard wildlife.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-003-species",
+                                                  "canonicalWord":  "species",
+                                                  "word":  "species",
+                                                  "phonetic":  "ˈspiː ʃiː z",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 物种",
+                                                  "meanings":  [
+                                                                   "物种"
+                                                               ],
+                                                  "englishContext":  "Productive species can proliferate quickly, and breeding is a key link.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-004-wildlife",
+                                                  "canonicalWord":  "wildlife",
+                                                  "word":  "wildlife",
+                                                  "phonetic":  "ˈwaɪldlaɪf",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 野生动物",
+                                                  "meanings":  [
+                                                                   "野生动物"
+                                                               ],
+                                                  "englishContext":  "Biologists, zoologists and ecologists call for protection: efficient measures are needed to maintain the prosperity of flora, and effective methods to safeguard wildlife.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-005-creature",
+                                                  "canonicalWord":  "creature",
+                                                  "word":  "creature",
+                                                  "phonetic":  "ˈkriː tʃə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 生物，动物",
+                                                  "meanings":  [
+                                                                   "生物，动物"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-006-flock",
+                                                  "canonicalWord":  "flock",
+                                                  "word":  "flock",
+                                                  "phonetic":  "flɒk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. （羊或鸟）群",
+                                                  "meanings":  [
+                                                                   "（羊或鸟）群"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-007-herd",
+                                                  "canonicalWord":  "herd",
+                                                  "word":  "herd",
+                                                  "phonetic":  "hɜː d",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 兽/畜群",
+                                                  "meanings":  [
+                                                                   "兽/畜群"
+                                                               ],
+                                                  "englishContext":  "Herdsmen take care of the herd, feeding them specific food to ensure they mature.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-008-swarm",
+                                                  "canonicalWord":  "swarm",
+                                                  "word":  "swarm",
+                                                  "phonetic":  "swɔː m",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 蜜蜂群",
+                                                  "meanings":  [
+                                                                   "蜜蜂群"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-009-throng",
+                                                  "canonicalWord":  "throng",
+                                                  "word":  "throng",
+                                                  "phonetic":  "θrɒŋ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 一大群人",
+                                                  "meanings":  [
+                                                                   "一大群人"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-010-crowd",
+                                                  "canonicalWord":  "crowd",
+                                                  "word":  "crowd",
+                                                  "phonetic":  "kraʊd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 人群",
+                                                  "meanings":  [
+                                                                   "人群"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-011-beast",
+                                                  "canonicalWord":  "beast",
+                                                  "word":  "beast",
+                                                  "phonetic":  "biː st",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 兽，野兽",
+                                                  "meanings":  [
+                                                                   "兽，野兽"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-012-brute",
+                                                  "canonicalWord":  "brute",
+                                                  "word":  "brute",
+                                                  "phonetic":  "bruː t",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 粗野的人",
+                                                  "meanings":  [
+                                                                   "粗野的人"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-013-cruel",
+                                                  "canonicalWord":  "cruel",
+                                                  "word":  "cruel",
+                                                  "phonetic":  "kruː əl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 残酷的",
+                                                  "meanings":  [
+                                                                   "残酷的"
+                                                               ],
+                                                  "englishContext":  "However, cruel destruction has put a considerable number of species in danger.",
+                                                  "chineseContext":  "然而，残酷的（cruel）破坏让大量的（considerable）物种濒危。生物学家（biologist）、动物学家（zoologist）与生态学家（ecologist）呼吁保护：需有效的（efficient）措施维持植物群（flora）繁茂，高效的（effective）办法守护野生生物（wildlife）。从微小的（minimal）个体到庞大的（massive）群体，生物遵循最佳的（optimal）生存法则，让我们共同守护这巨大的（immense）生命网络。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-014-feed",
+                                                  "canonicalWord":  "feed",
+                                                  "word":  "feed",
+                                                  "phonetic":  "fiː d",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 喂，进食",
+                                                  "meanings":  [
+                                                                   "喂，进食"
+                                                               ],
+                                                  "englishContext":  "Herdsmen take care of the herd, feeding them specific food to ensure they mature.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-015-productive",
+                                                  "canonicalWord":  "productive",
+                                                  "word":  "productive",
+                                                  "phonetic":  "prəˈdʌktɪv",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 多产的",
+                                                  "meanings":  [
+                                                                   "多产的"
+                                                               ],
+                                                  "englishContext":  "Productive species can proliferate quickly, and breeding is a key link.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-016-efficient",
+                                                  "canonicalWord":  "efficient",
+                                                  "word":  "efficient",
+                                                  "phonetic":  "ɪˈfɪʃnt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 有效的",
+                                                  "meanings":  [
+                                                                   "有效的"
+                                                               ],
+                                                  "englishContext":  "Biologists, zoologists and ecologists call for protection: efficient measures are needed to maintain the prosperity of flora, and effective methods to safeguard wildlife.",
+                                                  "chineseContext":  "然而，残酷的（cruel）破坏让大量的（considerable）物种濒危。生物学家（biologist）、动物学家（zoologist）与生态学家（ecologist）呼吁保护：需有效的（efficient）措施维持植物群（flora）繁茂，高效的（effective）办法守护野生生物（wildlife）。从微小的（minimal）个体到庞大的（massive）群体，生物遵循最佳的（optimal）生存法则，让我们共同守护这巨大的（immense）生命网络。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-017-effective",
+                                                  "canonicalWord":  "effective",
+                                                  "word":  "effective",
+                                                  "phonetic":  "ɪˈfektɪv",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 效率高的",
+                                                  "meanings":  [
+                                                                   "效率高的"
+                                                               ],
+                                                  "englishContext":  "Biologists, zoologists and ecologists call for protection: efficient measures are needed to maintain the prosperity of flora, and effective methods to safeguard wildlife.",
+                                                  "chineseContext":  "然而，残酷的（cruel）破坏让大量的（considerable）物种濒危。生物学家（biologist）、动物学家（zoologist）与生态学家（ecologist）呼吁保护：需有效的（efficient）措施维持植物群（flora）繁茂，高效的（effective）办法守护野生生物（wildlife）。从微小的（minimal）个体到庞大的（massive）群体，生物遵循最佳的（optimal）生存法则，让我们共同守护这巨大的（immense）生命网络。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-018-considerable",
+                                                  "canonicalWord":  "considerable",
+                                                  "word":  "considerable",
+                                                  "phonetic":  "kənˈsɪdərəbl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 相当多的",
+                                                  "meanings":  [
+                                                                   "相当多的"
+                                                               ],
+                                                  "englishContext":  "However, cruel destruction has put a considerable number of species in danger.",
+                                                  "chineseContext":  "然而，残酷的（cruel）破坏让大量的（considerable）物种濒危。生物学家（biologist）、动物学家（zoologist）与生态学家（ecologist）呼吁保护：需有效的（efficient）措施维持植物群（flora）繁茂，高效的（effective）办法守护野生生物（wildlife）。从微小的（minimal）个体到庞大的（massive）群体，生物遵循最佳的（optimal）生存法则，让我们共同守护这巨大的（immense）生命网络。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-019-massive",
+                                                  "canonicalWord":  "massive",
+                                                  "word":  "massive",
+                                                  "phonetic":  "ˈmæsɪv",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 巨大的",
+                                                  "meanings":  [
+                                                                   "巨大的"
+                                                               ],
+                                                  "englishContext":  "From minimal individuals to massive groups, living things follow the optimal survival rules.",
+                                                  "chineseContext":  "然而，残酷的（cruel）破坏让大量的（considerable）物种濒危。生物学家（biologist）、动物学家（zoologist）与生态学家（ecologist）呼吁保护：需有效的（efficient）措施维持植物群（flora）繁茂，高效的（effective）办法守护野生生物（wildlife）。从微小的（minimal）个体到庞大的（massive）群体，生物遵循最佳的（optimal）生存法则，让我们共同守护这巨大的（immense）生命网络。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-020-immense",
+                                                  "canonicalWord":  "immense",
+                                                  "word":  "immense",
+                                                  "phonetic":  "ɪˈmens",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 巨大的",
+                                                  "meanings":  [
+                                                                   "巨大的"
+                                                               ],
+                                                  "englishContext":  "Let us work together to protect this immense network of life.",
+                                                  "chineseContext":  "然而，残酷的（cruel）破坏让大量的（considerable）物种濒危。生物学家（biologist）、动物学家（zoologist）与生态学家（ecologist）呼吁保护：需有效的（efficient）措施维持植物群（flora）繁茂，高效的（effective）办法守护野生生物（wildlife）。从微小的（minimal）个体到庞大的（massive）群体，生物遵循最佳的（optimal）生存法则，让我们共同守护这巨大的（immense）生命网络。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-021-minimal",
+                                                  "canonicalWord":  "minimal",
+                                                  "word":  "minimal",
+                                                  "phonetic":  "ˈmɪnɪml",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 最小的",
+                                                  "meanings":  [
+                                                                   "最小的"
+                                                               ],
+                                                  "englishContext":  "From minimal individuals to massive groups, living things follow the optimal survival rules.",
+                                                  "chineseContext":  "然而，残酷的（cruel）破坏让大量的（considerable）物种濒危。生物学家（biologist）、动物学家（zoologist）与生态学家（ecologist）呼吁保护：需有效的（efficient）措施维持植物群（flora）繁茂，高效的（effective）办法守护野生生物（wildlife）。从微小的（minimal）个体到庞大的（massive）群体，生物遵循最佳的（optimal）生存法则，让我们共同守护这巨大的（immense）生命网络。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-022-optimal",
+                                                  "canonicalWord":  "optimal",
+                                                  "word":  "optimal",
+                                                  "phonetic":  "ˈɒptɪməl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 最佳的",
+                                                  "meanings":  [
+                                                                   "最佳的"
+                                                               ],
+                                                  "englishContext":  "From minimal individuals to massive groups, living things follow the optimal survival rules.",
+                                                  "chineseContext":  "然而，残酷的（cruel）破坏让大量的（considerable）物种濒危。生物学家（biologist）、动物学家（zoologist）与生态学家（ecologist）呼吁保护：需有效的（efficient）措施维持植物群（flora）繁茂，高效的（effective）办法守护野生生物（wildlife）。从微小的（minimal）个体到庞大的（massive）群体，生物遵循最佳的（optimal）生存法则，让我们共同守护这巨大的（immense）生命网络。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-023-biologist",
+                                                  "canonicalWord":  "biologist",
+                                                  "word":  "biologist",
+                                                  "phonetic":  "baɪˈɒlədʒɪst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 生物学家",
+                                                  "meanings":  [
+                                                                   "生物学家"
+                                                               ],
+                                                  "englishContext":  "Biologists, zoologists and ecologists call for protection: efficient measures are needed to maintain the prosperity of flora, and effective methods to safeguard wildlife.",
+                                                  "chineseContext":  "然而，残酷的（cruel）破坏让大量的（considerable）物种濒危。生物学家（biologist）、动物学家（zoologist）与生态学家（ecologist）呼吁保护：需有效的（efficient）措施维持植物群（flora）繁茂，高效的（effective）办法守护野生生物（wildlife）。从微小的（minimal）个体到庞大的（massive）群体，生物遵循最佳的（optimal）生存法则，让我们共同守护这巨大的（immense）生命网络。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-024-zoologist",
+                                                  "canonicalWord":  "zoologist",
+                                                  "word":  "zoologist",
+                                                  "phonetic":  "zəʊˈɒlədʒɪst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 动物学家",
+                                                  "meanings":  [
+                                                                   "动物学家"
+                                                               ],
+                                                  "englishContext":  "Biologists, zoologists and ecologists call for protection: efficient measures are needed to maintain the prosperity of flora, and effective methods to safeguard wildlife.",
+                                                  "chineseContext":  "然而，残酷的（cruel）破坏让大量的（considerable）物种濒危。生物学家（biologist）、动物学家（zoologist）与生态学家（ecologist）呼吁保护：需有效的（efficient）措施维持植物群（flora）繁茂，高效的（effective）办法守护野生生物（wildlife）。从微小的（minimal）个体到庞大的（massive）群体，生物遵循最佳的（optimal）生存法则，让我们共同守护这巨大的（immense）生命网络。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-025-ecologist",
+                                                  "canonicalWord":  "ecologist",
+                                                  "word":  "ecologist",
+                                                  "phonetic":  "iˈkɒlədʒɪst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 生态学家",
+                                                  "meanings":  [
+                                                                   "生态学家"
+                                                               ],
+                                                  "englishContext":  "Biologists, zoologists and ecologists call for protection: efficient measures are needed to maintain the prosperity of flora, and effective methods to safeguard wildlife.",
+                                                  "chineseContext":  "然而，残酷的（cruel）破坏让大量的（considerable）物种濒危。生物学家（biologist）、动物学家（zoologist）与生态学家（ecologist）呼吁保护：需有效的（efficient）措施维持植物群（flora）繁茂，高效的（effective）办法守护野生生物（wildlife）。从微小的（minimal）个体到庞大的（massive）群体，生物遵循最佳的（optimal）生存法则，让我们共同守护这巨大的（immense）生命网络。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-026-mammal",
+                                                  "canonicalWord":  "mammal",
+                                                  "word":  "mammal",
+                                                  "phonetic":  "ˈmæml",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 哺乳动物",
+                                                  "meanings":  [
+                                                                   "哺乳动物"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-027-reptile",
+                                                  "canonicalWord":  "reptile",
+                                                  "word":  "reptile",
+                                                  "phonetic":  "ˈreptaɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 爬行动物",
+                                                  "meanings":  [
+                                                                   "爬行动物"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-028-amphibian",
+                                                  "canonicalWord":  "amphibian",
+                                                  "word":  "amphibian",
+                                                  "phonetic":  "æmˈfɪbiən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 两栖动物",
+                                                  "meanings":  [
+                                                                   "两栖动物"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-029-breed",
+                                                  "canonicalWord":  "breed",
+                                                  "word":  "breed",
+                                                  "phonetic":  "briː d",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 饲养，繁殖",
+                                                  "meanings":  [
+                                                                   "饲养，繁殖"
+                                                               ],
+                                                  "englishContext":  "Productive species can proliferate quickly, and breeding is a key link.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-030-interbreed",
+                                                  "canonicalWord":  "interbreed",
+                                                  "word":  "interbreed",
+                                                  "phonetic":  "ˌɪntəˈbriː d",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使杂交",
+                                                  "meanings":  [
+                                                                   "使杂交"
+                                                               ],
+                                                  "englishContext":  "Some will interbreed to produce hybrids.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-031-hybrid",
+                                                  "canonicalWord":  "hybrid",
+                                                  "word":  "hybrid",
+                                                  "phonetic":  "ˈhaɪbrɪd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 杂种",
+                                                  "meanings":  [
+                                                                   "杂种"
+                                                               ],
+                                                  "englishContext":  "Some will interbreed to produce hybrids.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-032-proliferate",
+                                                  "canonicalWord":  "proliferate",
+                                                  "word":  "proliferate",
+                                                  "phonetic":  "prəˈlɪfəreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 迅速增殖",
+                                                  "meanings":  [
+                                                                   "迅速增殖"
+                                                               ],
+                                                  "englishContext":  "Productive species can proliferate quickly, and breeding is a key link.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-033-mate",
+                                                  "canonicalWord":  "mate",
+                                                  "word":  "mate",
+                                                  "phonetic":  "meɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 交配",
+                                                  "meanings":  [
+                                                                   "交配"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-034-courtship",
+                                                  "canonicalWord":  "courtship",
+                                                  "word":  "courtship",
+                                                  "phonetic":  "ˈkɔː tʃɪp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 求偶",
+                                                  "meanings":  [
+                                                                   "求偶"
+                                                               ],
+                                                  "englishContext":  "There is often courtship before mating.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-035-lay",
+                                                  "canonicalWord":  "lay",
+                                                  "word":  "lay",
+                                                  "phonetic":  "leɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 产（卵）",
+                                                  "meanings":  [
+                                                                   "产（卵）"
+                                                               ],
+                                                  "englishContext":  "After that, birds will lay eggs, bees can hatch, and herds protect the brood and offspring as they grow.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-036-hatch",
+                                                  "canonicalWord":  "hatch",
+                                                  "word":  "hatch",
+                                                  "phonetic":  "hætʃ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 孵化",
+                                                  "meanings":  [
+                                                                   "孵化"
+                                                               ],
+                                                  "englishContext":  "After that, birds will lay eggs, bees can hatch, and herds protect the brood and offspring as they grow.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-037-brood",
+                                                  "canonicalWord":  "brood",
+                                                  "word":  "brood",
+                                                  "phonetic":  "bruː d",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 一窝幼鸟",
+                                                  "meanings":  [
+                                                                   "一窝幼鸟"
+                                                               ],
+                                                  "englishContext":  "After that, birds will lay eggs, bees can hatch, and herds protect the brood and offspring as they grow.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-038-offspring",
+                                                  "canonicalWord":  "offspring",
+                                                  "word":  "offspring",
+                                                  "phonetic":  "ˈɒfsprɪŋ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 后代",
+                                                  "meanings":  [
+                                                                   "后代"
+                                                               ],
+                                                  "englishContext":  "After that, birds will lay eggs, bees can hatch, and herds protect the brood and offspring as they grow.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-039-herdsman",
+                                                  "canonicalWord":  "herdsman",
+                                                  "word":  "herdsman",
+                                                  "phonetic":  "ˈhɜː dzmən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 牧人",
+                                                  "meanings":  [
+                                                                   "牧人"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-07-040-mature",
+                                                  "canonicalWord":  "mature",
+                                                  "word":  "mature",
+                                                  "phonetic":  "məˈtʃʊə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 成熟的",
+                                                  "meanings":  [
+                                                                   "成熟的"
+                                                               ],
+                                                  "englishContext":  "Herdsmen take care of the herd, feeding them specific food to ensure they mature.",
+                                                  "chineseContext":  "地球的生物世界纷繁复杂。动物群（fauna）与植物群（flora）共同构成了丰富的生态系统，无数物种（species）是野生生物（wildlife）的核心。空中有鸟群（flock）掠过，地上有兽群 （herd）迁徙，蜂群（swarm）在花间穿梭，人群（throng）与民众（crowd）也融入这生命网络。生物（creature）各有特性：野兽（beast）藏于密林，粗野的人（brute）偶露凶相，而哺乳动物（mammal）披毛保暖，爬行动物（reptile）覆鳞护身，两栖动物（amphibian）水陆两栖。 The biological world on Earth is complex and diverse. Fauna and flora together form rich ecosystems, with countless species being the core of wildlife. Flocks of birds fly across the sky, herds of animals migrate on the ground, swarms of bees 穿梭 among flowers, and throngs of people and crowds also integrate into this network of life. Each creature has its own characteristics: beasts hide in dense forests, brutes occasionally show ferocity, while mammals are covered with fur to keep warm, reptiles are protected by scales, and amphibians live both on land and in water. 生物的延续离不开繁殖。多产的（productive）物种能快速增殖（proliferate），繁殖（breed）是关键环节，有的会杂交（interbreed）产生杂种（hybrid）。交配（mate）前常有求偶（courtship），之后鸟会产卵（lay），蜂能孵化（hatch），兽群护着幼鸟（brood）与后代（offspring）成长。牧人（herdsman）照料畜群（herd），喂养（feed）它们以特定食物，确保其成熟（mature）。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-08",
+                           "originalDay":  8,
+                           "title":  "动物世界",
+                           "category":  "动物",
+                           "chineseArticle":  [
+                                                  "动物世界是一幅多彩的画卷。陆地上，大象（elephant）甩着象鼻（trunk）漫步，象牙（ivory）在阳光下闪着光；熊（bear）在林间觅食，狼（wolf）藏在暗处观察；牛（cattle）和水牛（buffalo）低头吃草，马（horse）配着马鞍（saddle）奔跑，驴（donkey）驮着货物前行。幼兽们活泼可爱：幼兽（cub）追跑打闹，小羊（lamb）依偎母羊，小牛（calf）跟着牛群学步。",
+                                                  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。",
+                                                  "还有些动物习性独特：企鹅（penguin）在南极耐寒，松鼠藏坚果过冬。它们的行为虽不同，却共同构成了生机盎然的世界。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The animal world is a colorful picture. On land, elephants stroll with their trunks swinging, and their ivory glistens in the sunlight. Bears forage in the woods, while wolves hide in the dark watching. Cattle and buffalo graze with their heads down; horses run with saddles on their backs, and donkeys carry goods forward. Young animals are lively and cute: cubs chase and play, lambs snuggle up to their mothers, and calves follow the herd to learn to walk.",
+                                                  "The inhabitants of the water each have their own homes. Whales spout water columns, turtles and tortoises paddle slowly, and seals sunbathe on the ice. The insect world is also wonderful: butterflies flutter their colorful wings, mosquitoes buzz, crickets chirp at night, spiders spin webs to catch insects, worms burrow through the soil, and pests occasionally bother people.",
+                                                  "Some animals have unique habits: penguins are cold-resistant in the Antarctic, and squirrels hide nuts for the winter. Though their behaviors are different, they together form a vibrant world."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-08-001-elephant",
+                                                  "canonicalWord":  "elephant",
+                                                  "word":  "elephant",
+                                                  "phonetic":  "ˈelɪfənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大象",
+                                                  "meanings":  [
+                                                                   "大象"
+                                                               ],
+                                                  "englishContext":  "On land, elephants stroll with their trunks swinging, and their ivory glistens in the sunlight.",
+                                                  "chineseContext":  "动物世界是一幅多彩的画卷。陆地上，大象（elephant）甩着象鼻（trunk）漫步，象牙（ivory）在阳光下闪着光；熊（bear）在林间觅食，狼（wolf）藏在暗处观察；牛（cattle）和水牛（buffalo）低头吃草，马（horse）配着马鞍（saddle）奔跑，驴（donkey）驮着货物前行。幼兽们活泼可爱：幼兽（cub）追跑打闹，小羊（lamb）依偎母羊，小牛（calf）跟着牛群学步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-002-trunk",
+                                                  "canonicalWord":  "trunk",
+                                                  "word":  "trunk",
+                                                  "phonetic":  "trʌŋk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 象鼻",
+                                                  "meanings":  [
+                                                                   "象鼻"
+                                                               ],
+                                                  "englishContext":  "On land, elephants stroll with their trunks swinging, and their ivory glistens in the sunlight.",
+                                                  "chineseContext":  "动物世界是一幅多彩的画卷。陆地上，大象（elephant）甩着象鼻（trunk）漫步，象牙（ivory）在阳光下闪着光；熊（bear）在林间觅食，狼（wolf）藏在暗处观察；牛（cattle）和水牛（buffalo）低头吃草，马（horse）配着马鞍（saddle）奔跑，驴（donkey）驮着货物前行。幼兽们活泼可爱：幼兽（cub）追跑打闹，小羊（lamb）依偎母羊，小牛（calf）跟着牛群学步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-003-ivory",
+                                                  "canonicalWord":  "ivory",
+                                                  "word":  "ivory",
+                                                  "phonetic":  "ˈaɪvəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 象牙",
+                                                  "meanings":  [
+                                                                   "象牙"
+                                                               ],
+                                                  "englishContext":  "On land, elephants stroll with their trunks swinging, and their ivory glistens in the sunlight.",
+                                                  "chineseContext":  "动物世界是一幅多彩的画卷。陆地上，大象（elephant）甩着象鼻（trunk）漫步，象牙（ivory）在阳光下闪着光；熊（bear）在林间觅食，狼（wolf）藏在暗处观察；牛（cattle）和水牛（buffalo）低头吃草，马（horse）配着马鞍（saddle）奔跑，驴（donkey）驮着货物前行。幼兽们活泼可爱：幼兽（cub）追跑打闹，小羊（lamb）依偎母羊，小牛（calf）跟着牛群学步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-004-bear",
+                                                  "canonicalWord":  "bear",
+                                                  "word":  "bear",
+                                                  "phonetic":  "beə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 熊",
+                                                  "meanings":  [
+                                                                   "熊"
+                                                               ],
+                                                  "englishContext":  "Bears forage in the woods, while wolves hide in the dark watching.",
+                                                  "chineseContext":  "动物世界是一幅多彩的画卷。陆地上，大象（elephant）甩着象鼻（trunk）漫步，象牙（ivory）在阳光下闪着光；熊（bear）在林间觅食，狼（wolf）藏在暗处观察；牛（cattle）和水牛（buffalo）低头吃草，马（horse）配着马鞍（saddle）奔跑，驴（donkey）驮着货物前行。幼兽们活泼可爱：幼兽（cub）追跑打闹，小羊（lamb）依偎母羊，小牛（calf）跟着牛群学步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-005-wolf",
+                                                  "canonicalWord":  "wolf",
+                                                  "word":  "wolf",
+                                                  "phonetic":  "wʊlf",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 狼",
+                                                  "meanings":  [
+                                                                   "狼"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "动物世界是一幅多彩的画卷。陆地上，大象（elephant）甩着象鼻（trunk）漫步，象牙（ivory）在阳光下闪着光；熊（bear）在林间觅食，狼（wolf）藏在暗处观察；牛（cattle）和水牛（buffalo）低头吃草，马（horse）配着马鞍（saddle）奔跑，驴（donkey）驮着货物前行。幼兽们活泼可爱：幼兽（cub）追跑打闹，小羊（lamb）依偎母羊，小牛（calf）跟着牛群学步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-006-cattle",
+                                                  "canonicalWord":  "cattle",
+                                                  "word":  "cattle",
+                                                  "phonetic":  "ˈkætl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 牛",
+                                                  "meanings":  [
+                                                                   "牛"
+                                                               ],
+                                                  "englishContext":  "Cattle and buffalo graze with their heads down; horses run with saddles on their backs, and donkeys carry goods forward.",
+                                                  "chineseContext":  "动物世界是一幅多彩的画卷。陆地上，大象（elephant）甩着象鼻（trunk）漫步，象牙（ivory）在阳光下闪着光；熊（bear）在林间觅食，狼（wolf）藏在暗处观察；牛（cattle）和水牛（buffalo）低头吃草，马（horse）配着马鞍（saddle）奔跑，驴（donkey）驮着货物前行。幼兽们活泼可爱：幼兽（cub）追跑打闹，小羊（lamb）依偎母羊，小牛（calf）跟着牛群学步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-007-buffalo",
+                                                  "canonicalWord":  "buffalo",
+                                                  "word":  "buffalo",
+                                                  "phonetic":  "ˈbʌfələʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 水牛",
+                                                  "meanings":  [
+                                                                   "水牛"
+                                                               ],
+                                                  "englishContext":  "Cattle and buffalo graze with their heads down; horses run with saddles on their backs, and donkeys carry goods forward.",
+                                                  "chineseContext":  "动物世界是一幅多彩的画卷。陆地上，大象（elephant）甩着象鼻（trunk）漫步，象牙（ivory）在阳光下闪着光；熊（bear）在林间觅食，狼（wolf）藏在暗处观察；牛（cattle）和水牛（buffalo）低头吃草，马（horse）配着马鞍（saddle）奔跑，驴（donkey）驮着货物前行。幼兽们活泼可爱：幼兽（cub）追跑打闹，小羊（lamb）依偎母羊，小牛（calf）跟着牛群学步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-008-horse",
+                                                  "canonicalWord":  "horse",
+                                                  "word":  "horse",
+                                                  "phonetic":  "hɔː s",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 马",
+                                                  "meanings":  [
+                                                                   "马"
+                                                               ],
+                                                  "englishContext":  "Cattle and buffalo graze with their heads down; horses run with saddles on their backs, and donkeys carry goods forward.",
+                                                  "chineseContext":  "动物世界是一幅多彩的画卷。陆地上，大象（elephant）甩着象鼻（trunk）漫步，象牙（ivory）在阳光下闪着光；熊（bear）在林间觅食，狼（wolf）藏在暗处观察；牛（cattle）和水牛（buffalo）低头吃草，马（horse）配着马鞍（saddle）奔跑，驴（donkey）驮着货物前行。幼兽们活泼可爱：幼兽（cub）追跑打闹，小羊（lamb）依偎母羊，小牛（calf）跟着牛群学步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-009-saddle",
+                                                  "canonicalWord":  "saddle",
+                                                  "word":  "saddle",
+                                                  "phonetic":  "ˈsædl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 马鞍",
+                                                  "meanings":  [
+                                                                   "马鞍"
+                                                               ],
+                                                  "englishContext":  "Cattle and buffalo graze with their heads down; horses run with saddles on their backs, and donkeys carry goods forward.",
+                                                  "chineseContext":  "动物世界是一幅多彩的画卷。陆地上，大象（elephant）甩着象鼻（trunk）漫步，象牙（ivory）在阳光下闪着光；熊（bear）在林间觅食，狼（wolf）藏在暗处观察；牛（cattle）和水牛（buffalo）低头吃草，马（horse）配着马鞍（saddle）奔跑，驴（donkey）驮着货物前行。幼兽们活泼可爱：幼兽（cub）追跑打闹，小羊（lamb）依偎母羊，小牛（calf）跟着牛群学步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-010-donkey",
+                                                  "canonicalWord":  "donkey",
+                                                  "word":  "donkey",
+                                                  "phonetic":  "ˈdɒŋki",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 驴",
+                                                  "meanings":  [
+                                                                   "驴"
+                                                               ],
+                                                  "englishContext":  "Cattle and buffalo graze with their heads down; horses run with saddles on their backs, and donkeys carry goods forward.",
+                                                  "chineseContext":  "动物世界是一幅多彩的画卷。陆地上，大象（elephant）甩着象鼻（trunk）漫步，象牙（ivory）在阳光下闪着光；熊（bear）在林间觅食，狼（wolf）藏在暗处观察；牛（cattle）和水牛（buffalo）低头吃草，马（horse）配着马鞍（saddle）奔跑，驴（donkey）驮着货物前行。幼兽们活泼可爱：幼兽（cub）追跑打闹，小羊（lamb）依偎母羊，小牛（calf）跟着牛群学步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-011-cub",
+                                                  "canonicalWord":  "cub",
+                                                  "word":  "cub",
+                                                  "phonetic":  "kʌb",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 幼兽",
+                                                  "meanings":  [
+                                                                   "幼兽"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "动物世界是一幅多彩的画卷。陆地上，大象（elephant）甩着象鼻（trunk）漫步，象牙（ivory）在阳光下闪着光；熊（bear）在林间觅食，狼（wolf）藏在暗处观察；牛（cattle）和水牛（buffalo）低头吃草，马（horse）配着马鞍（saddle）奔跑，驴（donkey）驮着货物前行。幼兽们活泼可爱：幼兽（cub）追跑打闹，小羊（lamb）依偎母羊，小牛（calf）跟着牛群学步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-012-lamb",
+                                                  "canonicalWord":  "lamb",
+                                                  "word":  "lamb",
+                                                  "phonetic":  "læm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小羊",
+                                                  "meanings":  [
+                                                                   "小羊"
+                                                               ],
+                                                  "englishContext":  "Young animals are lively and cute: cubs chase and play, lambs snuggle up to their mothers, and calves follow the herd to learn to walk.",
+                                                  "chineseContext":  "动物世界是一幅多彩的画卷。陆地上，大象（elephant）甩着象鼻（trunk）漫步，象牙（ivory）在阳光下闪着光；熊（bear）在林间觅食，狼（wolf）藏在暗处观察；牛（cattle）和水牛（buffalo）低头吃草，马（horse）配着马鞍（saddle）奔跑，驴（donkey）驮着货物前行。幼兽们活泼可爱：幼兽（cub）追跑打闹，小羊（lamb）依偎母羊，小牛（calf）跟着牛群学步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-013-calf",
+                                                  "canonicalWord":  "calf",
+                                                  "word":  "calf",
+                                                  "phonetic":  "kɑː f",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小牛",
+                                                  "meanings":  [
+                                                                   "小牛"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "动物世界是一幅多彩的画卷。陆地上，大象（elephant）甩着象鼻（trunk）漫步，象牙（ivory）在阳光下闪着光；熊（bear）在林间觅食，狼（wolf）藏在暗处观察；牛（cattle）和水牛（buffalo）低头吃草，马（horse）配着马鞍（saddle）奔跑，驴（donkey）驮着货物前行。幼兽们活泼可爱：幼兽（cub）追跑打闹，小羊（lamb）依偎母羊，小牛（calf）跟着牛群学步。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-014-eagle",
+                                                  "canonicalWord":  "eagle",
+                                                  "word":  "eagle",
+                                                  "phonetic":  "ˈiː ɡl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 雕",
+                                                  "meanings":  [
+                                                                   "雕"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-015-falcon",
+                                                  "canonicalWord":  "falcon",
+                                                  "word":  "falcon",
+                                                  "phonetic":  "ˈfɔː lkən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 隼",
+                                                  "meanings":  [
+                                                                   "隼"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-016-hawk",
+                                                  "canonicalWord":  "hawk",
+                                                  "word":  "hawk",
+                                                  "phonetic":  "hɔː k",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 鹰",
+                                                  "meanings":  [
+                                                                   "鹰"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-017-swallow",
+                                                  "canonicalWord":  "swallow",
+                                                  "word":  "swallow",
+                                                  "phonetic":  "ˈswɒləʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 燕子",
+                                                  "meanings":  [
+                                                                   "燕子"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-018-pigeon",
+                                                  "canonicalWord":  "pigeon",
+                                                  "word":  "pigeon",
+                                                  "phonetic":  "ˈpɪdʒɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 鸽子",
+                                                  "meanings":  [
+                                                                   "鸽子"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-019-sparrow",
+                                                  "canonicalWord":  "sparrow",
+                                                  "word":  "sparrow",
+                                                  "phonetic":  "ˈspærəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 麻雀",
+                                                  "meanings":  [
+                                                                   "麻雀"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-020-crow",
+                                                  "canonicalWord":  "crow",
+                                                  "word":  "crow",
+                                                  "phonetic":  "krəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 乌鸦",
+                                                  "meanings":  [
+                                                                   "乌鸦"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-021-swan",
+                                                  "canonicalWord":  "swan",
+                                                  "word":  "swan",
+                                                  "phonetic":  "swɒn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 天鹅",
+                                                  "meanings":  [
+                                                                   "天鹅"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-022-goose",
+                                                  "canonicalWord":  "goose",
+                                                  "word":  "goose",
+                                                  "phonetic":  "ɡuː s",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 鹅",
+                                                  "meanings":  [
+                                                                   "鹅"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-023-cock",
+                                                  "canonicalWord":  "cock",
+                                                  "word":  "cock",
+                                                  "phonetic":  "kɒk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 公鸡",
+                                                  "meanings":  [
+                                                                   "公鸡"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-024-whale",
+                                                  "canonicalWord":  "whale",
+                                                  "word":  "whale",
+                                                  "phonetic":  "weɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 鲸鱼",
+                                                  "meanings":  [
+                                                                   "鲸鱼"
+                                                               ],
+                                                  "englishContext":  "Whales spout water columns, turtles and tortoises paddle slowly, and seals sunbathe on the ice.",
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-025-turtle",
+                                                  "canonicalWord":  "turtle",
+                                                  "word":  "turtle",
+                                                  "phonetic":  "ˈtɜː tl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 海龟",
+                                                  "meanings":  [
+                                                                   "海龟"
+                                                               ],
+                                                  "englishContext":  "Whales spout water columns, turtles and tortoises paddle slowly, and seals sunbathe on the ice.",
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-026-tortoise",
+                                                  "canonicalWord":  "tortoise",
+                                                  "word":  "tortoise",
+                                                  "phonetic":  "ˈtɔː təs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 陆龟",
+                                                  "meanings":  [
+                                                                   "陆龟"
+                                                               ],
+                                                  "englishContext":  "Whales spout water columns, turtles and tortoises paddle slowly, and seals sunbathe on the ice.",
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-027-seal",
+                                                  "canonicalWord":  "seal",
+                                                  "word":  "seal",
+                                                  "phonetic":  "siː l",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 海豹",
+                                                  "meanings":  [
+                                                                   "海豹"
+                                                               ],
+                                                  "englishContext":  "Whales spout water columns, turtles and tortoises paddle slowly, and seals sunbathe on the ice.",
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-028-butterfly",
+                                                  "canonicalWord":  "butterfly",
+                                                  "word":  "butterfly",
+                                                  "phonetic":  "ˈbʌtəflaɪ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 蝴蝶",
+                                                  "meanings":  [
+                                                                   "蝴蝶"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-029-mosquito",
+                                                  "canonicalWord":  "mosquito",
+                                                  "word":  "mosquito",
+                                                  "phonetic":  "məˈskiː təʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 蚊子",
+                                                  "meanings":  [
+                                                                   "蚊子"
+                                                               ],
+                                                  "englishContext":  "The insect world is also wonderful: butterflies flutter their colorful wings, mosquitoes buzz, crickets chirp at night, spiders spin webs to catch insects, worms burrow through the soil, and pests occasionally bother people.",
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-030-cricket",
+                                                  "canonicalWord":  "cricket",
+                                                  "word":  "cricket",
+                                                  "phonetic":  "ˈkrɪkɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 蟋蟀",
+                                                  "meanings":  [
+                                                                   "蟋蟀"
+                                                               ],
+                                                  "englishContext":  "The insect world is also wonderful: butterflies flutter their colorful wings, mosquitoes buzz, crickets chirp at night, spiders spin webs to catch insects, worms burrow through the soil, and pests occasionally bother people.",
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-031-spider",
+                                                  "canonicalWord":  "spider",
+                                                  "word":  "spider",
+                                                  "phonetic":  "ˈspaɪdə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 蜘蛛",
+                                                  "meanings":  [
+                                                                   "蜘蛛"
+                                                               ],
+                                                  "englishContext":  "The insect world is also wonderful: butterflies flutter their colorful wings, mosquitoes buzz, crickets chirp at night, spiders spin webs to catch insects, worms burrow through the soil, and pests occasionally bother people.",
+                                                  "chineseContext":  "空中的景象同样热闹。雕（eagle）在高空盘旋，隼（falcon）和鹰（hawk）迅猛捕食；燕子 （swallow）掠过屋檐，鸽子（pigeon）衔着树枝，麻雀（sparrow）在枝头蹦跳，乌鸦（crow）发出“呱呱”声，天鹅（swan）伸着长颈游过水面，鹅（goose）引颈高歌，公鸡（cock）清晨报晓。 The scene in the sky is equally lively. Eagles circle high in the sky, falcons and hawks hunt swiftly. Swallows fly past the eaves, pigeons carry twigs in their beaks, sparrows hop on the branches, crows caw \"呱呱\", swans swim across the water with their long necks stretched out, geese stretch their necks and sing, and cocks crow at dawn. 水里的居民各有家园。鲸鱼（whale）喷出水柱，海龟（turtle）和陆龟（tortoise）慢慢划水，海豹（seal）在冰面晒太阳。昆虫世界也很精彩：蝴蝶（butterfly）扇动彩翅，蚊子（mosquito）嗡嗡作响，蟋蟀（cricket）夜里鸣叫，蜘蛛（spider）织网捕虫，蠕虫（worm）在土里穿梭，害虫（pest）偶尔扰人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-08-032-penguin",
+                                                  "canonicalWord":  "penguin",
+                                                  "word":  "penguin",
+                                                  "phonetic":  "ˈpeŋɡwɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 企鹅",
+                                                  "meanings":  [
+                                                                   "企鹅"
+                                                               ],
+                                                  "englishContext":  "Some animals have unique habits: penguins are cold-resistant in the Antarctic, and squirrels hide nuts for the winter.",
+                                                  "chineseContext":  "还有些动物习性独特：企鹅（penguin）在南极耐寒，松鼠藏坚果过冬。它们的行为虽不同，却共同构成了生机盎然的世界。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-09",
+                           "originalDay":  9,
+                           "title":  "动物生存",
+                           "category":  "动物",
+                           "chineseArticle":  [
+                                                  "动物的生存世界充满奇妙。栖息地（habitat）里，鸟儿筑巢（nest），蜜蜂聚于蜂房（hive），蜂房的巢室（cell）整齐排列；马住马厩（stable），牛藏牲口棚（barn），树篱（hedge）和栅栏（bar）成了天然屏障（barrier）。",
+                                                  "动物的行为各有不同：狗会吠叫（bark），狮能咆哮（roar），摩擦（rub）是它们的交流方式；爬虫匍匐（creep），幼虫爬行（crawl），捕食者（predator）追踪（track）猎物（prey），总能找到踪迹（trace）。",
+                                                  "生理机能支撑生存：微生物（microbe）、细菌（bacteria）和病毒（virus）影响健康，新陈代谢（metabolism）让能量循环，动物分泌（secrete）体液、排泄（excrete）废物，饿时会吞食（devour）食物。",
+                                                  "本能（instinct）是生存关键：直觉的（intuitive）反应源于直觉（intuition），潜在的（potential）智慧（intelligence）助它们适应。弱者易成受害者（victim），被俘（captive）时难脱身，防御性的（defensive）行为是自我保护（defend），脆弱的（vulnerable）生命努力存活（exist），维持生存（existence）。",
+                                                  "冬季，有些动物冬眠（hibernation），避开严寒；人类驯养（tame）部分动物，饲养员（keeper）照料它们。这就是动物的生存图景，充满挑战与生机。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The survival world of animals is full of wonders. In their habitats, birds build nests, bees gather in hives with neatly arranged cells; horses live in stables, cattle hide in barns, and hedges and bars serve as natural barriers.",
+                                                  "Animal behaviors vary: dogs bark, lions roar, and rubbing is their way of communication; reptiles creep, larvae crawl, predators track prey, and can always find traces.",
+                                                  "Physiological functions support survival: microbes, bacteria, and viruses affect health; metabolism keeps energy circulating; animals secrete body fluids and excrete waste, and devour food when hungry.",
+                                                  "Instinct is key to survival: intuitive reactions come from intuition, and potential intelligence helps them adapt. The weak are easily victims, and it\u0027s hard to escape when captive. Defensive behaviors are a form of self-defense. Vulnerable lives strive to exist and maintain their existence.",
+                                                  "In winter, some animals go into hibernation to avoid the severe cold; humans tame some animals, and keepers take care of them. This is the survival picture of animals, full of challenges and vitalit"
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-09-001-habitat",
+                                                  "canonicalWord":  "habitat",
+                                                  "word":  "habitat",
+                                                  "phonetic":  "ˈhæbɪtæt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 栖息地",
+                                                  "meanings":  [
+                                                                   "栖息地"
+                                                               ],
+                                                  "englishContext":  "In their habitats, birds build nests, bees gather in hives with neatly arranged cells; horses live in stables, cattle hide in barns, and hedges and bars serve as natural barriers.",
+                                                  "chineseContext":  "动物的生存世界充满奇妙。栖息地（habitat）里，鸟儿筑巢（nest），蜜蜂聚于蜂房（hive），蜂房的巢室（cell）整齐排列；马住马厩（stable），牛藏牲口棚（barn），树篱（hedge）和栅栏（bar）成了天然屏障（barrier）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-002-nest",
+                                                  "canonicalWord":  "nest",
+                                                  "word":  "nest",
+                                                  "phonetic":  "nest",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 巢，窝",
+                                                  "meanings":  [
+                                                                   "巢，窝"
+                                                               ],
+                                                  "englishContext":  "In their habitats, birds build nests, bees gather in hives with neatly arranged cells; horses live in stables, cattle hide in barns, and hedges and bars serve as natural barriers.",
+                                                  "chineseContext":  "动物的生存世界充满奇妙。栖息地（habitat）里，鸟儿筑巢（nest），蜜蜂聚于蜂房（hive），蜂房的巢室（cell）整齐排列；马住马厩（stable），牛藏牲口棚（barn），树篱（hedge）和栅栏（bar）成了天然屏障（barrier）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-003-hive",
+                                                  "canonicalWord":  "hive",
+                                                  "word":  "hive",
+                                                  "phonetic":  "haɪv",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 蜂房",
+                                                  "meanings":  [
+                                                                   "蜂房"
+                                                               ],
+                                                  "englishContext":  "In their habitats, birds build nests, bees gather in hives with neatly arranged cells; horses live in stables, cattle hide in barns, and hedges and bars serve as natural barriers.",
+                                                  "chineseContext":  "动物的生存世界充满奇妙。栖息地（habitat）里，鸟儿筑巢（nest），蜜蜂聚于蜂房（hive），蜂房的巢室（cell）整齐排列；马住马厩（stable），牛藏牲口棚（barn），树篱（hedge）和栅栏（bar）成了天然屏障（barrier）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-004-cell",
+                                                  "canonicalWord":  "cell",
+                                                  "word":  "cell",
+                                                  "phonetic":  "sel",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 蜂房巢室",
+                                                  "meanings":  [
+                                                                   "蜂房巢室"
+                                                               ],
+                                                  "englishContext":  "In their habitats, birds build nests, bees gather in hives with neatly arranged cells; horses live in stables, cattle hide in barns, and hedges and bars serve as natural barriers.",
+                                                  "chineseContext":  "动物的生存世界充满奇妙。栖息地（habitat）里，鸟儿筑巢（nest），蜜蜂聚于蜂房（hive），蜂房的巢室（cell）整齐排列；马住马厩（stable），牛藏牲口棚（barn），树篱（hedge）和栅栏（bar）成了天然屏障（barrier）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-005-stable",
+                                                  "canonicalWord":  "stable",
+                                                  "word":  "stable",
+                                                  "phonetic":  "ˈsteɪbl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 马厩",
+                                                  "meanings":  [
+                                                                   "马厩"
+                                                               ],
+                                                  "englishContext":  "In their habitats, birds build nests, bees gather in hives with neatly arranged cells; horses live in stables, cattle hide in barns, and hedges and bars serve as natural barriers.",
+                                                  "chineseContext":  "动物的生存世界充满奇妙。栖息地（habitat）里，鸟儿筑巢（nest），蜜蜂聚于蜂房（hive），蜂房的巢室（cell）整齐排列；马住马厩（stable），牛藏牲口棚（barn），树篱（hedge）和栅栏（bar）成了天然屏障（barrier）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-006-barn",
+                                                  "canonicalWord":  "barn",
+                                                  "word":  "barn",
+                                                  "phonetic":  "bɑː n",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 牲口棚",
+                                                  "meanings":  [
+                                                                   "牲口棚"
+                                                               ],
+                                                  "englishContext":  "In their habitats, birds build nests, bees gather in hives with neatly arranged cells; horses live in stables, cattle hide in barns, and hedges and bars serve as natural barriers.",
+                                                  "chineseContext":  "动物的生存世界充满奇妙。栖息地（habitat）里，鸟儿筑巢（nest），蜜蜂聚于蜂房（hive），蜂房的巢室（cell）整齐排列；马住马厩（stable），牛藏牲口棚（barn），树篱（hedge）和栅栏（bar）成了天然屏障（barrier）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-007-hedge",
+                                                  "canonicalWord":  "hedge",
+                                                  "word":  "hedge",
+                                                  "phonetic":  "hedʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 树篱",
+                                                  "meanings":  [
+                                                                   "树篱"
+                                                               ],
+                                                  "englishContext":  "In their habitats, birds build nests, bees gather in hives with neatly arranged cells; horses live in stables, cattle hide in barns, and hedges and bars serve as natural barriers.",
+                                                  "chineseContext":  "动物的生存世界充满奇妙。栖息地（habitat）里，鸟儿筑巢（nest），蜜蜂聚于蜂房（hive），蜂房的巢室（cell）整齐排列；马住马厩（stable），牛藏牲口棚（barn），树篱（hedge）和栅栏（bar）成了天然屏障（barrier）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-008-barrier",
+                                                  "canonicalWord":  "barrier",
+                                                  "word":  "barrier",
+                                                  "phonetic":  "ˈbæriə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 障碍",
+                                                  "meanings":  [
+                                                                   "障碍"
+                                                               ],
+                                                  "englishContext":  "In their habitats, birds build nests, bees gather in hives with neatly arranged cells; horses live in stables, cattle hide in barns, and hedges and bars serve as natural barriers.",
+                                                  "chineseContext":  "动物的生存世界充满奇妙。栖息地（habitat）里，鸟儿筑巢（nest），蜜蜂聚于蜂房（hive），蜂房的巢室（cell）整齐排列；马住马厩（stable），牛藏牲口棚（barn），树篱（hedge）和栅栏（bar）成了天然屏障（barrier）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-009-bar",
+                                                  "canonicalWord":  "bar",
+                                                  "word":  "bar",
+                                                  "phonetic":  "bɑː (r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 栅，栏杆",
+                                                  "meanings":  [
+                                                                   "栅，栏杆"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "动物的生存世界充满奇妙。栖息地（habitat）里，鸟儿筑巢（nest），蜜蜂聚于蜂房（hive），蜂房的巢室（cell）整齐排列；马住马厩（stable），牛藏牲口棚（barn），树篱（hedge）和栅栏（bar）成了天然屏障（barrier）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-010-bark",
+                                                  "canonicalWord":  "bark",
+                                                  "word":  "bark",
+                                                  "phonetic":  "bɑː k",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. （狗等）吠",
+                                                  "meanings":  [
+                                                                   "（狗等）吠"
+                                                               ],
+                                                  "englishContext":  "Animal behaviors vary: dogs bark, lions roar, and rubbing is their way of communication; reptiles creep, larvae crawl, predators track prey, and can always find traces.",
+                                                  "chineseContext":  "动物的行为各有不同：狗会吠叫（bark），狮能咆哮（roar），摩擦（rub）是它们的交流方式；爬虫匍匐（creep），幼虫爬行（crawl），捕食者（predator）追踪（track）猎物（prey），总能找到踪迹（trace）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-011-roar",
+                                                  "canonicalWord":  "roar",
+                                                  "word":  "roar",
+                                                  "phonetic":  "rɔː (r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 吼叫，咆哮",
+                                                  "meanings":  [
+                                                                   "吼叫，咆哮"
+                                                               ],
+                                                  "englishContext":  "Animal behaviors vary: dogs bark, lions roar, and rubbing is their way of communication; reptiles creep, larvae crawl, predators track prey, and can always find traces.",
+                                                  "chineseContext":  "动物的行为各有不同：狗会吠叫（bark），狮能咆哮（roar），摩擦（rub）是它们的交流方式；爬虫匍匐（creep），幼虫爬行（crawl），捕食者（predator）追踪（track）猎物（prey），总能找到踪迹（trace）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-012-rub",
+                                                  "canonicalWord":  "rub",
+                                                  "word":  "rub",
+                                                  "phonetic":  "rʌb",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 擦，摩擦",
+                                                  "meanings":  [
+                                                                   "擦，摩擦"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "动物的行为各有不同：狗会吠叫（bark），狮能咆哮（roar），摩擦（rub）是它们的交流方式；爬虫匍匐（creep），幼虫爬行（crawl），捕食者（predator）追踪（track）猎物（prey），总能找到踪迹（trace）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-013-creep",
+                                                  "canonicalWord":  "creep",
+                                                  "word":  "creep",
+                                                  "phonetic":  "kriː p",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 爬行",
+                                                  "meanings":  [
+                                                                   "爬行"
+                                                               ],
+                                                  "englishContext":  "Animal behaviors vary: dogs bark, lions roar, and rubbing is their way of communication; reptiles creep, larvae crawl, predators track prey, and can always find traces.",
+                                                  "chineseContext":  "动物的行为各有不同：狗会吠叫（bark），狮能咆哮（roar），摩擦（rub）是它们的交流方式；爬虫匍匐（creep），幼虫爬行（crawl），捕食者（predator）追踪（track）猎物（prey），总能找到踪迹（trace）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-014-crawl",
+                                                  "canonicalWord":  "crawl",
+                                                  "word":  "crawl",
+                                                  "phonetic":  "krɔː l",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 爬，爬行",
+                                                  "meanings":  [
+                                                                   "爬，爬行"
+                                                               ],
+                                                  "englishContext":  "Animal behaviors vary: dogs bark, lions roar, and rubbing is their way of communication; reptiles creep, larvae crawl, predators track prey, and can always find traces.",
+                                                  "chineseContext":  "动物的行为各有不同：狗会吠叫（bark），狮能咆哮（roar），摩擦（rub）是它们的交流方式；爬虫匍匐（creep），幼虫爬行（crawl），捕食者（predator）追踪（track）猎物（prey），总能找到踪迹（trace）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-015-predator",
+                                                  "canonicalWord":  "predator",
+                                                  "word":  "predator",
+                                                  "phonetic":  "ˈpredətə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 捕食性动物",
+                                                  "meanings":  [
+                                                                   "捕食性动物"
+                                                               ],
+                                                  "englishContext":  "Animal behaviors vary: dogs bark, lions roar, and rubbing is their way of communication; reptiles creep, larvae crawl, predators track prey, and can always find traces.",
+                                                  "chineseContext":  "动物的行为各有不同：狗会吠叫（bark），狮能咆哮（roar），摩擦（rub）是它们的交流方式；爬虫匍匐（creep），幼虫爬行（crawl），捕食者（predator）追踪（track）猎物（prey），总能找到踪迹（trace）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-016-prey",
+                                                  "canonicalWord":  "prey",
+                                                  "word":  "prey",
+                                                  "phonetic":  "preɪ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 猎物",
+                                                  "meanings":  [
+                                                                   "猎物"
+                                                               ],
+                                                  "englishContext":  "Animal behaviors vary: dogs bark, lions roar, and rubbing is their way of communication; reptiles creep, larvae crawl, predators track prey, and can always find traces.",
+                                                  "chineseContext":  "动物的行为各有不同：狗会吠叫（bark），狮能咆哮（roar），摩擦（rub）是它们的交流方式；爬虫匍匐（creep），幼虫爬行（crawl），捕食者（predator）追踪（track）猎物（prey），总能找到踪迹（trace）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-017-track",
+                                                  "canonicalWord":  "track",
+                                                  "word":  "track",
+                                                  "phonetic":  "træk",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 追踪",
+                                                  "meanings":  [
+                                                                   "追踪"
+                                                               ],
+                                                  "englishContext":  "Animal behaviors vary: dogs bark, lions roar, and rubbing is their way of communication; reptiles creep, larvae crawl, predators track prey, and can always find traces.",
+                                                  "chineseContext":  "动物的行为各有不同：狗会吠叫（bark），狮能咆哮（roar），摩擦（rub）是它们的交流方式；爬虫匍匐（creep），幼虫爬行（crawl），捕食者（predator）追踪（track）猎物（prey），总能找到踪迹（trace）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-018-trace",
+                                                  "canonicalWord":  "trace",
+                                                  "word":  "trace",
+                                                  "phonetic":  "treɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 痕迹",
+                                                  "meanings":  [
+                                                                   "痕迹"
+                                                               ],
+                                                  "englishContext":  "Animal behaviors vary: dogs bark, lions roar, and rubbing is their way of communication; reptiles creep, larvae crawl, predators track prey, and can always find traces.",
+                                                  "chineseContext":  "动物的行为各有不同：狗会吠叫（bark），狮能咆哮（roar），摩擦（rub）是它们的交流方式；爬虫匍匐（creep），幼虫爬行（crawl），捕食者（predator）追踪（track）猎物（prey），总能找到踪迹（trace）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-019-microbe",
+                                                  "canonicalWord":  "microbe",
+                                                  "word":  "microbe",
+                                                  "phonetic":  "ˈmaɪkrəʊb",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 微生物",
+                                                  "meanings":  [
+                                                                   "微生物"
+                                                               ],
+                                                  "englishContext":  "Physiological functions support survival: microbes, bacteria, and viruses affect health; metabolism keeps energy circulating; animals secrete body fluids and excrete waste, and devour food when hungry.",
+                                                  "chineseContext":  "生理机能支撑生存：微生物（microbe）、细菌（bacteria）和病毒（virus）影响健康，新陈代谢（metabolism）让能量循环，动物分泌（secrete）体液、排泄（excrete）废物，饿时会吞食（devour）食物。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-020-bacteria",
+                                                  "canonicalWord":  "bacteria",
+                                                  "word":  "bacteria",
+                                                  "phonetic":  "bækˈtɪəriə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 细菌",
+                                                  "meanings":  [
+                                                                   "细菌"
+                                                               ],
+                                                  "englishContext":  "Physiological functions support survival: microbes, bacteria, and viruses affect health; metabolism keeps energy circulating; animals secrete body fluids and excrete waste, and devour food when hungry.",
+                                                  "chineseContext":  "生理机能支撑生存：微生物（microbe）、细菌（bacteria）和病毒（virus）影响健康，新陈代谢（metabolism）让能量循环，动物分泌（secrete）体液、排泄（excrete）废物，饿时会吞食（devour）食物。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-021-virus",
+                                                  "canonicalWord":  "virus",
+                                                  "word":  "virus",
+                                                  "phonetic":  "ˈvaɪrəs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 病毒",
+                                                  "meanings":  [
+                                                                   "病毒"
+                                                               ],
+                                                  "englishContext":  "Physiological functions support survival: microbes, bacteria, and viruses affect health; metabolism keeps energy circulating; animals secrete body fluids and excrete waste, and devour food when hungry.",
+                                                  "chineseContext":  "生理机能支撑生存：微生物（microbe）、细菌（bacteria）和病毒（virus）影响健康，新陈代谢（metabolism）让能量循环，动物分泌（secrete）体液、排泄（excrete）废物，饿时会吞食（devour）食物。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-022-metabolism",
+                                                  "canonicalWord":  "metabolism",
+                                                  "word":  "metabolism",
+                                                  "phonetic":  "məˈtæbəlɪzəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 新陈代谢",
+                                                  "meanings":  [
+                                                                   "新陈代谢"
+                                                               ],
+                                                  "englishContext":  "Physiological functions support survival: microbes, bacteria, and viruses affect health; metabolism keeps energy circulating; animals secrete body fluids and excrete waste, and devour food when hungry.",
+                                                  "chineseContext":  "生理机能支撑生存：微生物（microbe）、细菌（bacteria）和病毒（virus）影响健康，新陈代谢（metabolism）让能量循环，动物分泌（secrete）体液、排泄（excrete）废物，饿时会吞食（devour）食物。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-023-secrete",
+                                                  "canonicalWord":  "secrete",
+                                                  "word":  "secrete",
+                                                  "phonetic":  "sɪˈkriː t",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 分泌",
+                                                  "meanings":  [
+                                                                   "分泌"
+                                                               ],
+                                                  "englishContext":  "Physiological functions support survival: microbes, bacteria, and viruses affect health; metabolism keeps energy circulating; animals secrete body fluids and excrete waste, and devour food when hungry.",
+                                                  "chineseContext":  "生理机能支撑生存：微生物（microbe）、细菌（bacteria）和病毒（virus）影响健康，新陈代谢（metabolism）让能量循环，动物分泌（secrete）体液、排泄（excrete）废物，饿时会吞食（devour）食物。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-024-excrete",
+                                                  "canonicalWord":  "excrete",
+                                                  "word":  "excrete",
+                                                  "phonetic":  "ɪkˈskriː t",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 排泄",
+                                                  "meanings":  [
+                                                                   "排泄"
+                                                               ],
+                                                  "englishContext":  "Physiological functions support survival: microbes, bacteria, and viruses affect health; metabolism keeps energy circulating; animals secrete body fluids and excrete waste, and devour food when hungry.",
+                                                  "chineseContext":  "生理机能支撑生存：微生物（microbe）、细菌（bacteria）和病毒（virus）影响健康，新陈代谢（metabolism）让能量循环，动物分泌（secrete）体液、排泄（excrete）废物，饿时会吞食（devour）食物。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-025-devour",
+                                                  "canonicalWord":  "devour",
+                                                  "word":  "devour",
+                                                  "phonetic":  "dɪˈvaʊə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 吞食",
+                                                  "meanings":  [
+                                                                   "吞食"
+                                                               ],
+                                                  "englishContext":  "Physiological functions support survival: microbes, bacteria, and viruses affect health; metabolism keeps energy circulating; animals secrete body fluids and excrete waste, and devour food when hungry.",
+                                                  "chineseContext":  "生理机能支撑生存：微生物（microbe）、细菌（bacteria）和病毒（virus）影响健康，新陈代谢（metabolism）让能量循环，动物分泌（secrete）体液、排泄（excrete）废物，饿时会吞食（devour）食物。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-026-instinct",
+                                                  "canonicalWord":  "instinct",
+                                                  "word":  "instinct",
+                                                  "phonetic":  "ˈɪnstɪŋkt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 本能",
+                                                  "meanings":  [
+                                                                   "本能"
+                                                               ],
+                                                  "englishContext":  "Instinct is key to survival: intuitive reactions come from intuition, and potential intelligence helps them adapt.",
+                                                  "chineseContext":  "本能（instinct）是生存关键：直觉的（intuitive）反应源于直觉（intuition），潜在的（potential）智慧（intelligence）助它们适应。弱者易成受害者（victim），被俘（captive）时难脱身，防御性的（defensive）行为是自我保护（defend），脆弱的（vulnerable）生命努力存活（exist），维持生存（existence）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-027-intuitive",
+                                                  "canonicalWord":  "intuitive",
+                                                  "word":  "intuitive",
+                                                  "phonetic":  "ɪnˈtjuː ɪtɪv",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 直觉的",
+                                                  "meanings":  [
+                                                                   "直觉的"
+                                                               ],
+                                                  "englishContext":  "Instinct is key to survival: intuitive reactions come from intuition, and potential intelligence helps them adapt.",
+                                                  "chineseContext":  "本能（instinct）是生存关键：直觉的（intuitive）反应源于直觉（intuition），潜在的（potential）智慧（intelligence）助它们适应。弱者易成受害者（victim），被俘（captive）时难脱身，防御性的（defensive）行为是自我保护（defend），脆弱的（vulnerable）生命努力存活（exist），维持生存（existence）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-028-intuition",
+                                                  "canonicalWord":  "intuition",
+                                                  "word":  "intuition",
+                                                  "phonetic":  "ˌɪntjuˈɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 直觉",
+                                                  "meanings":  [
+                                                                   "直觉"
+                                                               ],
+                                                  "englishContext":  "Instinct is key to survival: intuitive reactions come from intuition, and potential intelligence helps them adapt.",
+                                                  "chineseContext":  "本能（instinct）是生存关键：直觉的（intuitive）反应源于直觉（intuition），潜在的（potential）智慧（intelligence）助它们适应。弱者易成受害者（victim），被俘（captive）时难脱身，防御性的（defensive）行为是自我保护（defend），脆弱的（vulnerable）生命努力存活（exist），维持生存（existence）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-029-potential",
+                                                  "canonicalWord":  "potential",
+                                                  "word":  "potential",
+                                                  "phonetic":  "pəˈtenʃl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 潜在的",
+                                                  "meanings":  [
+                                                                   "潜在的"
+                                                               ],
+                                                  "englishContext":  "Instinct is key to survival: intuitive reactions come from intuition, and potential intelligence helps them adapt.",
+                                                  "chineseContext":  "本能（instinct）是生存关键：直觉的（intuitive）反应源于直觉（intuition），潜在的（potential）智慧（intelligence）助它们适应。弱者易成受害者（victim），被俘（captive）时难脱身，防御性的（defensive）行为是自我保护（defend），脆弱的（vulnerable）生命努力存活（exist），维持生存（existence）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-030-intelligence",
+                                                  "canonicalWord":  "intelligence",
+                                                  "word":  "intelligence",
+                                                  "phonetic":  "ɪnˈtelɪdʒəns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 智慧",
+                                                  "meanings":  [
+                                                                   "智慧"
+                                                               ],
+                                                  "englishContext":  "Instinct is key to survival: intuitive reactions come from intuition, and potential intelligence helps them adapt.",
+                                                  "chineseContext":  "本能（instinct）是生存关键：直觉的（intuitive）反应源于直觉（intuition），潜在的（potential）智慧（intelligence）助它们适应。弱者易成受害者（victim），被俘（captive）时难脱身，防御性的（defensive）行为是自我保护（defend），脆弱的（vulnerable）生命努力存活（exist），维持生存（existence）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-031-victim",
+                                                  "canonicalWord":  "victim",
+                                                  "word":  "victim",
+                                                  "phonetic":  "ˈvɪktɪm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 受害者",
+                                                  "meanings":  [
+                                                                   "受害者"
+                                                               ],
+                                                  "englishContext":  "The weak are easily victims, and it\u0027s hard to escape when captive.",
+                                                  "chineseContext":  "本能（instinct）是生存关键：直觉的（intuitive）反应源于直觉（intuition），潜在的（potential）智慧（intelligence）助它们适应。弱者易成受害者（victim），被俘（captive）时难脱身，防御性的（defensive）行为是自我保护（defend），脆弱的（vulnerable）生命努力存活（exist），维持生存（existence）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-032-captive",
+                                                  "canonicalWord":  "captive",
+                                                  "word":  "captive",
+                                                  "phonetic":  "ˈkæptɪv",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 俘虏",
+                                                  "meanings":  [
+                                                                   "俘虏"
+                                                               ],
+                                                  "englishContext":  "The weak are easily victims, and it\u0027s hard to escape when captive.",
+                                                  "chineseContext":  "本能（instinct）是生存关键：直觉的（intuitive）反应源于直觉（intuition），潜在的（potential）智慧（intelligence）助它们适应。弱者易成受害者（victim），被俘（captive）时难脱身，防御性的（defensive）行为是自我保护（defend），脆弱的（vulnerable）生命努力存活（exist），维持生存（existence）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-033-defensive",
+                                                  "canonicalWord":  "defensive",
+                                                  "word":  "defensive",
+                                                  "phonetic":  "dɪˈfensɪv",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 防御性的",
+                                                  "meanings":  [
+                                                                   "防御性的"
+                                                               ],
+                                                  "englishContext":  "Defensive behaviors are a form of self-defense.",
+                                                  "chineseContext":  "本能（instinct）是生存关键：直觉的（intuitive）反应源于直觉（intuition），潜在的（potential）智慧（intelligence）助它们适应。弱者易成受害者（victim），被俘（captive）时难脱身，防御性的（defensive）行为是自我保护（defend），脆弱的（vulnerable）生命努力存活（exist），维持生存（existence）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-034-defend",
+                                                  "canonicalWord":  "defend",
+                                                  "word":  "defend",
+                                                  "phonetic":  "dɪˈfend",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 防卫",
+                                                  "meanings":  [
+                                                                   "防卫"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "本能（instinct）是生存关键：直觉的（intuitive）反应源于直觉（intuition），潜在的（potential）智慧（intelligence）助它们适应。弱者易成受害者（victim），被俘（captive）时难脱身，防御性的（defensive）行为是自我保护（defend），脆弱的（vulnerable）生命努力存活（exist），维持生存（existence）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-035-vulnerable",
+                                                  "canonicalWord":  "vulnerable",
+                                                  "word":  "vulnerable",
+                                                  "phonetic":  "ˈvʌlnərəbl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 易受伤的",
+                                                  "meanings":  [
+                                                                   "易受伤的"
+                                                               ],
+                                                  "englishContext":  "Vulnerable lives strive to exist and maintain their existence.",
+                                                  "chineseContext":  "本能（instinct）是生存关键：直觉的（intuitive）反应源于直觉（intuition），潜在的（potential）智慧（intelligence）助它们适应。弱者易成受害者（victim），被俘（captive）时难脱身，防御性的（defensive）行为是自我保护（defend），脆弱的（vulnerable）生命努力存活（exist），维持生存（existence）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-036-exist",
+                                                  "canonicalWord":  "exist",
+                                                  "word":  "exist",
+                                                  "phonetic":  "ɪɡˈzɪst",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 存在",
+                                                  "meanings":  [
+                                                                   "存在"
+                                                               ],
+                                                  "englishContext":  "Vulnerable lives strive to exist and maintain their existence.",
+                                                  "chineseContext":  "本能（instinct）是生存关键：直觉的（intuitive）反应源于直觉（intuition），潜在的（potential）智慧（intelligence）助它们适应。弱者易成受害者（victim），被俘（captive）时难脱身，防御性的（defensive）行为是自我保护（defend），脆弱的（vulnerable）生命努力存活（exist），维持生存（existence）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-037-existence",
+                                                  "canonicalWord":  "existence",
+                                                  "word":  "existence",
+                                                  "phonetic":  "ɪɡˈzɪstəns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 存在",
+                                                  "meanings":  [
+                                                                   "存在"
+                                                               ],
+                                                  "englishContext":  "Vulnerable lives strive to exist and maintain their existence.",
+                                                  "chineseContext":  "本能（instinct）是生存关键：直觉的（intuitive）反应源于直觉（intuition），潜在的（potential）智慧（intelligence）助它们适应。弱者易成受害者（victim），被俘（captive）时难脱身，防御性的（defensive）行为是自我保护（defend），脆弱的（vulnerable）生命努力存活（exist），维持生存（existence）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-038-hibernation",
+                                                  "canonicalWord":  "hibernation",
+                                                  "word":  "hibernation",
+                                                  "phonetic":  "ˌhaɪbəˈneɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 冬眠",
+                                                  "meanings":  [
+                                                                   "冬眠"
+                                                               ],
+                                                  "englishContext":  "In winter, some animals go into hibernation to avoid the severe cold; humans tame some animals, and keepers take care of them.",
+                                                  "chineseContext":  "冬季，有些动物冬眠（hibernation），避开严寒；人类驯养（tame）部分动物，饲养员（keeper）照料它们。这就是动物的生存图景，充满挑战与生机。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-039-tame",
+                                                  "canonicalWord":  "tame",
+                                                  "word":  "tame",
+                                                  "phonetic":  "teɪm",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 驯养",
+                                                  "meanings":  [
+                                                                   "驯养"
+                                                               ],
+                                                  "englishContext":  "In winter, some animals go into hibernation to avoid the severe cold; humans tame some animals, and keepers take care of them.",
+                                                  "chineseContext":  "冬季，有些动物冬眠（hibernation），避开严寒；人类驯养（tame）部分动物，饲养员（keeper）照料它们。这就是动物的生存图景，充满挑战与生机。"
+                                              },
+                                              {
+                                                  "id":  "source-day-09-040-keeper",
+                                                  "canonicalWord":  "keeper",
+                                                  "word":  "keeper",
+                                                  "phonetic":  "ˈkiː pə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 饲养员",
+                                                  "meanings":  [
+                                                                   "饲养员"
+                                                               ],
+                                                  "englishContext":  "In winter, some animals go into hibernation to avoid the severe cold; humans tame some animals, and keepers take care of them.",
+                                                  "chineseContext":  "冬季，有些动物冬眠（hibernation），避开严寒；人类驯养（tame）部分动物，饲养员（keeper）照料它们。这就是动物的生存图景，充满挑战与生机。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

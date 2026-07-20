@@ -1,0 +1,1471 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  6,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-16",
+                           "originalDay":  16,
+                           "title":  "读写思",
+                           "category":  "教育",
+                           "chineseArticle":  [
+                                                  "学习中，读写与思考相辅相成。阅读时，略读（skim）抓大意，浏览（scan）找关键，遇到疑难便请教（consult）或查阅资料，重要处还需详细审查（scrutinise）。背诵（recite）经典片段，听写（dictate）巩固记忆，小测验（quiz）与考试（examination）则检验学习成效。",
+                                                  "写作是思想的表达。论文（thesis）、短文（essay）与报告（paper）各有规范，陈述（presentation）需清晰有条理。写作时，标题（heading）点明主旨，从开端（outset）就紧扣要点（point）与主旨（gist），绝不可抄袭（plagiarise），复制（copy）内容需注明来源，打印（print）前务必检查。",
+                                                  "引用与整理是写作的基本功。概要（outline）梳理结构，参考（reference）文献需准确，引用（cite）原文或转述（quote）观点都要规范，摘录（extract）精华、提炼摘要（summary）能让内容更精炼。抽象（abstract）的理论需结合实例，让读者易理解（understand）与领悟",
+                                                  "思考与分析让学习更深入。分析（analyze）问题需拆解细节，推断（infer）趋势，演绎（deduce）结论（conclude）。察觉（detect）细微变化，辨认（recognize）规律，感知（perceive）本质，这些都离不开审慎（deliberate）的思考。假定（assume）与假设（suppose）是探索的起点，假说（hypothesis）需验证，预测（predict）需依据，最终形成自己的见解（opinion）。"
+                                              ],
+                           "englishArticle":  [
+                                                  "In learning, reading, writing, and thinking complement each other. When reading, skimming helps grasp the main idea, scanning finds key points, and when encountering difficulties, one can consult others or refer to materials. Important parts need to be scrutinised in detail. Reciting classic passages, doing dictation to strengthen memory, and taking quizzes and examinations test the effectiveness of learning.",
+                                                  "Writing is the expression of thoughts. Theses, essays, and papers each have their own norms, and presentations need to be clear and organized. When writing, the heading should clarify the main idea, and from the outset, it should closely focus on the points and gist. Plagiarism is never allowed; copied content must indicate the source, and a check is necessary before printing.",
+                                                  "Citation and organization are basic skills in writing. An outline sorts out the structure, reference documents must be accurate, and citing original texts or quoting viewpoints should be standardized. Extracting essences and refining summaries can make the content more concise. Abstract theories need to be combined with examples to make it easy for readers to understand and comprehend.",
+                                                  "Thinking and analysis make learning more in-depth. Analyzing problems requires breaking down details, inferring trends, and deducing conclusions. Detecting subtle changes, recognizing patterns, and perceiving essence all rely on deliberate thinking. Assuming and supposing are the starting points of exploration; hypotheses need verification, predictions need basis, and finally, one forms their own opinion."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-16-001-consult",
+                                                  "canonicalWord":  "consult",
+                                                  "word":  "consult",
+                                                  "phonetic":  "kənˈsʌlt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 请教；查阅",
+                                                  "meanings":  [
+                                                                   "请教",
+                                                                   "查阅"
+                                                               ],
+                                                  "englishContext":  "When reading, skimming helps grasp the main idea, scanning finds key points, and when encountering difficulties, one can consult others or refer to materials.",
+                                                  "chineseContext":  "学习中，读写与思考相辅相成。阅读时，略读（skim）抓大意，浏览（scan）找关键，遇到疑难便请教（consult）或查阅资料，重要处还需详细审查（scrutinise）。背诵（recite）经典片段，听写（dictate）巩固记忆，小测验（quiz）与考试（examination）则检验学习成效。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-002-skim",
+                                                  "canonicalWord":  "skim",
+                                                  "word":  "skim",
+                                                  "phonetic":  "skɪm",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 略读",
+                                                  "meanings":  [
+                                                                   "略读"
+                                                               ],
+                                                  "englishContext":  "When reading, skimming helps grasp the main idea, scanning finds key points, and when encountering difficulties, one can consult others or refer to materials.",
+                                                  "chineseContext":  "学习中，读写与思考相辅相成。阅读时，略读（skim）抓大意，浏览（scan）找关键，遇到疑难便请教（consult）或查阅资料，重要处还需详细审查（scrutinise）。背诵（recite）经典片段，听写（dictate）巩固记忆，小测验（quiz）与考试（examination）则检验学习成效。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-003-scan",
+                                                  "canonicalWord":  "scan",
+                                                  "word":  "scan",
+                                                  "phonetic":  "skæn",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 浏览",
+                                                  "meanings":  [
+                                                                   "浏览"
+                                                               ],
+                                                  "englishContext":  "When reading, skimming helps grasp the main idea, scanning finds key points, and when encountering difficulties, one can consult others or refer to materials.",
+                                                  "chineseContext":  "学习中，读写与思考相辅相成。阅读时，略读（skim）抓大意，浏览（scan）找关键，遇到疑难便请教（consult）或查阅资料，重要处还需详细审查（scrutinise）。背诵（recite）经典片段，听写（dictate）巩固记忆，小测验（quiz）与考试（examination）则检验学习成效。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-004-scrutinise",
+                                                  "canonicalWord":  "scrutinise",
+                                                  "word":  "scrutinise",
+                                                  "phonetic":  "ˈskruː tənaɪz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 详细检查",
+                                                  "meanings":  [
+                                                                   "详细检查"
+                                                               ],
+                                                  "englishContext":  "Important parts need to be scrutinised in detail.",
+                                                  "chineseContext":  "学习中，读写与思考相辅相成。阅读时，略读（skim）抓大意，浏览（scan）找关键，遇到疑难便请教（consult）或查阅资料，重要处还需详细审查（scrutinise）。背诵（recite）经典片段，听写（dictate）巩固记忆，小测验（quiz）与考试（examination）则检验学习成效。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-005-thesis",
+                                                  "canonicalWord":  "thesis",
+                                                  "word":  "thesis",
+                                                  "phonetic":  "ˈθiː sɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 论文",
+                                                  "meanings":  [
+                                                                   "论文"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "写作是思想的表达。论文（thesis）、短文（essay）与报告（paper）各有规范，陈述（presentation）需清晰有条理。写作时，标题（heading）点明主旨，从开端（outset）就紧扣要点（point）与主旨（gist），绝不可抄袭（plagiarise），复制（copy）内容需注明来源，打印（print）前务必检查。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-006-essay",
+                                                  "canonicalWord":  "essay",
+                                                  "word":  "essay",
+                                                  "phonetic":  "ˈeseɪ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 短文",
+                                                  "meanings":  [
+                                                                   "短文"
+                                                               ],
+                                                  "englishContext":  "Theses, essays, and papers each have their own norms, and presentations need to be clear and organized.",
+                                                  "chineseContext":  "写作是思想的表达。论文（thesis）、短文（essay）与报告（paper）各有规范，陈述（presentation）需清晰有条理。写作时，标题（heading）点明主旨，从开端（outset）就紧扣要点（point）与主旨（gist），绝不可抄袭（plagiarise），复制（copy）内容需注明来源，打印（print）前务必检查。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-007-paper",
+                                                  "canonicalWord":  "paper",
+                                                  "word":  "paper",
+                                                  "phonetic":  "ˈpeɪpə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 论文",
+                                                  "meanings":  [
+                                                                   "论文"
+                                                               ],
+                                                  "englishContext":  "Theses, essays, and papers each have their own norms, and presentations need to be clear and organized.",
+                                                  "chineseContext":  "写作是思想的表达。论文（thesis）、短文（essay）与报告（paper）各有规范，陈述（presentation）需清晰有条理。写作时，标题（heading）点明主旨，从开端（outset）就紧扣要点（point）与主旨（gist），绝不可抄袭（plagiarise），复制（copy）内容需注明来源，打印（print）前务必检查。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-008-presentation",
+                                                  "canonicalWord":  "presentation",
+                                                  "word":  "presentation",
+                                                  "phonetic":  "ˌpreznˈteɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 陈述",
+                                                  "meanings":  [
+                                                                   "陈述"
+                                                               ],
+                                                  "englishContext":  "Theses, essays, and papers each have their own norms, and presentations need to be clear and organized.",
+                                                  "chineseContext":  "写作是思想的表达。论文（thesis）、短文（essay）与报告（paper）各有规范，陈述（presentation）需清晰有条理。写作时，标题（heading）点明主旨，从开端（outset）就紧扣要点（point）与主旨（gist），绝不可抄袭（plagiarise），复制（copy）内容需注明来源，打印（print）前务必检查。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-009-plagiarise",
+                                                  "canonicalWord":  "plagiarise",
+                                                  "word":  "plagiarise",
+                                                  "phonetic":  "ˈpleɪdʒəraɪz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 抄袭",
+                                                  "meanings":  [
+                                                                   "抄袭"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "写作是思想的表达。论文（thesis）、短文（essay）与报告（paper）各有规范，陈述（presentation）需清晰有条理。写作时，标题（heading）点明主旨，从开端（outset）就紧扣要点（point）与主旨（gist），绝不可抄袭（plagiarise），复制（copy）内容需注明来源，打印（print）前务必检查。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-010-copy",
+                                                  "canonicalWord":  "copy",
+                                                  "word":  "copy",
+                                                  "phonetic":  "ˈkɒpi",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 抄写；复制",
+                                                  "meanings":  [
+                                                                   "抄写",
+                                                                   "复制"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "写作是思想的表达。论文（thesis）、短文（essay）与报告（paper）各有规范，陈述（presentation）需清晰有条理。写作时，标题（heading）点明主旨，从开端（outset）就紧扣要点（point）与主旨（gist），绝不可抄袭（plagiarise），复制（copy）内容需注明来源，打印（print）前务必检查。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-011-print",
+                                                  "canonicalWord":  "print",
+                                                  "word":  "print",
+                                                  "phonetic":  "prɪnt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 打印",
+                                                  "meanings":  [
+                                                                   "打印"
+                                                               ],
+                                                  "englishContext":  "Plagiarism is never allowed; copied content must indicate the source, and a check is necessary before printing.",
+                                                  "chineseContext":  "写作是思想的表达。论文（thesis）、短文（essay）与报告（paper）各有规范，陈述（presentation）需清晰有条理。写作时，标题（heading）点明主旨，从开端（outset）就紧扣要点（point）与主旨（gist），绝不可抄袭（plagiarise），复制（copy）内容需注明来源，打印（print）前务必检查。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-012-outline",
+                                                  "canonicalWord":  "outline",
+                                                  "word":  "outline",
+                                                  "phonetic":  "ˈaʊtlaɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 概要",
+                                                  "meanings":  [
+                                                                   "概要"
+                                                               ],
+                                                  "englishContext":  "An outline sorts out the structure, reference documents must be accurate, and citing original texts or quoting viewpoints should be standardized.",
+                                                  "chineseContext":  "引用与整理是写作的基本功。概要（outline）梳理结构，参考（reference）文献需准确，引用（cite）原文或转述（quote）观点都要规范，摘录（extract）精华、提炼摘要（summary）能让内容更精炼。抽象（abstract）的理论需结合实例，让读者易理解（understand）与领悟"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-013-point",
+                                                  "canonicalWord":  "point",
+                                                  "word":  "point",
+                                                  "phonetic":  "pɔɪnt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 要点",
+                                                  "meanings":  [
+                                                                   "要点"
+                                                               ],
+                                                  "englishContext":  "When reading, skimming helps grasp the main idea, scanning finds key points, and when encountering difficulties, one can consult others or refer to materials.",
+                                                  "chineseContext":  "写作是思想的表达。论文（thesis）、短文（essay）与报告（paper）各有规范，陈述（presentation）需清晰有条理。写作时，标题（heading）点明主旨，从开端（outset）就紧扣要点（point）与主旨（gist），绝不可抄袭（plagiarise），复制（copy）内容需注明来源，打印（print）前务必检查。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-014-gist",
+                                                  "canonicalWord":  "gist",
+                                                  "word":  "gist",
+                                                  "phonetic":  "dʒɪst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 主旨",
+                                                  "meanings":  [
+                                                                   "主旨"
+                                                               ],
+                                                  "englishContext":  "When writing, the heading should clarify the main idea, and from the outset, it should closely focus on the points and gist.",
+                                                  "chineseContext":  "写作是思想的表达。论文（thesis）、短文（essay）与报告（paper）各有规范，陈述（presentation）需清晰有条理。写作时，标题（heading）点明主旨，从开端（outset）就紧扣要点（point）与主旨（gist），绝不可抄袭（plagiarise），复制（copy）内容需注明来源，打印（print）前务必检查。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-015-reference",
+                                                  "canonicalWord":  "reference",
+                                                  "word":  "reference",
+                                                  "phonetic":  "ˈrefrəns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 参考",
+                                                  "meanings":  [
+                                                                   "参考"
+                                                               ],
+                                                  "englishContext":  "An outline sorts out the structure, reference documents must be accurate, and citing original texts or quoting viewpoints should be standardized.",
+                                                  "chineseContext":  "引用与整理是写作的基本功。概要（outline）梳理结构，参考（reference）文献需准确，引用（cite）原文或转述（quote）观点都要规范，摘录（extract）精华、提炼摘要（summary）能让内容更精炼。抽象（abstract）的理论需结合实例，让读者易理解（understand）与领悟"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-016-cite",
+                                                  "canonicalWord":  "cite",
+                                                  "word":  "cite",
+                                                  "phonetic":  "saɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 引用",
+                                                  "meanings":  [
+                                                                   "引用"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "学习中，读写与思考相辅相成。阅读时，略读（skim）抓大意，浏览（scan）找关键，遇到疑难便请教（consult）或查阅资料，重要处还需详细审查（scrutinise）。背诵（recite）经典片段，听写（dictate）巩固记忆，小测验（quiz）与考试（examination）则检验学习成效。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-017-quote",
+                                                  "canonicalWord":  "quote",
+                                                  "word":  "quote",
+                                                  "phonetic":  "kwəʊt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 引用",
+                                                  "meanings":  [
+                                                                   "引用"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "引用与整理是写作的基本功。概要（outline）梳理结构，参考（reference）文献需准确，引用（cite）原文或转述（quote）观点都要规范，摘录（extract）精华、提炼摘要（summary）能让内容更精炼。抽象（abstract）的理论需结合实例，让读者易理解（understand）与领悟"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-018-summary",
+                                                  "canonicalWord":  "summary",
+                                                  "word":  "summary",
+                                                  "phonetic":  "ˈsʌməri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 摘要",
+                                                  "meanings":  [
+                                                                   "摘要"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "引用与整理是写作的基本功。概要（outline）梳理结构，参考（reference）文献需准确，引用（cite）原文或转述（quote）观点都要规范，摘录（extract）精华、提炼摘要（summary）能让内容更精炼。抽象（abstract）的理论需结合实例，让读者易理解（understand）与领悟"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-019-understand",
+                                                  "canonicalWord":  "understand",
+                                                  "word":  "understand",
+                                                  "phonetic":  "ˌʌndəˈstænd",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 理解",
+                                                  "meanings":  [
+                                                                   "理解"
+                                                               ],
+                                                  "englishContext":  "Abstract theories need to be combined with examples to make it easy for readers to understand and comprehend.",
+                                                  "chineseContext":  "引用与整理是写作的基本功。概要（outline）梳理结构，参考（reference）文献需准确，引用（cite）原文或转述（quote）观点都要规范，摘录（extract）精华、提炼摘要（summary）能让内容更精炼。抽象（abstract）的理论需结合实例，让读者易理解（understand）与领悟"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-020-comprehend",
+                                                  "canonicalWord":  "comprehend",
+                                                  "word":  "comprehend",
+                                                  "phonetic":  "ˌkɒmprɪˈhend",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 领悟",
+                                                  "meanings":  [
+                                                                   "领悟"
+                                                               ],
+                                                  "englishContext":  "Abstract theories need to be combined with examples to make it easy for readers to understand and comprehend.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-16-021-analyze",
+                                                  "canonicalWord":  "analyze",
+                                                  "word":  "analyze",
+                                                  "phonetic":  "ˈænəlaɪz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 分析",
+                                                  "meanings":  [
+                                                                   "分析"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "思考与分析让学习更深入。分析（analyze）问题需拆解细节，推断（infer）趋势，演绎（deduce）结论（conclude）。察觉（detect）细微变化，辨认（recognize）规律，感知（perceive）本质，这些都离不开审慎（deliberate）的思考。假定（assume）与假设（suppose）是探索的起点，假说（hypothesis）需验证，预测（predict）需依据，最终形成自己的见解（opinion）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-022-infer",
+                                                  "canonicalWord":  "infer",
+                                                  "word":  "infer",
+                                                  "phonetic":  "ɪnˈfɜː (r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 推断",
+                                                  "meanings":  [
+                                                                   "推断"
+                                                               ],
+                                                  "englishContext":  "Analyzing problems requires breaking down details, inferring trends, and deducing conclusions.",
+                                                  "chineseContext":  "思考与分析让学习更深入。分析（analyze）问题需拆解细节，推断（infer）趋势，演绎（deduce）结论（conclude）。察觉（detect）细微变化，辨认（recognize）规律，感知（perceive）本质，这些都离不开审慎（deliberate）的思考。假定（assume）与假设（suppose）是探索的起点，假说（hypothesis）需验证，预测（predict）需依据，最终形成自己的见解（opinion）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-023-deduce",
+                                                  "canonicalWord":  "deduce",
+                                                  "word":  "deduce",
+                                                  "phonetic":  "dɪˈdjuː s",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 演绎",
+                                                  "meanings":  [
+                                                                   "演绎"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "思考与分析让学习更深入。分析（analyze）问题需拆解细节，推断（infer）趋势，演绎（deduce）结论（conclude）。察觉（detect）细微变化，辨认（recognize）规律，感知（perceive）本质，这些都离不开审慎（deliberate）的思考。假定（assume）与假设（suppose）是探索的起点，假说（hypothesis）需验证，预测（predict）需依据，最终形成自己的见解（opinion）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-024-conclude",
+                                                  "canonicalWord":  "conclude",
+                                                  "word":  "conclude",
+                                                  "phonetic":  "kənˈkluː d",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 推断出；结论",
+                                                  "meanings":  [
+                                                                   "推断出",
+                                                                   "结论"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "思考与分析让学习更深入。分析（analyze）问题需拆解细节，推断（infer）趋势，演绎（deduce）结论（conclude）。察觉（detect）细微变化，辨认（recognize）规律，感知（perceive）本质，这些都离不开审慎（deliberate）的思考。假定（assume）与假设（suppose）是探索的起点，假说（hypothesis）需验证，预测（predict）需依据，最终形成自己的见解（opinion）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-025-recognize",
+                                                  "canonicalWord":  "recognize",
+                                                  "word":  "recognize",
+                                                  "phonetic":  "ˈrekəɡnaɪz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 辨认出",
+                                                  "meanings":  [
+                                                                   "辨认出"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "思考与分析让学习更深入。分析（analyze）问题需拆解细节，推断（infer）趋势，演绎（deduce）结论（conclude）。察觉（detect）细微变化，辨认（recognize）规律，感知（perceive）本质，这些都离不开审慎（deliberate）的思考。假定（assume）与假设（suppose）是探索的起点，假说（hypothesis）需验证，预测（predict）需依据，最终形成自己的见解（opinion）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-026-detect",
+                                                  "canonicalWord":  "detect",
+                                                  "word":  "detect",
+                                                  "phonetic":  "dɪˈtekt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 察觉",
+                                                  "meanings":  [
+                                                                   "察觉"
+                                                               ],
+                                                  "englishContext":  "Detecting subtle changes, recognizing patterns, and perceiving essence all rely on deliberate thinking.",
+                                                  "chineseContext":  "思考与分析让学习更深入。分析（analyze）问题需拆解细节，推断（infer）趋势，演绎（deduce）结论（conclude）。察觉（detect）细微变化，辨认（recognize）规律，感知（perceive）本质，这些都离不开审慎（deliberate）的思考。假定（assume）与假设（suppose）是探索的起点，假说（hypothesis）需验证，预测（predict）需依据，最终形成自己的见解（opinion）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-027-perceive",
+                                                  "canonicalWord":  "perceive",
+                                                  "word":  "perceive",
+                                                  "phonetic":  "pəˈsiː v",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 感知",
+                                                  "meanings":  [
+                                                                   "感知"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "思考与分析让学习更深入。分析（analyze）问题需拆解细节，推断（infer）趋势，演绎（deduce）结论（conclude）。察觉（detect）细微变化，辨认（recognize）规律，感知（perceive）本质，这些都离不开审慎（deliberate）的思考。假定（assume）与假设（suppose）是探索的起点，假说（hypothesis）需验证，预测（predict）需依据，最终形成自己的见解（opinion）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-028-assume",
+                                                  "canonicalWord":  "assume",
+                                                  "word":  "assume",
+                                                  "phonetic":  "əˈsjuː m",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 假定",
+                                                  "meanings":  [
+                                                                   "假定"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "思考与分析让学习更深入。分析（analyze）问题需拆解细节，推断（infer）趋势，演绎（deduce）结论（conclude）。察觉（detect）细微变化，辨认（recognize）规律，感知（perceive）本质，这些都离不开审慎（deliberate）的思考。假定（assume）与假设（suppose）是探索的起点，假说（hypothesis）需验证，预测（predict）需依据，最终形成自己的见解（opinion）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-029-suppose",
+                                                  "canonicalWord":  "suppose",
+                                                  "word":  "suppose",
+                                                  "phonetic":  "səˈpəʊz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 假定",
+                                                  "meanings":  [
+                                                                   "假定"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "思考与分析让学习更深入。分析（analyze）问题需拆解细节，推断（infer）趋势，演绎（deduce）结论（conclude）。察觉（detect）细微变化，辨认（recognize）规律，感知（perceive）本质，这些都离不开审慎（deliberate）的思考。假定（assume）与假设（suppose）是探索的起点，假说（hypothesis）需验证，预测（predict）需依据，最终形成自己的见解（opinion）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-030-hypothesis",
+                                                  "canonicalWord":  "hypothesis",
+                                                  "word":  "hypothesis",
+                                                  "phonetic":  "haɪˈpɒθəsɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 假说",
+                                                  "meanings":  [
+                                                                   "假说"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "思考与分析让学习更深入。分析（analyze）问题需拆解细节，推断（infer）趋势，演绎（deduce）结论（conclude）。察觉（detect）细微变化，辨认（recognize）规律，感知（perceive）本质，这些都离不开审慎（deliberate）的思考。假定（assume）与假设（suppose）是探索的起点，假说（hypothesis）需验证，预测（predict）需依据，最终形成自己的见解（opinion）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-031-predict",
+                                                  "canonicalWord":  "predict",
+                                                  "word":  "predict",
+                                                  "phonetic":  "prɪˈdɪkt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 预测",
+                                                  "meanings":  [
+                                                                   "预测"
+                                                               ],
+                                                  "englishContext":  "Assuming and supposing are the starting points of exploration; hypotheses need verification, predictions need basis, and finally, one forms their own opinion.",
+                                                  "chineseContext":  "思考与分析让学习更深入。分析（analyze）问题需拆解细节，推断（infer）趋势，演绎（deduce）结论（conclude）。察觉（detect）细微变化，辨认（recognize）规律，感知（perceive）本质，这些都离不开审慎（deliberate）的思考。假定（assume）与假设（suppose）是探索的起点，假说（hypothesis）需验证，预测（predict）需依据，最终形成自己的见解（opinion）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-16-032-deliberate",
+                                                  "canonicalWord":  "deliberate",
+                                                  "word":  "deliberate",
+                                                  "phonetic":  "dɪˈlɪbərət",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 审慎的",
+                                                  "meanings":  [
+                                                                   "审慎的"
+                                                               ],
+                                                  "englishContext":  "Detecting subtle changes, recognizing patterns, and perceiving essence all rely on deliberate thinking.",
+                                                  "chineseContext":  "思考与分析让学习更深入。分析（analyze）问题需拆解细节，推断（infer）趋势，演绎（deduce）结论（conclude）。察觉（detect）细微变化，辨认（recognize）规律，感知（perceive）本质，这些都离不开审慎（deliberate）的思考。假定（assume）与假设（suppose）是探索的起点，假说（hypothesis）需验证，预测（predict）需依据，最终形成自己的见解（opinion）。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-17",
+                           "originalDay":  17,
+                           "title":  "学习中知与行",
+                           "category":  "教育",
+                           "chineseArticle":  [
+                                                  "学习之路，始于对世界的好奇。我们通过观察（observe）身边的事物起步，课堂上的实验、街头的现象，都是观察（observation）的素材。为了深入了解，调查（survey）成了重要工具——设计问卷（questionnaire）收集数据，向师长询问（inquire）细节，展开专题调查（inquiry），这些步骤能帮我们跳出片面认知。",
+                                                  "过程中，矛盾（contradiction）时常出现。比如理论与实践的差异（differ），自己的判断与他人反馈（feedback）的对比（contrast）。有人会低估（underestimate）基础积累的价值，总想着一步登天；也有人高估（overestimate）天赋的作用，忽视持续的努力。这些认知偏差，恰恰需要多样（diverse）的经历来修正。",
+                                                  "真正的成长， 藏在点滴成就里。完成（ accomplish） 一次复杂的实验， 是小小的成就 （accomplishment）；达到（attain）预设的学习目标，便是阶段性的成果（attainment）。学校用学分（credit）、分数（score）、等级（grade）来标记（mark）进步，排名（rank）虽能反映位置，却不该定义全部价值——毕竟，学习的意义远不止于一张成绩单。",
+                                                  "激励也很重要。优秀者会获得学校授予（grant）的认可：奖学金（scholarship）、研究生奖学金（fellowship）是对努力的奖赏（reward），奖状（award）、奖品（prize）是对坚持的肯定。这些不仅是物质鼓励，更能让我们学会感激（appreciate）他人的指导，坦然接受赞扬（praise），同时清醒看待不足。",
+                                                  "若想争取更多机会，申请（apply）时需认真准备。即便涉及费用（fee），为成长投入也值得。毕竟，学习的真谛，在于在知与行的循环里，逐渐明白：分数（mark）会变，等级（rank）会动，但那些通过观察、调查、实践沉淀的能力，才是最坚实的“学分（credit）”。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The journey of learning begins with curiosity about the world. We start by observing things around us—classroom experiments and street phenomena are all materials for observation. To gain a deeper understanding, surveys become an important tool: designing questionnaires to collect data, inquiring of teachers and elders for details, and conducting special inquiries. These steps can help us break free from one-sided perceptions.",
+                                                  "Contradictions often arise in the process. For example, the difference between theory and practice, or the contrast between one’s own judgments and others’ feedback. Some may underestimate the value of basic accumulation, always wanting to achieve success overnight; others may overestimate the role of talent, ignoring continuous efforts. These cognitive biases precisely need diverse experiences to correct.",
+                                                  "Genuine growth lies in small achievements. Accomplishing a complex experiment is a small accomplishment; attaining a preset learning goal is a phased attainment. Schools use credits, scores, and grades to mark progress. Although rankings can reflect one’s position, they should not define all values—after all, the meaning of learning is far more than a report card.",
+                                                  "Motivation is also important. Excellent students will receive recognition granted by the school: scholarships and fellowships are rewards for efforts, while awards and prizes are affirmations of persistence. These are not only material incentives but also help us learn to appreciate others’ guidance, accept praise calmly, and clearly see our shortcomings.",
+                                                  "If you want to seize more opportunities, you need to prepare carefully when applying. Even if fees are involved, investing in growth is worthwhile. After all, the true essence of learning is gradually understanding in the cycle of knowledge and practice: marks will change, ranks will shift, but the abilities accumulated through observation, investigation, and practice are the most solid \"credits\"."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-17-001-contrast",
+                                                  "canonicalWord":  "contrast",
+                                                  "word":  "contrast",
+                                                  "phonetic":  "ˈkɒntrɑː st",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 对比，明显差异",
+                                                  "meanings":  [
+                                                                   "对比，明显差异"
+                                                               ],
+                                                  "englishContext":  "For example, the difference between theory and practice, or the contrast between one’s own judgments and others’ feedback.",
+                                                  "chineseContext":  "过程中，矛盾（contradiction）时常出现。比如理论与实践的差异（differ），自己的判断与他人反馈（feedback）的对比（contrast）。有人会低估（underestimate）基础积累的价值，总想着一步登天；也有人高估（overestimate）天赋的作用，忽视持续的努力。这些认知偏差，恰恰需要多样（diverse）的经历来修正。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-002-survey",
+                                                  "canonicalWord":  "survey",
+                                                  "word":  "survey",
+                                                  "phonetic":  "ˈ sɜ ː veɪ",
+                                                  "partOfSpeech":  "n./v.",
+                                                  "definition":  "n./v. 民意调查；对……调查",
+                                                  "meanings":  [
+                                                                   "民意调查",
+                                                                   "对……调查"
+                                                               ],
+                                                  "englishContext":  "To gain a deeper understanding, surveys become an important tool: designing questionnaires to collect data, inquiring of teachers and elders for details, and conducting special inquiries.",
+                                                  "chineseContext":  "学习之路，始于对世界的好奇。我们通过观察（observe）身边的事物起步，课堂上的实验、街头的现象，都是观察（observation）的素材。为了深入了解，调查（survey）成了重要工具——设计问卷（questionnaire）收集数据，向师长询问（inquire）细节，展开专题调查（inquiry），这些步骤能帮我们跳出片面认知。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-003-underestimate",
+                                                  "canonicalWord":  "underestimate",
+                                                  "word":  "underestimate",
+                                                  "phonetic":  "ˌʌndərˈestɪmeɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 低估",
+                                                  "meanings":  [
+                                                                   "低估"
+                                                               ],
+                                                  "englishContext":  "Some may underestimate the value of basic accumulation, always wanting to achieve success overnight; others may overestimate the role of talent, ignoring continuous efforts.",
+                                                  "chineseContext":  "过程中，矛盾（contradiction）时常出现。比如理论与实践的差异（differ），自己的判断与他人反馈（feedback）的对比（contrast）。有人会低估（underestimate）基础积累的价值，总想着一步登天；也有人高估（overestimate）天赋的作用，忽视持续的努力。这些认知偏差，恰恰需要多样（diverse）的经历来修正。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-004-overestimate",
+                                                  "canonicalWord":  "overestimate",
+                                                  "word":  "overestimate",
+                                                  "phonetic":  "ˌəʊvərˈestɪmeɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 高估",
+                                                  "meanings":  [
+                                                                   "高估"
+                                                               ],
+                                                  "englishContext":  "Some may underestimate the value of basic accumulation, always wanting to achieve success overnight; others may overestimate the role of talent, ignoring continuous efforts.",
+                                                  "chineseContext":  "过程中，矛盾（contradiction）时常出现。比如理论与实践的差异（differ），自己的判断与他人反馈（feedback）的对比（contrast）。有人会低估（underestimate）基础积累的价值，总想着一步登天；也有人高估（overestimate）天赋的作用，忽视持续的努力。这些认知偏差，恰恰需要多样（diverse）的经历来修正。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-005-contradiction",
+                                                  "canonicalWord":  "contradiction",
+                                                  "word":  "contradiction",
+                                                  "phonetic":  "ˌkɒntrəˈdɪkʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 矛盾，不一致",
+                                                  "meanings":  [
+                                                                   "矛盾，不一致"
+                                                               ],
+                                                  "englishContext":  "Contradictions often arise in the process.",
+                                                  "chineseContext":  "过程中，矛盾（contradiction）时常出现。比如理论与实践的差异（differ），自己的判断与他人反馈（feedback）的对比（contrast）。有人会低估（underestimate）基础积累的价值，总想着一步登天；也有人高估（overestimate）天赋的作用，忽视持续的努力。这些认知偏差，恰恰需要多样（diverse）的经历来修正。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-006-observe",
+                                                  "canonicalWord":  "observe",
+                                                  "word":  "observe",
+                                                  "phonetic":  "əbˈzɜː v",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 观察，注意到",
+                                                  "meanings":  [
+                                                                   "观察，注意到"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "学习之路，始于对世界的好奇。我们通过观察（observe）身边的事物起步，课堂上的实验、街头的现象，都是观察（observation）的素材。为了深入了解，调查（survey）成了重要工具——设计问卷（questionnaire）收集数据，向师长询问（inquire）细节，展开专题调查（inquiry），这些步骤能帮我们跳出片面认知。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-007-observation",
+                                                  "canonicalWord":  "observation",
+                                                  "word":  "observation",
+                                                  "phonetic":  "ˌɒbzəˈveɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 观察",
+                                                  "meanings":  [
+                                                                   "观察"
+                                                               ],
+                                                  "englishContext":  "We start by observing things around us—classroom experiments and street phenomena are all materials for observation.",
+                                                  "chineseContext":  "学习之路，始于对世界的好奇。我们通过观察（observe）身边的事物起步，课堂上的实验、街头的现象，都是观察（observation）的素材。为了深入了解，调查（survey）成了重要工具——设计问卷（questionnaire）收集数据，向师长询问（inquire）细节，展开专题调查（inquiry），这些步骤能帮我们跳出片面认知。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-008-inquire",
+                                                  "canonicalWord":  "inquire",
+                                                  "word":  "inquire",
+                                                  "phonetic":  "ɪnˈkwaɪə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 询问，调查",
+                                                  "meanings":  [
+                                                                   "询问，调查"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "学习之路，始于对世界的好奇。我们通过观察（observe）身边的事物起步，课堂上的实验、街头的现象，都是观察（observation）的素材。为了深入了解，调查（survey）成了重要工具——设计问卷（questionnaire）收集数据，向师长询问（inquire）细节，展开专题调查（inquiry），这些步骤能帮我们跳出片面认知。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-009-inquiry",
+                                                  "canonicalWord":  "inquiry",
+                                                  "word":  "inquiry",
+                                                  "phonetic":  "ɪnˈkwaɪəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 调查，询问",
+                                                  "meanings":  [
+                                                                   "调查，询问"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "学习之路，始于对世界的好奇。我们通过观察（observe）身边的事物起步，课堂上的实验、街头的现象，都是观察（observation）的素材。为了深入了解，调查（survey）成了重要工具——设计问卷（questionnaire）收集数据，向师长询问（inquire）细节，展开专题调查（inquiry），这些步骤能帮我们跳出片面认知。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-010-questionnaire",
+                                                  "canonicalWord":  "questionnaire",
+                                                  "word":  "questionnaire",
+                                                  "phonetic":  "ˌkwestʃəˈneə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 调查表，调查问卷",
+                                                  "meanings":  [
+                                                                   "调查表，调查问卷"
+                                                               ],
+                                                  "englishContext":  "To gain a deeper understanding, surveys become an important tool: designing questionnaires to collect data, inquiring of teachers and elders for details, and conducting special inquiries.",
+                                                  "chineseContext":  "学习之路，始于对世界的好奇。我们通过观察（observe）身边的事物起步，课堂上的实验、街头的现象，都是观察（observation）的素材。为了深入了解，调查（survey）成了重要工具——设计问卷（questionnaire）收集数据，向师长询问（inquire）细节，展开专题调查（inquiry），这些步骤能帮我们跳出片面认知。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-011-achieve",
+                                                  "canonicalWord":  "achieve",
+                                                  "word":  "achieve",
+                                                  "phonetic":  "əˈtʃiː v",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 达到，完成",
+                                                  "meanings":  [
+                                                                   "达到，完成"
+                                                               ],
+                                                  "englishContext":  "Some may underestimate the value of basic accumulation, always wanting to achieve success overnight; others may overestimate the role of talent, ignoring continuous efforts.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-17-012-accomplishment",
+                                                  "canonicalWord":  "accomplishment",
+                                                  "word":  "accomplishment",
+                                                  "phonetic":  "əˈkʌmplɪʃmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 成就",
+                                                  "meanings":  [
+                                                                   "成就"
+                                                               ],
+                                                  "englishContext":  "Accomplishing a complex experiment is a small accomplishment; attaining a preset learning goal is a phased attainment.",
+                                                  "chineseContext":  "真正的成长， 藏在点滴成就里。完成（ accomplish） 一次复杂的实验， 是小小的成就 （accomplishment）；达到（attain）预设的学习目标，便是阶段性的成果（attainment）。学校用学分（credit）、分数（score）、等级（grade）来标记（mark）进步，排名（rank）虽能反映位置，却不该定义全部价值——毕竟，学习的意义远不止于一张成绩单。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-013-attain",
+                                                  "canonicalWord":  "attain",
+                                                  "word":  "attain",
+                                                  "phonetic":  "əˈteɪn",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 获得，达到",
+                                                  "meanings":  [
+                                                                   "获得，达到"
+                                                               ],
+                                                  "englishContext":  "Accomplishing a complex experiment is a small accomplishment; attaining a preset learning goal is a phased attainment.",
+                                                  "chineseContext":  "真正的成长， 藏在点滴成就里。完成（ accomplish） 一次复杂的实验， 是小小的成就 （accomplishment）；达到（attain）预设的学习目标，便是阶段性的成果（attainment）。学校用学分（credit）、分数（score）、等级（grade）来标记（mark）进步，排名（rank）虽能反映位置，却不该定义全部价值——毕竟，学习的意义远不止于一张成绩单。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-014-attainment",
+                                                  "canonicalWord":  "attainment",
+                                                  "word":  "attainment",
+                                                  "phonetic":  "əˈteɪnmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 达到，成就",
+                                                  "meanings":  [
+                                                                   "达到，成就"
+                                                               ],
+                                                  "englishContext":  "Accomplishing a complex experiment is a small accomplishment; attaining a preset learning goal is a phased attainment.",
+                                                  "chineseContext":  "真正的成长， 藏在点滴成就里。完成（ accomplish） 一次复杂的实验， 是小小的成就 （accomplishment）；达到（attain）预设的学习目标，便是阶段性的成果（attainment）。学校用学分（credit）、分数（score）、等级（grade）来标记（mark）进步，排名（rank）虽能反映位置，却不该定义全部价值——毕竟，学习的意义远不止于一张成绩单。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-015-credit",
+                                                  "canonicalWord":  "credit",
+                                                  "word":  "credit",
+                                                  "phonetic":  "ˈkredɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 学分，信任",
+                                                  "meanings":  [
+                                                                   "学分，信任"
+                                                               ],
+                                                  "englishContext":  "Schools use credits, scores, and grades to mark progress.",
+                                                  "chineseContext":  "真正的成长， 藏在点滴成就里。完成（ accomplish） 一次复杂的实验， 是小小的成就 （accomplishment）；达到（attain）预设的学习目标，便是阶段性的成果（attainment）。学校用学分（credit）、分数（score）、等级（grade）来标记（mark）进步，排名（rank）虽能反映位置，却不该定义全部价值——毕竟，学习的意义远不止于一张成绩单。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-016-score",
+                                                  "canonicalWord":  "score",
+                                                  "word":  "score",
+                                                  "phonetic":  "skɔː (r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 得分，成绩",
+                                                  "meanings":  [
+                                                                   "得分，成绩"
+                                                               ],
+                                                  "englishContext":  "Schools use credits, scores, and grades to mark progress.",
+                                                  "chineseContext":  "真正的成长， 藏在点滴成就里。完成（ accomplish） 一次复杂的实验， 是小小的成就 （accomplishment）；达到（attain）预设的学习目标，便是阶段性的成果（attainment）。学校用学分（credit）、分数（score）、等级（grade）来标记（mark）进步，排名（rank）虽能反映位置，却不该定义全部价值——毕竟，学习的意义远不止于一张成绩单。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-017-mark",
+                                                  "canonicalWord":  "mark",
+                                                  "word":  "mark",
+                                                  "phonetic":  "mɑː k",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 分数；v. 标记",
+                                                  "meanings":  [
+                                                                   "分数",
+                                                                   "v. 标记"
+                                                               ],
+                                                  "englishContext":  "Schools use credits, scores, and grades to mark progress.",
+                                                  "chineseContext":  "真正的成长， 藏在点滴成就里。完成（ accomplish） 一次复杂的实验， 是小小的成就 （accomplishment）；达到（attain）预设的学习目标，便是阶段性的成果（attainment）。学校用学分（credit）、分数（score）、等级（grade）来标记（mark）进步，排名（rank）虽能反映位置，却不该定义全部价值——毕竟，学习的意义远不止于一张成绩单。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-018-grade",
+                                                  "canonicalWord":  "grade",
+                                                  "word":  "grade",
+                                                  "phonetic":  "ɡreɪd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 等级，成绩；v. 给……分等级",
+                                                  "meanings":  [
+                                                                   "等级，成绩",
+                                                                   "v. 给……分等级"
+                                                               ],
+                                                  "englishContext":  "Schools use credits, scores, and grades to mark progress.",
+                                                  "chineseContext":  "真正的成长， 藏在点滴成就里。完成（ accomplish） 一次复杂的实验， 是小小的成就 （accomplishment）；达到（attain）预设的学习目标，便是阶段性的成果（attainment）。学校用学分（credit）、分数（score）、等级（grade）来标记（mark）进步，排名（rank）虽能反映位置，却不该定义全部价值——毕竟，学习的意义远不止于一张成绩单。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-019-rank",
+                                                  "canonicalWord":  "rank",
+                                                  "word":  "rank",
+                                                  "phonetic":  "ræŋk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 等级；v. 给……评级",
+                                                  "meanings":  [
+                                                                   "等级",
+                                                                   "v. 给……评级"
+                                                               ],
+                                                  "englishContext":  "Although rankings can reflect one’s position, they should not define all values—after all, the meaning of learning is far more than a report card.",
+                                                  "chineseContext":  "真正的成长， 藏在点滴成就里。完成（ accomplish） 一次复杂的实验， 是小小的成就 （accomplishment）；达到（attain）预设的学习目标，便是阶段性的成果（attainment）。学校用学分（credit）、分数（score）、等级（grade）来标记（mark）进步，排名（rank）虽能反映位置，却不该定义全部价值——毕竟，学习的意义远不止于一张成绩单。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-020-grant",
+                                                  "canonicalWord":  "grant",
+                                                  "word":  "grant",
+                                                  "phonetic":  "ɡrɑː nt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 授予，承认",
+                                                  "meanings":  [
+                                                                   "授予，承认"
+                                                               ],
+                                                  "englishContext":  "Excellent students will receive recognition granted by the school: scholarships and fellowships are rewards for efforts, while awards and prizes are affirmations of persistence.",
+                                                  "chineseContext":  "激励也很重要。优秀者会获得学校授予（grant）的认可：奖学金（scholarship）、研究生奖学金（fellowship）是对努力的奖赏（reward），奖状（award）、奖品（prize）是对坚持的肯定。这些不仅是物质鼓励，更能让我们学会感激（appreciate）他人的指导，坦然接受赞扬（praise），同时清醒看待不足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-021-praise",
+                                                  "canonicalWord":  "praise",
+                                                  "word":  "praise",
+                                                  "phonetic":  "preɪz",
+                                                  "partOfSpeech":  "v./n.",
+                                                  "definition":  "v./n. 赞扬",
+                                                  "meanings":  [
+                                                                   "赞扬"
+                                                               ],
+                                                  "englishContext":  "These are not only material incentives but also help us learn to appreciate others’ guidance, accept praise calmly, and clearly see our shortcomings.",
+                                                  "chineseContext":  "激励也很重要。优秀者会获得学校授予（grant）的认可：奖学金（scholarship）、研究生奖学金（fellowship）是对努力的奖赏（reward），奖状（award）、奖品（prize）是对坚持的肯定。这些不仅是物质鼓励，更能让我们学会感激（appreciate）他人的指导，坦然接受赞扬（praise），同时清醒看待不足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-022-appreciate",
+                                                  "canonicalWord":  "appreciate",
+                                                  "word":  "appreciate",
+                                                  "phonetic":  "əˈpriː ʃieɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 赏识，感激",
+                                                  "meanings":  [
+                                                                   "赏识，感激"
+                                                               ],
+                                                  "englishContext":  "These are not only material incentives but also help us learn to appreciate others’ guidance, accept praise calmly, and clearly see our shortcomings.",
+                                                  "chineseContext":  "激励也很重要。优秀者会获得学校授予（grant）的认可：奖学金（scholarship）、研究生奖学金（fellowship）是对努力的奖赏（reward），奖状（award）、奖品（prize）是对坚持的肯定。这些不仅是物质鼓励，更能让我们学会感激（appreciate）他人的指导，坦然接受赞扬（praise），同时清醒看待不足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-023-feedback",
+                                                  "canonicalWord":  "feedback",
+                                                  "word":  "feedback",
+                                                  "phonetic":  "ˈfiː dbæk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 反馈，反应",
+                                                  "meanings":  [
+                                                                   "反馈，反应"
+                                                               ],
+                                                  "englishContext":  "For example, the difference between theory and practice, or the contrast between one’s own judgments and others’ feedback.",
+                                                  "chineseContext":  "过程中，矛盾（contradiction）时常出现。比如理论与实践的差异（differ），自己的判断与他人反馈（feedback）的对比（contrast）。有人会低估（underestimate）基础积累的价值，总想着一步登天；也有人高估（overestimate）天赋的作用，忽视持续的努力。这些认知偏差，恰恰需要多样（diverse）的经历来修正。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-024-apply",
+                                                  "canonicalWord":  "apply",
+                                                  "word":  "apply",
+                                                  "phonetic":  "əˈplaɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 申请",
+                                                  "meanings":  [
+                                                                   "申请"
+                                                               ],
+                                                  "englishContext":  "If you want to seize more opportunities, you need to prepare carefully when applying.",
+                                                  "chineseContext":  "若想争取更多机会，申请（apply）时需认真准备。即便涉及费用（fee），为成长投入也值得。毕竟，学习的真谛，在于在知与行的循环里，逐渐明白：分数（mark）会变，等级（rank）会动，但那些通过观察、调查、实践沉淀的能力，才是最坚实的“学分（credit）”。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-025-fellowship",
+                                                  "canonicalWord":  "fellowship",
+                                                  "word":  "fellowship",
+                                                  "phonetic":  "ˈfeləʊʃɪp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 研究生奖学金",
+                                                  "meanings":  [
+                                                                   "研究生奖学金"
+                                                               ],
+                                                  "englishContext":  "Excellent students will receive recognition granted by the school: scholarships and fellowships are rewards for efforts, while awards and prizes are affirmations of persistence.",
+                                                  "chineseContext":  "激励也很重要。优秀者会获得学校授予（grant）的认可：奖学金（scholarship）、研究生奖学金（fellowship）是对努力的奖赏（reward），奖状（award）、奖品（prize）是对坚持的肯定。这些不仅是物质鼓励，更能让我们学会感激（appreciate）他人的指导，坦然接受赞扬（praise），同时清醒看待不足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-026-scholarship",
+                                                  "canonicalWord":  "scholarship",
+                                                  "word":  "scholarship",
+                                                  "phonetic":  "ˈskɒləʃɪp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 奖学金",
+                                                  "meanings":  [
+                                                                   "奖学金"
+                                                               ],
+                                                  "englishContext":  "Excellent students will receive recognition granted by the school: scholarships and fellowships are rewards for efforts, while awards and prizes are affirmations of persistence.",
+                                                  "chineseContext":  "激励也很重要。优秀者会获得学校授予（grant）的认可：奖学金（scholarship）、研究生奖学金（fellowship）是对努力的奖赏（reward），奖状（award）、奖品（prize）是对坚持的肯定。这些不仅是物质鼓励，更能让我们学会感激（appreciate）他人的指导，坦然接受赞扬（praise），同时清醒看待不足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-027-reward",
+                                                  "canonicalWord":  "reward",
+                                                  "word":  "reward",
+                                                  "phonetic":  "rɪˈwɔː d",
+                                                  "partOfSpeech":  "n./v.",
+                                                  "definition":  "n./v. 奖赏，报答",
+                                                  "meanings":  [
+                                                                   "奖赏，报答"
+                                                               ],
+                                                  "englishContext":  "Excellent students will receive recognition granted by the school: scholarships and fellowships are rewards for efforts, while awards and prizes are affirmations of persistence.",
+                                                  "chineseContext":  "激励也很重要。优秀者会获得学校授予（grant）的认可：奖学金（scholarship）、研究生奖学金（fellowship）是对努力的奖赏（reward），奖状（award）、奖品（prize）是对坚持的肯定。这些不仅是物质鼓励，更能让我们学会感激（appreciate）他人的指导，坦然接受赞扬（praise），同时清醒看待不足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-028-award",
+                                                  "canonicalWord":  "award",
+                                                  "word":  "award",
+                                                  "phonetic":  "əˈwɔː d",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 奖，奖品",
+                                                  "meanings":  [
+                                                                   "奖，奖品"
+                                                               ],
+                                                  "englishContext":  "Excellent students will receive recognition granted by the school: scholarships and fellowships are rewards for efforts, while awards and prizes are affirmations of persistence.",
+                                                  "chineseContext":  "激励也很重要。优秀者会获得学校授予（grant）的认可：奖学金（scholarship）、研究生奖学金（fellowship）是对努力的奖赏（reward），奖状（award）、奖品（prize）是对坚持的肯定。这些不仅是物质鼓励，更能让我们学会感激（appreciate）他人的指导，坦然接受赞扬（praise），同时清醒看待不足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-029-prize",
+                                                  "canonicalWord":  "prize",
+                                                  "word":  "prize",
+                                                  "phonetic":  "praɪz",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 奖赏；v. 珍视",
+                                                  "meanings":  [
+                                                                   "奖赏",
+                                                                   "v. 珍视"
+                                                               ],
+                                                  "englishContext":  "Excellent students will receive recognition granted by the school: scholarships and fellowships are rewards for efforts, while awards and prizes are affirmations of persistence.",
+                                                  "chineseContext":  "激励也很重要。优秀者会获得学校授予（grant）的认可：奖学金（scholarship）、研究生奖学金（fellowship）是对努力的奖赏（reward），奖状（award）、奖品（prize）是对坚持的肯定。这些不仅是物质鼓励，更能让我们学会感激（appreciate）他人的指导，坦然接受赞扬（praise），同时清醒看待不足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-030-fee",
+                                                  "canonicalWord":  "fee",
+                                                  "word":  "fee",
+                                                  "phonetic":  "fiː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 费用，酬金",
+                                                  "meanings":  [
+                                                                   "费用，酬金"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "过程中，矛盾（contradiction）时常出现。比如理论与实践的差异（differ），自己的判断与他人反馈（feedback）的对比（contrast）。有人会低估（underestimate）基础积累的价值，总想着一步登天；也有人高估（overestimate）天赋的作用，忽视持续的努力。这些认知偏差，恰恰需要多样（diverse）的经历来修正。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-031-differ",
+                                                  "canonicalWord":  "differ",
+                                                  "word":  "differ",
+                                                  "phonetic":  "ˈdɪfə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 不同，有分歧",
+                                                  "meanings":  [
+                                                                   "不同，有分歧"
+                                                               ],
+                                                  "englishContext":  "For example, the difference between theory and practice, or the contrast between one’s own judgments and others’ feedback.",
+                                                  "chineseContext":  "过程中，矛盾（contradiction）时常出现。比如理论与实践的差异（differ），自己的判断与他人反馈（feedback）的对比（contrast）。有人会低估（underestimate）基础积累的价值，总想着一步登天；也有人高估（overestimate）天赋的作用，忽视持续的努力。这些认知偏差，恰恰需要多样（diverse）的经历来修正。"
+                                              },
+                                              {
+                                                  "id":  "source-day-17-032-diverse",
+                                                  "canonicalWord":  "diverse",
+                                                  "word":  "diverse",
+                                                  "phonetic":  "daɪˈvɜː s",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 多种多样的",
+                                                  "meanings":  [
+                                                                   "多种多样的"
+                                                               ],
+                                                  "englishContext":  "These cognitive biases precisely need diverse experiences to correct.",
+                                                  "chineseContext":  "过程中，矛盾（contradiction）时常出现。比如理论与实践的差异（differ），自己的判断与他人反馈（feedback）的对比（contrast）。有人会低估（underestimate）基础积累的价值，总想着一步登天；也有人高估（overestimate）天赋的作用，忽视持续的努力。这些认知偏差，恰恰需要多样（diverse）的经历来修正。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-18",
+                           "originalDay":  18,
+                           "title":  "科技的创新",
+                           "category":  "科技",
+                           "chineseArticle":  [
+                                                  "科技（technology）的发展，始于人类对工具的探索。从简单的石器到复杂的智能设备，每一步突破（breakthrough）都离不开工程师（engineer）的设计与技工（mechanic）的打磨。理工学院（polytechnic）则为这些人才提供了成长的土壤，让他们在专业领域（field）深耕，掌握独特的技巧（technique）。",
+                                                  "创新（innovate）是科技进步的核心。发明家（inventor）通过设计（devise）新装置（device），不断填补技术空白——从专利（patent）簿上的小装置（gizmo），到改变生活的家用电器 （appliance），都凝聚着创新的智慧。而发现（discover）新原理、揭露（disclose）未知规律，更能为技术突破奠定基础（foundation）。",
+                                                  "在应用层面，先进技术（advanced technology）的价值在于被高效利用（utilise）。传感器 （sensor）能捕捉环境变化，显微镜（microscope）借助透镜（lens）揭示微观世界，雷达（radar）通过回声（echo）探测远方——这些仪器（instrument）的组合，让复杂测量（measurement）变得精准。工程师们会评估（assess）设备（equipment）性能，计算（calculate）使用成本，确保技术真正服务于生活。",
+                                                  "技术领域（domain）的进步，还依赖于跨学科协作。有人专攻（specialise）光学（optics），有人聚焦（focus）多媒体（multimedia），不同领域（realm）的知识相互融合，生出多功能（versatile）的产品。比如，一台设备的核心功能之外，常附带（attach）实用的附件 （accessory），甚至产生意想不到的副产品（byproduct）。",
+                                                  "衡量（measure）技术的价值，不仅看其先进性，更看能否解决实际问题。从实验室里的测试（tester）数据，到工厂中的设施（facility）升级，每一步都需要集中（concentrate）精力，吸收（absorb）反馈，不断优化。毕竟，技术的终极意义，是让生活更便利，让未来更可期。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The development of technology begins with humanity\u0027s exploration of tools. From simple stone tools to complex smart devices, every breakthrough is inseparable from the design of engineers and the polishing of mechanics. Polytechnics provide a nurturing ground for these talents, allowing them to delve deep into their professional fields and master unique techniques.",
+                                                  "Innovation is the core of technological progress. Inventors continuously fill technological gaps by devising new devices — from small gizmos in patent records to household appliances that change lives, all embody the wisdom of innovation. Moreover, discovering new principles and disclosing unknown laws can lay a more solid foundation for technological breakthroughs.",
+                                                  "At the application level, the value of advanced technology lies in being efficiently utilised. Sensors can capture environmental changes, microscopes reveal the microscopic world through lenses, and radar detects distant objects via echoes — the combination of these instruments makes complex measurements accurate. Engineers assess the performance of equipment and calculate usage costs to ensure that technology truly serves life.",
+                                                  "Progress in the technical domain also relies on interdisciplinary collaboration. Some specialise in optics, others focus on multimedia; knowledge from different realms merges to give birth to versatile products. For example, beyond the core function of a device, it often has practical accessories attached, and even unexpected byproducts may emerge.",
+                                                  "The value of technology is measured not only by its advancement but also by its ability to solve practical problems. From tester data in laboratories to facility upgrades in factories, every step requires concentrating efforts, absorbing feedback, and continuous optimisation. After all, the ultimate significance of technology is to make life more convenient and the future more promising."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-18-001-technology",
+                                                  "canonicalWord":  "technology",
+                                                  "word":  "technology",
+                                                  "phonetic":  "tekˈnɒlədʒi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 技术，科技",
+                                                  "meanings":  [
+                                                                   "技术，科技"
+                                                               ],
+                                                  "englishContext":  "The development of technology begins with humanity\u0027s exploration of tools.",
+                                                  "chineseContext":  "科技（technology）的发展，始于人类对工具的探索。从简单的石器到复杂的智能设备，每一步突破（breakthrough）都离不开工程师（engineer）的设计与技工（mechanic）的打磨。理工学院（polytechnic）则为这些人才提供了成长的土壤，让他们在专业领域（field）深耕，掌握独特的技巧（technique）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-002-technique",
+                                                  "canonicalWord":  "technique",
+                                                  "word":  "technique",
+                                                  "phonetic":  "tekˈniː k",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 技巧，技艺",
+                                                  "meanings":  [
+                                                                   "技巧，技艺"
+                                                               ],
+                                                  "englishContext":  "Polytechnics provide a nurturing ground for these talents, allowing them to delve deep into their professional fields and master unique techniques.",
+                                                  "chineseContext":  "科技（technology）的发展，始于人类对工具的探索。从简单的石器到复杂的智能设备，每一步突破（breakthrough）都离不开工程师（engineer）的设计与技工（mechanic）的打磨。理工学院（polytechnic）则为这些人才提供了成长的土壤，让他们在专业领域（field）深耕，掌握独特的技巧（technique）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-003-polytechnic",
+                                                  "canonicalWord":  "polytechnic",
+                                                  "word":  "polytechnic",
+                                                  "phonetic":  "ˌpɒliˈteknɪk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 理工学院； adj. 多种工艺的",
+                                                  "meanings":  [
+                                                                   "理工学院",
+                                                                   "adj. 多种工艺的"
+                                                               ],
+                                                  "englishContext":  "Polytechnics provide a nurturing ground for these talents, allowing them to delve deep into their professional fields and master unique techniques.",
+                                                  "chineseContext":  "科技（technology）的发展，始于人类对工具的探索。从简单的石器到复杂的智能设备，每一步突破（breakthrough）都离不开工程师（engineer）的设计与技工（mechanic）的打磨。理工学院（polytechnic）则为这些人才提供了成长的土壤，让他们在专业领域（field）深耕，掌握独特的技巧（technique）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-004-engineer",
+                                                  "canonicalWord":  "engineer",
+                                                  "word":  "engineer",
+                                                  "phonetic":  "ˌendʒɪˈnɪə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 工程师，技师",
+                                                  "meanings":  [
+                                                                   "工程师，技师"
+                                                               ],
+                                                  "englishContext":  "From simple stone tools to complex smart devices, every breakthrough is inseparable from the design of engineers and the polishing of mechanics.",
+                                                  "chineseContext":  "科技（technology）的发展，始于人类对工具的探索。从简单的石器到复杂的智能设备，每一步突破（breakthrough）都离不开工程师（engineer）的设计与技工（mechanic）的打磨。理工学院（polytechnic）则为这些人才提供了成长的土壤，让他们在专业领域（field）深耕，掌握独特的技巧（technique）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-005-mechanic",
+                                                  "canonicalWord":  "mechanic",
+                                                  "word":  "mechanic",
+                                                  "phonetic":  "məˈkænɪk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 技工，机械师",
+                                                  "meanings":  [
+                                                                   "技工，机械师"
+                                                               ],
+                                                  "englishContext":  "From simple stone tools to complex smart devices, every breakthrough is inseparable from the design of engineers and the polishing of mechanics.",
+                                                  "chineseContext":  "科技（technology）的发展，始于人类对工具的探索。从简单的石器到复杂的智能设备，每一步突破（breakthrough）都离不开工程师（engineer）的设计与技工（mechanic）的打磨。理工学院（polytechnic）则为这些人才提供了成长的土壤，让他们在专业领域（field）深耕，掌握独特的技巧（technique）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-006-advance",
+                                                  "canonicalWord":  "advance",
+                                                  "word":  "advance",
+                                                  "phonetic":  "ədˈvɑː ns",
+                                                  "partOfSpeech":  "n./v.",
+                                                  "definition":  "n./v. 发展，前进； adj. advanced 先进的",
+                                                  "meanings":  [
+                                                                   "发展，前进",
+                                                                   "adj. advanced 先进的"
+                                                               ],
+                                                  "englishContext":  "At the application level, the value of advanced technology lies in being efficiently utilised.",
+                                                  "chineseContext":  "在应用层面，先进技术（advanced technology）的价值在于被高效利用（utilise）。传感器 （sensor）能捕捉环境变化，显微镜（microscope）借助透镜（lens）揭示微观世界，雷达（radar）通过回声（echo）探测远方——这些仪器（instrument）的组合，让复杂测量（measurement）变得精准。工程师们会评估（assess）设备（equipment）性能，计算（calculate）使用成本，确保技术真正服务于生活。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-007-innovate",
+                                                  "canonicalWord":  "innovate",
+                                                  "word":  "innovate",
+                                                  "phonetic":  "ˈɪnəveɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 创新，改革",
+                                                  "meanings":  [
+                                                                   "创新，改革"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "创新（innovate）是科技进步的核心。发明家（inventor）通过设计（devise）新装置（device），不断填补技术空白——从专利（patent）簿上的小装置（gizmo），到改变生活的家用电器 （appliance），都凝聚着创新的智慧。而发现（discover）新原理、揭露（disclose）未知规律，更能为技术突破奠定基础（foundation）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-008-breakthrough",
+                                                  "canonicalWord":  "breakthrough",
+                                                  "word":  "breakthrough",
+                                                  "phonetic":  "ˈbreɪkθruː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 突破，重大进展",
+                                                  "meanings":  [
+                                                                   "突破，重大进展"
+                                                               ],
+                                                  "englishContext":  "From simple stone tools to complex smart devices, every breakthrough is inseparable from the design of engineers and the polishing of mechanics.",
+                                                  "chineseContext":  "科技（technology）的发展，始于人类对工具的探索。从简单的石器到复杂的智能设备，每一步突破（breakthrough）都离不开工程师（engineer）的设计与技工（mechanic）的打磨。理工学院（polytechnic）则为这些人才提供了成长的土壤，让他们在专业领域（field）深耕，掌握独特的技巧（technique）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-009-gizmo",
+                                                  "canonicalWord":  "gizmo",
+                                                  "word":  "gizmo",
+                                                  "phonetic":  "ˈɡɪzməʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小装置，小玩意",
+                                                  "meanings":  [
+                                                                   "小装置，小玩意"
+                                                               ],
+                                                  "englishContext":  "Inventors continuously fill technological gaps by devising new devices — from small gizmos in patent records to household appliances that change lives, all embody the wisdom of innovation.",
+                                                  "chineseContext":  "创新（innovate）是科技进步的核心。发明家（inventor）通过设计（devise）新装置（device），不断填补技术空白——从专利（patent）簿上的小装置（gizmo），到改变生活的家用电器 （appliance），都凝聚着创新的智慧。而发现（discover）新原理、揭露（disclose）未知规律，更能为技术突破奠定基础（foundation）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-010-patent",
+                                                  "canonicalWord":  "patent",
+                                                  "word":  "patent",
+                                                  "phonetic":  "ˈpætnt",
+                                                  "partOfSpeech":  "n./v.",
+                                                  "definition":  "n./v. 专利，专利权",
+                                                  "meanings":  [
+                                                                   "专利，专利权"
+                                                               ],
+                                                  "englishContext":  "Inventors continuously fill technological gaps by devising new devices — from small gizmos in patent records to household appliances that change lives, all embody the wisdom of innovation.",
+                                                  "chineseContext":  "创新（innovate）是科技进步的核心。发明家（inventor）通过设计（devise）新装置（device），不断填补技术空白——从专利（patent）簿上的小装置（gizmo），到改变生活的家用电器 （appliance），都凝聚着创新的智慧。而发现（discover）新原理、揭露（disclose）未知规律，更能为技术突破奠定基础（foundation）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-011-devise",
+                                                  "canonicalWord":  "devise",
+                                                  "word":  "devise",
+                                                  "phonetic":  "dɪˈvaɪz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 设计，发明",
+                                                  "meanings":  [
+                                                                   "设计，发明"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "创新（innovate）是科技进步的核心。发明家（inventor）通过设计（devise）新装置（device），不断填补技术空白——从专利（patent）簿上的小装置（gizmo），到改变生活的家用电器 （appliance），都凝聚着创新的智慧。而发现（discover）新原理、揭露（disclose）未知规律，更能为技术突破奠定基础（foundation）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-012-device",
+                                                  "canonicalWord":  "device",
+                                                  "word":  "device",
+                                                  "phonetic":  "dɪˈvaɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 装置，设备",
+                                                  "meanings":  [
+                                                                   "装置，设备"
+                                                               ],
+                                                  "englishContext":  "For example, beyond the core function of a device, it often has practical accessories attached, and even unexpected byproducts may emerge.",
+                                                  "chineseContext":  "创新（innovate）是科技进步的核心。发明家（inventor）通过设计（devise）新装置（device），不断填补技术空白——从专利（patent）簿上的小装置（gizmo），到改变生活的家用电器 （appliance），都凝聚着创新的智慧。而发现（discover）新原理、揭露（disclose）未知规律，更能为技术突破奠定基础（foundation）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-013-invent",
+                                                  "canonicalWord":  "invent",
+                                                  "word":  "invent",
+                                                  "phonetic":  "ɪnˈvent",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 发明，创造",
+                                                  "meanings":  [
+                                                                   "发明，创造"
+                                                               ],
+                                                  "englishContext":  "Inventors continuously fill technological gaps by devising new devices — from small gizmos in patent records to household appliances that change lives, all embody the wisdom of innovation.",
+                                                  "chineseContext":  "创新（innovate）是科技进步的核心。发明家（inventor）通过设计（devise）新装置（device），不断填补技术空白——从专利（patent）簿上的小装置（gizmo），到改变生活的家用电器 （appliance），都凝聚着创新的智慧。而发现（discover）新原理、揭露（disclose）未知规律，更能为技术突破奠定基础（foundation）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-014-discover",
+                                                  "canonicalWord":  "discover",
+                                                  "word":  "discover",
+                                                  "phonetic":  "dɪˈskʌvə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 发现",
+                                                  "meanings":  [
+                                                                   "发现"
+                                                               ],
+                                                  "englishContext":  "Moreover, discovering new principles and disclosing unknown laws can lay a more solid foundation for technological breakthroughs.",
+                                                  "chineseContext":  "创新（innovate）是科技进步的核心。发明家（inventor）通过设计（devise）新装置（device），不断填补技术空白——从专利（patent）簿上的小装置（gizmo），到改变生活的家用电器 （appliance），都凝聚着创新的智慧。而发现（discover）新原理、揭露（disclose）未知规律，更能为技术突破奠定基础（foundation）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-015-disclose",
+                                                  "canonicalWord":  "disclose",
+                                                  "word":  "disclose",
+                                                  "phonetic":  "dɪsˈkləʊz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 揭露，透露",
+                                                  "meanings":  [
+                                                                   "揭露，透露"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "创新（innovate）是科技进步的核心。发明家（inventor）通过设计（devise）新装置（device），不断填补技术空白——从专利（patent）簿上的小装置（gizmo），到改变生活的家用电器 （appliance），都凝聚着创新的智慧。而发现（discover）新原理、揭露（disclose）未知规律，更能为技术突破奠定基础（foundation）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-016-reveal",
+                                                  "canonicalWord":  "reveal",
+                                                  "word":  "reveal",
+                                                  "phonetic":  "rɪˈviː l",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 展现，透露",
+                                                  "meanings":  [
+                                                                   "展现，透露"
+                                                               ],
+                                                  "englishContext":  "Sensors can capture environmental changes, microscopes reveal the microscopic world through lenses, and radar detects distant objects via echoes — the combination of these instruments makes complex measurements accurate.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-18-017-domain",
+                                                  "canonicalWord":  "domain",
+                                                  "word":  "domain",
+                                                  "phonetic":  "dəˈmeɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 领域，范围",
+                                                  "meanings":  [
+                                                                   "领域，范围"
+                                                               ],
+                                                  "englishContext":  "Progress in the technical domain also relies on interdisciplinary collaboration.",
+                                                  "chineseContext":  "技术领域（domain）的进步，还依赖于跨学科协作。有人专攻（specialise）光学（optics），有人聚焦（focus）多媒体（multimedia），不同领域（realm）的知识相互融合，生出多功能（versatile）的产品。比如，一台设备的核心功能之外，常附带（attach）实用的附件 （accessory），甚至产生意想不到的副产品（byproduct）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-018-field",
+                                                  "canonicalWord":  "field",
+                                                  "word":  "field",
+                                                  "phonetic":  "fiː ld",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 领域，范围",
+                                                  "meanings":  [
+                                                                   "领域，范围"
+                                                               ],
+                                                  "englishContext":  "Polytechnics provide a nurturing ground for these talents, allowing them to delve deep into their professional fields and master unique techniques.",
+                                                  "chineseContext":  "科技（technology）的发展，始于人类对工具的探索。从简单的石器到复杂的智能设备，每一步突破（breakthrough）都离不开工程师（engineer）的设计与技工（mechanic）的打磨。理工学院（polytechnic）则为这些人才提供了成长的土壤，让他们在专业领域（field）深耕，掌握独特的技巧（technique）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-019-realm",
+                                                  "canonicalWord":  "realm",
+                                                  "word":  "realm",
+                                                  "phonetic":  "relm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 领域，界",
+                                                  "meanings":  [
+                                                                   "领域，界"
+                                                               ],
+                                                  "englishContext":  "Some specialise in optics, others focus on multimedia; knowledge from different realms merges to give birth to versatile products.",
+                                                  "chineseContext":  "技术领域（domain）的进步，还依赖于跨学科协作。有人专攻（specialise）光学（optics），有人聚焦（focus）多媒体（multimedia），不同领域（realm）的知识相互融合，生出多功能（versatile）的产品。比如，一台设备的核心功能之外，常附带（attach）实用的附件 （accessory），甚至产生意想不到的副产品（byproduct）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-020-foundation",
+                                                  "canonicalWord":  "foundation",
+                                                  "word":  "foundation",
+                                                  "phonetic":  "faʊnˈdeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 基础，地基",
+                                                  "meanings":  [
+                                                                   "基础，地基"
+                                                               ],
+                                                  "englishContext":  "Moreover, discovering new principles and disclosing unknown laws can lay a more solid foundation for technological breakthroughs.",
+                                                  "chineseContext":  "创新（innovate）是科技进步的核心。发明家（inventor）通过设计（devise）新装置（device），不断填补技术空白——从专利（patent）簿上的小装置（gizmo），到改变生活的家用电器 （appliance），都凝聚着创新的智慧。而发现（discover）新原理、揭露（disclose）未知规律，更能为技术突破奠定基础（foundation）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-021-specialise",
+                                                  "canonicalWord":  "specialise",
+                                                  "word":  "specialise",
+                                                  "phonetic":  "ˈspeʃəlaɪz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 专攻，专门研究",
+                                                  "meanings":  [
+                                                                   "专攻，专门研究"
+                                                               ],
+                                                  "englishContext":  "Some specialise in optics, others focus on multimedia; knowledge from different realms merges to give birth to versatile products.",
+                                                  "chineseContext":  "技术领域（domain）的进步，还依赖于跨学科协作。有人专攻（specialise）光学（optics），有人聚焦（focus）多媒体（multimedia），不同领域（realm）的知识相互融合，生出多功能（versatile）的产品。比如，一台设备的核心功能之外，常附带（attach）实用的附件 （accessory），甚至产生意想不到的副产品（byproduct）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-022-absorb",
+                                                  "canonicalWord":  "absorb",
+                                                  "word":  "absorb",
+                                                  "phonetic":  "əbˈsɔː b",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 吸收，理解",
+                                                  "meanings":  [
+                                                                   "吸收，理解"
+                                                               ],
+                                                  "englishContext":  "From tester data in laboratories to facility upgrades in factories, every step requires concentrating efforts, absorbing feedback, and continuous optimisation.",
+                                                  "chineseContext":  "衡量（measure）技术的价值，不仅看其先进性，更看能否解决实际问题。从实验室里的测试（tester）数据，到工厂中的设施（facility）升级，每一步都需要集中（concentrate）精力，吸收（absorb）反馈，不断优化。毕竟，技术的终极意义，是让生活更便利，让未来更可期。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-023-concentrate",
+                                                  "canonicalWord":  "concentrate",
+                                                  "word":  "concentrate",
+                                                  "phonetic":  "ˈkɒnsntreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 集中，专注",
+                                                  "meanings":  [
+                                                                   "集中，专注"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "衡量（measure）技术的价值，不仅看其先进性，更看能否解决实际问题。从实验室里的测试（tester）数据，到工厂中的设施（facility）升级，每一步都需要集中（concentrate）精力，吸收（absorb）反馈，不断优化。毕竟，技术的终极意义，是让生活更便利，让未来更可期。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-024-focus",
+                                                  "canonicalWord":  "focus",
+                                                  "word":  "focus",
+                                                  "phonetic":  "ˈfəʊkəs",
+                                                  "partOfSpeech":  "v./n.",
+                                                  "definition":  "v./n. 集中，焦点",
+                                                  "meanings":  [
+                                                                   "集中，焦点"
+                                                               ],
+                                                  "englishContext":  "Some specialise in optics, others focus on multimedia; knowledge from different realms merges to give birth to versatile products.",
+                                                  "chineseContext":  "技术领域（domain）的进步，还依赖于跨学科协作。有人专攻（specialise）光学（optics），有人聚焦（focus）多媒体（multimedia），不同领域（realm）的知识相互融合，生出多功能（versatile）的产品。比如，一台设备的核心功能之外，常附带（attach）实用的附件 （accessory），甚至产生意想不到的副产品（byproduct）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-025-utilise",
+                                                  "canonicalWord":  "utilise",
+                                                  "word":  "utilise",
+                                                  "phonetic":  "ˈjuː təlaɪz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 利用，使用",
+                                                  "meanings":  [
+                                                                   "利用，使用"
+                                                               ],
+                                                  "englishContext":  "At the application level, the value of advanced technology lies in being efficiently utilised.",
+                                                  "chineseContext":  "在应用层面，先进技术（advanced technology）的价值在于被高效利用（utilise）。传感器 （sensor）能捕捉环境变化，显微镜（microscope）借助透镜（lens）揭示微观世界，雷达（radar）通过回声（echo）探测远方——这些仪器（instrument）的组合，让复杂测量（measurement）变得精准。工程师们会评估（assess）设备（equipment）性能，计算（calculate）使用成本，确保技术真正服务于生活。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-026-tester",
+                                                  "canonicalWord":  "tester",
+                                                  "word":  "tester",
+                                                  "phonetic":  "ˈtestə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 测试仪，测试员",
+                                                  "meanings":  [
+                                                                   "测试仪，测试员"
+                                                               ],
+                                                  "englishContext":  "From tester data in laboratories to facility upgrades in factories, every step requires concentrating efforts, absorbing feedback, and continuous optimisation.",
+                                                  "chineseContext":  "衡量（measure）技术的价值，不仅看其先进性，更看能否解决实际问题。从实验室里的测试（tester）数据，到工厂中的设施（facility）升级，每一步都需要集中（concentrate）精力，吸收（absorb）反馈，不断优化。毕竟，技术的终极意义，是让生活更便利，让未来更可期。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-027-appliance",
+                                                  "canonicalWord":  "appliance",
+                                                  "word":  "appliance",
+                                                  "phonetic":  "əˈplaɪəns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. （家用）器具，装置",
+                                                  "meanings":  [
+                                                                   "（家用）器具，装置"
+                                                               ],
+                                                  "englishContext":  "Inventors continuously fill technological gaps by devising new devices — from small gizmos in patent records to household appliances that change lives, all embody the wisdom of innovation.",
+                                                  "chineseContext":  "创新（innovate）是科技进步的核心。发明家（inventor）通过设计（devise）新装置（device），不断填补技术空白——从专利（patent）簿上的小装置（gizmo），到改变生活的家用电器 （appliance），都凝聚着创新的智慧。而发现（discover）新原理、揭露（disclose）未知规律，更能为技术突破奠定基础（foundation）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-028-facility",
+                                                  "canonicalWord":  "facility",
+                                                  "word":  "facility",
+                                                  "phonetic":  "fəˈsɪləti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 设备，设施",
+                                                  "meanings":  [
+                                                                   "设备，设施"
+                                                               ],
+                                                  "englishContext":  "From tester data in laboratories to facility upgrades in factories, every step requires concentrating efforts, absorbing feedback, and continuous optimisation.",
+                                                  "chineseContext":  "衡量（measure）技术的价值，不仅看其先进性，更看能否解决实际问题。从实验室里的测试（tester）数据，到工厂中的设施（facility）升级，每一步都需要集中（concentrate）精力，吸收（absorb）反馈，不断优化。毕竟，技术的终极意义，是让生活更便利，让未来更可期。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-029-equipment",
+                                                  "canonicalWord":  "equipment",
+                                                  "word":  "equipment",
+                                                  "phonetic":  "ɪˈkwɪpmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 设备，器材",
+                                                  "meanings":  [
+                                                                   "设备，器材"
+                                                               ],
+                                                  "englishContext":  "Engineers assess the performance of equipment and calculate usage costs to ensure that technology truly serves life.",
+                                                  "chineseContext":  "在应用层面，先进技术（advanced technology）的价值在于被高效利用（utilise）。传感器 （sensor）能捕捉环境变化，显微镜（microscope）借助透镜（lens）揭示微观世界，雷达（radar）通过回声（echo）探测远方——这些仪器（instrument）的组合，让复杂测量（measurement）变得精准。工程师们会评估（assess）设备（equipment）性能，计算（calculate）使用成本，确保技术真正服务于生活。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-030-instrument",
+                                                  "canonicalWord":  "instrument",
+                                                  "word":  "instrument",
+                                                  "phonetic":  "ˈɪnstrəmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 仪器，工具",
+                                                  "meanings":  [
+                                                                   "仪器，工具"
+                                                               ],
+                                                  "englishContext":  "Sensors can capture environmental changes, microscopes reveal the microscopic world through lenses, and radar detects distant objects via echoes — the combination of these instruments makes complex measurements accurate.",
+                                                  "chineseContext":  "在应用层面，先进技术（advanced technology）的价值在于被高效利用（utilise）。传感器 （sensor）能捕捉环境变化，显微镜（microscope）借助透镜（lens）揭示微观世界，雷达（radar）通过回声（echo）探测远方——这些仪器（instrument）的组合，让复杂测量（measurement）变得精准。工程师们会评估（assess）设备（equipment）性能，计算（calculate）使用成本，确保技术真正服务于生活。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-031-gauge",
+                                                  "canonicalWord":  "gauge",
+                                                  "word":  "gauge",
+                                                  "phonetic":  "ɡeɪdʒ",
+                                                  "partOfSpeech":  "n./v.",
+                                                  "definition":  "n./v. 测量仪器，测量",
+                                                  "meanings":  [
+                                                                   "测量仪器，测量"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-18-032-measure",
+                                                  "canonicalWord":  "measure",
+                                                  "word":  "measure",
+                                                  "phonetic":  "ˈmeʒə(r)",
+                                                  "partOfSpeech":  "n./v.",
+                                                  "definition":  "n./v. 衡量，测量",
+                                                  "meanings":  [
+                                                                   "衡量，测量"
+                                                               ],
+                                                  "englishContext":  "Sensors can capture environmental changes, microscopes reveal the microscopic world through lenses, and radar detects distant objects via echoes — the combination of these instruments makes complex measurements accurate.",
+                                                  "chineseContext":  "在应用层面，先进技术（advanced technology）的价值在于被高效利用（utilise）。传感器 （sensor）能捕捉环境变化，显微镜（microscope）借助透镜（lens）揭示微观世界，雷达（radar）通过回声（echo）探测远方——这些仪器（instrument）的组合，让复杂测量（measurement）变得精准。工程师们会评估（assess）设备（equipment）性能，计算（calculate）使用成本，确保技术真正服务于生活。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-033-calculate",
+                                                  "canonicalWord":  "calculate",
+                                                  "word":  "calculate",
+                                                  "phonetic":  "ˈkælkjuleɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 计算，估算",
+                                                  "meanings":  [
+                                                                   "计算，估算"
+                                                               ],
+                                                  "englishContext":  "Engineers assess the performance of equipment and calculate usage costs to ensure that technology truly serves life.",
+                                                  "chineseContext":  "在应用层面，先进技术（advanced technology）的价值在于被高效利用（utilise）。传感器 （sensor）能捕捉环境变化，显微镜（microscope）借助透镜（lens）揭示微观世界，雷达（radar）通过回声（echo）探测远方——这些仪器（instrument）的组合，让复杂测量（measurement）变得精准。工程师们会评估（assess）设备（equipment）性能，计算（calculate）使用成本，确保技术真正服务于生活。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-034-sensor",
+                                                  "canonicalWord":  "sensor",
+                                                  "word":  "sensor",
+                                                  "phonetic":  "ˈsensə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 传感器",
+                                                  "meanings":  [
+                                                                   "传感器"
+                                                               ],
+                                                  "englishContext":  "Sensors can capture environmental changes, microscopes reveal the microscopic world through lenses, and radar detects distant objects via echoes — the combination of these instruments makes complex measurements accurate.",
+                                                  "chineseContext":  "在应用层面，先进技术（advanced technology）的价值在于被高效利用（utilise）。传感器 （sensor）能捕捉环境变化，显微镜（microscope）借助透镜（lens）揭示微观世界，雷达（radar）通过回声（echo）探测远方——这些仪器（instrument）的组合，让复杂测量（measurement）变得精准。工程师们会评估（assess）设备（equipment）性能，计算（calculate）使用成本，确保技术真正服务于生活。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-035-optics",
+                                                  "canonicalWord":  "optics",
+                                                  "word":  "optics",
+                                                  "phonetic":  "ˈɒptɪks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 光学",
+                                                  "meanings":  [
+                                                                   "光学"
+                                                               ],
+                                                  "englishContext":  "Some specialise in optics, others focus on multimedia; knowledge from different realms merges to give birth to versatile products.",
+                                                  "chineseContext":  "技术领域（domain）的进步，还依赖于跨学科协作。有人专攻（specialise）光学（optics），有人聚焦（focus）多媒体（multimedia），不同领域（realm）的知识相互融合，生出多功能（versatile）的产品。比如，一台设备的核心功能之外，常附带（attach）实用的附件 （accessory），甚至产生意想不到的副产品（byproduct）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-036-microscope",
+                                                  "canonicalWord":  "microscope",
+                                                  "word":  "microscope",
+                                                  "phonetic":  "ˈmaɪkrəskəʊp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 显微镜",
+                                                  "meanings":  [
+                                                                   "显微镜"
+                                                               ],
+                                                  "englishContext":  "Sensors can capture environmental changes, microscopes reveal the microscopic world through lenses, and radar detects distant objects via echoes — the combination of these instruments makes complex measurements accurate.",
+                                                  "chineseContext":  "在应用层面，先进技术（advanced technology）的价值在于被高效利用（utilise）。传感器 （sensor）能捕捉环境变化，显微镜（microscope）借助透镜（lens）揭示微观世界，雷达（radar）通过回声（echo）探测远方——这些仪器（instrument）的组合，让复杂测量（measurement）变得精准。工程师们会评估（assess）设备（equipment）性能，计算（calculate）使用成本，确保技术真正服务于生活。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-037-lens",
+                                                  "canonicalWord":  "lens",
+                                                  "word":  "lens",
+                                                  "phonetic":  "lenz",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 透镜，镜头",
+                                                  "meanings":  [
+                                                                   "透镜，镜头"
+                                                               ],
+                                                  "englishContext":  "Sensors can capture environmental changes, microscopes reveal the microscopic world through lenses, and radar detects distant objects via echoes — the combination of these instruments makes complex measurements accurate.",
+                                                  "chineseContext":  "在应用层面，先进技术（advanced technology）的价值在于被高效利用（utilise）。传感器 （sensor）能捕捉环境变化，显微镜（microscope）借助透镜（lens）揭示微观世界，雷达（radar）通过回声（echo）探测远方——这些仪器（instrument）的组合，让复杂测量（measurement）变得精准。工程师们会评估（assess）设备（equipment）性能，计算（calculate）使用成本，确保技术真正服务于生活。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-038-radar",
+                                                  "canonicalWord":  "radar",
+                                                  "word":  "radar",
+                                                  "phonetic":  "ˈreɪdɑː (r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 雷达",
+                                                  "meanings":  [
+                                                                   "雷达"
+                                                               ],
+                                                  "englishContext":  "Sensors can capture environmental changes, microscopes reveal the microscopic world through lenses, and radar detects distant objects via echoes — the combination of these instruments makes complex measurements accurate.",
+                                                  "chineseContext":  "在应用层面，先进技术（advanced technology）的价值在于被高效利用（utilise）。传感器 （sensor）能捕捉环境变化，显微镜（microscope）借助透镜（lens）揭示微观世界，雷达（radar）通过回声（echo）探测远方——这些仪器（instrument）的组合，让复杂测量（measurement）变得精准。工程师们会评估（assess）设备（equipment）性能，计算（calculate）使用成本，确保技术真正服务于生活。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-039-echo",
+                                                  "canonicalWord":  "echo",
+                                                  "word":  "echo",
+                                                  "phonetic":  "ˈekəʊ",
+                                                  "partOfSpeech":  "n./v.",
+                                                  "definition":  "n./v. 回声，回响",
+                                                  "meanings":  [
+                                                                   "回声，回响"
+                                                               ],
+                                                  "englishContext":  "Sensors can capture environmental changes, microscopes reveal the microscopic world through lenses, and radar detects distant objects via echoes — the combination of these instruments makes complex measurements accurate.",
+                                                  "chineseContext":  "在应用层面，先进技术（advanced technology）的价值在于被高效利用（utilise）。传感器 （sensor）能捕捉环境变化，显微镜（microscope）借助透镜（lens）揭示微观世界，雷达（radar）通过回声（echo）探测远方——这些仪器（instrument）的组合，让复杂测量（measurement）变得精准。工程师们会评估（assess）设备（equipment）性能，计算（calculate）使用成本，确保技术真正服务于生活。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-040-accessory",
+                                                  "canonicalWord":  "accessory",
+                                                  "word":  "accessory",
+                                                  "phonetic":  "əkˈsesəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 附件，配件",
+                                                  "meanings":  [
+                                                                   "附件，配件"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "技术领域（domain）的进步，还依赖于跨学科协作。有人专攻（specialise）光学（optics），有人聚焦（focus）多媒体（multimedia），不同领域（realm）的知识相互融合，生出多功能（versatile）的产品。比如，一台设备的核心功能之外，常附带（attach）实用的附件 （accessory），甚至产生意想不到的副产品（byproduct）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-041-byproduct",
+                                                  "canonicalWord":  "byproduct",
+                                                  "word":  "byproduct",
+                                                  "phonetic":  "ˈbaɪprɒdʌkt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 副产品",
+                                                  "meanings":  [
+                                                                   "副产品"
+                                                               ],
+                                                  "englishContext":  "For example, beyond the core function of a device, it often has practical accessories attached, and even unexpected byproducts may emerge.",
+                                                  "chineseContext":  "技术领域（domain）的进步，还依赖于跨学科协作。有人专攻（specialise）光学（optics），有人聚焦（focus）多媒体（multimedia），不同领域（realm）的知识相互融合，生出多功能（versatile）的产品。比如，一台设备的核心功能之外，常附带（attach）实用的附件 （accessory），甚至产生意想不到的副产品（byproduct）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-042-versatile",
+                                                  "canonicalWord":  "versatile",
+                                                  "word":  "versatile",
+                                                  "phonetic":  "ˈvɜː sətaɪl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 多功能的，多用途的",
+                                                  "meanings":  [
+                                                                   "多功能的，多用途的"
+                                                               ],
+                                                  "englishContext":  "Some specialise in optics, others focus on multimedia; knowledge from different realms merges to give birth to versatile products.",
+                                                  "chineseContext":  "技术领域（domain）的进步，还依赖于跨学科协作。有人专攻（specialise）光学（optics），有人聚焦（focus）多媒体（multimedia），不同领域（realm）的知识相互融合，生出多功能（versatile）的产品。比如，一台设备的核心功能之外，常附带（attach）实用的附件 （accessory），甚至产生意想不到的副产品（byproduct）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-18-043-attach",
+                                                  "canonicalWord":  "attach",
+                                                  "word":  "attach",
+                                                  "phonetic":  "əˈtætʃ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 附加，依附",
+                                                  "meanings":  [
+                                                                   "附加，依附"
+                                                               ],
+                                                  "englishContext":  "For example, beyond the core function of a device, it often has practical accessories attached, and even unexpected byproducts may emerge.",
+                                                  "chineseContext":  "技术领域（domain）的进步，还依赖于跨学科协作。有人专攻（specialise）光学（optics），有人聚焦（focus）多媒体（multimedia），不同领域（realm）的知识相互融合，生出多功能（versatile）的产品。比如，一台设备的核心功能之外，常附带（attach）实用的附件 （accessory），甚至产生意想不到的副产品（byproduct）。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

@@ -1,0 +1,1539 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  11,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-31",
+                           "originalDay":  31,
+                           "title":  "日常食材",
+                           "category":  "饮食",
+                           "chineseArticle":  [
+                                                  "大自然的馈赠藏在各色食材里，从田埂的蔬菜到枝头的鲜果，从金黄的谷物到醇厚的乳制品，每一种都带着土地的气息，编织出饮食的丰富图谱。",
+                                                  "蔬菜是餐桌的底色。胡萝卜（carrot）橙红饱满，茄子（eggplant）紫黑油亮，蘑菇（mushroom）撑起小伞，芜菁（turnip）、樱桃萝卜（radish）脆嫩爽口。处理它们时，剥（peel）去萝卜的皮，挖去水果的核（core），撕去菜梗的筋，简单处理便显本味。这些蔬菜或炒或煮，滚烫（boiling）的锅中翻腾，释放出朴素的鲜香。",
+                                                  "鲜果带着阳光的甜。樱桃（cherry）红似玛瑙，草莓（strawberry）裹着籽，蓝莓（blueberry）藏着酸，葡萄（grape）成串垂挂，猕猴桃（kiwi）、木瓜（papaya）、柠檬（lemon）各有风情。浆果（berry）多汁，甜瓜（melon）清甜，榨成汁、做成酱，都是自然的馈赠。",
+                                                  "谷物与庄稼养育众生。田野里，庄稼（crop）饱满：玉米（corn）结出金棒，小麦（wheat）压弯枝头，谷物（grain）磨成面粉（flour），能做面包（loaf）、面条（pasta）、粥（porridge）。爆米花（popcorn）在锅中炸开，三明治（sandwich）夹着馅料，这些由谷物变身的食物，填满了日常的饥肠。",
+                                                  "肉类与乳制品添滋味。火鸡（turkey）适合盛宴，猪肉（pork）百搭多用；乳制品（dairy）温润：黄油（butter）抹面包，奶酪（cheese）融意面，酸奶（yogurt）带酸香，奶油状（creamy）的布丁（pudding）是餐后甜。",
+                                                  "调料是点睛之笔。胡椒（pepper）增香，大蒜（garlic）提味，姜（ginger）驱寒，芥末（mustard）、山葵（wasabi）带辣，醋（vinegar）解腻，果酱（jam）添甜。这些滋味各异的调料，让简单的食材变得层次丰富。",
+                                                  "从土地里的生长到餐桌上的呈现，食材的每一步都藏着自然的丰饶与人类的智慧，让每一餐都有了温暖的底色。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The gifts of nature lie hidden in various ingredients, from vegetables in the fields to fresh fruits on the branches, from golden grains to mellow dairy products. Each carries the breath of the earth, weaving a rich map of diet.",
+                                                  "Vegetables form the base of the dining table. Carrots are plump and orange-red, eggplants are shiny purple-black, mushrooms stand like little umbrellas, and turnips and cherry radishes are crisp and refreshing. When preparing them, peel the skin of radishes, scoop out the cores of fruits, tear off the tough fibers from vegetable stems—simple preparation brings out their natural flavor. These vegetables are either stir-fried or boiled, tossing in the boiling pot, releasing a plain and fresh aroma.",
+                                                  "Fresh fruits carry the sweetness of the sun. Cherries are red like agates, strawberries are covered with seeds, blueberries have a hint of sourness, grapes hang in clusters, and kiwis, papayas, and lemons each have their own charm. Berries are juicy, melons are sweet—whether squeezed into juice or made into jam, they are all gifts from nature.",
+                                                  "Grains and crops nourish all living things. In the fields, crops are plump: corn grows into golden cobs, wheat bends the branches under its weight. Grains are ground into flour, which can be made into loaves of bread, pasta, and porridge. Popcorn pops in the pot, sandwiches are filled with fillings—these foods made from grains satisfy daily hunger.",
+                                                  "Meat and dairy products add flavor. Turkeys are good for big feasts, and pork is versatile for many dishes. Dairy products are mild and smooth: butter is spread on bread, cheese melts into pasta, yogurt has a sour and fragrant taste, and creamy pudding is a sweet treat after meals.",
+                                                  "Seasonings are the finishing touch. Pepper adds fragrance, garlic enhances taste, ginger drives away cold. Mustard and wasabi bring spiciness, vinegar cuts greasiness, and jam adds sweetness. These seasonings with different tastes make simple ingredients have rich layers.",
+                                                  "From growing in the soil to being served on the table, every step of the ingredients holds the abundance of nature and the wisdom of humans, giving every meal a warm base."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-31-001-mushroom",
+                                                  "canonicalWord":  "mushroom",
+                                                  "word":  "mushroom",
+                                                  "phonetic":  "ˈmʌʃrʊm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 蘑菇",
+                                                  "meanings":  [
+                                                                   "蘑菇"
+                                                               ],
+                                                  "englishContext":  "Carrots are plump and orange-red, eggplants are shiny purple-black, mushrooms stand like little umbrellas, and turnips and cherry radishes are crisp and refreshing.",
+                                                  "chineseContext":  "蔬菜是餐桌的底色。胡萝卜（carrot）橙红饱满，茄子（eggplant）紫黑油亮，蘑菇（mushroom）撑起小伞，芜菁（turnip）、樱桃萝卜（radish）脆嫩爽口。处理它们时，剥（peel）去萝卜的皮，挖去水果的核（core），撕去菜梗的筋，简单处理便显本味。这些蔬菜或炒或煮，滚烫（boiling）的锅中翻腾，释放出朴素的鲜香。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-002-eggplant",
+                                                  "canonicalWord":  "eggplant",
+                                                  "word":  "eggplant",
+                                                  "phonetic":  "ˈeɡplɑː nt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 茄子",
+                                                  "meanings":  [
+                                                                   "茄子"
+                                                               ],
+                                                  "englishContext":  "Carrots are plump and orange-red, eggplants are shiny purple-black, mushrooms stand like little umbrellas, and turnips and cherry radishes are crisp and refreshing.",
+                                                  "chineseContext":  "蔬菜是餐桌的底色。胡萝卜（carrot）橙红饱满，茄子（eggplant）紫黑油亮，蘑菇（mushroom）撑起小伞，芜菁（turnip）、樱桃萝卜（radish）脆嫩爽口。处理它们时，剥（peel）去萝卜的皮，挖去水果的核（core），撕去菜梗的筋，简单处理便显本味。这些蔬菜或炒或煮，滚烫（boiling）的锅中翻腾，释放出朴素的鲜香。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-003-carrot",
+                                                  "canonicalWord":  "carrot",
+                                                  "word":  "carrot",
+                                                  "phonetic":  "ˈkærət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 胡萝卜",
+                                                  "meanings":  [
+                                                                   "胡萝卜"
+                                                               ],
+                                                  "englishContext":  "Carrots are plump and orange-red, eggplants are shiny purple-black, mushrooms stand like little umbrellas, and turnips and cherry radishes are crisp and refreshing.",
+                                                  "chineseContext":  "蔬菜是餐桌的底色。胡萝卜（carrot）橙红饱满，茄子（eggplant）紫黑油亮，蘑菇（mushroom）撑起小伞，芜菁（turnip）、樱桃萝卜（radish）脆嫩爽口。处理它们时，剥（peel）去萝卜的皮，挖去水果的核（core），撕去菜梗的筋，简单处理便显本味。这些蔬菜或炒或煮，滚烫（boiling）的锅中翻腾，释放出朴素的鲜香。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-004-turnip",
+                                                  "canonicalWord":  "turnip",
+                                                  "word":  "turnip",
+                                                  "phonetic":  "ˈtɜː nɪp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 芜菁",
+                                                  "meanings":  [
+                                                                   "芜菁"
+                                                               ],
+                                                  "englishContext":  "Carrots are plump and orange-red, eggplants are shiny purple-black, mushrooms stand like little umbrellas, and turnips and cherry radishes are crisp and refreshing.",
+                                                  "chineseContext":  "蔬菜是餐桌的底色。胡萝卜（carrot）橙红饱满，茄子（eggplant）紫黑油亮，蘑菇（mushroom）撑起小伞，芜菁（turnip）、樱桃萝卜（radish）脆嫩爽口。处理它们时，剥（peel）去萝卜的皮，挖去水果的核（core），撕去菜梗的筋，简单处理便显本味。这些蔬菜或炒或煮，滚烫（boiling）的锅中翻腾，释放出朴素的鲜香。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-005-radish",
+                                                  "canonicalWord":  "radish",
+                                                  "word":  "radish",
+                                                  "phonetic":  "ˈrædɪʃ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 樱桃萝卜",
+                                                  "meanings":  [
+                                                                   "樱桃萝卜"
+                                                               ],
+                                                  "englishContext":  "Carrots are plump and orange-red, eggplants are shiny purple-black, mushrooms stand like little umbrellas, and turnips and cherry radishes are crisp and refreshing.",
+                                                  "chineseContext":  "蔬菜是餐桌的底色。胡萝卜（carrot）橙红饱满，茄子（eggplant）紫黑油亮，蘑菇（mushroom）撑起小伞，芜菁（turnip）、樱桃萝卜（radish）脆嫩爽口。处理它们时，剥（peel）去萝卜的皮，挖去水果的核（core），撕去菜梗的筋，简单处理便显本味。这些蔬菜或炒或煮，滚烫（boiling）的锅中翻腾，释放出朴素的鲜香。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-006-peel",
+                                                  "canonicalWord":  "peel",
+                                                  "word":  "peel",
+                                                  "phonetic":  "piː l",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 剥；（水果/蔬菜）皮",
+                                                  "meanings":  [
+                                                                   "剥",
+                                                                   "（水果/蔬菜）皮"
+                                                               ],
+                                                  "englishContext":  "When preparing them, peel the skin of radishes, scoop out the cores of fruits, tear off the tough fibers from vegetable stems—simple preparation brings out their natural flavor.",
+                                                  "chineseContext":  "蔬菜是餐桌的底色。胡萝卜（carrot）橙红饱满，茄子（eggplant）紫黑油亮，蘑菇（mushroom）撑起小伞，芜菁（turnip）、樱桃萝卜（radish）脆嫩爽口。处理它们时，剥（peel）去萝卜的皮，挖去水果的核（core），撕去菜梗的筋，简单处理便显本味。这些蔬菜或炒或煮，滚烫（boiling）的锅中翻腾，释放出朴素的鲜香。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-007-core",
+                                                  "canonicalWord":  "core",
+                                                  "word":  "core",
+                                                  "phonetic":  "kɔː (r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 果核",
+                                                  "meanings":  [
+                                                                   "果核"
+                                                               ],
+                                                  "englishContext":  "When preparing them, peel the skin of radishes, scoop out the cores of fruits, tear off the tough fibers from vegetable stems—simple preparation brings out their natural flavor.",
+                                                  "chineseContext":  "蔬菜是餐桌的底色。胡萝卜（carrot）橙红饱满，茄子（eggplant）紫黑油亮，蘑菇（mushroom）撑起小伞，芜菁（turnip）、樱桃萝卜（radish）脆嫩爽口。处理它们时，剥（peel）去萝卜的皮，挖去水果的核（core），撕去菜梗的筋，简单处理便显本味。这些蔬菜或炒或煮，滚烫（boiling）的锅中翻腾，释放出朴素的鲜香。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-008-cherry",
+                                                  "canonicalWord":  "cherry",
+                                                  "word":  "cherry",
+                                                  "phonetic":  "ˈtʃeri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 樱桃；樱桃树",
+                                                  "meanings":  [
+                                                                   "樱桃",
+                                                                   "樱桃树"
+                                                               ],
+                                                  "englishContext":  "Carrots are plump and orange-red, eggplants are shiny purple-black, mushrooms stand like little umbrellas, and turnips and cherry radishes are crisp and refreshing.",
+                                                  "chineseContext":  "鲜果带着阳光的甜。樱桃（cherry）红似玛瑙，草莓（strawberry）裹着籽，蓝莓（blueberry）藏着酸，葡萄（grape）成串垂挂，猕猴桃（kiwi）、木瓜（papaya）、柠檬（lemon）各有风情。浆果（berry）多汁，甜瓜（melon）清甜，榨成汁、做成酱，都是自然的馈赠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-009-berry",
+                                                  "canonicalWord":  "berry",
+                                                  "word":  "berry",
+                                                  "phonetic":  "ˈberi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 浆果",
+                                                  "meanings":  [
+                                                                   "浆果"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "鲜果带着阳光的甜。樱桃（cherry）红似玛瑙，草莓（strawberry）裹着籽，蓝莓（blueberry）藏着酸，葡萄（grape）成串垂挂，猕猴桃（kiwi）、木瓜（papaya）、柠檬（lemon）各有风情。浆果（berry）多汁，甜瓜（melon）清甜，榨成汁、做成酱，都是自然的馈赠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-010-strawberry",
+                                                  "canonicalWord":  "strawberry",
+                                                  "word":  "strawberry",
+                                                  "phonetic":  "ˈstrɔː bəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 草莓",
+                                                  "meanings":  [
+                                                                   "草莓"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "鲜果带着阳光的甜。樱桃（cherry）红似玛瑙，草莓（strawberry）裹着籽，蓝莓（blueberry）藏着酸，葡萄（grape）成串垂挂，猕猴桃（kiwi）、木瓜（papaya）、柠檬（lemon）各有风情。浆果（berry）多汁，甜瓜（melon）清甜，榨成汁、做成酱，都是自然的馈赠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-011-blueberry",
+                                                  "canonicalWord":  "blueberry",
+                                                  "word":  "blueberry",
+                                                  "phonetic":  "ˈbluː bəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 蓝莓",
+                                                  "meanings":  [
+                                                                   "蓝莓"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "鲜果带着阳光的甜。樱桃（cherry）红似玛瑙，草莓（strawberry）裹着籽，蓝莓（blueberry）藏着酸，葡萄（grape）成串垂挂，猕猴桃（kiwi）、木瓜（papaya）、柠檬（lemon）各有风情。浆果（berry）多汁，甜瓜（melon）清甜，榨成汁、做成酱，都是自然的馈赠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-012-grape",
+                                                  "canonicalWord":  "grape",
+                                                  "word":  "grape",
+                                                  "phonetic":  "ɡreɪp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 葡萄",
+                                                  "meanings":  [
+                                                                   "葡萄"
+                                                               ],
+                                                  "englishContext":  "Cherries are red like agates, strawberries are covered with seeds, blueberries have a hint of sourness, grapes hang in clusters, and kiwis, papayas, and lemons each have their own charm.",
+                                                  "chineseContext":  "鲜果带着阳光的甜。樱桃（cherry）红似玛瑙，草莓（strawberry）裹着籽，蓝莓（blueberry）藏着酸，葡萄（grape）成串垂挂，猕猴桃（kiwi）、木瓜（papaya）、柠檬（lemon）各有风情。浆果（berry）多汁，甜瓜（melon）清甜，榨成汁、做成酱，都是自然的馈赠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-013-papaya",
+                                                  "canonicalWord":  "papaya",
+                                                  "word":  "papaya",
+                                                  "phonetic":  "pəˈpaɪə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 番木瓜",
+                                                  "meanings":  [
+                                                                   "番木瓜"
+                                                               ],
+                                                  "englishContext":  "Cherries are red like agates, strawberries are covered with seeds, blueberries have a hint of sourness, grapes hang in clusters, and kiwis, papayas, and lemons each have their own charm.",
+                                                  "chineseContext":  "鲜果带着阳光的甜。樱桃（cherry）红似玛瑙，草莓（strawberry）裹着籽，蓝莓（blueberry）藏着酸，葡萄（grape）成串垂挂，猕猴桃（kiwi）、木瓜（papaya）、柠檬（lemon）各有风情。浆果（berry）多汁，甜瓜（melon）清甜，榨成汁、做成酱，都是自然的馈赠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-014-plum",
+                                                  "canonicalWord":  "plum",
+                                                  "word":  "plum",
+                                                  "phonetic":  "plʌm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 李子；梅",
+                                                  "meanings":  [
+                                                                   "李子",
+                                                                   "梅"
+                                                               ],
+                                                  "englishContext":  "Carrots are plump and orange-red, eggplants are shiny purple-black, mushrooms stand like little umbrellas, and turnips and cherry radishes are crisp and refreshing.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-31-015-melon",
+                                                  "canonicalWord":  "melon",
+                                                  "word":  "melon",
+                                                  "phonetic":  "ˈmelən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 瓜，甜瓜",
+                                                  "meanings":  [
+                                                                   "瓜，甜瓜"
+                                                               ],
+                                                  "englishContext":  "Berries are juicy, melons are sweet—whether squeezed into juice or made into jam, they are all gifts from nature.",
+                                                  "chineseContext":  "鲜果带着阳光的甜。樱桃（cherry）红似玛瑙，草莓（strawberry）裹着籽，蓝莓（blueberry）藏着酸，葡萄（grape）成串垂挂，猕猴桃（kiwi）、木瓜（papaya）、柠檬（lemon）各有风情。浆果（berry）多汁，甜瓜（melon）清甜，榨成汁、做成酱，都是自然的馈赠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-016-lemon",
+                                                  "canonicalWord":  "lemon",
+                                                  "word":  "lemon",
+                                                  "phonetic":  "ˈlemən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 柠檬",
+                                                  "meanings":  [
+                                                                   "柠檬"
+                                                               ],
+                                                  "englishContext":  "Cherries are red like agates, strawberries are covered with seeds, blueberries have a hint of sourness, grapes hang in clusters, and kiwis, papayas, and lemons each have their own charm.",
+                                                  "chineseContext":  "鲜果带着阳光的甜。樱桃（cherry）红似玛瑙，草莓（strawberry）裹着籽，蓝莓（blueberry）藏着酸，葡萄（grape）成串垂挂，猕猴桃（kiwi）、木瓜（papaya）、柠檬（lemon）各有风情。浆果（berry）多汁，甜瓜（melon）清甜，榨成汁、做成酱，都是自然的馈赠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-017-kiwi",
+                                                  "canonicalWord":  "kiwi",
+                                                  "word":  "kiwi",
+                                                  "phonetic":  "ˈkiː wiː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 猕猴桃，奇异果",
+                                                  "meanings":  [
+                                                                   "猕猴桃，奇异果"
+                                                               ],
+                                                  "englishContext":  "Cherries are red like agates, strawberries are covered with seeds, blueberries have a hint of sourness, grapes hang in clusters, and kiwis, papayas, and lemons each have their own charm.",
+                                                  "chineseContext":  "鲜果带着阳光的甜。樱桃（cherry）红似玛瑙，草莓（strawberry）裹着籽，蓝莓（blueberry）藏着酸，葡萄（grape）成串垂挂，猕猴桃（kiwi）、木瓜（papaya）、柠檬（lemon）各有风情。浆果（berry）多汁，甜瓜（melon）清甜，榨成汁、做成酱，都是自然的馈赠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-018-crop",
+                                                  "canonicalWord":  "crop",
+                                                  "word":  "crop",
+                                                  "phonetic":  "krɒp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 庄稼；收成；reap crops （收割庄稼）",
+                                                  "meanings":  [
+                                                                   "庄稼",
+                                                                   "收成",
+                                                                   "reap crops （收割庄稼）"
+                                                               ],
+                                                  "englishContext":  "Grains and crops nourish all living things.",
+                                                  "chineseContext":  "谷物与庄稼养育众生。田野里，庄稼（crop）饱满：玉米（corn）结出金棒，小麦（wheat）压弯枝头，谷物（grain）磨成面粉（flour），能做面包（loaf）、面条（pasta）、粥（porridge）。爆米花（popcorn）在锅中炸开，三明治（sandwich）夹着馅料，这些由谷物变身的食物，填满了日常的饥肠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-019-corn",
+                                                  "canonicalWord":  "corn",
+                                                  "word":  "corn",
+                                                  "phonetic":  "kɔː n",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. （小麦等）谷物；（美）玉米",
+                                                  "meanings":  [
+                                                                   "（小麦等）谷物",
+                                                                   "（美）玉米"
+                                                               ],
+                                                  "englishContext":  "In the fields, crops are plump: corn grows into golden cobs, wheat bends the branches under its weight.",
+                                                  "chineseContext":  "谷物与庄稼养育众生。田野里，庄稼（crop）饱满：玉米（corn）结出金棒，小麦（wheat）压弯枝头，谷物（grain）磨成面粉（flour），能做面包（loaf）、面条（pasta）、粥（porridge）。爆米花（popcorn）在锅中炸开，三明治（sandwich）夹着馅料，这些由谷物变身的食物，填满了日常的饥肠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-020-popcorn",
+                                                  "canonicalWord":  "popcorn",
+                                                  "word":  "popcorn",
+                                                  "phonetic":  "ˈpɒpkɔː n",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 爆米花",
+                                                  "meanings":  [
+                                                                   "爆米花"
+                                                               ],
+                                                  "englishContext":  "Popcorn pops in the pot, sandwiches are filled with fillings—these foods made from grains satisfy daily hunger.",
+                                                  "chineseContext":  "谷物与庄稼养育众生。田野里，庄稼（crop）饱满：玉米（corn）结出金棒，小麦（wheat）压弯枝头，谷物（grain）磨成面粉（flour），能做面包（loaf）、面条（pasta）、粥（porridge）。爆米花（popcorn）在锅中炸开，三明治（sandwich）夹着馅料，这些由谷物变身的食物，填满了日常的饥肠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-021-grain",
+                                                  "canonicalWord":  "grain",
+                                                  "word":  "grain",
+                                                  "phonetic":  "ɡreɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 颗粒；a grain of（一点）",
+                                                  "meanings":  [
+                                                                   "颗粒",
+                                                                   "a grain of（一点）"
+                                                               ],
+                                                  "englishContext":  "The gifts of nature lie hidden in various ingredients, from vegetables in the fields to fresh fruits on the branches, from golden grains to mellow dairy products.",
+                                                  "chineseContext":  "谷物与庄稼养育众生。田野里，庄稼（crop）饱满：玉米（corn）结出金棒，小麦（wheat）压弯枝头，谷物（grain）磨成面粉（flour），能做面包（loaf）、面条（pasta）、粥（porridge）。爆米花（popcorn）在锅中炸开，三明治（sandwich）夹着馅料，这些由谷物变身的食物，填满了日常的饥肠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-022-wheat",
+                                                  "canonicalWord":  "wheat",
+                                                  "word":  "wheat",
+                                                  "phonetic":  "wiː t",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小麦",
+                                                  "meanings":  [
+                                                                   "小麦"
+                                                               ],
+                                                  "englishContext":  "In the fields, crops are plump: corn grows into golden cobs, wheat bends the branches under its weight.",
+                                                  "chineseContext":  "谷物与庄稼养育众生。田野里，庄稼（crop）饱满：玉米（corn）结出金棒，小麦（wheat）压弯枝头，谷物（grain）磨成面粉（flour），能做面包（loaf）、面条（pasta）、粥（porridge）。爆米花（popcorn）在锅中炸开，三明治（sandwich）夹着馅料，这些由谷物变身的食物，填满了日常的饥肠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-023-reap",
+                                                  "canonicalWord":  "reap",
+                                                  "word":  "reap",
+                                                  "phonetic":  "riː p",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 收割；收获",
+                                                  "meanings":  [
+                                                                   "收割",
+                                                                   "收获"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-31-024-flour",
+                                                  "canonicalWord":  "flour",
+                                                  "word":  "flour",
+                                                  "phonetic":  "ˈflaʊə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 面粉；粉状物质",
+                                                  "meanings":  [
+                                                                   "面粉",
+                                                                   "粉状物质"
+                                                               ],
+                                                  "englishContext":  "Grains are ground into flour, which can be made into loaves of bread, pasta, and porridge.",
+                                                  "chineseContext":  "谷物与庄稼养育众生。田野里，庄稼（crop）饱满：玉米（corn）结出金棒，小麦（wheat）压弯枝头，谷物（grain）磨成面粉（flour），能做面包（loaf）、面条（pasta）、粥（porridge）。爆米花（popcorn）在锅中炸开，三明治（sandwich）夹着馅料，这些由谷物变身的食物，填满了日常的饥肠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-025-porridge",
+                                                  "canonicalWord":  "porridge",
+                                                  "word":  "porridge",
+                                                  "phonetic":  "ˈpɒrɪdʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 麦片粥",
+                                                  "meanings":  [
+                                                                   "麦片粥"
+                                                               ],
+                                                  "englishContext":  "Grains are ground into flour, which can be made into loaves of bread, pasta, and porridge.",
+                                                  "chineseContext":  "谷物与庄稼养育众生。田野里，庄稼（crop）饱满：玉米（corn）结出金棒，小麦（wheat）压弯枝头，谷物（grain）磨成面粉（flour），能做面包（loaf）、面条（pasta）、粥（porridge）。爆米花（popcorn）在锅中炸开，三明治（sandwich）夹着馅料，这些由谷物变身的食物，填满了日常的饥肠。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-026-livestock",
+                                                  "canonicalWord":  "livestock",
+                                                  "word":  "livestock",
+                                                  "phonetic":  "ˈlaɪvstɒk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 家畜",
+                                                  "meanings":  [
+                                                                   "家畜"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-31-027-turkey",
+                                                  "canonicalWord":  "turkey",
+                                                  "word":  "turkey",
+                                                  "phonetic":  "ˈtɜː ki",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 火鸡",
+                                                  "meanings":  [
+                                                                   "火鸡"
+                                                               ],
+                                                  "englishContext":  "Turkeys are good for big feasts, and pork is versatile for many dishes.",
+                                                  "chineseContext":  "肉类与乳制品添滋味。火鸡（turkey）适合盛宴，猪肉（pork）百搭多用；乳制品（dairy）温润：黄油（butter）抹面包，奶酪（cheese）融意面，酸奶（yogurt）带酸香，奶油状（creamy）的布丁（pudding）是餐后甜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-028-pork",
+                                                  "canonicalWord":  "pork",
+                                                  "word":  "pork",
+                                                  "phonetic":  "pɔː k",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 猪肉",
+                                                  "meanings":  [
+                                                                   "猪肉"
+                                                               ],
+                                                  "englishContext":  "Turkeys are good for big feasts, and pork is versatile for many dishes.",
+                                                  "chineseContext":  "肉类与乳制品添滋味。火鸡（turkey）适合盛宴，猪肉（pork）百搭多用；乳制品（dairy）温润：黄油（butter）抹面包，奶酪（cheese）融意面，酸奶（yogurt）带酸香，奶油状（creamy）的布丁（pudding）是餐后甜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-029-dairy",
+                                                  "canonicalWord":  "dairy",
+                                                  "word":  "dairy",
+                                                  "phonetic":  "ˈdeəri",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 乳制品；乳品店；乳制的",
+                                                  "meanings":  [
+                                                                   "乳制品",
+                                                                   "乳品店",
+                                                                   "乳制的"
+                                                               ],
+                                                  "englishContext":  "The gifts of nature lie hidden in various ingredients, from vegetables in the fields to fresh fruits on the branches, from golden grains to mellow dairy products.",
+                                                  "chineseContext":  "肉类与乳制品添滋味。火鸡（turkey）适合盛宴，猪肉（pork）百搭多用；乳制品（dairy）温润：黄油（butter）抹面包，奶酪（cheese）融意面，酸奶（yogurt）带酸香，奶油状（creamy）的布丁（pudding）是餐后甜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-030-yogurt",
+                                                  "canonicalWord":  "yogurt",
+                                                  "word":  "yogurt",
+                                                  "phonetic":  "ˈjɒɡət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 酸奶",
+                                                  "meanings":  [
+                                                                   "酸奶"
+                                                               ],
+                                                  "englishContext":  "Dairy products are mild and smooth: butter is spread on bread, cheese melts into pasta, yogurt has a sour and fragrant taste, and creamy pudding is a sweet treat after meals.",
+                                                  "chineseContext":  "肉类与乳制品添滋味。火鸡（turkey）适合盛宴，猪肉（pork）百搭多用；乳制品（dairy）温润：黄油（butter）抹面包，奶酪（cheese）融意面，酸奶（yogurt）带酸香，奶油状（creamy）的布丁（pudding）是餐后甜。"
+                                              },
+                                              {
+                                                  "id":  "source-day-31-031-cheese",
+                                                  "canonicalWord":  "cheese",
+                                                  "word":  "cheese",
+                                                  "phonetic":  "tʃiː z",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 奶；a big che",
+                                                  "meanings":  [
+                                                                   "奶",
+                                                                   "a big che"
+                                                               ],
+                                                  "englishContext":  "Dairy products are mild and smooth: butter is spread on bread, cheese melts into pasta, yogurt has a sour and fragrant taste, and creamy pudding is a sweet treat after meals.",
+                                                  "chineseContext":  "肉类与乳制品添滋味。火鸡（turkey）适合盛宴，猪肉（pork）百搭多用；乳制品（dairy）温润：黄油（butter）抹面包，奶酪（cheese）融意面，酸奶（yogurt）带酸香，奶油状（creamy）的布丁（pudding）是餐后甜。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-32",
+                           "originalDay":  32,
+                           "title":  "烹饪的滋味",
+                           "category":  "饮食",
+                           "chineseArticle":  [
+                                                  "厨房是个奇妙的地方，每一种食材都藏着独特的故事，而烹饪就是将这些故事编织成滋味的艺术。",
+                                                  "厨师（cook）走进厨房，第一件事往往是打量炊具（cooker）——烤箱、煎锅、蒸笼，它们是烹饪的好帮手。准备食材时，动作得利落：把胡萝卜切片（slice），土豆切丁（dice），青菜剁碎（chop）；剥（peel）掉苹果的皮，剥（shell）开花生的壳，再把蒜瓣捣碎（mash）。这些预处理，是为了让食材更好地与滋味相遇。",
+                                                  "烹饪的方法有很多。面包师（baker）在面包店（bakery）里烘烤（bake）面包，面团在烤箱里膨胀，散发出麦香；煎（fry）一块牛排，油脂滋滋作响；烤（roast）鸡时，表皮会变得金黄酥脆；用烤面包机（toaster）烤（toast）片面包，搭配果酱很美味。想吃得清淡些，就用蒸汽（steam）把蔬菜蒸熟；喜欢香脆口感，油炸（deep-fry）的薯条总能让人满足。",
+                                                  "调味是让食物焕发生机的关键。香料（spice）是神奇的存在，一点点就能改变风味（flavour）。酱汁（sauce）更是不可或缺：酱油（soy sauce）提鲜，番茄酱（ketchup）带点酸甜，用挤压（squeeze）出的柠檬汁能中和油腻。搅拌（stir）均匀后，食材便裹满了层次丰富的味道。",
+                                                  "食物的滋味千变万化。酸（sour）的柠檬能解渴，酸性（acidic）的醋可以去腥；苦（bitter）的咖啡初尝难咽，细品却有回甘；辣（spicy）的辣椒能唤醒食欲，让味蕾沸腾。当这些味道平衡得恰到好处，食物就变得美味（delicious）又可口（tasty）。",
+                                                  "饥饿（hunger）时，人会格外渴望食物。饿（hungry）到胃鸣时，哪怕简单的饭菜也格外香；渴（thirsty）了，一口汤就能让人舒爽。进食时，我们会咀嚼（chew）食物，让滋味在口中散开，偶尔吮吸（suck）汤汁，或舔（lick）掉嘴角的酱汁，最后慢慢吞咽（swallow）。食物进入肠胃，开始消化（digest），良好的消化能力（digestion）能让我们更好地吸收营养。",
+                                                  "厨房的每一个角落，都藏着对生活的热爱。从处理食材到端出菜肴，每一步都是与滋味的对话，让平凡的日子变得有滋有味。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The kitchen is a wonderful place. Every ingredient hides a unique story, and cooking is the art of weaving these stories into flavors.",
+                                                  "When a cook walks into the kitchen, the first thing to do is often to check the cookers—ovens, frying pans, steamers—they are good helpers for cooking. When preparing ingredients, you need to be quick: slice carrots, dice potatoes, chop green vegetables; peel apples, shell peanuts, and then mash garlic cloves. These pre-treatments are to help ingredients better meet with flavors.",
+                                                  "There are many ways to cook. Bakers bake bread in bakeries; the dough puffs up in the oven, giving off a wheat fragrance. Fry a steak, and the fat sizzles. When roasting a chicken, the skin becomes golden and crispy. Toast a slice of bread in a toaster, and it’s delicious with jam. If you want something lighter, steam vegetables with steam. If you like crispy textures, deep-fried French fries always satisfy.",
+                                                  "Seasoning is the key to bringing food to life. Spices are magical; a little bit can change the flavour. Sauces are also indispensable: soy sauce enhances freshness, ketchup has a touch of sweet and sour, and squeezed lemon juice can cut through greasiness. After stirring well, the ingredients are coated with rich and layered flavors.",
+                                                  "The tastes of food are ever-changing. Sour lemons can quench thirst, and acidic vinegar can remove fishy smells. Bitter coffee is hard to swallow at first, but has a lingering sweetness when tasted carefully. Spicy chili peppers can stimulate appetite and make taste buds tingle. When these flavors are balanced just right, the food becomes both delicious and tasty.",
+                                                  "When in hunger, people crave food especially. When you’re so hungry that your stomach growls, even simple meals taste extra good. When thirsty, a sip of soup can make you feel refreshed. While eating, we chew the food to let the flavor spread in our mouths, occasionally suck the soup, or lick the sauce off the corner of our mouths, and finally swallow slowly. Food enters the stomach and intestines, where digestion begins. Good digestion allows us to absorb nutrients better.",
+                                                  "Every corner of the kitchen hides love for life. From handling ingredients to serving dishes, every step is a dialogue with flavors, making ordinary days full of taste."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-32-001-flavour",
+                                                  "canonicalWord":  "flavour",
+                                                  "word":  "flavour",
+                                                  "phonetic":  "ˈfleɪvə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 味道；口味；特色",
+                                                  "meanings":  [
+                                                                   "味道",
+                                                                   "口味",
+                                                                   "特色"
+                                                               ],
+                                                  "englishContext":  "Spices are magical; a little bit can change the flavour.",
+                                                  "chineseContext":  "调味是让食物焕发生机的关键。香料（spice）是神奇的存在，一点点就能改变风味（flavour）。酱汁（sauce）更是不可或缺：酱油（soy sauce）提鲜，番茄酱（ketchup）带点酸甜，用挤压（squeeze）出的柠檬汁能中和油腻。搅拌（stir）均匀后，食材便裹满了层次丰富的味道。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-002-sour",
+                                                  "canonicalWord":  "sour",
+                                                  "word":  "sour",
+                                                  "phonetic":  "ˈsaʊə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 酸的；闷闷不乐的",
+                                                  "meanings":  [
+                                                                   "酸的",
+                                                                   "闷闷不乐的"
+                                                               ],
+                                                  "englishContext":  "Sauces are also indispensable: soy sauce enhances freshness, ketchup has a touch of sweet and sour, and squeezed lemon juice can cut through greasiness.",
+                                                  "chineseContext":  "食物的滋味千变万化。酸（sour）的柠檬能解渴，酸性（acidic）的醋可以去腥；苦（bitter）的咖啡初尝难咽，细品却有回甘；辣（spicy）的辣椒能唤醒食欲，让味蕾沸腾。当这些味道平衡得恰到好处，食物就变得美味（delicious）又可口（tasty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-003-acidic",
+                                                  "canonicalWord":  "acidic",
+                                                  "word":  "acidic",
+                                                  "phonetic":  "əˈsɪdɪk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 很酸的；酸性的",
+                                                  "meanings":  [
+                                                                   "很酸的",
+                                                                   "酸性的"
+                                                               ],
+                                                  "englishContext":  "Sour lemons can quench thirst, and acidic vinegar can remove fishy smells.",
+                                                  "chineseContext":  "食物的滋味千变万化。酸（sour）的柠檬能解渴，酸性（acidic）的醋可以去腥；苦（bitter）的咖啡初尝难咽，细品却有回甘；辣（spicy）的辣椒能唤醒食欲，让味蕾沸腾。当这些味道平衡得恰到好处，食物就变得美味（delicious）又可口（tasty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-004-bitter",
+                                                  "canonicalWord":  "bitter",
+                                                  "word":  "bitter",
+                                                  "phonetic":  "ˈbɪtə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 苦的；痛苦的；严寒的",
+                                                  "meanings":  [
+                                                                   "苦的",
+                                                                   "痛苦的",
+                                                                   "严寒的"
+                                                               ],
+                                                  "englishContext":  "Bitter coffee is hard to swallow at first, but has a lingering sweetness when tasted carefully.",
+                                                  "chineseContext":  "食物的滋味千变万化。酸（sour）的柠檬能解渴，酸性（acidic）的醋可以去腥；苦（bitter）的咖啡初尝难咽，细品却有回甘；辣（spicy）的辣椒能唤醒食欲，让味蕾沸腾。当这些味道平衡得恰到好处，食物就变得美味（delicious）又可口（tasty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-005-spicy",
+                                                  "canonicalWord":  "spicy",
+                                                  "word":  "spicy",
+                                                  "phonetic":  "ˈspaɪsi",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 辣的",
+                                                  "meanings":  [
+                                                                   "辣的"
+                                                               ],
+                                                  "englishContext":  "Spicy chili peppers can stimulate appetite and make taste buds tingle.",
+                                                  "chineseContext":  "食物的滋味千变万化。酸（sour）的柠檬能解渴，酸性（acidic）的醋可以去腥；苦（bitter）的咖啡初尝难咽，细品却有回甘；辣（spicy）的辣椒能唤醒食欲，让味蕾沸腾。当这些味道平衡得恰到好处，食物就变得美味（delicious）又可口（tasty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-006-delicious",
+                                                  "canonicalWord":  "delicious",
+                                                  "word":  "delicious",
+                                                  "phonetic":  "dɪˈlɪʃəs",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 美味的",
+                                                  "meanings":  [
+                                                                   "美味的"
+                                                               ],
+                                                  "englishContext":  "Toast a slice of bread in a toaster, and it’s delicious with jam.",
+                                                  "chineseContext":  "食物的滋味千变万化。酸（sour）的柠檬能解渴，酸性（acidic）的醋可以去腥；苦（bitter）的咖啡初尝难咽，细品却有回甘；辣（spicy）的辣椒能唤醒食欲，让味蕾沸腾。当这些味道平衡得恰到好处，食物就变得美味（delicious）又可口（tasty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-007-tasty",
+                                                  "canonicalWord":  "tasty",
+                                                  "word":  "tasty",
+                                                  "phonetic":  "ˈteɪsti",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 美味的，可口的",
+                                                  "meanings":  [
+                                                                   "美味的，可口的"
+                                                               ],
+                                                  "englishContext":  "When these flavors are balanced just right, the food becomes both delicious and tasty.",
+                                                  "chineseContext":  "食物的滋味千变万化。酸（sour）的柠檬能解渴，酸性（acidic）的醋可以去腥；苦（bitter）的咖啡初尝难咽，细品却有回甘；辣（spicy）的辣椒能唤醒食欲，让味蕾沸腾。当这些味道平衡得恰到好处，食物就变得美味（delicious）又可口（tasty）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-008-hunger",
+                                                  "canonicalWord":  "hunger",
+                                                  "word":  "hunger",
+                                                  "phonetic":  "ˈhʌŋɡə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 饥饿；饥饿感；渴望",
+                                                  "meanings":  [
+                                                                   "饥饿",
+                                                                   "饥饿感",
+                                                                   "渴望"
+                                                               ],
+                                                  "englishContext":  "When in hunger, people crave food especially.",
+                                                  "chineseContext":  "饥饿（hunger）时，人会格外渴望食物。饿（hungry）到胃鸣时，哪怕简单的饭菜也格外香；渴（thirsty）了，一口汤就能让人舒爽。进食时，我们会咀嚼（chew）食物，让滋味在口中散开，偶尔吮吸（suck）汤汁，或舔（lick）掉嘴角的酱汁，最后慢慢吞咽（swallow）。食物进入肠胃，开始消化（digest），良好的消化能力（digestion）能让我们更好地吸收营养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-009-hungry",
+                                                  "canonicalWord":  "hungry",
+                                                  "word":  "hungry",
+                                                  "phonetic":  "ˈhʌŋɡri",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 饥饿的；渴望的",
+                                                  "meanings":  [
+                                                                   "饥饿的",
+                                                                   "渴望的"
+                                                               ],
+                                                  "englishContext":  "When you’re so hungry that your stomach growls, even simple meals taste extra good.",
+                                                  "chineseContext":  "饥饿（hunger）时，人会格外渴望食物。饿（hungry）到胃鸣时，哪怕简单的饭菜也格外香；渴（thirsty）了，一口汤就能让人舒爽。进食时，我们会咀嚼（chew）食物，让滋味在口中散开，偶尔吮吸（suck）汤汁，或舔（lick）掉嘴角的酱汁，最后慢慢吞咽（swallow）。食物进入肠胃，开始消化（digest），良好的消化能力（digestion）能让我们更好地吸收营养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-010-thirsty",
+                                                  "canonicalWord":  "thirsty",
+                                                  "word":  "thirsty",
+                                                  "phonetic":  "ˈθɜː sti",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 渴的；渴望的",
+                                                  "meanings":  [
+                                                                   "渴的",
+                                                                   "渴望的"
+                                                               ],
+                                                  "englishContext":  "When thirsty, a sip of soup can make you feel refreshed.",
+                                                  "chineseContext":  "饥饿（hunger）时，人会格外渴望食物。饿（hungry）到胃鸣时，哪怕简单的饭菜也格外香；渴（thirsty）了，一口汤就能让人舒爽。进食时，我们会咀嚼（chew）食物，让滋味在口中散开，偶尔吮吸（suck）汤汁，或舔（lick）掉嘴角的酱汁，最后慢慢吞咽（swallow）。食物进入肠胃，开始消化（digest），良好的消化能力（digestion）能让我们更好地吸收营养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-011-spice",
+                                                  "canonicalWord":  "spice",
+                                                  "word":  "spice",
+                                                  "phonetic":  "spaɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 香料；给生活增添情趣的事",
+                                                  "meanings":  [
+                                                                   "香料",
+                                                                   "给生活增添情趣的事"
+                                                               ],
+                                                  "englishContext":  "Spices are magical; a little bit can change the flavour.",
+                                                  "chineseContext":  "调味是让食物焕发生机的关键。香料（spice）是神奇的存在，一点点就能改变风味（flavour）。酱汁（sauce）更是不可或缺：酱油（soy sauce）提鲜，番茄酱（ketchup）带点酸甜，用挤压（squeeze）出的柠檬汁能中和油腻。搅拌（stir）均匀后，食材便裹满了层次丰富的味道。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-012-sauce",
+                                                  "canonicalWord":  "sauce",
+                                                  "word":  "sauce",
+                                                  "phonetic":  "sɔː s",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 酱汁",
+                                                  "meanings":  [
+                                                                   "酱汁"
+                                                               ],
+                                                  "englishContext":  "Sauces are also indispensable: soy sauce enhances freshness, ketchup has a touch of sweet and sour, and squeezed lemon juice can cut through greasiness.",
+                                                  "chineseContext":  "调味是让食物焕发生机的关键。香料（spice）是神奇的存在，一点点就能改变风味（flavour）。酱汁（sauce）更是不可或缺：酱油（soy sauce）提鲜，番茄酱（ketchup）带点酸甜，用挤压（squeeze）出的柠檬汁能中和油腻。搅拌（stir）均匀后，食材便裹满了层次丰富的味道。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-013-soy-sauce",
+                                                  "canonicalWord":  "soy sauce",
+                                                  "word":  "soy sauce",
+                                                  "phonetic":  "ˌsɔɪ ˈsɔː s",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 酱油",
+                                                  "meanings":  [
+                                                                   "酱油"
+                                                               ],
+                                                  "englishContext":  "Sauces are also indispensable: soy sauce enhances freshness, ketchup has a touch of sweet and sour, and squeezed lemon juice can cut through greasiness.",
+                                                  "chineseContext":  "调味是让食物焕发生机的关键。香料（spice）是神奇的存在，一点点就能改变风味（flavour）。酱汁（sauce）更是不可或缺：酱油（soy sauce）提鲜，番茄酱（ketchup）带点酸甜，用挤压（squeeze）出的柠檬汁能中和油腻。搅拌（stir）均匀后，食材便裹满了层次丰富的味道。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-014-ketchup",
+                                                  "canonicalWord":  "ketchup",
+                                                  "word":  "ketchup",
+                                                  "phonetic":  "ˈketʃəp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 番茄酱",
+                                                  "meanings":  [
+                                                                   "番茄酱"
+                                                               ],
+                                                  "englishContext":  "Sauces are also indispensable: soy sauce enhances freshness, ketchup has a touch of sweet and sour, and squeezed lemon juice can cut through greasiness.",
+                                                  "chineseContext":  "调味是让食物焕发生机的关键。香料（spice）是神奇的存在，一点点就能改变风味（flavour）。酱汁（sauce）更是不可或缺：酱油（soy sauce）提鲜，番茄酱（ketchup）带点酸甜，用挤压（squeeze）出的柠檬汁能中和油腻。搅拌（stir）均匀后，食材便裹满了层次丰富的味道。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-015-ingredient",
+                                                  "canonicalWord":  "ingredient",
+                                                  "word":  "ingredient",
+                                                  "phonetic":  "ɪnˈɡriː diənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 成分；（烹调的）原料；因素",
+                                                  "meanings":  [
+                                                                   "成分",
+                                                                   "（烹调的）原料",
+                                                                   "因素"
+                                                               ],
+                                                  "englishContext":  "Every ingredient hides a unique story, and cooking is the art of weaving these stories into flavors.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-32-016-digest",
+                                                  "canonicalWord":  "digest",
+                                                  "word":  "digest",
+                                                  "phonetic":  "daɪˈdʒest",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 消化；理解；领悟",
+                                                  "meanings":  [
+                                                                   "消化",
+                                                                   "理解",
+                                                                   "领悟"
+                                                               ],
+                                                  "englishContext":  "Food enters the stomach and intestines, where digestion begins.",
+                                                  "chineseContext":  "饥饿（hunger）时，人会格外渴望食物。饿（hungry）到胃鸣时，哪怕简单的饭菜也格外香；渴（thirsty）了，一口汤就能让人舒爽。进食时，我们会咀嚼（chew）食物，让滋味在口中散开，偶尔吮吸（suck）汤汁，或舔（lick）掉嘴角的酱汁，最后慢慢吞咽（swallow）。食物进入肠胃，开始消化（digest），良好的消化能力（digestion）能让我们更好地吸收营养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-017-digestion",
+                                                  "canonicalWord":  "digestion",
+                                                  "word":  "digestion",
+                                                  "phonetic":  "daɪˈdʒestʃən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 消化；消化能力",
+                                                  "meanings":  [
+                                                                   "消化",
+                                                                   "消化能力"
+                                                               ],
+                                                  "englishContext":  "Food enters the stomach and intestines, where digestion begins.",
+                                                  "chineseContext":  "饥饿（hunger）时，人会格外渴望食物。饿（hungry）到胃鸣时，哪怕简单的饭菜也格外香；渴（thirsty）了，一口汤就能让人舒爽。进食时，我们会咀嚼（chew）食物，让滋味在口中散开，偶尔吮吸（suck）汤汁，或舔（lick）掉嘴角的酱汁，最后慢慢吞咽（swallow）。食物进入肠胃，开始消化（digest），良好的消化能力（digestion）能让我们更好地吸收营养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-018-cook",
+                                                  "canonicalWord":  "cook",
+                                                  "word":  "cook",
+                                                  "phonetic":  "kʊk",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 烹调，烧，煮；n. 厨师",
+                                                  "meanings":  [
+                                                                   "烹调，烧，煮",
+                                                                   "n. 厨师"
+                                                               ],
+                                                  "englishContext":  "When a cook walks into the kitchen, the first thing to do is often to check the cookers—ovens, frying pans, steamers—they are good helpers for cooking.",
+                                                  "chineseContext":  "厨师（cook）走进厨房，第一件事往往是打量炊具（cooker）——烤箱、煎锅、蒸笼，它们是烹饪的好帮手。准备食材时，动作得利落：把胡萝卜切片（slice），土豆切丁（dice），青菜剁碎（chop）；剥（peel）掉苹果的皮，剥（shell）开花生的壳，再把蒜瓣捣碎（mash）。这些预处理，是为了让食材更好地与滋味相遇。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-019-cooker",
+                                                  "canonicalWord":  "cooker",
+                                                  "word":  "cooker",
+                                                  "phonetic":  "ˈkʊkə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 炊具",
+                                                  "meanings":  [
+                                                                   "炊具"
+                                                               ],
+                                                  "englishContext":  "When a cook walks into the kitchen, the first thing to do is often to check the cookers—ovens, frying pans, steamers—they are good helpers for cooking.",
+                                                  "chineseContext":  "厨师（cook）走进厨房，第一件事往往是打量炊具（cooker）——烤箱、煎锅、蒸笼，它们是烹饪的好帮手。准备食材时，动作得利落：把胡萝卜切片（slice），土豆切丁（dice），青菜剁碎（chop）；剥（peel）掉苹果的皮，剥（shell）开花生的壳，再把蒜瓣捣碎（mash）。这些预处理，是为了让食材更好地与滋味相遇。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-020-bake",
+                                                  "canonicalWord":  "bake",
+                                                  "word":  "bake",
+                                                  "phonetic":  "beɪk",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 烘烤；烤熟",
+                                                  "meanings":  [
+                                                                   "烘烤",
+                                                                   "烤熟"
+                                                               ],
+                                                  "englishContext":  "Bakers bake bread in bakeries; the dough puffs up in the oven, giving off a wheat fragrance.",
+                                                  "chineseContext":  "烹饪的方法有很多。面包师（baker）在面包店（bakery）里烘烤（bake）面包，面团在烤箱里膨胀，散发出麦香；煎（fry）一块牛排，油脂滋滋作响；烤（roast）鸡时，表皮会变得金黄酥脆；用烤面包机（toaster）烤（toast）片面包，搭配果酱很美味。想吃得清淡些，就用蒸汽（steam）把蔬菜蒸熟；喜欢香脆口感，油炸（deep-fry）的薯条总能让人满足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-021-baker",
+                                                  "canonicalWord":  "baker",
+                                                  "word":  "baker",
+                                                  "phonetic":  "ˈbeɪkə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 面包师",
+                                                  "meanings":  [
+                                                                   "面包师"
+                                                               ],
+                                                  "englishContext":  "Bakers bake bread in bakeries; the dough puffs up in the oven, giving off a wheat fragrance.",
+                                                  "chineseContext":  "烹饪的方法有很多。面包师（baker）在面包店（bakery）里烘烤（bake）面包，面团在烤箱里膨胀，散发出麦香；煎（fry）一块牛排，油脂滋滋作响；烤（roast）鸡时，表皮会变得金黄酥脆；用烤面包机（toaster）烤（toast）片面包，搭配果酱很美味。想吃得清淡些，就用蒸汽（steam）把蔬菜蒸熟；喜欢香脆口感，油炸（deep-fry）的薯条总能让人满足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-022-bakery",
+                                                  "canonicalWord":  "bakery",
+                                                  "word":  "bakery",
+                                                  "phonetic":  "ˈbeɪkəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 面包店",
+                                                  "meanings":  [
+                                                                   "面包店"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "烹饪的方法有很多。面包师（baker）在面包店（bakery）里烘烤（bake）面包，面团在烤箱里膨胀，散发出麦香；煎（fry）一块牛排，油脂滋滋作响；烤（roast）鸡时，表皮会变得金黄酥脆；用烤面包机（toaster）烤（toast）片面包，搭配果酱很美味。想吃得清淡些，就用蒸汽（steam）把蔬菜蒸熟；喜欢香脆口感，油炸（deep-fry）的薯条总能让人满足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-023-fry",
+                                                  "canonicalWord":  "fry",
+                                                  "word":  "fry",
+                                                  "phonetic":  "fraɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 油煎",
+                                                  "meanings":  [
+                                                                   "油煎"
+                                                               ],
+                                                  "englishContext":  "Fry a steak, and the fat sizzles.",
+                                                  "chineseContext":  "烹饪的方法有很多。面包师（baker）在面包店（bakery）里烘烤（bake）面包，面团在烤箱里膨胀，散发出麦香；煎（fry）一块牛排，油脂滋滋作响；烤（roast）鸡时，表皮会变得金黄酥脆；用烤面包机（toaster）烤（toast）片面包，搭配果酱很美味。想吃得清淡些，就用蒸汽（steam）把蔬菜蒸熟；喜欢香脆口感，油炸（deep-fry）的薯条总能让人满足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-024-roast",
+                                                  "canonicalWord":  "roast",
+                                                  "word":  "roast",
+                                                  "phonetic":  "rəʊst",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 烤；n. 烤肉",
+                                                  "meanings":  [
+                                                                   "烤",
+                                                                   "n. 烤肉"
+                                                               ],
+                                                  "englishContext":  "When roasting a chicken, the skin becomes golden and crispy.",
+                                                  "chineseContext":  "烹饪的方法有很多。面包师（baker）在面包店（bakery）里烘烤（bake）面包，面团在烤箱里膨胀，散发出麦香；煎（fry）一块牛排，油脂滋滋作响；烤（roast）鸡时，表皮会变得金黄酥脆；用烤面包机（toaster）烤（toast）片面包，搭配果酱很美味。想吃得清淡些，就用蒸汽（steam）把蔬菜蒸熟；喜欢香脆口感，油炸（deep-fry）的薯条总能让人满足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-025-toast",
+                                                  "canonicalWord":  "toast",
+                                                  "word":  "toast",
+                                                  "phonetic":  "təʊst",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 为……干杯；烤；n. 烤面包片",
+                                                  "meanings":  [
+                                                                   "为……干杯",
+                                                                   "烤",
+                                                                   "n. 烤面包片"
+                                                               ],
+                                                  "englishContext":  "Toast a slice of bread in a toaster, and it’s delicious with jam.",
+                                                  "chineseContext":  "烹饪的方法有很多。面包师（baker）在面包店（bakery）里烘烤（bake）面包，面团在烤箱里膨胀，散发出麦香；煎（fry）一块牛排，油脂滋滋作响；烤（roast）鸡时，表皮会变得金黄酥脆；用烤面包机（toaster）烤（toast）片面包，搭配果酱很美味。想吃得清淡些，就用蒸汽（steam）把蔬菜蒸熟；喜欢香脆口感，油炸（deep-fry）的薯条总能让人满足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-026-toaster",
+                                                  "canonicalWord":  "toaster",
+                                                  "word":  "toaster",
+                                                  "phonetic":  "ˈtəʊstə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 烤面包片机",
+                                                  "meanings":  [
+                                                                   "烤面包片机"
+                                                               ],
+                                                  "englishContext":  "Toast a slice of bread in a toaster, and it’s delicious with jam.",
+                                                  "chineseContext":  "烹饪的方法有很多。面包师（baker）在面包店（bakery）里烘烤（bake）面包，面团在烤箱里膨胀，散发出麦香；煎（fry）一块牛排，油脂滋滋作响；烤（roast）鸡时，表皮会变得金黄酥脆；用烤面包机（toaster）烤（toast）片面包，搭配果酱很美味。想吃得清淡些，就用蒸汽（steam）把蔬菜蒸熟；喜欢香脆口感，油炸（deep-fry）的薯条总能让人满足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-027-suck",
+                                                  "canonicalWord":  "suck",
+                                                  "word":  "suck",
+                                                  "phonetic":  "sʌk",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 吮吸",
+                                                  "meanings":  [
+                                                                   "吮吸"
+                                                               ],
+                                                  "englishContext":  "While eating, we chew the food to let the flavor spread in our mouths, occasionally suck the soup, or lick the sauce off the corner of our mouths, and finally swallow slowly.",
+                                                  "chineseContext":  "饥饿（hunger）时，人会格外渴望食物。饿（hungry）到胃鸣时，哪怕简单的饭菜也格外香；渴（thirsty）了，一口汤就能让人舒爽。进食时，我们会咀嚼（chew）食物，让滋味在口中散开，偶尔吮吸（suck）汤汁，或舔（lick）掉嘴角的酱汁，最后慢慢吞咽（swallow）。食物进入肠胃，开始消化（digest），良好的消化能力（digestion）能让我们更好地吸收营养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-028-swallow",
+                                                  "canonicalWord":  "swallow",
+                                                  "word":  "swallow",
+                                                  "phonetic":  "ˈswɒləʊ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 咽下，吞下",
+                                                  "meanings":  [
+                                                                   "咽下，吞下"
+                                                               ],
+                                                  "englishContext":  "Bitter coffee is hard to swallow at first, but has a lingering sweetness when tasted carefully.",
+                                                  "chineseContext":  "饥饿（hunger）时，人会格外渴望食物。饿（hungry）到胃鸣时，哪怕简单的饭菜也格外香；渴（thirsty）了，一口汤就能让人舒爽。进食时，我们会咀嚼（chew）食物，让滋味在口中散开，偶尔吮吸（suck）汤汁，或舔（lick）掉嘴角的酱汁，最后慢慢吞咽（swallow）。食物进入肠胃，开始消化（digest），良好的消化能力（digestion）能让我们更好地吸收营养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-029-lick",
+                                                  "canonicalWord":  "lick",
+                                                  "word":  "lick",
+                                                  "phonetic":  "lɪk",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 舔",
+                                                  "meanings":  [
+                                                                   "舔"
+                                                               ],
+                                                  "englishContext":  "While eating, we chew the food to let the flavor spread in our mouths, occasionally suck the soup, or lick the sauce off the corner of our mouths, and finally swallow slowly.",
+                                                  "chineseContext":  "饥饿（hunger）时，人会格外渴望食物。饿（hungry）到胃鸣时，哪怕简单的饭菜也格外香；渴（thirsty）了，一口汤就能让人舒爽。进食时，我们会咀嚼（chew）食物，让滋味在口中散开，偶尔吮吸（suck）汤汁，或舔（lick）掉嘴角的酱汁，最后慢慢吞咽（swallow）。食物进入肠胃，开始消化（digest），良好的消化能力（digestion）能让我们更好地吸收营养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-030-chew",
+                                                  "canonicalWord":  "chew",
+                                                  "word":  "chew",
+                                                  "phonetic":  "tʃuː",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 咀嚼",
+                                                  "meanings":  [
+                                                                   "咀嚼"
+                                                               ],
+                                                  "englishContext":  "While eating, we chew the food to let the flavor spread in our mouths, occasionally suck the soup, or lick the sauce off the corner of our mouths, and finally swallow slowly.",
+                                                  "chineseContext":  "饥饿（hunger）时，人会格外渴望食物。饿（hungry）到胃鸣时，哪怕简单的饭菜也格外香；渴（thirsty）了，一口汤就能让人舒爽。进食时，我们会咀嚼（chew）食物，让滋味在口中散开，偶尔吮吸（suck）汤汁，或舔（lick）掉嘴角的酱汁，最后慢慢吞咽（swallow）。食物进入肠胃，开始消化（digest），良好的消化能力（digestion）能让我们更好地吸收营养。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-031-squeeze",
+                                                  "canonicalWord":  "squeeze",
+                                                  "word":  "squeeze",
+                                                  "phonetic":  "skwiː z",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 挤压",
+                                                  "meanings":  [
+                                                                   "挤压"
+                                                               ],
+                                                  "englishContext":  "Sauces are also indispensable: soy sauce enhances freshness, ketchup has a touch of sweet and sour, and squeezed lemon juice can cut through greasiness.",
+                                                  "chineseContext":  "调味是让食物焕发生机的关键。香料（spice）是神奇的存在，一点点就能改变风味（flavour）。酱汁（sauce）更是不可或缺：酱油（soy sauce）提鲜，番茄酱（ketchup）带点酸甜，用挤压（squeeze）出的柠檬汁能中和油腻。搅拌（stir）均匀后，食材便裹满了层次丰富的味道。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-032-stir",
+                                                  "canonicalWord":  "stir",
+                                                  "word":  "stir",
+                                                  "phonetic":  "stɜː (r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 搅动；（使）行动",
+                                                  "meanings":  [
+                                                                   "搅动",
+                                                                   "（使）行动"
+                                                               ],
+                                                  "englishContext":  "After stirring well, the ingredients are coated with rich and layered flavors.",
+                                                  "chineseContext":  "调味是让食物焕发生机的关键。香料（spice）是神奇的存在，一点点就能改变风味（flavour）。酱汁（sauce）更是不可或缺：酱油（soy sauce）提鲜，番茄酱（ketchup）带点酸甜，用挤压（squeeze）出的柠檬汁能中和油腻。搅拌（stir）均匀后，食材便裹满了层次丰富的味道。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-033-slice",
+                                                  "canonicalWord":  "slice",
+                                                  "word":  "slice",
+                                                  "phonetic":  "slaɪs",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 将……切成薄片；n. 切； （切下的食物）薄片",
+                                                  "meanings":  [
+                                                                   "将……切成薄片",
+                                                                   "n. 切",
+                                                                   "（切下的食物）薄片"
+                                                               ],
+                                                  "englishContext":  "When preparing ingredients, you need to be quick: slice carrots, dice potatoes, chop green vegetables; peel apples, shell peanuts, and then mash garlic cloves.",
+                                                  "chineseContext":  "厨师（cook）走进厨房，第一件事往往是打量炊具（cooker）——烤箱、煎锅、蒸笼，它们是烹饪的好帮手。准备食材时，动作得利落：把胡萝卜切片（slice），土豆切丁（dice），青菜剁碎（chop）；剥（peel）掉苹果的皮，剥（shell）开花生的壳，再把蒜瓣捣碎（mash）。这些预处理，是为了让食材更好地与滋味相遇。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-034-dice",
+                                                  "canonicalWord":  "dice",
+                                                  "word":  "dice",
+                                                  "phonetic":  "daɪs",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 将……切丁",
+                                                  "meanings":  [
+                                                                   "将……切丁"
+                                                               ],
+                                                  "englishContext":  "When preparing ingredients, you need to be quick: slice carrots, dice potatoes, chop green vegetables; peel apples, shell peanuts, and then mash garlic cloves.",
+                                                  "chineseContext":  "厨师（cook）走进厨房，第一件事往往是打量炊具（cooker）——烤箱、煎锅、蒸笼，它们是烹饪的好帮手。准备食材时，动作得利落：把胡萝卜切片（slice），土豆切丁（dice），青菜剁碎（chop）；剥（peel）掉苹果的皮，剥（shell）开花生的壳，再把蒜瓣捣碎（mash）。这些预处理，是为了让食材更好地与滋味相遇。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-035-chop",
+                                                  "canonicalWord":  "chop",
+                                                  "word":  "chop",
+                                                  "phonetic":  "tʃɒp",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 剁碎",
+                                                  "meanings":  [
+                                                                   "剁碎"
+                                                               ],
+                                                  "englishContext":  "When preparing ingredients, you need to be quick: slice carrots, dice potatoes, chop green vegetables; peel apples, shell peanuts, and then mash garlic cloves.",
+                                                  "chineseContext":  "厨师（cook）走进厨房，第一件事往往是打量炊具（cooker）——烤箱、煎锅、蒸笼，它们是烹饪的好帮手。准备食材时，动作得利落：把胡萝卜切片（slice），土豆切丁（dice），青菜剁碎（chop）；剥（peel）掉苹果的皮，剥（shell）开花生的壳，再把蒜瓣捣碎（mash）。这些预处理，是为了让食材更好地与滋味相遇。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-036-deep-fry",
+                                                  "canonicalWord":  "deep-fry",
+                                                  "word":  "deep-fry",
+                                                  "phonetic":  "ˌdiː p ˈfraɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 油炸",
+                                                  "meanings":  [
+                                                                   "油炸"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "烹饪的方法有很多。面包师（baker）在面包店（bakery）里烘烤（bake）面包，面团在烤箱里膨胀，散发出麦香；煎（fry）一块牛排，油脂滋滋作响；烤（roast）鸡时，表皮会变得金黄酥脆；用烤面包机（toaster）烤（toast）片面包，搭配果酱很美味。想吃得清淡些，就用蒸汽（steam）把蔬菜蒸熟；喜欢香脆口感，油炸（deep-fry）的薯条总能让人满足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-037-steam",
+                                                  "canonicalWord":  "steam",
+                                                  "word":  "steam",
+                                                  "phonetic":  "stiː m",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 蒸",
+                                                  "meanings":  [
+                                                                   "蒸"
+                                                               ],
+                                                  "englishContext":  "If you want something lighter, steam vegetables with steam.",
+                                                  "chineseContext":  "烹饪的方法有很多。面包师（baker）在面包店（bakery）里烘烤（bake）面包，面团在烤箱里膨胀，散发出麦香；煎（fry）一块牛排，油脂滋滋作响；烤（roast）鸡时，表皮会变得金黄酥脆；用烤面包机（toaster）烤（toast）片面包，搭配果酱很美味。想吃得清淡些，就用蒸汽（steam）把蔬菜蒸熟；喜欢香脆口感，油炸（deep-fry）的薯条总能让人满足。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-038-shell",
+                                                  "canonicalWord":  "shell",
+                                                  "word":  "shell",
+                                                  "phonetic":  "ʃel",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 剥……的壳",
+                                                  "meanings":  [
+                                                                   "剥……的壳"
+                                                               ],
+                                                  "englishContext":  "When preparing ingredients, you need to be quick: slice carrots, dice potatoes, chop green vegetables; peel apples, shell peanuts, and then mash garlic cloves.",
+                                                  "chineseContext":  "厨师（cook）走进厨房，第一件事往往是打量炊具（cooker）——烤箱、煎锅、蒸笼，它们是烹饪的好帮手。准备食材时，动作得利落：把胡萝卜切片（slice），土豆切丁（dice），青菜剁碎（chop）；剥（peel）掉苹果的皮，剥（shell）开花生的壳，再把蒜瓣捣碎（mash）。这些预处理，是为了让食材更好地与滋味相遇。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-039-peel",
+                                                  "canonicalWord":  "peel",
+                                                  "word":  "peel",
+                                                  "phonetic":  "piː l",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 剥皮",
+                                                  "meanings":  [
+                                                                   "剥皮"
+                                                               ],
+                                                  "englishContext":  "When preparing ingredients, you need to be quick: slice carrots, dice potatoes, chop green vegetables; peel apples, shell peanuts, and then mash garlic cloves.",
+                                                  "chineseContext":  "厨师（cook）走进厨房，第一件事往往是打量炊具（cooker）——烤箱、煎锅、蒸笼，它们是烹饪的好帮手。准备食材时，动作得利落：把胡萝卜切片（slice），土豆切丁（dice），青菜剁碎（chop）；剥（peel）掉苹果的皮，剥（shell）开花生的壳，再把蒜瓣捣碎（mash）。这些预处理，是为了让食材更好地与滋味相遇。"
+                                              },
+                                              {
+                                                  "id":  "source-day-32-040-mash",
+                                                  "canonicalWord":  "mash",
+                                                  "word":  "mash",
+                                                  "phonetic":  "mæʃ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 捣烂、捣碎",
+                                                  "meanings":  [
+                                                                   "捣烂、捣碎"
+                                                               ],
+                                                  "englishContext":  "When preparing ingredients, you need to be quick: slice carrots, dice potatoes, chop green vegetables; peel apples, shell peanuts, and then mash garlic cloves.",
+                                                  "chineseContext":  "厨师（cook）走进厨房，第一件事往往是打量炊具（cooker）——烤箱、煎锅、蒸笼，它们是烹饪的好帮手。准备食材时，动作得利落：把胡萝卜切片（slice），土豆切丁（dice），青菜剁碎（chop）；剥（peel）掉苹果的皮，剥（shell）开花生的壳，再把蒜瓣捣碎（mash）。这些预处理，是为了让食材更好地与滋味相遇。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-33",
+                           "originalDay":  33,
+                           "title":  "建筑与居所",
+                           "category":  "建筑",
+                           "chineseArticle":  [
+                                                  "建筑学（architecture）是一门研究建筑风格与建造规律的学问。建筑师（architect）是这门学问的践行者，他们手握图纸，思考如何让每一栋建筑既美观又实用。从一块地基的夯实到整栋楼的 erection（建筑），每一步都凝聚着对结构（structure）的考量——毕竟，structural （结构上的）稳定是建筑的生命线。",
+                                                  "建造（construct）建筑离不开合适的材料。混凝土（concrete）坚固耐用，钢铁（steel）韧性十足，二者结合能赋予建筑出色的 stability（稳定性）。选址（site）同样关键，优秀的建筑往往 situated（位于）交通便利处，或 locate（坐落于）风景优美的地带，既方便居住，又能融入环境。",
+                                                  "人们的居所（dwelling）形态万千。城市里，摩天大楼（skyscraper）刺破天际，里面的 apartment （公寓套房）和 flat（公寓）是多数人的选择，一套套房间沿着 corridor（走廊）排列，电梯（elevator ［美］/lift ［英］）和 escalator（自动扶梯）载着人们穿梭于不同 storey（楼层）。富人或许会选择 villa（乡间别墅）或 mansion（宅第），带花园的设计让生活更惬意。",
+                                                  "乡村的居所则更接地气。cottage（村舍）带着淳朴的气息，常被用作 summer cottage（避暑别墅）；cabin（小木屋）藏在山林里，木质结构透着自然的温暖；hut（小屋）简单朴素，多为临时居住所用。这些住所虽小，却都是 shelter（庇护处），为人们遮风挡雨。",
+                                                  "城市的肌理由一个个 block（街区）构成，街道像 grid（网格）般铺开。建筑不仅是居住空间，还承载着记忆——landmark（地标）就是一座城市的名片，它们或许是古老的教堂，或许是现代的展馆，成为人们心中“标志事件的里程碑”。 The texture of a city is made up of 一个个 blocks, and streets spread out like a grid. Buildings are not only living spaces but also carry memories—landmarks are the business cards of a city. They may be ancient churches or modern exhibition halls, becoming \"milestones of 标志性 events\" in people’s minds. 从 erect（建造）第一座茅屋到如今的钢筋水泥森林，人类对居所的追求从未停止。migrate （迁徙）的人们需要定居（settle），immigrate（移居）的人们需要归宿，而每一栋建筑，都是人们在大地上写下的生活诗篇。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Architecture is a discipline that studies architectural styles and construction rules. Architects are practitioners of this discipline; they hold blueprints and think about how to make each building both beautiful and practical. From the compacting of a foundation to the erection of an entire building, every step embodies considerations of structure—after all, structural stability is the lifeline of a building.",
+                                                  "Constructing a building cannot do without suitable materials. Concrete is strong and durable, and steel is highly tough; the combination of the two can endow a building with excellent stability. Site selection is also crucial. Excellent buildings are often situated in places with convenient transportation or located in scenic areas, making them both convenient for living and able to blend into the environment.",
+                                                  "People’s dwellings come in various forms. In cities, skyscrapers pierce the sky. Apartments and flats inside are the choices of most people. Sets of rooms are arranged along corridors, and elevators (US) / lifts (UK) and escalators carry people through different storeys. The wealthy may choose a villa or a mansion; the design with a garden makes life more comfortable.",
+                                                  "Dwellings in the countryside are more down-to-earth. Cottages have a simple and honest atmosphere and are often used as summer cottages. Cabins are hidden in mountains and forests, with their wooden structures exuding natural warmth. Huts are simple and plain, mostly used for temporary residence. Though small, these residences are all shelters, protecting people from wind and rain.",
+                                                  "From erecting the first thatched hut to today’s forests of reinforced concrete, humanity’s pursuit of dwellings has never stopped. Migrant people need to settle, immigrants need a home, and every building is a life poem written by people on the earth."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-33-001-architecture",
+                                                  "canonicalWord":  "architecture",
+                                                  "word":  "architecture",
+                                                  "phonetic":  "ˈɑː kɪtektʃə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 建筑风格；建筑学",
+                                                  "meanings":  [
+                                                                   "建筑风格",
+                                                                   "建筑学"
+                                                               ],
+                                                  "englishContext":  "Architecture is a discipline that studies architectural styles and construction rules.",
+                                                  "chineseContext":  "建筑学（architecture）是一门研究建筑风格与建造规律的学问。建筑师（architect）是这门学问的践行者，他们手握图纸，思考如何让每一栋建筑既美观又实用。从一块地基的夯实到整栋楼的 erection（建筑），每一步都凝聚着对结构（structure）的考量——毕竟，structural （结构上的）稳定是建筑的生命线。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-002-architect",
+                                                  "canonicalWord":  "architect",
+                                                  "word":  "architect",
+                                                  "phonetic":  "ˈɑː kɪtekt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 建筑师",
+                                                  "meanings":  [
+                                                                   "建筑师"
+                                                               ],
+                                                  "englishContext":  "Architecture is a discipline that studies architectural styles and construction rules.",
+                                                  "chineseContext":  "建筑学（architecture）是一门研究建筑风格与建造规律的学问。建筑师（architect）是这门学问的践行者，他们手握图纸，思考如何让每一栋建筑既美观又实用。从一块地基的夯实到整栋楼的 erection（建筑），每一步都凝聚着对结构（structure）的考量——毕竟，structural （结构上的）稳定是建筑的生命线。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-003-erection",
+                                                  "canonicalWord":  "erection",
+                                                  "word":  "erection",
+                                                  "phonetic":  "ɪˈrekʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 建筑，建造",
+                                                  "meanings":  [
+                                                                   "建筑，建造"
+                                                               ],
+                                                  "englishContext":  "From the compacting of a foundation to the erection of an entire building, every step embodies considerations of structure—after all, structural stability is the lifeline of a building.",
+                                                  "chineseContext":  "建筑学（architecture）是一门研究建筑风格与建造规律的学问。建筑师（architect）是这门学问的践行者，他们手握图纸，思考如何让每一栋建筑既美观又实用。从一块地基的夯实到整栋楼的 erection（建筑），每一步都凝聚着对结构（structure）的考量——毕竟，structural （结构上的）稳定是建筑的生命线。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-004-construct",
+                                                  "canonicalWord":  "construct",
+                                                  "word":  "construct",
+                                                  "phonetic":  "kənˈstrʌkt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 建造",
+                                                  "meanings":  [
+                                                                   "建造"
+                                                               ],
+                                                  "englishContext":  "Architecture is a discipline that studies architectural styles and construction rules.",
+                                                  "chineseContext":  "建造（construct）建筑离不开合适的材料。混凝土（concrete）坚固耐用，钢铁（steel）韧性十足，二者结合能赋予建筑出色的 stability（稳定性）。选址（site）同样关键，优秀的建筑往往 situated（位于）交通便利处，或 locate（坐落于）风景优美的地带，既方便居住，又能融入环境。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-005-construction",
+                                                  "canonicalWord":  "construction",
+                                                  "word":  "construction",
+                                                  "phonetic":  "kənˈstrʌkʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 建造；建筑物",
+                                                  "meanings":  [
+                                                                   "建造",
+                                                                   "建筑物"
+                                                               ],
+                                                  "englishContext":  "Architecture is a discipline that studies architectural styles and construction rules.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-33-006-structure",
+                                                  "canonicalWord":  "structure",
+                                                  "word":  "structure",
+                                                  "phonetic":  "ˈstrʌktʃə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 建筑物；结构",
+                                                  "meanings":  [
+                                                                   "建筑物",
+                                                                   "结构"
+                                                               ],
+                                                  "englishContext":  "From the compacting of a foundation to the erection of an entire building, every step embodies considerations of structure—after all, structural stability is the lifeline of a building.",
+                                                  "chineseContext":  "建筑学（architecture）是一门研究建筑风格与建造规律的学问。建筑师（architect）是这门学问的践行者，他们手握图纸，思考如何让每一栋建筑既美观又实用。从一块地基的夯实到整栋楼的 erection（建筑），每一步都凝聚着对结构（structure）的考量——毕竟，structural （结构上的）稳定是建筑的生命线。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-007-structural",
+                                                  "canonicalWord":  "structural",
+                                                  "word":  "structural",
+                                                  "phonetic":  "ˈstrʌktʃərəl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 结构上的",
+                                                  "meanings":  [
+                                                                   "结构上的"
+                                                               ],
+                                                  "englishContext":  "From the compacting of a foundation to the erection of an entire building, every step embodies considerations of structure—after all, structural stability is the lifeline of a building.",
+                                                  "chineseContext":  "建筑学（architecture）是一门研究建筑风格与建造规律的学问。建筑师（architect）是这门学问的践行者，他们手握图纸，思考如何让每一栋建筑既美观又实用。从一块地基的夯实到整栋楼的 erection（建筑），每一步都凝聚着对结构（structure）的考量——毕竟，structural （结构上的）稳定是建筑的生命线。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-008-concrete",
+                                                  "canonicalWord":  "concrete",
+                                                  "word":  "concrete",
+                                                  "phonetic":  "ˈkɒŋkriː t",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 混凝土； adj. 具体的；混凝土制的",
+                                                  "meanings":  [
+                                                                   "混凝土",
+                                                                   "adj. 具体的",
+                                                                   "混凝土制的"
+                                                               ],
+                                                  "englishContext":  "Concrete is strong and durable, and steel is highly tough; the combination of the two can endow a building with excellent stability.",
+                                                  "chineseContext":  "建造（construct）建筑离不开合适的材料。混凝土（concrete）坚固耐用，钢铁（steel）韧性十足，二者结合能赋予建筑出色的 stability（稳定性）。选址（site）同样关键，优秀的建筑往往 situated（位于）交通便利处，或 locate（坐落于）风景优美的地带，既方便居住，又能融入环境。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-009-steel",
+                                                  "canonicalWord":  "steel",
+                                                  "word":  "steel",
+                                                  "phonetic":  "stiː l",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 钢铁",
+                                                  "meanings":  [
+                                                                   "钢铁"
+                                                               ],
+                                                  "englishContext":  "Concrete is strong and durable, and steel is highly tough; the combination of the two can endow a building with excellent stability.",
+                                                  "chineseContext":  "建造（construct）建筑离不开合适的材料。混凝土（concrete）坚固耐用，钢铁（steel）韧性十足，二者结合能赋予建筑出色的 stability（稳定性）。选址（site）同样关键，优秀的建筑往往 situated（位于）交通便利处，或 locate（坐落于）风景优美的地带，既方便居住，又能融入环境。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-010-stability",
+                                                  "canonicalWord":  "stability",
+                                                  "word":  "stability",
+                                                  "phonetic":  "stəˈbɪləti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 稳定（性）",
+                                                  "meanings":  [
+                                                                   "稳定（性）"
+                                                               ],
+                                                  "englishContext":  "From the compacting of a foundation to the erection of an entire building, every step embodies considerations of structure—after all, structural stability is the lifeline of a building.",
+                                                  "chineseContext":  "建造（construct）建筑离不开合适的材料。混凝土（concrete）坚固耐用，钢铁（steel）韧性十足，二者结合能赋予建筑出色的 stability（稳定性）。选址（site）同样关键，优秀的建筑往往 situated（位于）交通便利处，或 locate（坐落于）风景优美的地带，既方便居住，又能融入环境。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-011-site",
+                                                  "canonicalWord":  "site",
+                                                  "word":  "site",
+                                                  "phonetic":  "saɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 地点",
+                                                  "meanings":  [
+                                                                   "地点"
+                                                               ],
+                                                  "englishContext":  "Site selection is also crucial.",
+                                                  "chineseContext":  "建造（construct）建筑离不开合适的材料。混凝土（concrete）坚固耐用，钢铁（steel）韧性十足，二者结合能赋予建筑出色的 stability（稳定性）。选址（site）同样关键，优秀的建筑往往 situated（位于）交通便利处，或 locate（坐落于）风景优美的地带，既方便居住，又能融入环境。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-012-landmark",
+                                                  "canonicalWord":  "landmark",
+                                                  "word":  "landmark",
+                                                  "phonetic":  "ˈlændmɑː k",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 地标；里程碑",
+                                                  "meanings":  [
+                                                                   "地标",
+                                                                   "里程碑"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "城市的肌理由一个个 block（街区）构成，街道像 grid（网格）般铺开。建筑不仅是居住空间，还承载着记忆——landmark（地标）就是一座城市的名片，它们或许是古老的教堂，或许是现代的展馆，成为人们心中“标志事件的里程碑”。 The texture of a city is made up of 一个个 blocks, and streets spread out like a grid. Buildings are not only living spaces but also carry memories—landmarks are the business cards of a city. They may be ancient churches or modern exhibition halls, becoming \"milestones of 标志性 events\" in people’s minds. 从 erect（建造）第一座茅屋到如今的钢筋水泥森林，人类对居所的追求从未停止。migrate （迁徙）的人们需要定居（settle），immigrate（移居）的人们需要归宿，而每一栋建筑，都是人们在大地上写下的生活诗篇。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-013-situated",
+                                                  "canonicalWord":  "situated",
+                                                  "word":  "situated",
+                                                  "phonetic":  "ˈsɪtʃueɪtɪd",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 位于……的",
+                                                  "meanings":  [
+                                                                   "位于……的"
+                                                               ],
+                                                  "englishContext":  "Excellent buildings are often situated in places with convenient transportation or located in scenic areas, making them both convenient for living and able to blend into the environment.",
+                                                  "chineseContext":  "建造（construct）建筑离不开合适的材料。混凝土（concrete）坚固耐用，钢铁（steel）韧性十足，二者结合能赋予建筑出色的 stability（稳定性）。选址（site）同样关键，优秀的建筑往往 situated（位于）交通便利处，或 locate（坐落于）风景优美的地带，既方便居住，又能融入环境。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-014-locate",
+                                                  "canonicalWord":  "locate",
+                                                  "word":  "locate",
+                                                  "phonetic":  "ləʊˈkeɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 放置；建立；找到 （be located in 位于）",
+                                                  "meanings":  [
+                                                                   "放置",
+                                                                   "建立",
+                                                                   "找到 （be located in 位于）"
+                                                               ],
+                                                  "englishContext":  "Excellent buildings are often situated in places with convenient transportation or located in scenic areas, making them both convenient for living and able to blend into the environment.",
+                                                  "chineseContext":  "建造（construct）建筑离不开合适的材料。混凝土（concrete）坚固耐用，钢铁（steel）韧性十足，二者结合能赋予建筑出色的 stability（稳定性）。选址（site）同样关键，优秀的建筑往往 situated（位于）交通便利处，或 locate（坐落于）风景优美的地带，既方便居住，又能融入环境。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-015-residence",
+                                                  "canonicalWord":  "residence",
+                                                  "word":  "residence",
+                                                  "phonetic":  "ˈrezɪdəns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 居住；住所",
+                                                  "meanings":  [
+                                                                   "居住",
+                                                                   "住所"
+                                                               ],
+                                                  "englishContext":  "Huts are simple and plain, mostly used for temporary residence.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-33-016-residential",
+                                                  "canonicalWord":  "residential",
+                                                  "word":  "residential",
+                                                  "phonetic":  "ˌrezɪˈdenʃl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 住宅的；适合居住的",
+                                                  "meanings":  [
+                                                                   "住宅的",
+                                                                   "适合居住的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-33-017-dwelling",
+                                                  "canonicalWord":  "dwelling",
+                                                  "word":  "dwelling",
+                                                  "phonetic":  "ˈdwelɪŋ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 住所",
+                                                  "meanings":  [
+                                                                   "住所"
+                                                               ],
+                                                  "englishContext":  "People’s dwellings come in various forms.",
+                                                  "chineseContext":  "人们的居所（dwelling）形态万千。城市里，摩天大楼（skyscraper）刺破天际，里面的 apartment （公寓套房）和 flat（公寓）是多数人的选择，一套套房间沿着 corridor（走廊）排列，电梯（elevator ［美］/lift ［英］）和 escalator（自动扶梯）载着人们穿梭于不同 storey（楼层）。富人或许会选择 villa（乡间别墅）或 mansion（宅第），带花园的设计让生活更惬意。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-018-skyscraper",
+                                                  "canonicalWord":  "skyscraper",
+                                                  "word":  "skyscraper",
+                                                  "phonetic":  "ˈ skaɪskreɪpə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 摩天大楼",
+                                                  "meanings":  [
+                                                                   "摩天大楼"
+                                                               ],
+                                                  "englishContext":  "In cities, skyscrapers pierce the sky.",
+                                                  "chineseContext":  "人们的居所（dwelling）形态万千。城市里，摩天大楼（skyscraper）刺破天际，里面的 apartment （公寓套房）和 flat（公寓）是多数人的选择，一套套房间沿着 corridor（走廊）排列，电梯（elevator ［美］/lift ［英］）和 escalator（自动扶梯）载着人们穿梭于不同 storey（楼层）。富人或许会选择 villa（乡间别墅）或 mansion（宅第），带花园的设计让生活更惬意。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-019-villa",
+                                                  "canonicalWord":  "villa",
+                                                  "word":  "villa",
+                                                  "phonetic":  "ˈvɪlə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 乡间别墅",
+                                                  "meanings":  [
+                                                                   "乡间别墅"
+                                                               ],
+                                                  "englishContext":  "The wealthy may choose a villa or a mansion; the design with a garden makes life more comfortable.",
+                                                  "chineseContext":  "人们的居所（dwelling）形态万千。城市里，摩天大楼（skyscraper）刺破天际，里面的 apartment （公寓套房）和 flat（公寓）是多数人的选择，一套套房间沿着 corridor（走廊）排列，电梯（elevator ［美］/lift ［英］）和 escalator（自动扶梯）载着人们穿梭于不同 storey（楼层）。富人或许会选择 villa（乡间别墅）或 mansion（宅第），带花园的设计让生活更惬意。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-020-mansion",
+                                                  "canonicalWord":  "mansion",
+                                                  "word":  "mansion",
+                                                  "phonetic":  "ˈmænʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 宅第，公馆",
+                                                  "meanings":  [
+                                                                   "宅第，公馆"
+                                                               ],
+                                                  "englishContext":  "The wealthy may choose a villa or a mansion; the design with a garden makes life more comfortable.",
+                                                  "chineseContext":  "人们的居所（dwelling）形态万千。城市里，摩天大楼（skyscraper）刺破天际，里面的 apartment （公寓套房）和 flat（公寓）是多数人的选择，一套套房间沿着 corridor（走廊）排列，电梯（elevator ［美］/lift ［英］）和 escalator（自动扶梯）载着人们穿梭于不同 storey（楼层）。富人或许会选择 villa（乡间别墅）或 mansion（宅第），带花园的设计让生活更惬意。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-021-apartment",
+                                                  "canonicalWord":  "apartment",
+                                                  "word":  "apartment",
+                                                  "phonetic":  "əˈpɑː tmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 公寓套房",
+                                                  "meanings":  [
+                                                                   "公寓套房"
+                                                               ],
+                                                  "englishContext":  "Apartments and flats inside are the choices of most people.",
+                                                  "chineseContext":  "人们的居所（dwelling）形态万千。城市里，摩天大楼（skyscraper）刺破天际，里面的 apartment （公寓套房）和 flat（公寓）是多数人的选择，一套套房间沿着 corridor（走廊）排列，电梯（elevator ［美］/lift ［英］）和 escalator（自动扶梯）载着人们穿梭于不同 storey（楼层）。富人或许会选择 villa（乡间别墅）或 mansion（宅第），带花园的设计让生活更惬意。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-022-flat",
+                                                  "canonicalWord":  "flat",
+                                                  "word":  "flat",
+                                                  "phonetic":  "flæt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 公寓",
+                                                  "meanings":  [
+                                                                   "公寓"
+                                                               ],
+                                                  "englishContext":  "Apartments and flats inside are the choices of most people.",
+                                                  "chineseContext":  "人们的居所（dwelling）形态万千。城市里，摩天大楼（skyscraper）刺破天际，里面的 apartment （公寓套房）和 flat（公寓）是多数人的选择，一套套房间沿着 corridor（走廊）排列，电梯（elevator ［美］/lift ［英］）和 escalator（自动扶梯）载着人们穿梭于不同 storey（楼层）。富人或许会选择 villa（乡间别墅）或 mansion（宅第），带花园的设计让生活更惬意。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-023-cottage",
+                                                  "canonicalWord":  "cottage",
+                                                  "word":  "cottage",
+                                                  "phonetic":  "ˈkɒtɪdʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 村舍，小屋",
+                                                  "meanings":  [
+                                                                   "村舍，小屋"
+                                                               ],
+                                                  "englishContext":  "Cottages have a simple and honest atmosphere and are often used as summer cottages.",
+                                                  "chineseContext":  "乡村的居所则更接地气。cottage（村舍）带着淳朴的气息，常被用作 summer cottage（避暑别墅）；cabin（小木屋）藏在山林里，木质结构透着自然的温暖；hut（小屋）简单朴素，多为临时居住所用。这些住所虽小，却都是 shelter（庇护处），为人们遮风挡雨。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-024-cabin",
+                                                  "canonicalWord":  "cabin",
+                                                  "word":  "cabin",
+                                                  "phonetic":  "ˈkæbɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小木屋；（船上的）小舱",
+                                                  "meanings":  [
+                                                                   "小木屋",
+                                                                   "（船上的）小舱"
+                                                               ],
+                                                  "englishContext":  "Cabins are hidden in mountains and forests, with their wooden structures exuding natural warmth.",
+                                                  "chineseContext":  "乡村的居所则更接地气。cottage（村舍）带着淳朴的气息，常被用作 summer cottage（避暑别墅）；cabin（小木屋）藏在山林里，木质结构透着自然的温暖；hut（小屋）简单朴素，多为临时居住所用。这些住所虽小，却都是 shelter（庇护处），为人们遮风挡雨。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-025-hut",
+                                                  "canonicalWord":  "hut",
+                                                  "word":  "hut",
+                                                  "phonetic":  "hʌt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小屋，棚屋",
+                                                  "meanings":  [
+                                                                   "小屋，棚屋"
+                                                               ],
+                                                  "englishContext":  "From erecting the first thatched hut to today’s forests of reinforced concrete, humanity’s pursuit of dwellings has never stopped.",
+                                                  "chineseContext":  "乡村的居所则更接地气。cottage（村舍）带着淳朴的气息，常被用作 summer cottage（避暑别墅）；cabin（小木屋）藏在山林里，木质结构透着自然的温暖；hut（小屋）简单朴素，多为临时居住所用。这些住所虽小，却都是 shelter（庇护处），为人们遮风挡雨。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-026-shelter",
+                                                  "canonicalWord":  "shelter",
+                                                  "word":  "shelter",
+                                                  "phonetic":  "ˈʃeltə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 庇护处；v. 庇护",
+                                                  "meanings":  [
+                                                                   "庇护处",
+                                                                   "v. 庇护"
+                                                               ],
+                                                  "englishContext":  "Though small, these residences are all shelters, protecting people from wind and rain.",
+                                                  "chineseContext":  "乡村的居所则更接地气。cottage（村舍）带着淳朴的气息，常被用作 summer cottage（避暑别墅）；cabin（小木屋）藏在山林里，木质结构透着自然的温暖；hut（小屋）简单朴素，多为临时居住所用。这些住所虽小，却都是 shelter（庇护处），为人们遮风挡雨。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-027-block",
+                                                  "canonicalWord":  "block",
+                                                  "word":  "block",
+                                                  "phonetic":  "blɒk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 街区；障碍；一块",
+                                                  "meanings":  [
+                                                                   "街区",
+                                                                   "障碍",
+                                                                   "一块"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "城市的肌理由一个个 block（街区）构成，街道像 grid（网格）般铺开。建筑不仅是居住空间，还承载着记忆——landmark（地标）就是一座城市的名片，它们或许是古老的教堂，或许是现代的展馆，成为人们心中“标志事件的里程碑”。 The texture of a city is made up of 一个个 blocks, and streets spread out like a grid. Buildings are not only living spaces but also carry memories—landmarks are the business cards of a city. They may be ancient churches or modern exhibition halls, becoming \"milestones of 标志性 events\" in people’s minds. 从 erect（建造）第一座茅屋到如今的钢筋水泥森林，人类对居所的追求从未停止。migrate （迁徙）的人们需要定居（settle），immigrate（移居）的人们需要归宿，而每一栋建筑，都是人们在大地上写下的生活诗篇。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-028-grid",
+                                                  "canonicalWord":  "grid",
+                                                  "word":  "grid",
+                                                  "phonetic":  "ɡrɪd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 栅栏；网格；输电网",
+                                                  "meanings":  [
+                                                                   "栅栏",
+                                                                   "网格",
+                                                                   "输电网"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "城市的肌理由一个个 block（街区）构成，街道像 grid（网格）般铺开。建筑不仅是居住空间，还承载着记忆——landmark（地标）就是一座城市的名片，它们或许是古老的教堂，或许是现代的展馆，成为人们心中“标志事件的里程碑”。 The texture of a city is made up of 一个个 blocks, and streets spread out like a grid. Buildings are not only living spaces but also carry memories—landmarks are the business cards of a city. They may be ancient churches or modern exhibition halls, becoming \"milestones of 标志性 events\" in people’s minds. 从 erect（建造）第一座茅屋到如今的钢筋水泥森林，人类对居所的追求从未停止。migrate （迁徙）的人们需要定居（settle），immigrate（移居）的人们需要归宿，而每一栋建筑，都是人们在大地上写下的生活诗篇。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-029-corridor",
+                                                  "canonicalWord":  "corridor",
+                                                  "word":  "corridor",
+                                                  "phonetic":  "ˈkɒrɪdɔː (r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 走廊，通道",
+                                                  "meanings":  [
+                                                                   "走廊，通道"
+                                                               ],
+                                                  "englishContext":  "Sets of rooms are arranged along corridors, and elevators (US) / lifts (UK) and escalators carry people through different storeys.",
+                                                  "chineseContext":  "人们的居所（dwelling）形态万千。城市里，摩天大楼（skyscraper）刺破天际，里面的 apartment （公寓套房）和 flat（公寓）是多数人的选择，一套套房间沿着 corridor（走廊）排列，电梯（elevator ［美］/lift ［英］）和 escalator（自动扶梯）载着人们穿梭于不同 storey（楼层）。富人或许会选择 villa（乡间别墅）或 mansion（宅第），带花园的设计让生活更惬意。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-030-stair",
+                                                  "canonicalWord":  "stair",
+                                                  "word":  "stair",
+                                                  "phonetic":  "steə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 楼梯",
+                                                  "meanings":  [
+                                                                   "楼梯"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-33-031-elevator",
+                                                  "canonicalWord":  "elevator",
+                                                  "word":  "elevator",
+                                                  "phonetic":  "ˈelɪveɪtə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. ［美］电梯",
+                                                  "meanings":  [
+                                                                   "［美］电梯"
+                                                               ],
+                                                  "englishContext":  "Sets of rooms are arranged along corridors, and elevators (US) / lifts (UK) and escalators carry people through different storeys.",
+                                                  "chineseContext":  "人们的居所（dwelling）形态万千。城市里，摩天大楼（skyscraper）刺破天际，里面的 apartment （公寓套房）和 flat（公寓）是多数人的选择，一套套房间沿着 corridor（走廊）排列，电梯（elevator ［美］/lift ［英］）和 escalator（自动扶梯）载着人们穿梭于不同 storey（楼层）。富人或许会选择 villa（乡间别墅）或 mansion（宅第），带花园的设计让生活更惬意。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-032-lift",
+                                                  "canonicalWord":  "lift",
+                                                  "word":  "lift",
+                                                  "phonetic":  "lɪft",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. ［英］电梯",
+                                                  "meanings":  [
+                                                                   "［英］电梯"
+                                                               ],
+                                                  "englishContext":  "Sets of rooms are arranged along corridors, and elevators (US) / lifts (UK) and escalators carry people through different storeys.",
+                                                  "chineseContext":  "人们的居所（dwelling）形态万千。城市里，摩天大楼（skyscraper）刺破天际，里面的 apartment （公寓套房）和 flat（公寓）是多数人的选择，一套套房间沿着 corridor（走廊）排列，电梯（elevator ［美］/lift ［英］）和 escalator（自动扶梯）载着人们穿梭于不同 storey（楼层）。富人或许会选择 villa（乡间别墅）或 mansion（宅第），带花园的设计让生活更惬意。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-033-escalator",
+                                                  "canonicalWord":  "escalator",
+                                                  "word":  "escalator",
+                                                  "phonetic":  "ˈeskəleɪtə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 自动扶梯",
+                                                  "meanings":  [
+                                                                   "自动扶梯"
+                                                               ],
+                                                  "englishContext":  "Sets of rooms are arranged along corridors, and elevators (US) / lifts (UK) and escalators carry people through different storeys.",
+                                                  "chineseContext":  "人们的居所（dwelling）形态万千。城市里，摩天大楼（skyscraper）刺破天际，里面的 apartment （公寓套房）和 flat（公寓）是多数人的选择，一套套房间沿着 corridor（走廊）排列，电梯（elevator ［美］/lift ［英］）和 escalator（自动扶梯）载着人们穿梭于不同 storey（楼层）。富人或许会选择 villa（乡间别墅）或 mansion（宅第），带花园的设计让生活更惬意。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-034-storey",
+                                                  "canonicalWord":  "storey",
+                                                  "word":  "storey",
+                                                  "phonetic":  "ˈstɔː ri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 楼层",
+                                                  "meanings":  [
+                                                                   "楼层"
+                                                               ],
+                                                  "englishContext":  "Sets of rooms are arranged along corridors, and elevators (US) / lifts (UK) and escalators carry people through different storeys.",
+                                                  "chineseContext":  "人们的居所（dwelling）形态万千。城市里，摩天大楼（skyscraper）刺破天际，里面的 apartment （公寓套房）和 flat（公寓）是多数人的选择，一套套房间沿着 corridor（走廊）排列，电梯（elevator ［美］/lift ［英］）和 escalator（自动扶梯）载着人们穿梭于不同 storey（楼层）。富人或许会选择 villa（乡间别墅）或 mansion（宅第），带花园的设计让生活更惬意。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-035-migrate",
+                                                  "canonicalWord":  "migrate",
+                                                  "word":  "migrate",
+                                                  "phonetic":  "maɪˈɡreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 迁徙；移居",
+                                                  "meanings":  [
+                                                                   "迁徙",
+                                                                   "移居"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "城市的肌理由一个个 block（街区）构成，街道像 grid（网格）般铺开。建筑不仅是居住空间，还承载着记忆——landmark（地标）就是一座城市的名片，它们或许是古老的教堂，或许是现代的展馆，成为人们心中“标志事件的里程碑”。 The texture of a city is made up of 一个个 blocks, and streets spread out like a grid. Buildings are not only living spaces but also carry memories—landmarks are the business cards of a city. They may be ancient churches or modern exhibition halls, becoming \"milestones of 标志性 events\" in people’s minds. 从 erect（建造）第一座茅屋到如今的钢筋水泥森林，人类对居所的追求从未停止。migrate （迁徙）的人们需要定居（settle），immigrate（移居）的人们需要归宿，而每一栋建筑，都是人们在大地上写下的生活诗篇。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-036-settle",
+                                                  "canonicalWord":  "settle",
+                                                  "word":  "settle",
+                                                  "phonetic":  "ˈsetl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 解决；在……定居",
+                                                  "meanings":  [
+                                                                   "解决",
+                                                                   "在……定居"
+                                                               ],
+                                                  "englishContext":  "Migrant people need to settle, immigrants need a home, and every building is a life poem written by people on the earth.",
+                                                  "chineseContext":  "城市的肌理由一个个 block（街区）构成，街道像 grid（网格）般铺开。建筑不仅是居住空间，还承载着记忆——landmark（地标）就是一座城市的名片，它们或许是古老的教堂，或许是现代的展馆，成为人们心中“标志事件的里程碑”。 The texture of a city is made up of 一个个 blocks, and streets spread out like a grid. Buildings are not only living spaces but also carry memories—landmarks are the business cards of a city. They may be ancient churches or modern exhibition halls, becoming \"milestones of 标志性 events\" in people’s minds. 从 erect（建造）第一座茅屋到如今的钢筋水泥森林，人类对居所的追求从未停止。migrate （迁徙）的人们需要定居（settle），immigrate（移居）的人们需要归宿，而每一栋建筑，都是人们在大地上写下的生活诗篇。"
+                                              },
+                                              {
+                                                  "id":  "source-day-33-037-immigrate",
+                                                  "canonicalWord":  "immigrate",
+                                                  "word":  "immigrate",
+                                                  "phonetic":  "ˈɪmɪɡreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. （从外地）移居；移民",
+                                                  "meanings":  [
+                                                                   "（从外地）移居",
+                                                                   "移民"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "城市的肌理由一个个 block（街区）构成，街道像 grid（网格）般铺开。建筑不仅是居住空间，还承载着记忆——landmark（地标）就是一座城市的名片，它们或许是古老的教堂，或许是现代的展馆，成为人们心中“标志事件的里程碑”。 The texture of a city is made up of 一个个 blocks, and streets spread out like a grid. Buildings are not only living spaces but also carry memories—landmarks are the business cards of a city. They may be ancient churches or modern exhibition halls, becoming \"milestones of 标志性 events\" in people’s minds. 从 erect（建造）第一座茅屋到如今的钢筋水泥森林，人类对居所的追求从未停止。migrate （迁徙）的人们需要定居（settle），immigrate（移居）的人们需要归宿，而每一栋建筑，都是人们在大地上写下的生活诗篇。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

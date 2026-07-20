@@ -1,0 +1,1627 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  12,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-34",
+                           "originalDay":  34,
+                           "title":  "建筑与空间",
+                           "category":  "建筑",
+                           "chineseArticle":  [
+                                                  "建筑是用空间书写的语言，每一处结构、每一块砖瓦都在诉说着功能与美学的故事。pillar （柱子）是建筑的筋骨，像“社会栋梁（a pillar of society）”般撑起整个屋顶；column（柱）则更显精致，有时会被设计成书籍的栏状排版，甚至化身报刊专栏的灵感来源——columnist （专栏作家）笔下的文字，恰似这些柱子，支撑起思想的殿堂。",
+                                                  "屋顶之下，beam（横梁）默默承重，它们与 vault（拱顶）配合，造就 vaulted（有拱顶的）空间的恢弘。arch（拱门）是建筑的优雅曲线，arched（拱形的）凯旋门（triumphal arch）见证着历史的荣光。ceiling（天花板）勾勒出空间的上限，eaves（屋檐）则像裙摆般垂下，为墙面遮挡风雨；chimney（烟囱）曾是冬日温暖的信号，如今更多成为建筑的装饰符号。",
+                                                  "建筑内部藏着生活的温度。lobby（大厅）是访客的第一印象，reception（接待处）的接待员（receptionist）微笑指引方向；parlour（客厅）里，fireplace（壁炉）旁的 bench（长凳）总留着一杯热茶的位置；radiator（暖气设备）在寒冬 radiate（散发）暖意，让每个角落都舒适宜人。",
+                                                  "垂直空间里藏着巧思。balcony（阳台）悬在楼宇外侧，terrace（露天平台）则更开阔，适合俯瞰街景；stair（楼梯）蜿蜒向上，扶手旁的 tile（瓷砖）或 brick（砖）拼接出独特图案。卫浴空间里，lavatory（盥洗室）、toilet（抽水马桶）和 bath（浴缸）各司其职，basin（水盆）承接每一滴清水。",
+                                                  "城市的建筑更显多元。downtown（市中心）的 complex（综合建筑群）里，booth（售货摊）与 studio（工作室）相邻；plaza（广场）是城市的客厅，周边的 urban（城市）建筑见证着 urbanisation（城市化）的脚步。castle（城堡）的 brickwork（砖结构）诉说着古老故事，而现代建筑的 spacious（宽敞的）空间，搭配 airtight（密封的）设计，兼顾舒适与节能。",
+                                                  "从建筑的中心到 periphery（外围），从 vicinity（附近）的小屋到远方的地标，每一处空间都是生活的容器。建筑的语言，从不只关乎砖石，更关乎人与空间的温柔相拥。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Architecture is a language written with space. Every structure and every brick and tile tells stories of function and aesthetics. Pillars are the bones and muscles of a building, holding up the entire roof like \"a pillar of society\"; columns are more delicate, sometimes designed like the columned layout of books, and even become a source of inspiration for newspaper columns—words from columnists, just like these columns, support the palace of thoughts.",
+                                                  "Beneath the roof, beams silently bear weight. They work with vaults to create the grandeur of vaulted spaces. Arches are the elegant curves of architecture; arched triumphal arches witness the glory of history. Ceilings outline the upper limit of a space, while eaves hang down like a skirt, sheltering the walls from wind and rain; chimneys were once a signal of winter warmth, and now more often become decorative symbols of buildings.",
+                                                  "The interior of a building holds the warmth of life. The lobby is the first impression for visitors, and the receptionist at the reception guides the way with a smile; in the parlour, there is always a place for a cup of hot tea beside the fireplace; radiators radiate warmth in the cold winter, making every corner comfortable and pleasant.",
+                                                  "There are clever ideas hidden in vertical spaces. Balconies hang on the outside of buildings, while terraces are more open, suitable for overlooking street scenes; stairs wind upward, and tiles or bricks beside the handrails form unique patterns. In the bathroom space, the lavatory, toilet and bath each have their own roles, and the basin catches every drop of clear water.",
+                                                  "Urban buildings are more diverse. In the downtown complex, booths are adjacent to studios; the plaza is the city’s living room, and the surrounding urban buildings witness the pace of urbanisation. The brickwork of castles tells ancient stories, while the spacious spaces of modern buildings, combined with airtight designs, balance comfort and energy efficiency.",
+                                                  "From the center of a building to its periphery, from small houses in the vicinity to distant landmarks, every space is a container for life. The language of architecture is never just about bricks and stones, but more about the gentle embrace between people and space."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-34-001-pillar",
+                                                  "canonicalWord":  "pillar",
+                                                  "word":  "pillar",
+                                                  "phonetic":  "ˈpɪlər",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 柱子；中坚；栋梁（a pillar of society 社会栋梁）",
+                                                  "meanings":  [
+                                                                   "柱子",
+                                                                   "中坚",
+                                                                   "栋梁（a pillar of society 社会栋梁）"
+                                                               ],
+                                                  "englishContext":  "Pillars are the bones and muscles of a building, holding up the entire roof like \"a pillar of society\"; columns are more delicate, sometimes designed like the columned layout of books, and even become a source of inspiration for newspaper columns—words from columnists, just like these columns, support the palace of thoughts.",
+                                                  "chineseContext":  "建筑是用空间书写的语言，每一处结构、每一块砖瓦都在诉说着功能与美学的故事。pillar （柱子）是建筑的筋骨，像“社会栋梁（a pillar of society）”般撑起整个屋顶；column（柱）则更显精致，有时会被设计成书籍的栏状排版，甚至化身报刊专栏的灵感来源——columnist （专栏作家）笔下的文字，恰似这些柱子，支撑起思想的殿堂。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-002-column",
+                                                  "canonicalWord":  "column",
+                                                  "word":  "column",
+                                                  "phonetic":  "ˈkɒləm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 柱；（书/报纸等页的）栏；（报刊）专栏",
+                                                  "meanings":  [
+                                                                   "柱",
+                                                                   "（书/报纸等页的）栏",
+                                                                   "（报刊）专栏"
+                                                               ],
+                                                  "englishContext":  "Pillars are the bones and muscles of a building, holding up the entire roof like \"a pillar of society\"; columns are more delicate, sometimes designed like the columned layout of books, and even become a source of inspiration for newspaper columns—words from columnists, just like these columns, support the palace of thoughts.",
+                                                  "chineseContext":  "建筑是用空间书写的语言，每一处结构、每一块砖瓦都在诉说着功能与美学的故事。pillar （柱子）是建筑的筋骨，像“社会栋梁（a pillar of society）”般撑起整个屋顶；column（柱）则更显精致，有时会被设计成书籍的栏状排版，甚至化身报刊专栏的灵感来源——columnist （专栏作家）笔下的文字，恰似这些柱子，支撑起思想的殿堂。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-003-columnist",
+                                                  "canonicalWord":  "columnist",
+                                                  "word":  "columnist",
+                                                  "phonetic":  "ˈkɒləmnɪst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 专栏作家",
+                                                  "meanings":  [
+                                                                   "专栏作家"
+                                                               ],
+                                                  "englishContext":  "Pillars are the bones and muscles of a building, holding up the entire roof like \"a pillar of society\"; columns are more delicate, sometimes designed like the columned layout of books, and even become a source of inspiration for newspaper columns—words from columnists, just like these columns, support the palace of thoughts.",
+                                                  "chineseContext":  "建筑是用空间书写的语言，每一处结构、每一块砖瓦都在诉说着功能与美学的故事。pillar （柱子）是建筑的筋骨，像“社会栋梁（a pillar of society）”般撑起整个屋顶；column（柱）则更显精致，有时会被设计成书籍的栏状排版，甚至化身报刊专栏的灵感来源——columnist （专栏作家）笔下的文字，恰似这些柱子，支撑起思想的殿堂。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-004-beam",
+                                                  "canonicalWord":  "beam",
+                                                  "word":  "beam",
+                                                  "phonetic":  "biː m",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. （能量等的）束；柱；横梁",
+                                                  "meanings":  [
+                                                                   "（能量等的）束",
+                                                                   "柱",
+                                                                   "横梁"
+                                                               ],
+                                                  "englishContext":  "Beneath the roof, beams silently bear weight.",
+                                                  "chineseContext":  "屋顶之下，beam（横梁）默默承重，它们与 vault（拱顶）配合，造就 vaulted（有拱顶的）空间的恢弘。arch（拱门）是建筑的优雅曲线，arched（拱形的）凯旋门（triumphal arch）见证着历史的荣光。ceiling（天花板）勾勒出空间的上限，eaves（屋檐）则像裙摆般垂下，为墙面遮挡风雨；chimney（烟囱）曾是冬日温暖的信号，如今更多成为建筑的装饰符号。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-005-vault",
+                                                  "canonicalWord":  "vault",
+                                                  "word":  "vault",
+                                                  "phonetic":  "vɔː lt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 拱顶；金库；保险库",
+                                                  "meanings":  [
+                                                                   "拱顶",
+                                                                   "金库",
+                                                                   "保险库"
+                                                               ],
+                                                  "englishContext":  "They work with vaults to create the grandeur of vaulted spaces.",
+                                                  "chineseContext":  "屋顶之下，beam（横梁）默默承重，它们与 vault（拱顶）配合，造就 vaulted（有拱顶的）空间的恢弘。arch（拱门）是建筑的优雅曲线，arched（拱形的）凯旋门（triumphal arch）见证着历史的荣光。ceiling（天花板）勾勒出空间的上限，eaves（屋檐）则像裙摆般垂下，为墙面遮挡风雨；chimney（烟囱）曾是冬日温暖的信号，如今更多成为建筑的装饰符号。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-006-vaulted",
+                                                  "canonicalWord":  "vaulted",
+                                                  "word":  "vaulted",
+                                                  "phonetic":  "vɔː ltɪd",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 有拱顶的，拱形的",
+                                                  "meanings":  [
+                                                                   "有拱顶的，拱形的"
+                                                               ],
+                                                  "englishContext":  "They work with vaults to create the grandeur of vaulted spaces.",
+                                                  "chineseContext":  "屋顶之下，beam（横梁）默默承重，它们与 vault（拱顶）配合，造就 vaulted（有拱顶的）空间的恢弘。arch（拱门）是建筑的优雅曲线，arched（拱形的）凯旋门（triumphal arch）见证着历史的荣光。ceiling（天花板）勾勒出空间的上限，eaves（屋檐）则像裙摆般垂下，为墙面遮挡风雨；chimney（烟囱）曾是冬日温暖的信号，如今更多成为建筑的装饰符号。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-007-arch",
+                                                  "canonicalWord":  "arch",
+                                                  "word":  "arch",
+                                                  "phonetic":  "ɑː tʃ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 拱门；v. （使）弯成弓形",
+                                                  "meanings":  [
+                                                                   "拱门",
+                                                                   "v. （使）弯成弓形"
+                                                               ],
+                                                  "englishContext":  "Architecture is a language written with space.",
+                                                  "chineseContext":  "屋顶之下，beam（横梁）默默承重，它们与 vault（拱顶）配合，造就 vaulted（有拱顶的）空间的恢弘。arch（拱门）是建筑的优雅曲线，arched（拱形的）凯旋门（triumphal arch）见证着历史的荣光。ceiling（天花板）勾勒出空间的上限，eaves（屋檐）则像裙摆般垂下，为墙面遮挡风雨；chimney（烟囱）曾是冬日温暖的信号，如今更多成为建筑的装饰符号。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-008-arched",
+                                                  "canonicalWord":  "arched",
+                                                  "word":  "arched",
+                                                  "phonetic":  "ɑː tʃt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 拱形的；弧形的（a triumphal arch 凯旋门）",
+                                                  "meanings":  [
+                                                                   "拱形的",
+                                                                   "弧形的（a triumphal arch 凯旋门）"
+                                                               ],
+                                                  "englishContext":  "Arches are the elegant curves of architecture; arched triumphal arches witness the glory of history.",
+                                                  "chineseContext":  "屋顶之下，beam（横梁）默默承重，它们与 vault（拱顶）配合，造就 vaulted（有拱顶的）空间的恢弘。arch（拱门）是建筑的优雅曲线，arched（拱形的）凯旋门（triumphal arch）见证着历史的荣光。ceiling（天花板）勾勒出空间的上限，eaves（屋檐）则像裙摆般垂下，为墙面遮挡风雨；chimney（烟囱）曾是冬日温暖的信号，如今更多成为建筑的装饰符号。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-009-ceiling",
+                                                  "canonicalWord":  "ceiling",
+                                                  "word":  "ceiling",
+                                                  "phonetic":  "ˈsiː lɪŋ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 天花板，顶棚",
+                                                  "meanings":  [
+                                                                   "天花板，顶棚"
+                                                               ],
+                                                  "englishContext":  "Ceilings outline the upper limit of a space, while eaves hang down like a skirt, sheltering the walls from wind and rain; chimneys were once a signal of winter warmth, and now more often become decorative symbols of buildings.",
+                                                  "chineseContext":  "屋顶之下，beam（横梁）默默承重，它们与 vault（拱顶）配合，造就 vaulted（有拱顶的）空间的恢弘。arch（拱门）是建筑的优雅曲线，arched（拱形的）凯旋门（triumphal arch）见证着历史的荣光。ceiling（天花板）勾勒出空间的上限，eaves（屋檐）则像裙摆般垂下，为墙面遮挡风雨；chimney（烟囱）曾是冬日温暖的信号，如今更多成为建筑的装饰符号。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-010-eaves",
+                                                  "canonicalWord":  "eaves",
+                                                  "word":  "eaves",
+                                                  "phonetic":  "iː vz",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 屋檐",
+                                                  "meanings":  [
+                                                                   "屋檐"
+                                                               ],
+                                                  "englishContext":  "Ceilings outline the upper limit of a space, while eaves hang down like a skirt, sheltering the walls from wind and rain; chimneys were once a signal of winter warmth, and now more often become decorative symbols of buildings.",
+                                                  "chineseContext":  "屋顶之下，beam（横梁）默默承重，它们与 vault（拱顶）配合，造就 vaulted（有拱顶的）空间的恢弘。arch（拱门）是建筑的优雅曲线，arched（拱形的）凯旋门（triumphal arch）见证着历史的荣光。ceiling（天花板）勾勒出空间的上限，eaves（屋檐）则像裙摆般垂下，为墙面遮挡风雨；chimney（烟囱）曾是冬日温暖的信号，如今更多成为建筑的装饰符号。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-011-chimney",
+                                                  "canonicalWord":  "chimney",
+                                                  "word":  "chimney",
+                                                  "phonetic":  "ˈtʃɪmni",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 烟囱",
+                                                  "meanings":  [
+                                                                   "烟囱"
+                                                               ],
+                                                  "englishContext":  "Ceilings outline the upper limit of a space, while eaves hang down like a skirt, sheltering the walls from wind and rain; chimneys were once a signal of winter warmth, and now more often become decorative symbols of buildings.",
+                                                  "chineseContext":  "屋顶之下，beam（横梁）默默承重，它们与 vault（拱顶）配合，造就 vaulted（有拱顶的）空间的恢弘。arch（拱门）是建筑的优雅曲线，arched（拱形的）凯旋门（triumphal arch）见证着历史的荣光。ceiling（天花板）勾勒出空间的上限，eaves（屋檐）则像裙摆般垂下，为墙面遮挡风雨；chimney（烟囱）曾是冬日温暖的信号，如今更多成为建筑的装饰符号。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-012-reception",
+                                                  "canonicalWord":  "reception",
+                                                  "word":  "reception",
+                                                  "phonetic":  "rɪ ˈ sepʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n.接待处 （receptionist 接待员）",
+                                                  "meanings":  [
+                                                                   "接待处 （receptionist 接待员）"
+                                                               ],
+                                                  "englishContext":  "The lobby is the first impression for visitors, and the receptionist at the reception guides the way with a smile; in the parlour, there is always a place for a cup of hot tea beside the fireplace; radiators radiate warmth in the cold winter, making every corner comfortable and pleasant.",
+                                                  "chineseContext":  "建筑内部藏着生活的温度。lobby（大厅）是访客的第一印象，reception（接待处）的接待员（receptionist）微笑指引方向；parlour（客厅）里，fireplace（壁炉）旁的 bench（长凳）总留着一杯热茶的位置；radiator（暖气设备）在寒冬 radiate（散发）暖意，让每个角落都舒适宜人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-013-lobby",
+                                                  "canonicalWord":  "lobby",
+                                                  "word":  "lobby",
+                                                  "phonetic":  "ˈlɒbi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大厅；前厅",
+                                                  "meanings":  [
+                                                                   "大厅",
+                                                                   "前厅"
+                                                               ],
+                                                  "englishContext":  "The lobby is the first impression for visitors, and the receptionist at the reception guides the way with a smile; in the parlour, there is always a place for a cup of hot tea beside the fireplace; radiators radiate warmth in the cold winter, making every corner comfortable and pleasant.",
+                                                  "chineseContext":  "建筑内部藏着生活的温度。lobby（大厅）是访客的第一印象，reception（接待处）的接待员（receptionist）微笑指引方向；parlour（客厅）里，fireplace（壁炉）旁的 bench（长凳）总留着一杯热茶的位置；radiator（暖气设备）在寒冬 radiate（散发）暖意，让每个角落都舒适宜人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-014-parlour",
+                                                  "canonicalWord":  "parlour",
+                                                  "word":  "parlour",
+                                                  "phonetic":  "ˈpɑː lə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 客厅",
+                                                  "meanings":  [
+                                                                   "客厅"
+                                                               ],
+                                                  "englishContext":  "The lobby is the first impression for visitors, and the receptionist at the reception guides the way with a smile; in the parlour, there is always a place for a cup of hot tea beside the fireplace; radiators radiate warmth in the cold winter, making every corner comfortable and pleasant.",
+                                                  "chineseContext":  "建筑内部藏着生活的温度。lobby（大厅）是访客的第一印象，reception（接待处）的接待员（receptionist）微笑指引方向；parlour（客厅）里，fireplace（壁炉）旁的 bench（长凳）总留着一杯热茶的位置；radiator（暖气设备）在寒冬 radiate（散发）暖意，让每个角落都舒适宜人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-015-fireplace",
+                                                  "canonicalWord":  "fireplace",
+                                                  "word":  "fireplace",
+                                                  "phonetic":  "ˈfaɪəpleɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 壁炉",
+                                                  "meanings":  [
+                                                                   "壁炉"
+                                                               ],
+                                                  "englishContext":  "The lobby is the first impression for visitors, and the receptionist at the reception guides the way with a smile; in the parlour, there is always a place for a cup of hot tea beside the fireplace; radiators radiate warmth in the cold winter, making every corner comfortable and pleasant.",
+                                                  "chineseContext":  "建筑内部藏着生活的温度。lobby（大厅）是访客的第一印象，reception（接待处）的接待员（receptionist）微笑指引方向；parlour（客厅）里，fireplace（壁炉）旁的 bench（长凳）总留着一杯热茶的位置；radiator（暖气设备）在寒冬 radiate（散发）暖意，让每个角落都舒适宜人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-016-bench",
+                                                  "canonicalWord":  "bench",
+                                                  "word":  "bench",
+                                                  "phonetic":  "bentʃ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 长凳；法官职位",
+                                                  "meanings":  [
+                                                                   "长凳",
+                                                                   "法官职位"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "建筑内部藏着生活的温度。lobby（大厅）是访客的第一印象，reception（接待处）的接待员（receptionist）微笑指引方向；parlour（客厅）里，fireplace（壁炉）旁的 bench（长凳）总留着一杯热茶的位置；radiator（暖气设备）在寒冬 radiate（散发）暖意，让每个角落都舒适宜人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-017-radiator",
+                                                  "canonicalWord":  "radiator",
+                                                  "word":  "radiator",
+                                                  "phonetic":  "ˈreɪdieɪtər",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 暖气设备",
+                                                  "meanings":  [
+                                                                   "暖气设备"
+                                                               ],
+                                                  "englishContext":  "The lobby is the first impression for visitors, and the receptionist at the reception guides the way with a smile; in the parlour, there is always a place for a cup of hot tea beside the fireplace; radiators radiate warmth in the cold winter, making every corner comfortable and pleasant.",
+                                                  "chineseContext":  "建筑内部藏着生活的温度。lobby（大厅）是访客的第一印象，reception（接待处）的接待员（receptionist）微笑指引方向；parlour（客厅）里，fireplace（壁炉）旁的 bench（长凳）总留着一杯热茶的位置；radiator（暖气设备）在寒冬 radiate（散发）暖意，让每个角落都舒适宜人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-018-radiate",
+                                                  "canonicalWord":  "radiate",
+                                                  "word":  "radiate",
+                                                  "phonetic":  "ˈreɪdieɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 散发（热）；发射 （光）",
+                                                  "meanings":  [
+                                                                   "散发（热）",
+                                                                   "发射 （光）"
+                                                               ],
+                                                  "englishContext":  "The lobby is the first impression for visitors, and the receptionist at the reception guides the way with a smile; in the parlour, there is always a place for a cup of hot tea beside the fireplace; radiators radiate warmth in the cold winter, making every corner comfortable and pleasant.",
+                                                  "chineseContext":  "建筑内部藏着生活的温度。lobby（大厅）是访客的第一印象，reception（接待处）的接待员（receptionist）微笑指引方向；parlour（客厅）里，fireplace（壁炉）旁的 bench（长凳）总留着一杯热茶的位置；radiator（暖气设备）在寒冬 radiate（散发）暖意，让每个角落都舒适宜人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-019-balcony",
+                                                  "canonicalWord":  "balcony",
+                                                  "word":  "balcony",
+                                                  "phonetic":  "ˈbælkəni",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 阳台；（剧院的）楼座",
+                                                  "meanings":  [
+                                                                   "阳台",
+                                                                   "（剧院的）楼座"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "垂直空间里藏着巧思。balcony（阳台）悬在楼宇外侧，terrace（露天平台）则更开阔，适合俯瞰街景；stair（楼梯）蜿蜒向上，扶手旁的 tile（瓷砖）或 brick（砖）拼接出独特图案。卫浴空间里，lavatory（盥洗室）、toilet（抽水马桶）和 bath（浴缸）各司其职，basin（水盆）承接每一滴清水。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-020-terrace",
+                                                  "canonicalWord":  "terrace",
+                                                  "word":  "terrace",
+                                                  "phonetic":  "ˈterəs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大阳台；露天平台",
+                                                  "meanings":  [
+                                                                   "大阳台",
+                                                                   "露天平台"
+                                                               ],
+                                                  "englishContext":  "Balconies hang on the outside of buildings, while terraces are more open, suitable for overlooking street scenes; stairs wind upward, and tiles or bricks beside the handrails form unique patterns.",
+                                                  "chineseContext":  "垂直空间里藏着巧思。balcony（阳台）悬在楼宇外侧，terrace（露天平台）则更开阔，适合俯瞰街景；stair（楼梯）蜿蜒向上，扶手旁的 tile（瓷砖）或 brick（砖）拼接出独特图案。卫浴空间里，lavatory（盥洗室）、toilet（抽水马桶）和 bath（浴缸）各司其职，basin（水盆）承接每一滴清水。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-021-lavatory",
+                                                  "canonicalWord":  "lavatory",
+                                                  "word":  "lavatory",
+                                                  "phonetic":  "ˈlævətri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 盥洗室；厕所",
+                                                  "meanings":  [
+                                                                   "盥洗室",
+                                                                   "厕所"
+                                                               ],
+                                                  "englishContext":  "In the bathroom space, the lavatory, toilet and bath each have their own roles, and the basin catches every drop of clear water.",
+                                                  "chineseContext":  "垂直空间里藏着巧思。balcony（阳台）悬在楼宇外侧，terrace（露天平台）则更开阔，适合俯瞰街景；stair（楼梯）蜿蜒向上，扶手旁的 tile（瓷砖）或 brick（砖）拼接出独特图案。卫浴空间里，lavatory（盥洗室）、toilet（抽水马桶）和 bath（浴缸）各司其职，basin（水盆）承接每一滴清水。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-022-toilet",
+                                                  "canonicalWord":  "toilet",
+                                                  "word":  "toilet",
+                                                  "phonetic":  "ˈtɔɪlət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 抽水马桶；［英］厕所",
+                                                  "meanings":  [
+                                                                   "抽水马桶",
+                                                                   "［英］厕所"
+                                                               ],
+                                                  "englishContext":  "In the bathroom space, the lavatory, toilet and bath each have their own roles, and the basin catches every drop of clear water.",
+                                                  "chineseContext":  "垂直空间里藏着巧思。balcony（阳台）悬在楼宇外侧，terrace（露天平台）则更开阔，适合俯瞰街景；stair（楼梯）蜿蜒向上，扶手旁的 tile（瓷砖）或 brick（砖）拼接出独特图案。卫浴空间里，lavatory（盥洗室）、toilet（抽水马桶）和 bath（浴缸）各司其职，basin（水盆）承接每一滴清水。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-023-bath",
+                                                  "canonicalWord":  "bath",
+                                                  "word":  "bath",
+                                                  "phonetic":  "bɑː θ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 洗澡；［英］浴缸",
+                                                  "meanings":  [
+                                                                   "洗澡",
+                                                                   "［英］浴缸"
+                                                               ],
+                                                  "englishContext":  "In the bathroom space, the lavatory, toilet and bath each have their own roles, and the basin catches every drop of clear water.",
+                                                  "chineseContext":  "垂直空间里藏着巧思。balcony（阳台）悬在楼宇外侧，terrace（露天平台）则更开阔，适合俯瞰街景；stair（楼梯）蜿蜒向上，扶手旁的 tile（瓷砖）或 brick（砖）拼接出独特图案。卫浴空间里，lavatory（盥洗室）、toilet（抽水马桶）和 bath（浴缸）各司其职，basin（水盆）承接每一滴清水。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-024-basin",
+                                                  "canonicalWord":  "basin",
+                                                  "word":  "basin",
+                                                  "phonetic":  "ˈbeɪsn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 盆；盆地",
+                                                  "meanings":  [
+                                                                   "盆",
+                                                                   "盆地"
+                                                               ],
+                                                  "englishContext":  "In the bathroom space, the lavatory, toilet and bath each have their own roles, and the basin catches every drop of clear water.",
+                                                  "chineseContext":  "垂直空间里藏着巧思。balcony（阳台）悬在楼宇外侧，terrace（露天平台）则更开阔，适合俯瞰街景；stair（楼梯）蜿蜒向上，扶手旁的 tile（瓷砖）或 brick（砖）拼接出独特图案。卫浴空间里，lavatory（盥洗室）、toilet（抽水马桶）和 bath（浴缸）各司其职，basin（水盆）承接每一滴清水。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-025-downtown",
+                                                  "canonicalWord":  "downtown",
+                                                  "word":  "downtown",
+                                                  "phonetic":  "ˌdaʊnˈtaʊn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 市中心；adj.市中心的",
+                                                  "meanings":  [
+                                                                   "市中心",
+                                                                   "adj.市中心的"
+                                                               ],
+                                                  "englishContext":  "In the downtown complex, booths are adjacent to studios; the plaza is the city’s living room, and the surrounding urban buildings witness the pace of urbanisation.",
+                                                  "chineseContext":  "城市的建筑更显多元。downtown（市中心）的 complex（综合建筑群）里，booth（售货摊）与 studio（工作室）相邻；plaza（广场）是城市的客厅，周边的 urban（城市）建筑见证着 urbanisation（城市化）的脚步。castle（城堡）的 brickwork（砖结构）诉说着古老故事，而现代建筑的 spacious（宽敞的）空间，搭配 airtight（密封的）设计，兼顾舒适与节能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-026-urban",
+                                                  "canonicalWord":  "urban",
+                                                  "word":  "urban",
+                                                  "phonetic":  "ˈɜː bən",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 城市的",
+                                                  "meanings":  [
+                                                                   "城市的"
+                                                               ],
+                                                  "englishContext":  "Urban buildings are more diverse.",
+                                                  "chineseContext":  "城市的建筑更显多元。downtown（市中心）的 complex（综合建筑群）里，booth（售货摊）与 studio（工作室）相邻；plaza（广场）是城市的客厅，周边的 urban（城市）建筑见证着 urbanisation（城市化）的脚步。castle（城堡）的 brickwork（砖结构）诉说着古老故事，而现代建筑的 spacious（宽敞的）空间，搭配 airtight（密封的）设计，兼顾舒适与节能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-027-urbanisation",
+                                                  "canonicalWord":  "urbanisation",
+                                                  "word":  "urbanisation",
+                                                  "phonetic":  "ˌɜː bənaɪˈzeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 城市化",
+                                                  "meanings":  [
+                                                                   "城市化"
+                                                               ],
+                                                  "englishContext":  "In the downtown complex, booths are adjacent to studios; the plaza is the city’s living room, and the surrounding urban buildings witness the pace of urbanisation.",
+                                                  "chineseContext":  "城市的建筑更显多元。downtown（市中心）的 complex（综合建筑群）里，booth（售货摊）与 studio（工作室）相邻；plaza（广场）是城市的客厅，周边的 urban（城市）建筑见证着 urbanisation（城市化）的脚步。castle（城堡）的 brickwork（砖结构）诉说着古老故事，而现代建筑的 spacious（宽敞的）空间，搭配 airtight（密封的）设计，兼顾舒适与节能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-028-complex",
+                                                  "canonicalWord":  "complex",
+                                                  "word":  "complex",
+                                                  "phonetic":  "ˈkɒmpleks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 综合建筑群",
+                                                  "meanings":  [
+                                                                   "综合建筑群"
+                                                               ],
+                                                  "englishContext":  "In the downtown complex, booths are adjacent to studios; the plaza is the city’s living room, and the surrounding urban buildings witness the pace of urbanisation.",
+                                                  "chineseContext":  "城市的建筑更显多元。downtown（市中心）的 complex（综合建筑群）里，booth（售货摊）与 studio（工作室）相邻；plaza（广场）是城市的客厅，周边的 urban（城市）建筑见证着 urbanisation（城市化）的脚步。castle（城堡）的 brickwork（砖结构）诉说着古老故事，而现代建筑的 spacious（宽敞的）空间，搭配 airtight（密封的）设计，兼顾舒适与节能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-029-booth",
+                                                  "canonicalWord":  "booth",
+                                                  "word":  "booth",
+                                                  "phonetic":  "buː ð",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 售货摊；电话亭；小隔间",
+                                                  "meanings":  [
+                                                                   "售货摊",
+                                                                   "电话亭",
+                                                                   "小隔间"
+                                                               ],
+                                                  "englishContext":  "In the downtown complex, booths are adjacent to studios; the plaza is the city’s living room, and the surrounding urban buildings witness the pace of urbanisation.",
+                                                  "chineseContext":  "城市的建筑更显多元。downtown（市中心）的 complex（综合建筑群）里，booth（售货摊）与 studio（工作室）相邻；plaza（广场）是城市的客厅，周边的 urban（城市）建筑见证着 urbanisation（城市化）的脚步。castle（城堡）的 brickwork（砖结构）诉说着古老故事，而现代建筑的 spacious（宽敞的）空间，搭配 airtight（密封的）设计，兼顾舒适与节能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-030-studio",
+                                                  "canonicalWord":  "studio",
+                                                  "word":  "studio",
+                                                  "phonetic":  "ˈstjuː diəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 演播室；工作室；单间公寓",
+                                                  "meanings":  [
+                                                                   "演播室",
+                                                                   "工作室",
+                                                                   "单间公寓"
+                                                               ],
+                                                  "englishContext":  "In the downtown complex, booths are adjacent to studios; the plaza is the city’s living room, and the surrounding urban buildings witness the pace of urbanisation.",
+                                                  "chineseContext":  "城市的建筑更显多元。downtown（市中心）的 complex（综合建筑群）里，booth（售货摊）与 studio（工作室）相邻；plaza（广场）是城市的客厅，周边的 urban（城市）建筑见证着 urbanisation（城市化）的脚步。castle（城堡）的 brickwork（砖结构）诉说着古老故事，而现代建筑的 spacious（宽敞的）空间，搭配 airtight（密封的）设计，兼顾舒适与节能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-031-plaza",
+                                                  "canonicalWord":  "plaza",
+                                                  "word":  "plaza",
+                                                  "phonetic":  "ˈplɑː zə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 广场；购物中心",
+                                                  "meanings":  [
+                                                                   "广场",
+                                                                   "购物中心"
+                                                               ],
+                                                  "englishContext":  "In the downtown complex, booths are adjacent to studios; the plaza is the city’s living room, and the surrounding urban buildings witness the pace of urbanisation.",
+                                                  "chineseContext":  "城市的建筑更显多元。downtown（市中心）的 complex（综合建筑群）里，booth（售货摊）与 studio（工作室）相邻；plaza（广场）是城市的客厅，周边的 urban（城市）建筑见证着 urbanisation（城市化）的脚步。castle（城堡）的 brickwork（砖结构）诉说着古老故事，而现代建筑的 spacious（宽敞的）空间，搭配 airtight（密封的）设计，兼顾舒适与节能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-032-castle",
+                                                  "canonicalWord":  "castle",
+                                                  "word":  "castle",
+                                                  "phonetic":  "ˈkɑː sl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 城堡",
+                                                  "meanings":  [
+                                                                   "城堡"
+                                                               ],
+                                                  "englishContext":  "The brickwork of castles tells ancient stories, while the spacious spaces of modern buildings, combined with airtight designs, balance comfort and energy efficiency.",
+                                                  "chineseContext":  "城市的建筑更显多元。downtown（市中心）的 complex（综合建筑群）里，booth（售货摊）与 studio（工作室）相邻；plaza（广场）是城市的客厅，周边的 urban（城市）建筑见证着 urbanisation（城市化）的脚步。castle（城堡）的 brickwork（砖结构）诉说着古老故事，而现代建筑的 spacious（宽敞的）空间，搭配 airtight（密封的）设计，兼顾舒适与节能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-033-tile",
+                                                  "canonicalWord":  "tile",
+                                                  "word":  "tile",
+                                                  "phonetic":  "taɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 瓦；瓷砖",
+                                                  "meanings":  [
+                                                                   "瓦",
+                                                                   "瓷砖"
+                                                               ],
+                                                  "englishContext":  "Every structure and every brick and tile tells stories of function and aesthetics.",
+                                                  "chineseContext":  "垂直空间里藏着巧思。balcony（阳台）悬在楼宇外侧，terrace（露天平台）则更开阔，适合俯瞰街景；stair（楼梯）蜿蜒向上，扶手旁的 tile（瓷砖）或 brick（砖）拼接出独特图案。卫浴空间里，lavatory（盥洗室）、toilet（抽水马桶）和 bath（浴缸）各司其职，basin（水盆）承接每一滴清水。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-034-brick",
+                                                  "canonicalWord":  "brick",
+                                                  "word":  "brick",
+                                                  "phonetic":  "brɪk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 砖",
+                                                  "meanings":  [
+                                                                   "砖"
+                                                               ],
+                                                  "englishContext":  "Every structure and every brick and tile tells stories of function and aesthetics.",
+                                                  "chineseContext":  "垂直空间里藏着巧思。balcony（阳台）悬在楼宇外侧，terrace（露天平台）则更开阔，适合俯瞰街景；stair（楼梯）蜿蜒向上，扶手旁的 tile（瓷砖）或 brick（砖）拼接出独特图案。卫浴空间里，lavatory（盥洗室）、toilet（抽水马桶）和 bath（浴缸）各司其职，basin（水盆）承接每一滴清水。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-035-brickwork",
+                                                  "canonicalWord":  "brickwork",
+                                                  "word":  "brickwork",
+                                                  "phonetic":  "ˈbrɪkwɜː k",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 砖结构",
+                                                  "meanings":  [
+                                                                   "砖结构"
+                                                               ],
+                                                  "englishContext":  "The brickwork of castles tells ancient stories, while the spacious spaces of modern buildings, combined with airtight designs, balance comfort and energy efficiency.",
+                                                  "chineseContext":  "城市的建筑更显多元。downtown（市中心）的 complex（综合建筑群）里，booth（售货摊）与 studio（工作室）相邻；plaza（广场）是城市的客厅，周边的 urban（城市）建筑见证着 urbanisation（城市化）的脚步。castle（城堡）的 brickwork（砖结构）诉说着古老故事，而现代建筑的 spacious（宽敞的）空间，搭配 airtight（密封的）设计，兼顾舒适与节能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-036-spacious",
+                                                  "canonicalWord":  "spacious",
+                                                  "word":  "spacious",
+                                                  "phonetic":  "ˈspeɪʃəs",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 宽敞的",
+                                                  "meanings":  [
+                                                                   "宽敞的"
+                                                               ],
+                                                  "englishContext":  "The brickwork of castles tells ancient stories, while the spacious spaces of modern buildings, combined with airtight designs, balance comfort and energy efficiency.",
+                                                  "chineseContext":  "城市的建筑更显多元。downtown（市中心）的 complex（综合建筑群）里，booth（售货摊）与 studio（工作室）相邻；plaza（广场）是城市的客厅，周边的 urban（城市）建筑见证着 urbanisation（城市化）的脚步。castle（城堡）的 brickwork（砖结构）诉说着古老故事，而现代建筑的 spacious（宽敞的）空间，搭配 airtight（密封的）设计，兼顾舒适与节能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-037-airtight",
+                                                  "canonicalWord":  "airtight",
+                                                  "word":  "airtight",
+                                                  "phonetic":  "ˈeətaɪt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 密封的；不透气的 （an airtight alibi 不在场证明）",
+                                                  "meanings":  [
+                                                                   "密封的",
+                                                                   "不透气的 （an airtight alibi 不在场证明）"
+                                                               ],
+                                                  "englishContext":  "The brickwork of castles tells ancient stories, while the spacious spaces of modern buildings, combined with airtight designs, balance comfort and energy efficiency.",
+                                                  "chineseContext":  "城市的建筑更显多元。downtown（市中心）的 complex（综合建筑群）里，booth（售货摊）与 studio（工作室）相邻；plaza（广场）是城市的客厅，周边的 urban（城市）建筑见证着 urbanisation（城市化）的脚步。castle（城堡）的 brickwork（砖结构）诉说着古老故事，而现代建筑的 spacious（宽敞的）空间，搭配 airtight（密封的）设计，兼顾舒适与节能。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-038-periphery",
+                                                  "canonicalWord":  "periphery",
+                                                  "word":  "periphery",
+                                                  "phonetic":  "pəˈrɪfəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 外围；边缘",
+                                                  "meanings":  [
+                                                                   "外围",
+                                                                   "边缘"
+                                                               ],
+                                                  "englishContext":  "From the center of a building to its periphery, from small houses in the vicinity to distant landmarks, every space is a container for life.",
+                                                  "chineseContext":  "从建筑的中心到 periphery（外围），从 vicinity（附近）的小屋到远方的地标，每一处空间都是生活的容器。建筑的语言，从不只关乎砖石，更关乎人与空间的温柔相拥。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-039-vicinity",
+                                                  "canonicalWord":  "vicinity",
+                                                  "word":  "vicinity",
+                                                  "phonetic":  "vəˈsɪnəti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 周围地区；附近 （in the vicinity of 在附近）",
+                                                  "meanings":  [
+                                                                   "周围地区",
+                                                                   "附近 （in the vicinity of 在附近）"
+                                                               ],
+                                                  "englishContext":  "From the center of a building to its periphery, from small houses in the vicinity to distant landmarks, every space is a container for life.",
+                                                  "chineseContext":  "从建筑的中心到 periphery（外围），从 vicinity（附近）的小屋到远方的地标，每一处空间都是生活的容器。建筑的语言，从不只关乎砖石，更关乎人与空间的温柔相拥。"
+                                              },
+                                              {
+                                                  "id":  "source-day-34-040-stair",
+                                                  "canonicalWord":  "stair",
+                                                  "word":  "stair",
+                                                  "phonetic":  "steə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 楼梯",
+                                                  "meanings":  [
+                                                                   "楼梯"
+                                                               ],
+                                                  "englishContext":  "Balconies hang on the outside of buildings, while terraces are more open, suitable for overlooking street scenes; stairs wind upward, and tiles or bricks beside the handrails form unique patterns.",
+                                                  "chineseContext":  "垂直空间里藏着巧思。balcony（阳台）悬在楼宇外侧，terrace（露天平台）则更开阔，适合俯瞰街景；stair（楼梯）蜿蜒向上，扶手旁的 tile（瓷砖）或 brick（砖）拼接出独特图案。卫浴空间里，lavatory（盥洗室）、toilet（抽水马桶）和 bath（浴缸）各司其职，basin（水盆）承接每一滴清水。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-35",
+                           "originalDay":  35,
+                           "title":  "建造与远行",
+                           "category":  "建筑",
+                           "chineseArticle":  [
+                                                  "人类的文明，总在“建造”与“远行”中流转。从搭建居所到跨越山海，每一步都藏着智慧的印记。",
+                                                  "建造离不开细致的劳作。工人用 saw（锯）切割木材，用 screw（螺丝钉）固定结构，用 drill （钻机）打孔定位，将零散的部件 assemble（组装）成坚实的整体。viaduct（高架桥）横跨峡谷，其 span（跨度）设计需精准计算；dam（水坝）拦截江河，既要抵御洪水，又要保障灌溉。建成后，maintain（维持）与 maintenance（维护）至关重要——定期检查、及时 fix （修理）松动的零件、mend（修补）破损的表面，才能让建筑长久矗立。若设计有瑕疵，还需 modify（稍作修改），小小的 modification（改进）或许能提升整体安全。",
+                                                  "居所的温度藏在细节里。人们 furnish（为……配备家具）房间，选择合适的 furniture（家具），精心规划 placement（放置）与 layout（布置），让 interior（内部）既实用又温馨。design （设计）时，既要考虑 exterior（外部）的美观，也要兼顾 inner（内部的）舒适——比如 trim （修剪）窗外的树枝，让阳光恰好洒进窗台。",
+                                                  "当脚步渴望远方，远行便开始了。aviation（航空）的发展让距离不再遥远：aeroplane（飞机）载着乘客穿梭云端，helicopter（直升机）灵活起降于山谷，jet（喷气式飞机）以更快速度连接世界，而 pilot（飞行员）则是这些“钢铁飞鸟”的领航者。陆地上，人们踏上 journey （旅行），或深入草原进行 safari（观兽旅行），看动物迁徙；或加入 parade（游行），在欢庆中感受不同文化。",
+                                                  "有些建造，是为了永恒的纪念。pyramid（金字塔）沉默地矗立在沙漠，见证着 pharaoh（法老）的过往；memorial（纪念碑）刻满名字，用 monumental（不朽的）姿态 commemorate （纪念）逝去的英雄。这些建筑成了人们 haunt（常去的地方），既是 attraction（具有吸引力的事物），也是历史的注脚。",
+                                                  "从固定的居所到流动的旅程，从短暂的修缮到永恒的纪念，人类始终在“建造”中扎根，在 “远行”中探索。这一来一往间，文明便有了厚度。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Human civilization has always flowed between \"building\" and \"traveling far\". From constructing dwellings to crossing mountains and seas, every step holds the mark of wisdom.",
+                                                  "Building cannot be separated from careful labor. Workers cut wood with saws, fix structures with screws, drill holes for positioning with drills, and assemble scattered parts into a solid whole. Viaducts span canyons, and their span design requires precise calculation; dams block rivers, needing both to resist floods and ensure irrigation. After completion, maintaining and maintenance are crucial—regular inspections, timely fixing of loose parts, and mending of damaged surfaces can make buildings stand for a long time. If there are flaws in the design, modifications are needed; a small modification may improve overall safety.",
+                                                  "The warmth of a dwelling lies in the details. People furnish rooms, choose suitable furniture, carefully plan placement and layout, making the interior both practical and warm. When designing, one should consider both the beauty of the exterior and the inner comfort—for example, trimming the branches outside the window so that sunlight just falls on the windowsill.",
+                                                  "When feet long for distant places, a journey begins. The development of aviation has made distance no longer far: aeroplanes carry passengers through the clouds, helicopters take off and land flexibly in valleys, jets connect the world at a faster speed, and pilots are the navigators of these \"steel birds\". On land, people set out on journeys, either going deep into grasslands for safaris to watch animal migrations, or joining parades to feel different cultures in celebrations.",
+                                                  "Some constructions are for eternal commemoration. Pyramids stand silently in the desert, witnessing the past of pharaohs; memorials are covered with names, commemorating fallen heroes in a monumental manner. These buildings have become people\u0027s haunts, being both attractions and footnotes to history.",
+                                                  "From fixed dwellings to flowing journeys, from temporary repairs to eternal commemoration, humans have always taken root in \"building\" and explored in \"traveling far\". In this back-and-forth, civilization gains its depth."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-35-001-maintain",
+                                                  "canonicalWord":  "maintain",
+                                                  "word":  "maintain",
+                                                  "phonetic":  "meɪnˈteɪn",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 维持，维修，坚称",
+                                                  "meanings":  [
+                                                                   "维持，维修，坚称"
+                                                               ],
+                                                  "englishContext":  "After completion, maintaining and maintenance are crucial—regular inspections, timely fixing of loose parts, and mending of damaged surfaces can make buildings stand for a long time.",
+                                                  "chineseContext":  "建造离不开细致的劳作。工人用 saw（锯）切割木材，用 screw（螺丝钉）固定结构，用 drill （钻机）打孔定位，将零散的部件 assemble（组装）成坚实的整体。viaduct（高架桥）横跨峡谷，其 span（跨度）设计需精准计算；dam（水坝）拦截江河，既要抵御洪水，又要保障灌溉。建成后，maintain（维持）与 maintenance（维护）至关重要——定期检查、及时 fix （修理）松动的零件、mend（修补）破损的表面，才能让建筑长久矗立。若设计有瑕疵，还需 modify（稍作修改），小小的 modification（改进）或许能提升整体安全。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-002-maintenance",
+                                                  "canonicalWord":  "maintenance",
+                                                  "word":  "maintenance",
+                                                  "phonetic":  "ˈmeɪntənəns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 维持，维护，保养",
+                                                  "meanings":  [
+                                                                   "维持，维护，保养"
+                                                               ],
+                                                  "englishContext":  "After completion, maintaining and maintenance are crucial—regular inspections, timely fixing of loose parts, and mending of damaged surfaces can make buildings stand for a long time.",
+                                                  "chineseContext":  "建造离不开细致的劳作。工人用 saw（锯）切割木材，用 screw（螺丝钉）固定结构，用 drill （钻机）打孔定位，将零散的部件 assemble（组装）成坚实的整体。viaduct（高架桥）横跨峡谷，其 span（跨度）设计需精准计算；dam（水坝）拦截江河，既要抵御洪水，又要保障灌溉。建成后，maintain（维持）与 maintenance（维护）至关重要——定期检查、及时 fix （修理）松动的零件、mend（修补）破损的表面，才能让建筑长久矗立。若设计有瑕疵，还需 modify（稍作修改），小小的 modification（改进）或许能提升整体安全。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-003-fix",
+                                                  "canonicalWord":  "fix",
+                                                  "word":  "fix",
+                                                  "phonetic":  "fɪks",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 修理，使固定",
+                                                  "meanings":  [
+                                                                   "修理，使固定"
+                                                               ],
+                                                  "englishContext":  "Workers cut wood with saws, fix structures with screws, drill holes for positioning with drills, and assemble scattered parts into a solid whole.",
+                                                  "chineseContext":  "建造离不开细致的劳作。工人用 saw（锯）切割木材，用 screw（螺丝钉）固定结构，用 drill （钻机）打孔定位，将零散的部件 assemble（组装）成坚实的整体。viaduct（高架桥）横跨峡谷，其 span（跨度）设计需精准计算；dam（水坝）拦截江河，既要抵御洪水，又要保障灌溉。建成后，maintain（维持）与 maintenance（维护）至关重要——定期检查、及时 fix （修理）松动的零件、mend（修补）破损的表面，才能让建筑长久矗立。若设计有瑕疵，还需 modify（稍作修改），小小的 modification（改进）或许能提升整体安全。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-004-mend",
+                                                  "canonicalWord":  "mend",
+                                                  "word":  "mend",
+                                                  "phonetic":  "mend",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 修理，（使）康复",
+                                                  "meanings":  [
+                                                                   "修理，（使）康复"
+                                                               ],
+                                                  "englishContext":  "After completion, maintaining and maintenance are crucial—regular inspections, timely fixing of loose parts, and mending of damaged surfaces can make buildings stand for a long time.",
+                                                  "chineseContext":  "建造离不开细致的劳作。工人用 saw（锯）切割木材，用 screw（螺丝钉）固定结构，用 drill （钻机）打孔定位，将零散的部件 assemble（组装）成坚实的整体。viaduct（高架桥）横跨峡谷，其 span（跨度）设计需精准计算；dam（水坝）拦截江河，既要抵御洪水，又要保障灌溉。建成后，maintain（维持）与 maintenance（维护）至关重要——定期检查、及时 fix （修理）松动的零件、mend（修补）破损的表面，才能让建筑长久矗立。若设计有瑕疵，还需 modify（稍作修改），小小的 modification（改进）或许能提升整体安全。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-005-modify",
+                                                  "canonicalWord":  "modify",
+                                                  "word":  "modify",
+                                                  "phonetic":  "ˈmɒdɪfaɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 稍作修改",
+                                                  "meanings":  [
+                                                                   "稍作修改"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "建造离不开细致的劳作。工人用 saw（锯）切割木材，用 screw（螺丝钉）固定结构，用 drill （钻机）打孔定位，将零散的部件 assemble（组装）成坚实的整体。viaduct（高架桥）横跨峡谷，其 span（跨度）设计需精准计算；dam（水坝）拦截江河，既要抵御洪水，又要保障灌溉。建成后，maintain（维持）与 maintenance（维护）至关重要——定期检查、及时 fix （修理）松动的零件、mend（修补）破损的表面，才能让建筑长久矗立。若设计有瑕疵，还需 modify（稍作修改），小小的 modification（改进）或许能提升整体安全。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-006-modification",
+                                                  "canonicalWord":  "modification",
+                                                  "word":  "modification",
+                                                  "phonetic":  "ˌmɒdɪfɪˈkeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 修改，改进",
+                                                  "meanings":  [
+                                                                   "修改，改进"
+                                                               ],
+                                                  "englishContext":  "If there are flaws in the design, modifications are needed; a small modification may improve overall safety.",
+                                                  "chineseContext":  "建造离不开细致的劳作。工人用 saw（锯）切割木材，用 screw（螺丝钉）固定结构，用 drill （钻机）打孔定位，将零散的部件 assemble（组装）成坚实的整体。viaduct（高架桥）横跨峡谷，其 span（跨度）设计需精准计算；dam（水坝）拦截江河，既要抵御洪水，又要保障灌溉。建成后，maintain（维持）与 maintenance（维护）至关重要——定期检查、及时 fix （修理）松动的零件、mend（修补）破损的表面，才能让建筑长久矗立。若设计有瑕疵，还需 modify（稍作修改），小小的 modification（改进）或许能提升整体安全。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-007-trim",
+                                                  "canonicalWord":  "trim",
+                                                  "word":  "trim",
+                                                  "phonetic":  "trɪm",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 修剪；装饰；adj. 整齐的，整洁的",
+                                                  "meanings":  [
+                                                                   "修剪",
+                                                                   "装饰",
+                                                                   "adj. 整齐的，整洁的"
+                                                               ],
+                                                  "englishContext":  "When designing, one should consider both the beauty of the exterior and the inner comfort—for example, trimming the branches outside the window so that sunlight just falls on the windowsill.",
+                                                  "chineseContext":  "居所的温度藏在细节里。人们 furnish（为……配备家具）房间，选择合适的 furniture（家具），精心规划 placement（放置）与 layout（布置），让 interior（内部）既实用又温馨。design （设计）时，既要考虑 exterior（外部）的美观，也要兼顾 inner（内部的）舒适——比如 trim （修剪）窗外的树枝，让阳光恰好洒进窗台。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-008-weld",
+                                                  "canonicalWord":  "weld",
+                                                  "word":  "weld",
+                                                  "phonetic":  "weld",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 焊接，使紧密结合",
+                                                  "meanings":  [
+                                                                   "焊接，使紧密结合"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-35-009-saw",
+                                                  "canonicalWord":  "saw",
+                                                  "word":  "saw",
+                                                  "phonetic":  "sɔː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 锯",
+                                                  "meanings":  [
+                                                                   "锯"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "建造离不开细致的劳作。工人用 saw（锯）切割木材，用 screw（螺丝钉）固定结构，用 drill （钻机）打孔定位，将零散的部件 assemble（组装）成坚实的整体。viaduct（高架桥）横跨峡谷，其 span（跨度）设计需精准计算；dam（水坝）拦截江河，既要抵御洪水，又要保障灌溉。建成后，maintain（维持）与 maintenance（维护）至关重要——定期检查、及时 fix （修理）松动的零件、mend（修补）破损的表面，才能让建筑长久矗立。若设计有瑕疵，还需 modify（稍作修改），小小的 modification（改进）或许能提升整体安全。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-010-screw",
+                                                  "canonicalWord":  "screw",
+                                                  "word":  "screw",
+                                                  "phonetic":  "skruː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 螺丝钉，螺旋桨",
+                                                  "meanings":  [
+                                                                   "螺丝钉，螺旋桨"
+                                                               ],
+                                                  "englishContext":  "Workers cut wood with saws, fix structures with screws, drill holes for positioning with drills, and assemble scattered parts into a solid whole.",
+                                                  "chineseContext":  "建造离不开细致的劳作。工人用 saw（锯）切割木材，用 screw（螺丝钉）固定结构，用 drill （钻机）打孔定位，将零散的部件 assemble（组装）成坚实的整体。viaduct（高架桥）横跨峡谷，其 span（跨度）设计需精准计算；dam（水坝）拦截江河，既要抵御洪水，又要保障灌溉。建成后，maintain（维持）与 maintenance（维护）至关重要——定期检查、及时 fix （修理）松动的零件、mend（修补）破损的表面，才能让建筑长久矗立。若设计有瑕疵，还需 modify（稍作修改），小小的 modification（改进）或许能提升整体安全。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-011-drill",
+                                                  "canonicalWord":  "drill",
+                                                  "word":  "drill",
+                                                  "phonetic":  "drɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 钻机；反复练习；v. 钻孔；训练",
+                                                  "meanings":  [
+                                                                   "钻机",
+                                                                   "反复练习",
+                                                                   "v. 钻孔",
+                                                                   "训练"
+                                                               ],
+                                                  "englishContext":  "Workers cut wood with saws, fix structures with screws, drill holes for positioning with drills, and assemble scattered parts into a solid whole.",
+                                                  "chineseContext":  "建造离不开细致的劳作。工人用 saw（锯）切割木材，用 screw（螺丝钉）固定结构，用 drill （钻机）打孔定位，将零散的部件 assemble（组装）成坚实的整体。viaduct（高架桥）横跨峡谷，其 span（跨度）设计需精准计算；dam（水坝）拦截江河，既要抵御洪水，又要保障灌溉。建成后，maintain（维持）与 maintenance（维护）至关重要——定期检查、及时 fix （修理）松动的零件、mend（修补）破损的表面，才能让建筑长久矗立。若设计有瑕疵，还需 modify（稍作修改），小小的 modification（改进）或许能提升整体安全。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-012-viaduct",
+                                                  "canonicalWord":  "viaduct",
+                                                  "word":  "viaduct",
+                                                  "phonetic":  "ˈvaɪədʌkt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 高架桥",
+                                                  "meanings":  [
+                                                                   "高架桥"
+                                                               ],
+                                                  "englishContext":  "Viaducts span canyons, and their span design requires precise calculation; dams block rivers, needing both to resist floods and ensure irrigation.",
+                                                  "chineseContext":  "建造离不开细致的劳作。工人用 saw（锯）切割木材，用 screw（螺丝钉）固定结构，用 drill （钻机）打孔定位，将零散的部件 assemble（组装）成坚实的整体。viaduct（高架桥）横跨峡谷，其 span（跨度）设计需精准计算；dam（水坝）拦截江河，既要抵御洪水，又要保障灌溉。建成后，maintain（维持）与 maintenance（维护）至关重要——定期检查、及时 fix （修理）松动的零件、mend（修补）破损的表面，才能让建筑长久矗立。若设计有瑕疵，还需 modify（稍作修改），小小的 modification（改进）或许能提升整体安全。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-013-span",
+                                                  "canonicalWord":  "span",
+                                                  "word":  "span",
+                                                  "phonetic":  "spæn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 跨距，跨度，持续时间",
+                                                  "meanings":  [
+                                                                   "跨距，跨度，持续时间"
+                                                               ],
+                                                  "englishContext":  "Viaducts span canyons, and their span design requires precise calculation; dams block rivers, needing both to resist floods and ensure irrigation.",
+                                                  "chineseContext":  "建造离不开细致的劳作。工人用 saw（锯）切割木材，用 screw（螺丝钉）固定结构，用 drill （钻机）打孔定位，将零散的部件 assemble（组装）成坚实的整体。viaduct（高架桥）横跨峡谷，其 span（跨度）设计需精准计算；dam（水坝）拦截江河，既要抵御洪水，又要保障灌溉。建成后，maintain（维持）与 maintenance（维护）至关重要——定期检查、及时 fix （修理）松动的零件、mend（修补）破损的表面，才能让建筑长久矗立。若设计有瑕疵，还需 modify（稍作修改），小小的 modification（改进）或许能提升整体安全。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-014-dam",
+                                                  "canonicalWord":  "dam",
+                                                  "word":  "dam",
+                                                  "phonetic":  "dæm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 水坝；v. 控制；抑制",
+                                                  "meanings":  [
+                                                                   "水坝",
+                                                                   "v. 控制",
+                                                                   "抑制"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "建造离不开细致的劳作。工人用 saw（锯）切割木材，用 screw（螺丝钉）固定结构，用 drill （钻机）打孔定位，将零散的部件 assemble（组装）成坚实的整体。viaduct（高架桥）横跨峡谷，其 span（跨度）设计需精准计算；dam（水坝）拦截江河，既要抵御洪水，又要保障灌溉。建成后，maintain（维持）与 maintenance（维护）至关重要——定期检查、及时 fix （修理）松动的零件、mend（修补）破损的表面，才能让建筑长久矗立。若设计有瑕疵，还需 modify（稍作修改），小小的 modification（改进）或许能提升整体安全。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-015-assemble",
+                                                  "canonicalWord":  "assemble",
+                                                  "word":  "assemble",
+                                                  "phonetic":  "əˈsembl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 组装，装配",
+                                                  "meanings":  [
+                                                                   "组装，装配"
+                                                               ],
+                                                  "englishContext":  "Workers cut wood with saws, fix structures with screws, drill holes for positioning with drills, and assemble scattered parts into a solid whole.",
+                                                  "chineseContext":  "建造离不开细致的劳作。工人用 saw（锯）切割木材，用 screw（螺丝钉）固定结构，用 drill （钻机）打孔定位，将零散的部件 assemble（组装）成坚实的整体。viaduct（高架桥）横跨峡谷，其 span（跨度）设计需精准计算；dam（水坝）拦截江河，既要抵御洪水，又要保障灌溉。建成后，maintain（维持）与 maintenance（维护）至关重要——定期检查、及时 fix （修理）松动的零件、mend（修补）破损的表面，才能让建筑长久矗立。若设计有瑕疵，还需 modify（稍作修改），小小的 modification（改进）或许能提升整体安全。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-016-install",
+                                                  "canonicalWord":  "install",
+                                                  "word":  "install",
+                                                  "phonetic":  "ɪnˈstɔː l",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 安装",
+                                                  "meanings":  [
+                                                                   "安装"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-35-017-installation",
+                                                  "canonicalWord":  "installation",
+                                                  "word":  "installation",
+                                                  "phonetic":  "ˌɪnstəˈleɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 安装的设备，安装",
+                                                  "meanings":  [
+                                                                   "安装的设备，安装"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-35-018-furnish",
+                                                  "canonicalWord":  "furnish",
+                                                  "word":  "furnish",
+                                                  "phonetic":  "ˈfɜː nɪʃ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 为……配备家具陈设",
+                                                  "meanings":  [
+                                                                   "为……配备家具陈设"
+                                                               ],
+                                                  "englishContext":  "People furnish rooms, choose suitable furniture, carefully plan placement and layout, making the interior both practical and warm.",
+                                                  "chineseContext":  "居所的温度藏在细节里。人们 furnish（为……配备家具）房间，选择合适的 furniture（家具），精心规划 placement（放置）与 layout（布置），让 interior（内部）既实用又温馨。design （设计）时，既要考虑 exterior（外部）的美观，也要兼顾 inner（内部的）舒适——比如 trim （修剪）窗外的树枝，让阳光恰好洒进窗台。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-019-furniture",
+                                                  "canonicalWord":  "furniture",
+                                                  "word":  "furniture",
+                                                  "phonetic":  "ˈfɜː nɪtʃə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 家具",
+                                                  "meanings":  [
+                                                                   "家具"
+                                                               ],
+                                                  "englishContext":  "People furnish rooms, choose suitable furniture, carefully plan placement and layout, making the interior both practical and warm.",
+                                                  "chineseContext":  "居所的温度藏在细节里。人们 furnish（为……配备家具）房间，选择合适的 furniture（家具），精心规划 placement（放置）与 layout（布置），让 interior（内部）既实用又温馨。design （设计）时，既要考虑 exterior（外部）的美观，也要兼顾 inner（内部的）舒适——比如 trim （修剪）窗外的树枝，让阳光恰好洒进窗台。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-020-placement",
+                                                  "canonicalWord":  "placement",
+                                                  "word":  "placement",
+                                                  "phonetic":  "ˈpleɪsmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 放置，布置",
+                                                  "meanings":  [
+                                                                   "放置，布置"
+                                                               ],
+                                                  "englishContext":  "People furnish rooms, choose suitable furniture, carefully plan placement and layout, making the interior both practical and warm.",
+                                                  "chineseContext":  "居所的温度藏在细节里。人们 furnish（为……配备家具）房间，选择合适的 furniture（家具），精心规划 placement（放置）与 layout（布置），让 interior（内部）既实用又温馨。design （设计）时，既要考虑 exterior（外部）的美观，也要兼顾 inner（内部的）舒适——比如 trim （修剪）窗外的树枝，让阳光恰好洒进窗台。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-021-layout",
+                                                  "canonicalWord":  "layout",
+                                                  "word":  "layout",
+                                                  "phonetic":  "ˈleɪaʊt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 设计，布置",
+                                                  "meanings":  [
+                                                                   "设计，布置"
+                                                               ],
+                                                  "englishContext":  "People furnish rooms, choose suitable furniture, carefully plan placement and layout, making the interior both practical and warm.",
+                                                  "chineseContext":  "居所的温度藏在细节里。人们 furnish（为……配备家具）房间，选择合适的 furniture（家具），精心规划 placement（放置）与 layout（布置），让 interior（内部）既实用又温馨。design （设计）时，既要考虑 exterior（外部）的美观，也要兼顾 inner（内部的）舒适——比如 trim （修剪）窗外的树枝，让阳光恰好洒进窗台。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-022-design",
+                                                  "canonicalWord":  "design",
+                                                  "word":  "design",
+                                                  "phonetic":  "dɪˈzaɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 设计；计划；v. 设计",
+                                                  "meanings":  [
+                                                                   "设计",
+                                                                   "计划",
+                                                                   "v. 设计"
+                                                               ],
+                                                  "englishContext":  "Viaducts span canyons, and their span design requires precise calculation; dams block rivers, needing both to resist floods and ensure irrigation.",
+                                                  "chineseContext":  "居所的温度藏在细节里。人们 furnish（为……配备家具）房间，选择合适的 furniture（家具），精心规划 placement（放置）与 layout（布置），让 interior（内部）既实用又温馨。design （设计）时，既要考虑 exterior（外部）的美观，也要兼顾 inner（内部的）舒适——比如 trim （修剪）窗外的树枝，让阳光恰好洒进窗台。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-023-aviation",
+                                                  "canonicalWord":  "aviation",
+                                                  "word":  "aviation",
+                                                  "phonetic":  "ˌeɪviˈeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 航空，航空学，航空工业",
+                                                  "meanings":  [
+                                                                   "航空，航空学，航空工业"
+                                                               ],
+                                                  "englishContext":  "The development of aviation has made distance no longer far: aeroplanes carry passengers through the clouds, helicopters take off and land flexibly in valleys, jets connect the world at a faster speed, and pilots are the navigators of these \"steel birds\".",
+                                                  "chineseContext":  "当脚步渴望远方，远行便开始了。aviation（航空）的发展让距离不再遥远：aeroplane（飞机）载着乘客穿梭云端，helicopter（直升机）灵活起降于山谷，jet（喷气式飞机）以更快速度连接世界，而 pilot（飞行员）则是这些“钢铁飞鸟”的领航者。陆地上，人们踏上 journey （旅行），或深入草原进行 safari（观兽旅行），看动物迁徙；或加入 parade（游行），在欢庆中感受不同文化。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-024-journey",
+                                                  "canonicalWord":  "journey",
+                                                  "word":  "journey",
+                                                  "phonetic":  "ˈdʒɜː ni",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 旅行，历程",
+                                                  "meanings":  [
+                                                                   "旅行，历程"
+                                                               ],
+                                                  "englishContext":  "When feet long for distant places, a journey begins.",
+                                                  "chineseContext":  "当脚步渴望远方，远行便开始了。aviation（航空）的发展让距离不再遥远：aeroplane（飞机）载着乘客穿梭云端，helicopter（直升机）灵活起降于山谷，jet（喷气式飞机）以更快速度连接世界，而 pilot（飞行员）则是这些“钢铁飞鸟”的领航者。陆地上，人们踏上 journey （旅行），或深入草原进行 safari（观兽旅行），看动物迁徙；或加入 parade（游行），在欢庆中感受不同文化。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-025-safari",
+                                                  "canonicalWord":  "safari",
+                                                  "word":  "safari",
+                                                  "phonetic":  "səˈfɑː ri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 观兽旅行（be/go on safari 进行观兽旅行）",
+                                                  "meanings":  [
+                                                                   "观兽旅行（be/go on safari 进行观兽旅行）"
+                                                               ],
+                                                  "englishContext":  "On land, people set out on journeys, either going deep into grasslands for safaris to watch animal migrations, or joining parades to feel different cultures in celebrations.",
+                                                  "chineseContext":  "当脚步渴望远方，远行便开始了。aviation（航空）的发展让距离不再遥远：aeroplane（飞机）载着乘客穿梭云端，helicopter（直升机）灵活起降于山谷，jet（喷气式飞机）以更快速度连接世界，而 pilot（飞行员）则是这些“钢铁飞鸟”的领航者。陆地上，人们踏上 journey （旅行），或深入草原进行 safari（观兽旅行），看动物迁徙；或加入 parade（游行），在欢庆中感受不同文化。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-026-parade",
+                                                  "canonicalWord":  "parade",
+                                                  "word":  "parade",
+                                                  "phonetic":  "pəˈreɪd",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 游行；炫耀；n. 庆祝游行；列队行进",
+                                                  "meanings":  [
+                                                                   "游行",
+                                                                   "炫耀",
+                                                                   "n. 庆祝游行",
+                                                                   "列队行进"
+                                                               ],
+                                                  "englishContext":  "On land, people set out on journeys, either going deep into grasslands for safaris to watch animal migrations, or joining parades to feel different cultures in celebrations.",
+                                                  "chineseContext":  "当脚步渴望远方，远行便开始了。aviation（航空）的发展让距离不再遥远：aeroplane（飞机）载着乘客穿梭云端，helicopter（直升机）灵活起降于山谷，jet（喷气式飞机）以更快速度连接世界，而 pilot（飞行员）则是这些“钢铁飞鸟”的领航者。陆地上，人们踏上 journey （旅行），或深入草原进行 safari（观兽旅行），看动物迁徙；或加入 parade（游行），在欢庆中感受不同文化。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-027-haunt",
+                                                  "canonicalWord":  "haunt",
+                                                  "word":  "haunt",
+                                                  "phonetic":  "hɔː nt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 常出没于；n. 常去的地方",
+                                                  "meanings":  [
+                                                                   "常出没于",
+                                                                   "n. 常去的地方"
+                                                               ],
+                                                  "englishContext":  "These buildings have become people\u0027s haunts, being both attractions and footnotes to history.",
+                                                  "chineseContext":  "有些建造，是为了永恒的纪念。pyramid（金字塔）沉默地矗立在沙漠，见证着 pharaoh（法老）的过往；memorial（纪念碑）刻满名字，用 monumental（不朽的）姿态 commemorate （纪念）逝去的英雄。这些建筑成了人们 haunt（常去的地方），既是 attraction（具有吸引力的事物），也是历史的注脚。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-028-attraction",
+                                                  "canonicalWord":  "attraction",
+                                                  "word":  "attraction",
+                                                  "phonetic":  "əˈtrækʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 吸引，具有吸引力的事物",
+                                                  "meanings":  [
+                                                                   "吸引，具有吸引力的事物"
+                                                               ],
+                                                  "englishContext":  "These buildings have become people\u0027s haunts, being both attractions and footnotes to history.",
+                                                  "chineseContext":  "有些建造，是为了永恒的纪念。pyramid（金字塔）沉默地矗立在沙漠，见证着 pharaoh（法老）的过往；memorial（纪念碑）刻满名字，用 monumental（不朽的）姿态 commemorate （纪念）逝去的英雄。这些建筑成了人们 haunt（常去的地方），既是 attraction（具有吸引力的事物），也是历史的注脚。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-029-memorial",
+                                                  "canonicalWord":  "memorial",
+                                                  "word":  "memorial",
+                                                  "phonetic":  "məˈmɔː riəl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 纪念的；n.纪念碑",
+                                                  "meanings":  [
+                                                                   "纪念的",
+                                                                   "n.纪念碑"
+                                                               ],
+                                                  "englishContext":  "Pyramids stand silently in the desert, witnessing the past of pharaohs; memorials are covered with names, commemorating fallen heroes in a monumental manner.",
+                                                  "chineseContext":  "有些建造，是为了永恒的纪念。pyramid（金字塔）沉默地矗立在沙漠，见证着 pharaoh（法老）的过往；memorial（纪念碑）刻满名字，用 monumental（不朽的）姿态 commemorate （纪念）逝去的英雄。这些建筑成了人们 haunt（常去的地方），既是 attraction（具有吸引力的事物），也是历史的注脚。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-030-commemorate",
+                                                  "canonicalWord":  "commemorate",
+                                                  "word":  "commemorate",
+                                                  "phonetic":  "kəˈmeməreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 纪念",
+                                                  "meanings":  [
+                                                                   "纪念"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "有些建造，是为了永恒的纪念。pyramid（金字塔）沉默地矗立在沙漠，见证着 pharaoh（法老）的过往；memorial（纪念碑）刻满名字，用 monumental（不朽的）姿态 commemorate （纪念）逝去的英雄。这些建筑成了人们 haunt（常去的地方），既是 attraction（具有吸引力的事物），也是历史的注脚。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-031-pyramid",
+                                                  "canonicalWord":  "pyramid",
+                                                  "word":  "pyramid",
+                                                  "phonetic":  "ˈpɪrəmɪd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 金字塔，棱锥体",
+                                                  "meanings":  [
+                                                                   "金字塔，棱锥体"
+                                                               ],
+                                                  "englishContext":  "Pyramids stand silently in the desert, witnessing the past of pharaohs; memorials are covered with names, commemorating fallen heroes in a monumental manner.",
+                                                  "chineseContext":  "有些建造，是为了永恒的纪念。pyramid（金字塔）沉默地矗立在沙漠，见证着 pharaoh（法老）的过往；memorial（纪念碑）刻满名字，用 monumental（不朽的）姿态 commemorate （纪念）逝去的英雄。这些建筑成了人们 haunt（常去的地方），既是 attraction（具有吸引力的事物），也是历史的注脚。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-032-pharaoh",
+                                                  "canonicalWord":  "pharaoh",
+                                                  "word":  "pharaoh",
+                                                  "phonetic":  "ˈfeərəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 法老",
+                                                  "meanings":  [
+                                                                   "法老"
+                                                               ],
+                                                  "englishContext":  "Pyramids stand silently in the desert, witnessing the past of pharaohs; memorials are covered with names, commemorating fallen heroes in a monumental manner.",
+                                                  "chineseContext":  "有些建造，是为了永恒的纪念。pyramid（金字塔）沉默地矗立在沙漠，见证着 pharaoh（法老）的过往；memorial（纪念碑）刻满名字，用 monumental（不朽的）姿态 commemorate （纪念）逝去的英雄。这些建筑成了人们 haunt（常去的地方），既是 attraction（具有吸引力的事物），也是历史的注脚。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-033-aeroplane",
+                                                  "canonicalWord":  "aeroplane",
+                                                  "word":  "aeroplane",
+                                                  "phonetic":  "ˈeərəpleɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 飞机",
+                                                  "meanings":  [
+                                                                   "飞机"
+                                                               ],
+                                                  "englishContext":  "The development of aviation has made distance no longer far: aeroplanes carry passengers through the clouds, helicopters take off and land flexibly in valleys, jets connect the world at a faster speed, and pilots are the navigators of these \"steel birds\".",
+                                                  "chineseContext":  "当脚步渴望远方，远行便开始了。aviation（航空）的发展让距离不再遥远：aeroplane（飞机）载着乘客穿梭云端，helicopter（直升机）灵活起降于山谷，jet（喷气式飞机）以更快速度连接世界，而 pilot（飞行员）则是这些“钢铁飞鸟”的领航者。陆地上，人们踏上 journey （旅行），或深入草原进行 safari（观兽旅行），看动物迁徙；或加入 parade（游行），在欢庆中感受不同文化。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-034-helicopter",
+                                                  "canonicalWord":  "helicopter",
+                                                  "word":  "helicopter",
+                                                  "phonetic":  "ˈhelɪkɒptə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 直升机",
+                                                  "meanings":  [
+                                                                   "直升机"
+                                                               ],
+                                                  "englishContext":  "The development of aviation has made distance no longer far: aeroplanes carry passengers through the clouds, helicopters take off and land flexibly in valleys, jets connect the world at a faster speed, and pilots are the navigators of these \"steel birds\".",
+                                                  "chineseContext":  "当脚步渴望远方，远行便开始了。aviation（航空）的发展让距离不再遥远：aeroplane（飞机）载着乘客穿梭云端，helicopter（直升机）灵活起降于山谷，jet（喷气式飞机）以更快速度连接世界，而 pilot（飞行员）则是这些“钢铁飞鸟”的领航者。陆地上，人们踏上 journey （旅行），或深入草原进行 safari（观兽旅行），看动物迁徙；或加入 parade（游行），在欢庆中感受不同文化。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-035-jet",
+                                                  "canonicalWord":  "jet",
+                                                  "word":  "jet",
+                                                  "phonetic":  "dʒet",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 喷气式飞机；喷射口",
+                                                  "meanings":  [
+                                                                   "喷气式飞机",
+                                                                   "喷射口"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "当脚步渴望远方，远行便开始了。aviation（航空）的发展让距离不再遥远：aeroplane（飞机）载着乘客穿梭云端，helicopter（直升机）灵活起降于山谷，jet（喷气式飞机）以更快速度连接世界，而 pilot（飞行员）则是这些“钢铁飞鸟”的领航者。陆地上，人们踏上 journey （旅行），或深入草原进行 safari（观兽旅行），看动物迁徙；或加入 parade（游行），在欢庆中感受不同文化。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-036-pilot",
+                                                  "canonicalWord":  "pilot",
+                                                  "word":  "pilot",
+                                                  "phonetic":  "ˈpaɪlət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 飞行员",
+                                                  "meanings":  [
+                                                                   "飞行员"
+                                                               ],
+                                                  "englishContext":  "The development of aviation has made distance no longer far: aeroplanes carry passengers through the clouds, helicopters take off and land flexibly in valleys, jets connect the world at a faster speed, and pilots are the navigators of these \"steel birds\".",
+                                                  "chineseContext":  "当脚步渴望远方，远行便开始了。aviation（航空）的发展让距离不再遥远：aeroplane（飞机）载着乘客穿梭云端，helicopter（直升机）灵活起降于山谷，jet（喷气式飞机）以更快速度连接世界，而 pilot（飞行员）则是这些“钢铁飞鸟”的领航者。陆地上，人们踏上 journey （旅行），或深入草原进行 safari（观兽旅行），看动物迁徙；或加入 parade（游行），在欢庆中感受不同文化。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-037-interior",
+                                                  "canonicalWord":  "interior",
+                                                  "word":  "interior",
+                                                  "phonetic":  "ɪnˈtɪəriə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 内部；adj. 内部的",
+                                                  "meanings":  [
+                                                                   "内部",
+                                                                   "adj. 内部的"
+                                                               ],
+                                                  "englishContext":  "People furnish rooms, choose suitable furniture, carefully plan placement and layout, making the interior both practical and warm.",
+                                                  "chineseContext":  "居所的温度藏在细节里。人们 furnish（为……配备家具）房间，选择合适的 furniture（家具），精心规划 placement（放置）与 layout（布置），让 interior（内部）既实用又温馨。design （设计）时，既要考虑 exterior（外部）的美观，也要兼顾 inner（内部的）舒适——比如 trim （修剪）窗外的树枝，让阳光恰好洒进窗台。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-038-exterior",
+                                                  "canonicalWord":  "exterior",
+                                                  "word":  "exterior",
+                                                  "phonetic":  "ɪkˈstɪəriə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 外部，外观； adj. 外部的",
+                                                  "meanings":  [
+                                                                   "外部，外观",
+                                                                   "adj. 外部的"
+                                                               ],
+                                                  "englishContext":  "When designing, one should consider both the beauty of the exterior and the inner comfort—for example, trimming the branches outside the window so that sunlight just falls on the windowsill.",
+                                                  "chineseContext":  "居所的温度藏在细节里。人们 furnish（为……配备家具）房间，选择合适的 furniture（家具），精心规划 placement（放置）与 layout（布置），让 interior（内部）既实用又温馨。design （设计）时，既要考虑 exterior（外部）的美观，也要兼顾 inner（内部的）舒适——比如 trim （修剪）窗外的树枝，让阳光恰好洒进窗台。"
+                                              },
+                                              {
+                                                  "id":  "source-day-35-039-inner",
+                                                  "canonicalWord":  "inner",
+                                                  "word":  "inner",
+                                                  "phonetic":  "ˈɪnə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 内部的、内心的",
+                                                  "meanings":  [
+                                                                   "内部的、内心的"
+                                                               ],
+                                                  "englishContext":  "When designing, one should consider both the beauty of the exterior and the inner comfort—for example, trimming the branches outside the window so that sunlight just falls on the windowsill.",
+                                                  "chineseContext":  "居所的温度藏在细节里。人们 furnish（为……配备家具）房间，选择合适的 furniture（家具），精心规划 placement（放置）与 layout（布置），让 interior（内部）既实用又温馨。design （设计）时，既要考虑 exterior（外部）的美观，也要兼顾 inner（内部的）舒适——比如 trim （修剪）窗外的树枝，让阳光恰好洒进窗台。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-36",
+                           "originalDay":  36,
+                           "title":  "旅途与交通",
+                           "category":  "交通",
+                           "chineseArticle":  [
+                                                  "出行的故事，从整理行李开始。人们将衣物塞进 suitcase（手提箱），把证件和必需品放进 carry-on（可随身携带的小包），到了车站再 check in one\u0027s baggage（托运行李）——baggage与 luggage（均为“行李”）虽说法不同，却承载着同样的期待。摊开 atlas（地图册），在 itinerary（行程）上圈出 route（路线），跟着 signpost（路标）出发，旅途便正式启程。",
+                                                  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。",
+                                                  "旅途的细节藏在点滴里。买一张 fare（车费）票据，在 carriage（火车车厢）里看窗外的 path （小路）延伸向远方；偶尔遇到 crash（撞击）事故，虽有 hazard（危险），但总有人伸出援手。当车辆消失在视线里，不是 vanish（突然消失），而是驶向了下一个 vicinity（附近） ——就像旅途的意义，不在终点，而在路过的每一个 intersection、每一条 lane，以及与不同 vehicle 相遇的瞬间。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Stories of travel begin with packing luggage. People stuff clothes into suitcases, put documents and necessities into carry-ons, and then check in their baggage at the station—though \"baggage\" and \"luggage\" are different terms, they carry the same expectations. Spread out an atlas, circle the route on the itinerary, and set off following the signposts—the journey officially begins.",
+                                                  "Different means of transport have different missions. Ambulances race to emergency scenes with sirens blaring, tractors work in the fields, carts help vendors transport goods, cycles are a good choice for short trips, and recycling workers ride them to recycle waste. At the port, freighters are docked in the harbour, while in the garage, mechanics are repairing faulty motors.",
+                                                  "Details of the journey lie in little things. Buy a fare ticket, sit in the carriage and watch the path outside the window stretch into the distance; occasionally, a crash accident may occur, which brings hazard, but there are always people reaching out to help. When a vehicle fades from sight, it doesn’t vanish—it’s heading to the next vicinity. Just like the meaning of a journey, it’s not in the destination, but in every intersection passed, every lane taken, and every moment of encountering different vehicles."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-36-001-baggage",
+                                                  "canonicalWord":  "baggage",
+                                                  "word":  "baggage",
+                                                  "phonetic":  "ˈbæɡɪdʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 行李（ check in one\u0027s baggage 托运某人的行李）",
+                                                  "meanings":  [
+                                                                   "行李（ check in one\u0027s baggage 托运某人的行李）"
+                                                               ],
+                                                  "englishContext":  "People stuff clothes into suitcases, put documents and necessities into carry-ons, and then check in their baggage at the station—though \"baggage\" and \"luggage\" are different terms, they carry the same expectations.",
+                                                  "chineseContext":  "出行的故事，从整理行李开始。人们将衣物塞进 suitcase（手提箱），把证件和必需品放进 carry-on（可随身携带的小包），到了车站再 check in one\u0027s baggage（托运行李）——baggage与 luggage（均为“行李”）虽说法不同，却承载着同样的期待。摊开 atlas（地图册），在 itinerary（行程）上圈出 route（路线），跟着 signpost（路标）出发，旅途便正式启程。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-002-luggage",
+                                                  "canonicalWord":  "luggage",
+                                                  "word":  "luggage",
+                                                  "phonetic":  "ˈlʌɡɪdʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 行李",
+                                                  "meanings":  [
+                                                                   "行李"
+                                                               ],
+                                                  "englishContext":  "Stories of travel begin with packing luggage.",
+                                                  "chineseContext":  "出行的故事，从整理行李开始。人们将衣物塞进 suitcase（手提箱），把证件和必需品放进 carry-on（可随身携带的小包），到了车站再 check in one\u0027s baggage（托运行李）——baggage与 luggage（均为“行李”）虽说法不同，却承载着同样的期待。摊开 atlas（地图册），在 itinerary（行程）上圈出 route（路线），跟着 signpost（路标）出发，旅途便正式启程。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-003-suitcase",
+                                                  "canonicalWord":  "suitcase",
+                                                  "word":  "suitcase",
+                                                  "phonetic":  "ˈsuː tkeɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 手提箱",
+                                                  "meanings":  [
+                                                                   "手提箱"
+                                                               ],
+                                                  "englishContext":  "People stuff clothes into suitcases, put documents and necessities into carry-ons, and then check in their baggage at the station—though \"baggage\" and \"luggage\" are different terms, they carry the same expectations.",
+                                                  "chineseContext":  "出行的故事，从整理行李开始。人们将衣物塞进 suitcase（手提箱），把证件和必需品放进 carry-on（可随身携带的小包），到了车站再 check in one\u0027s baggage（托运行李）——baggage与 luggage（均为“行李”）虽说法不同，却承载着同样的期待。摊开 atlas（地图册），在 itinerary（行程）上圈出 route（路线），跟着 signpost（路标）出发，旅途便正式启程。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-004-carry-on",
+                                                  "canonicalWord":  "carry-on",
+                                                  "word":  "carry-on",
+                                                  "phonetic":  "ˈkæri ɒn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. （可随身携带上飞机的）小包；adj. 随身携带上飞机的",
+                                                  "meanings":  [
+                                                                   "（可随身携带上飞机的）小包",
+                                                                   "adj. 随身携带上飞机的"
+                                                               ],
+                                                  "englishContext":  "People stuff clothes into suitcases, put documents and necessities into carry-ons, and then check in their baggage at the station—though \"baggage\" and \"luggage\" are different terms, they carry the same expectations.",
+                                                  "chineseContext":  "出行的故事，从整理行李开始。人们将衣物塞进 suitcase（手提箱），把证件和必需品放进 carry-on（可随身携带的小包），到了车站再 check in one\u0027s baggage（托运行李）——baggage与 luggage（均为“行李”）虽说法不同，却承载着同样的期待。摊开 atlas（地图册），在 itinerary（行程）上圈出 route（路线），跟着 signpost（路标）出发，旅途便正式启程。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-005-atlas",
+                                                  "canonicalWord":  "atlas",
+                                                  "word":  "atlas",
+                                                  "phonetic":  "ˈætləs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 地图；册",
+                                                  "meanings":  [
+                                                                   "地图",
+                                                                   "册"
+                                                               ],
+                                                  "englishContext":  "Spread out an atlas, circle the route on the itinerary, and set off following the signposts—the journey officially begins.",
+                                                  "chineseContext":  "出行的故事，从整理行李开始。人们将衣物塞进 suitcase（手提箱），把证件和必需品放进 carry-on（可随身携带的小包），到了车站再 check in one\u0027s baggage（托运行李）——baggage与 luggage（均为“行李”）虽说法不同，却承载着同样的期待。摊开 atlas（地图册），在 itinerary（行程）上圈出 route（路线），跟着 signpost（路标）出发，旅途便正式启程。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-006-route",
+                                                  "canonicalWord":  "route",
+                                                  "word":  "route",
+                                                  "phonetic":  "ruː t",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 路线",
+                                                  "meanings":  [
+                                                                   "路线"
+                                                               ],
+                                                  "englishContext":  "Spread out an atlas, circle the route on the itinerary, and set off following the signposts—the journey officially begins.",
+                                                  "chineseContext":  "出行的故事，从整理行李开始。人们将衣物塞进 suitcase（手提箱），把证件和必需品放进 carry-on（可随身携带的小包），到了车站再 check in one\u0027s baggage（托运行李）——baggage与 luggage（均为“行李”）虽说法不同，却承载着同样的期待。摊开 atlas（地图册），在 itinerary（行程）上圈出 route（路线），跟着 signpost（路标）出发，旅途便正式启程。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-007-itinerary",
+                                                  "canonicalWord":  "itinerary",
+                                                  "word":  "itinerary",
+                                                  "phonetic":  "aɪˈtɪnərəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 行程，路线",
+                                                  "meanings":  [
+                                                                   "行程，路线"
+                                                               ],
+                                                  "englishContext":  "Spread out an atlas, circle the route on the itinerary, and set off following the signposts—the journey officially begins.",
+                                                  "chineseContext":  "出行的故事，从整理行李开始。人们将衣物塞进 suitcase（手提箱），把证件和必需品放进 carry-on（可随身携带的小包），到了车站再 check in one\u0027s baggage（托运行李）——baggage与 luggage（均为“行李”）虽说法不同，却承载着同样的期待。摊开 atlas（地图册），在 itinerary（行程）上圈出 route（路线），跟着 signpost（路标）出发，旅途便正式启程。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-008-signpost",
+                                                  "canonicalWord":  "signpost",
+                                                  "word":  "signpost",
+                                                  "phonetic":  "ˈsaɪnˌpəʊst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 路标",
+                                                  "meanings":  [
+                                                                   "路标"
+                                                               ],
+                                                  "englishContext":  "Spread out an atlas, circle the route on the itinerary, and set off following the signposts—the journey officially begins.",
+                                                  "chineseContext":  "出行的故事，从整理行李开始。人们将衣物塞进 suitcase（手提箱），把证件和必需品放进 carry-on（可随身携带的小包），到了车站再 check in one\u0027s baggage（托运行李）——baggage与 luggage（均为“行李”）虽说法不同，却承载着同样的期待。摊开 atlas（地图册），在 itinerary（行程）上圈出 route（路线），跟着 signpost（路标）出发，旅途便正式启程。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-009-pavement",
+                                                  "canonicalWord":  "pavement",
+                                                  "word":  "pavement",
+                                                  "phonetic":  "ˈpeɪvmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. （硬化）路面",
+                                                  "meanings":  [
+                                                                   "（硬化）路面"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-010-vehicle",
+                                                  "canonicalWord":  "vehicle",
+                                                  "word":  "vehicle",
+                                                  "phonetic":  "ˈviː əkl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 交通工具； 车辆 （load a vehicle 把东西装入车中）",
+                                                  "meanings":  [
+                                                                   "交通工具",
+                                                                   "车辆 （load a vehicle 把东西装入车中）"
+                                                               ],
+                                                  "englishContext":  "When a vehicle fades from sight, it doesn’t vanish—it’s heading to the next vicinity.",
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-011-auto",
+                                                  "canonicalWord":  "auto",
+                                                  "word":  "auto",
+                                                  "phonetic":  "ˈɔː təʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 汽车（=automobile）",
+                                                  "meanings":  [
+                                                                   "汽车（=automobile）"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-012-tram",
+                                                  "canonicalWord":  "tram",
+                                                  "word":  "tram",
+                                                  "phonetic":  "træm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 有轨电车",
+                                                  "meanings":  [
+                                                                   "有轨电车"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-013-coach",
+                                                  "canonicalWord":  "coach",
+                                                  "word":  "coach",
+                                                  "phonetic":  "kəʊtʃ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 长途汽车；教练；v. 训练",
+                                                  "meanings":  [
+                                                                   "长途汽车",
+                                                                   "教练",
+                                                                   "v. 训练"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-014-ambulance",
+                                                  "canonicalWord":  "ambulance",
+                                                  "word":  "ambulance",
+                                                  "phonetic":  "ˈæmbjələns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 救护车",
+                                                  "meanings":  [
+                                                                   "救护车"
+                                                               ],
+                                                  "englishContext":  "Ambulances race to emergency scenes with sirens blaring, tractors work in the fields, carts help vendors transport goods, cycles are a good choice for short trips, and recycling workers ride them to recycle waste.",
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-015-truck",
+                                                  "canonicalWord":  "truck",
+                                                  "word":  "truck",
+                                                  "phonetic":  "trʌk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 卡车，敞篷货运火车",
+                                                  "meanings":  [
+                                                                   "卡车，敞篷货运火车"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-016-lorry",
+                                                  "canonicalWord":  "lorry",
+                                                  "word":  "lorry",
+                                                  "phonetic":  "ˈlɒri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. ［英］卡车",
+                                                  "meanings":  [
+                                                                   "［英］卡车"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-017-van",
+                                                  "canonicalWord":  "van",
+                                                  "word":  "van",
+                                                  "phonetic":  "væn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 厢式货车，客货车",
+                                                  "meanings":  [
+                                                                   "厢式货车，客货车"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-018-cycle",
+                                                  "canonicalWord":  "cycle",
+                                                  "word":  "cycle",
+                                                  "phonetic":  "ˈsaɪkl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 周期，自行车",
+                                                  "meanings":  [
+                                                                   "周期，自行车"
+                                                               ],
+                                                  "englishContext":  "Ambulances race to emergency scenes with sirens blaring, tractors work in the fields, carts help vendors transport goods, cycles are a good choice for short trips, and recycling workers ride them to recycle waste.",
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-019-pedicab",
+                                                  "canonicalWord":  "pedicab",
+                                                  "word":  "pedicab",
+                                                  "phonetic":  "ˈpedikæb",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 三轮车",
+                                                  "meanings":  [
+                                                                   "三轮车"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-020-cyclist",
+                                                  "canonicalWord":  "cyclist",
+                                                  "word":  "cyclist",
+                                                  "phonetic":  "ˈsaɪklɪst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 骑自行车的人",
+                                                  "meanings":  [
+                                                                   "骑自行车的人"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-021-pave",
+                                                  "canonicalWord":  "pave",
+                                                  "word":  "pave",
+                                                  "phonetic":  "peɪv",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 铺（路或地面）",
+                                                  "meanings":  [
+                                                                   "铺（路或地面）"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-022-intersection",
+                                                  "canonicalWord":  "intersection",
+                                                  "word":  "intersection",
+                                                  "phonetic":  "ˌɪntəˈsekʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 十字路口，交叉路口",
+                                                  "meanings":  [
+                                                                   "十字路口，交叉路口"
+                                                               ],
+                                                  "englishContext":  "Just like the meaning of a journey, it’s not in the destination, but in every intersection passed, every lane taken, and every moment of encountering different vehicles.",
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-023-path",
+                                                  "canonicalWord":  "path",
+                                                  "word":  "path",
+                                                  "phonetic":  "pɑː θ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小路",
+                                                  "meanings":  [
+                                                                   "小路"
+                                                               ],
+                                                  "englishContext":  "Buy a fare ticket, sit in the carriage and watch the path outside the window stretch into the distance; occasionally, a crash accident may occur, which brings hazard, but there are always people reaching out to help.",
+                                                  "chineseContext":  "旅途的细节藏在点滴里。买一张 fare（车费）票据，在 carriage（火车车厢）里看窗外的 path （小路）延伸向远方；偶尔遇到 crash（撞击）事故，虽有 hazard（危险），但总有人伸出援手。当车辆消失在视线里，不是 vanish（突然消失），而是驶向了下一个 vicinity（附近） ——就像旅途的意义，不在终点，而在路过的每一个 intersection、每一条 lane，以及与不同 vehicle 相遇的瞬间。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-024-lane",
+                                                  "canonicalWord":  "lane",
+                                                  "word":  "lane",
+                                                  "phonetic":  "leɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小巷，车道",
+                                                  "meanings":  [
+                                                                   "小巷，车道"
+                                                               ],
+                                                  "englishContext":  "Just like the meaning of a journey, it’s not in the destination, but in every intersection passed, every lane taken, and every moment of encountering different vehicles.",
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-025-avenue",
+                                                  "canonicalWord":  "avenue",
+                                                  "word":  "avenue",
+                                                  "phonetic":  "ˈævənjuː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大街，途径",
+                                                  "meanings":  [
+                                                                   "大街，途径"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-026-fare",
+                                                  "canonicalWord":  "fare",
+                                                  "word":  "fare",
+                                                  "phonetic":  "feə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 车费，路费",
+                                                  "meanings":  [
+                                                                   "车费，路费"
+                                                               ],
+                                                  "englishContext":  "Buy a fare ticket, sit in the carriage and watch the path outside the window stretch into the distance; occasionally, a crash accident may occur, which brings hazard, but there are always people reaching out to help.",
+                                                  "chineseContext":  "旅途的细节藏在点滴里。买一张 fare（车费）票据，在 carriage（火车车厢）里看窗外的 path （小路）延伸向远方；偶尔遇到 crash（撞击）事故，虽有 hazard（危险），但总有人伸出援手。当车辆消失在视线里，不是 vanish（突然消失），而是驶向了下一个 vicinity（附近） ——就像旅途的意义，不在终点，而在路过的每一个 intersection、每一条 lane，以及与不同 vehicle 相遇的瞬间。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-027-freight",
+                                                  "canonicalWord":  "freight",
+                                                  "word":  "freight",
+                                                  "phonetic":  "freɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 货运；货物；v. 运送（货物）",
+                                                  "meanings":  [
+                                                                   "货运",
+                                                                   "货物",
+                                                                   "v. 运送（货物）"
+                                                               ],
+                                                  "englishContext":  "At the port, freighters are docked in the harbour, while in the garage, mechanics are repairing faulty motors.",
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-028-freighter",
+                                                  "canonicalWord":  "freighter",
+                                                  "word":  "freighter",
+                                                  "phonetic":  "ˈfreɪtə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 货船，运输飞机",
+                                                  "meanings":  [
+                                                                   "货船，运输飞机"
+                                                               ],
+                                                  "englishContext":  "At the port, freighters are docked in the harbour, while in the garage, mechanics are repairing faulty motors.",
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-029-honk",
+                                                  "canonicalWord":  "honk",
+                                                  "word":  "honk",
+                                                  "phonetic":  "hɒŋk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 喇叭声；鹅叫；v. 按（汽车喇叭）",
+                                                  "meanings":  [
+                                                                   "喇叭声",
+                                                                   "鹅叫",
+                                                                   "v. 按（汽车喇叭）"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-030-wheel",
+                                                  "canonicalWord":  "wheel",
+                                                  "word":  "wheel",
+                                                  "phonetic":  "wiː l",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 方向盘；车轮",
+                                                  "meanings":  [
+                                                                   "方向盘",
+                                                                   "车轮"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-031-brake",
+                                                  "canonicalWord":  "brake",
+                                                  "word":  "brake",
+                                                  "phonetic":  "breɪk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 车闸；刹车；v. 刹车",
+                                                  "meanings":  [
+                                                                   "车闸",
+                                                                   "刹车",
+                                                                   "v. 刹车"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-032-tyre",
+                                                  "canonicalWord":  "tyre",
+                                                  "word":  "tyre",
+                                                  "phonetic":  "ˈtaɪə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 轮胎（=tire）",
+                                                  "meanings":  [
+                                                                   "轮胎（=tire）"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-033-emergency",
+                                                  "canonicalWord":  "emergency",
+                                                  "word":  "emergency",
+                                                  "phonetic":  "iˈmɜː dʒənsi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 紧急事件； adj. 应急的",
+                                                  "meanings":  [
+                                                                   "紧急事件",
+                                                                   "adj. 应急的"
+                                                               ],
+                                                  "englishContext":  "Ambulances race to emergency scenes with sirens blaring, tractors work in the fields, carts help vendors transport goods, cycles are a good choice for short trips, and recycling workers ride them to recycle waste.",
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-034-garage",
+                                                  "canonicalWord":  "garage",
+                                                  "word":  "garage",
+                                                  "phonetic":  "ˈɡærɑː ʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 汽车修理厂，车库",
+                                                  "meanings":  [
+                                                                   "汽车修理厂，车库"
+                                                               ],
+                                                  "englishContext":  "At the port, freighters are docked in the harbour, while in the garage, mechanics are repairing faulty motors.",
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-035-motor",
+                                                  "canonicalWord":  "motor",
+                                                  "word":  "motor",
+                                                  "phonetic":  "ˈməʊtə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 发动机；adj. 机动的",
+                                                  "meanings":  [
+                                                                   "发动机",
+                                                                   "adj. 机动的"
+                                                               ],
+                                                  "englishContext":  "At the port, freighters are docked in the harbour, while in the garage, mechanics are repairing faulty motors.",
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-36-036-recycle",
+                                                  "canonicalWord":  "recycle",
+                                                  "word":  "recycle",
+                                                  "phonetic":  "ˌriː ˈsaɪkl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 回收，再利用",
+                                                  "meanings":  [
+                                                                   "回收，再利用"
+                                                               ],
+                                                  "englishContext":  "Ambulances race to emergency scenes with sirens blaring, tractors work in the fields, carts help vendors transport goods, cycles are a good choice for short trips, and recycling workers ride them to recycle waste.",
+                                                  "chineseContext":  "道路是旅途的舞台。pave（铺）好的 pavement（硬化路面）上，行人与 cyclist（骑自行车的人）共享空间；lane（小巷）里，pedicab（三轮车）慢悠悠驶过；avenue（大街）上，vehicle （交通工具）川流不息：auto（汽车）鸣着 honk（喇叭）穿梭，tram（有轨电车）沿着轨道前行，coach（长途汽车）载着乘客奔赴远方，truck（卡车）与 lorry（［英］卡车）满载 freight（货物），van（厢式货车）则灵活地停靠在路边。遇到 intersection（十字路口），司机踩下 brake（刹车），看着 wheel（车轮）下的 tyre（轮胎）缓缓停下，再按信号灯转向。 Roads are the stage of the journey. On paved pavements, pedestrians and cyclists share the space; in lanes, pedicabs trundle slowly by; on avenues, vehicles flow endlessly: autos honk as they weave through, trams move along their tracks, coaches carry passengers to distant places, trucks and lorries are loaded with freight, and vans 停靠灵活地 by the roadside. When reaching an intersection, drivers step on the brake, watching the tyres under the wheels come to a slow stop, then turn according to the traffic lights. 不同的交通工具有着不同的使命。ambulance（救护车）拉着警笛冲向 emergency（紧急事件）现场，tractor（拖拉机）在田间劳作，cart（手推车）帮商贩运送货物，cycle（自行车）是短途出行的好选择，回收工人骑着它 recycle（回收）废品。到了港口，harbour（港口）里停靠着 freighter（货船），而 garage（汽车修理厂）中，技工正检修着出了故障的 motor （发动机）。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

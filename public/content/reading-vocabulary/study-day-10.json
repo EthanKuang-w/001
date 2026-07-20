@@ -1,0 +1,1570 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  10,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-28",
+                           "originalDay":  28,
+                           "title":  "时尚与服饰",
+                           "category":  "时尚",
+                           "chineseArticle":  [
+                                                  "时尚是流动的艺术，服饰是无声的语言。从流行趋势到日常穿搭，从精致装饰到优雅气质，每一处都藏着对美的追求。",
+                                                  "流行的脉搏时刻跳动。当下盛行的（prevailing）风格（style）多样，时髦的（stylish）设计总能引领趋势（trend）。有的倾向（tendency）于简约，有的偏爱华丽，而受欢迎的（popularity）元素总能轻易获得（available）大众喜爱。时尚偶像（icon）的穿搭常成范本，模特（model）在 T 台展示最新款，让流行（vogue）如潮水般蔓延，这便是时尚盛行（prevail）的魅力。",
+                                                  "服饰是身体的第二层皮肤。日常衣物（clothing）丰富多样：毛衣（sweater）温暖舒适，牛仔裤（jeans）休闲百搭，夹克衫（jacket）利落帅气，裙子（skirt）柔美飘逸。大衣（overcoat）抵御寒风，长袍（robe）适合居家，礼服（gown）则为特殊场合增添光彩。每件衣服（garment）都有其功能，衣柜（wardrobe）里的陈列，藏着主人的生活态度。",
+                                                  "装饰为美锦上添花。珠宝（jewellery）是永恒的点缀：宝石（jewel）闪耀，翡翠（jade）温润，珍品（gem）般的饰品（ornament）总能装扮（adorn）出优雅（elegant）。精致的（exquisite）刺绣（embroider）为衣物添彩，得体的（decent）妆容（cosmetics）提升气色，这些细节让整体形象（appearance）更显魅力（charming）。优雅（grace）的举止配上合宜的服饰，便有了难以言说的美感。",
+                                                  "时尚从不是盲目追随，而是在流行中找到自我风格。无论是奢侈（luxury）的珍品，还是朴素的日常款，服饰与装饰最终都服务于人的气质——那份从容的优雅（graceful），才是超越潮流的永恒之美。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Fashion is a flowing art, and clothing is a silent language. From popular trends to daily outfits, from exquisite decorations to elegant temperament, every aspect holds a pursuit of beauty.",
+                                                  "The pulse of fashion beats constantly. The prevailing styles are diverse, and stylish designs can always lead the trend. Some tend to be simple, others prefer magnificence, and popular elements can easily gain public favor as they are available to all. The outfits of fashion icons often become models, and models showcase the latest styles on the catwalk, making vogue spread like a tide — this is the charm of fashion\u0027s prevalence.",
+                                                  "Clothing is the second skin of the body. Daily clothing is rich and varied: sweaters are warm and comfortable, jeans are casual and versatile, jackets are neat and handsome, and skirts are soft and flowing. Overcoats resist the cold wind, robes are suitable for home wear, and gowns add brilliance to special occasions. Every garment has its function, and the display in the wardrobe hides the owner\u0027s attitude towards life.",
+                                                  "Decorations add beauty to perfection. Jewellery is an eternal ornament: jewels shine, jade is warm, and gem-like ornaments can always adorn an elegant look. Exquisite embroidery adds color to clothes, and decent cosmetics enhance the complexion. These details make the overall appearance more charming. Graceful manners combined with appropriate clothing create an indescribable beauty.",
+                                                  "Fashion is never about blind following, but about finding one\u0027s own style in popularity. Whether it is luxury treasures or simple daily styles, clothing and decorations ultimately serve people\u0027s temperament — that calm and graceful demeanor is the eternal beauty that transcends trends."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-28-001-available",
+                                                  "canonicalWord":  "available",
+                                                  "word":  "available",
+                                                  "phonetic":  "əˈveɪləbl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 可获得的",
+                                                  "meanings":  [
+                                                                   "可获得的"
+                                                               ],
+                                                  "englishContext":  "Some tend to be simple, others prefer magnificence, and popular elements can easily gain public favor as they are available to all.",
+                                                  "chineseContext":  "流行的脉搏时刻跳动。当下盛行的（prevailing）风格（style）多样，时髦的（stylish）设计总能引领趋势（trend）。有的倾向（tendency）于简约，有的偏爱华丽，而受欢迎的（popularity）元素总能轻易获得（available）大众喜爱。时尚偶像（icon）的穿搭常成范本，模特（model）在 T 台展示最新款，让流行（vogue）如潮水般蔓延，这便是时尚盛行（prevail）的魅力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-002-fashionable",
+                                                  "canonicalWord":  "fashionable",
+                                                  "word":  "fashionable",
+                                                  "phonetic":  "ˈ fæʃənəbl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 流行的； come into fashion（流行起来）",
+                                                  "meanings":  [
+                                                                   "流行的",
+                                                                   "come into fashion（流行起来）"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-28-003-style",
+                                                  "canonicalWord":  "style",
+                                                  "word":  "style",
+                                                  "phonetic":  "staɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 风格；样式；时尚",
+                                                  "meanings":  [
+                                                                   "风格",
+                                                                   "样式",
+                                                                   "时尚"
+                                                               ],
+                                                  "englishContext":  "Fashion is never about blind following, but about finding one\u0027s own style in popularity.",
+                                                  "chineseContext":  "流行的脉搏时刻跳动。当下盛行的（prevailing）风格（style）多样，时髦的（stylish）设计总能引领趋势（trend）。有的倾向（tendency）于简约，有的偏爱华丽，而受欢迎的（popularity）元素总能轻易获得（available）大众喜爱。时尚偶像（icon）的穿搭常成范本，模特（model）在 T 台展示最新款，让流行（vogue）如潮水般蔓延，这便是时尚盛行（prevail）的魅力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-004-stylish",
+                                                  "canonicalWord":  "stylish",
+                                                  "word":  "stylish",
+                                                  "phonetic":  "ˈstaɪlɪʃ",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 时髦的，有格调的",
+                                                  "meanings":  [
+                                                                   "时髦的，有格调的"
+                                                               ],
+                                                  "englishContext":  "The prevailing styles are diverse, and stylish designs can always lead the trend.",
+                                                  "chineseContext":  "流行的脉搏时刻跳动。当下盛行的（prevailing）风格（style）多样，时髦的（stylish）设计总能引领趋势（trend）。有的倾向（tendency）于简约，有的偏爱华丽，而受欢迎的（popularity）元素总能轻易获得（available）大众喜爱。时尚偶像（icon）的穿搭常成范本，模特（model）在 T 台展示最新款，让流行（vogue）如潮水般蔓延，这便是时尚盛行（prevail）的魅力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-005-trend",
+                                                  "canonicalWord":  "trend",
+                                                  "word":  "trend",
+                                                  "phonetic":  "trend",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 趋势，倾向",
+                                                  "meanings":  [
+                                                                   "趋势，倾向"
+                                                               ],
+                                                  "englishContext":  "The prevailing styles are diverse, and stylish designs can always lead the trend.",
+                                                  "chineseContext":  "流行的脉搏时刻跳动。当下盛行的（prevailing）风格（style）多样，时髦的（stylish）设计总能引领趋势（trend）。有的倾向（tendency）于简约，有的偏爱华丽，而受欢迎的（popularity）元素总能轻易获得（available）大众喜爱。时尚偶像（icon）的穿搭常成范本，模特（model）在 T 台展示最新款，让流行（vogue）如潮水般蔓延，这便是时尚盛行（prevail）的魅力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-006-tendency",
+                                                  "canonicalWord":  "tendency",
+                                                  "word":  "tendency",
+                                                  "phonetic":  "ˈtendənsi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 趋势，倾向，偏好",
+                                                  "meanings":  [
+                                                                   "趋势，倾向，偏好"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "流行的脉搏时刻跳动。当下盛行的（prevailing）风格（style）多样，时髦的（stylish）设计总能引领趋势（trend）。有的倾向（tendency）于简约，有的偏爱华丽，而受欢迎的（popularity）元素总能轻易获得（available）大众喜爱。时尚偶像（icon）的穿搭常成范本，模特（model）在 T 台展示最新款，让流行（vogue）如潮水般蔓延，这便是时尚盛行（prevail）的魅力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-007-tend",
+                                                  "canonicalWord":  "tend",
+                                                  "word":  "tend",
+                                                  "phonetic":  "tend",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 趋向；易于",
+                                                  "meanings":  [
+                                                                   "趋向",
+                                                                   "易于"
+                                                               ],
+                                                  "englishContext":  "Some tend to be simple, others prefer magnificence, and popular elements can easily gain public favor as they are available to all.",
+                                                  "chineseContext":  "流行的脉搏时刻跳动。当下盛行的（prevailing）风格（style）多样，时髦的（stylish）设计总能引领趋势（trend）。有的倾向（tendency）于简约，有的偏爱华丽，而受欢迎的（popularity）元素总能轻易获得（available）大众喜爱。时尚偶像（icon）的穿搭常成范本，模特（model）在 T 台展示最新款，让流行（vogue）如潮水般蔓延，这便是时尚盛行（prevail）的魅力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-008-current",
+                                                  "canonicalWord":  "current",
+                                                  "word":  "current",
+                                                  "phonetic":  "ˈkʌrənt",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 趋势；当前的； against the current（逆流而行）",
+                                                  "meanings":  [
+                                                                   "趋势",
+                                                                   "当前的",
+                                                                   "against the current（逆流而行）"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-28-009-popularity",
+                                                  "canonicalWord":  "popularity",
+                                                  "word":  "popularity",
+                                                  "phonetic":  "ˌpɒpjuˈlærəti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 流行，受欢迎",
+                                                  "meanings":  [
+                                                                   "流行，受欢迎"
+                                                               ],
+                                                  "englishContext":  "Fashion is never about blind following, but about finding one\u0027s own style in popularity.",
+                                                  "chineseContext":  "流行的脉搏时刻跳动。当下盛行的（prevailing）风格（style）多样，时髦的（stylish）设计总能引领趋势（trend）。有的倾向（tendency）于简约，有的偏爱华丽，而受欢迎的（popularity）元素总能轻易获得（available）大众喜爱。时尚偶像（icon）的穿搭常成范本，模特（model）在 T 台展示最新款，让流行（vogue）如潮水般蔓延，这便是时尚盛行（prevail）的魅力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-010-vogue",
+                                                  "canonicalWord":  "vogue",
+                                                  "word":  "vogue",
+                                                  "phonetic":  "vəʊɡ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 流行；in vogue（流行的）",
+                                                  "meanings":  [
+                                                                   "流行",
+                                                                   "in vogue（流行的）"
+                                                               ],
+                                                  "englishContext":  "The outfits of fashion icons often become models, and models showcase the latest styles on the catwalk, making vogue spread like a tide — this is the charm of fashion\u0027s prevalence.",
+                                                  "chineseContext":  "流行的脉搏时刻跳动。当下盛行的（prevailing）风格（style）多样，时髦的（stylish）设计总能引领趋势（trend）。有的倾向（tendency）于简约，有的偏爱华丽，而受欢迎的（popularity）元素总能轻易获得（available）大众喜爱。时尚偶像（icon）的穿搭常成范本，模特（model）在 T 台展示最新款，让流行（vogue）如潮水般蔓延，这便是时尚盛行（prevail）的魅力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-011-prevail",
+                                                  "canonicalWord":  "prevail",
+                                                  "word":  "prevail",
+                                                  "phonetic":  "prɪˈveɪl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 盛行；获胜",
+                                                  "meanings":  [
+                                                                   "盛行",
+                                                                   "获胜"
+                                                               ],
+                                                  "englishContext":  "The prevailing styles are diverse, and stylish designs can always lead the trend.",
+                                                  "chineseContext":  "流行的脉搏时刻跳动。当下盛行的（prevailing）风格（style）多样，时髦的（stylish）设计总能引领趋势（trend）。有的倾向（tendency）于简约，有的偏爱华丽，而受欢迎的（popularity）元素总能轻易获得（available）大众喜爱。时尚偶像（icon）的穿搭常成范本，模特（model）在 T 台展示最新款，让流行（vogue）如潮水般蔓延，这便是时尚盛行（prevail）的魅力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-012-prevalence",
+                                                  "canonicalWord":  "prevalence",
+                                                  "word":  "prevalence",
+                                                  "phonetic":  "ˈprevələns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 流行，普遍存在",
+                                                  "meanings":  [
+                                                                   "流行，普遍存在"
+                                                               ],
+                                                  "englishContext":  "The outfits of fashion icons often become models, and models showcase the latest styles on the catwalk, making vogue spread like a tide — this is the charm of fashion\u0027s prevalence.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-28-013-prevailing",
+                                                  "canonicalWord":  "prevailing",
+                                                  "word":  "prevailing",
+                                                  "phonetic":  "prɪˈveɪlɪŋ",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 盛行的",
+                                                  "meanings":  [
+                                                                   "盛行的"
+                                                               ],
+                                                  "englishContext":  "The prevailing styles are diverse, and stylish designs can always lead the trend.",
+                                                  "chineseContext":  "流行的脉搏时刻跳动。当下盛行的（prevailing）风格（style）多样，时髦的（stylish）设计总能引领趋势（trend）。有的倾向（tendency）于简约，有的偏爱华丽，而受欢迎的（popularity）元素总能轻易获得（available）大众喜爱。时尚偶像（icon）的穿搭常成范本，模特（model）在 T 台展示最新款，让流行（vogue）如潮水般蔓延，这便是时尚盛行（prevail）的魅力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-014-model",
+                                                  "canonicalWord":  "model",
+                                                  "word":  "model",
+                                                  "phonetic":  "ˈmɒdl",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 模型；模特儿；使模仿",
+                                                  "meanings":  [
+                                                                   "模型",
+                                                                   "模特儿",
+                                                                   "使模仿"
+                                                               ],
+                                                  "englishContext":  "The outfits of fashion icons often become models, and models showcase the latest styles on the catwalk, making vogue spread like a tide — this is the charm of fashion\u0027s prevalence.",
+                                                  "chineseContext":  "流行的脉搏时刻跳动。当下盛行的（prevailing）风格（style）多样，时髦的（stylish）设计总能引领趋势（trend）。有的倾向（tendency）于简约，有的偏爱华丽，而受欢迎的（popularity）元素总能轻易获得（available）大众喜爱。时尚偶像（icon）的穿搭常成范本，模特（model）在 T 台展示最新款，让流行（vogue）如潮水般蔓延，这便是时尚盛行（prevail）的魅力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-015-icon",
+                                                  "canonicalWord":  "icon",
+                                                  "word":  "icon",
+                                                  "phonetic":  "ˈaɪkɒn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 偶像；图标",
+                                                  "meanings":  [
+                                                                   "偶像",
+                                                                   "图标"
+                                                               ],
+                                                  "englishContext":  "The outfits of fashion icons often become models, and models showcase the latest styles on the catwalk, making vogue spread like a tide — this is the charm of fashion\u0027s prevalence.",
+                                                  "chineseContext":  "流行的脉搏时刻跳动。当下盛行的（prevailing）风格（style）多样，时髦的（stylish）设计总能引领趋势（trend）。有的倾向（tendency）于简约，有的偏爱华丽，而受欢迎的（popularity）元素总能轻易获得（available）大众喜爱。时尚偶像（icon）的穿搭常成范本，模特（model）在 T 台展示最新款，让流行（vogue）如潮水般蔓延，这便是时尚盛行（prevail）的魅力。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-016-idol",
+                                                  "canonicalWord":  "idol",
+                                                  "word":  "idol",
+                                                  "phonetic":  "ˈaɪdl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 偶像，受到崇拜的人或物",
+                                                  "meanings":  [
+                                                                   "偶像，受到崇拜的人或物"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-28-017-luxury",
+                                                  "canonicalWord":  "luxury",
+                                                  "word":  "luxury",
+                                                  "phonetic":  "ˈlʌkʃəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 奢侈；奢侈品",
+                                                  "meanings":  [
+                                                                   "奢侈",
+                                                                   "奢侈品"
+                                                               ],
+                                                  "englishContext":  "Whether it is luxury treasures or simple daily styles, clothing and decorations ultimately serve people\u0027s temperament — that calm and graceful demeanor is the eternal beauty that transcends trends.",
+                                                  "chineseContext":  "时尚从不是盲目追随，而是在流行中找到自我风格。无论是奢侈（luxury）的珍品，还是朴素的日常款，服饰与装饰最终都服务于人的气质——那份从容的优雅（graceful），才是超越潮流的永恒之美。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-018-luxurious",
+                                                  "canonicalWord":  "luxurious",
+                                                  "word":  "luxurious",
+                                                  "phonetic":  "lʌɡˈʒʊəriəs",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 奢侈的，豪华的",
+                                                  "meanings":  [
+                                                                   "奢侈的，豪华的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-28-019-jewellery",
+                                                  "canonicalWord":  "jewellery",
+                                                  "word":  "jewellery",
+                                                  "phonetic":  "ˈ dʒu ː əlri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 珠宝， 首饰 （=jewelry）",
+                                                  "meanings":  [
+                                                                   "珠宝， 首饰 （=jewelry）"
+                                                               ],
+                                                  "englishContext":  "Jewellery is an eternal ornament: jewels shine, jade is warm, and gem-like ornaments can always adorn an elegant look.",
+                                                  "chineseContext":  "装饰为美锦上添花。珠宝（jewellery）是永恒的点缀：宝石（jewel）闪耀，翡翠（jade）温润，珍品（gem）般的饰品（ornament）总能装扮（adorn）出优雅（elegant）。精致的（exquisite）刺绣（embroider）为衣物添彩，得体的（decent）妆容（cosmetics）提升气色，这些细节让整体形象（appearance）更显魅力（charming）。优雅（grace）的举止配上合宜的服饰，便有了难以言说的美感。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-020-jewel",
+                                                  "canonicalWord":  "jewel",
+                                                  "word":  "jewel",
+                                                  "phonetic":  "ˈdʒuː əl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 宝石",
+                                                  "meanings":  [
+                                                                   "宝石"
+                                                               ],
+                                                  "englishContext":  "Jewellery is an eternal ornament: jewels shine, jade is warm, and gem-like ornaments can always adorn an elegant look.",
+                                                  "chineseContext":  "装饰为美锦上添花。珠宝（jewellery）是永恒的点缀：宝石（jewel）闪耀，翡翠（jade）温润，珍品（gem）般的饰品（ornament）总能装扮（adorn）出优雅（elegant）。精致的（exquisite）刺绣（embroider）为衣物添彩，得体的（decent）妆容（cosmetics）提升气色，这些细节让整体形象（appearance）更显魅力（charming）。优雅（grace）的举止配上合宜的服饰，便有了难以言说的美感。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-021-gem",
+                                                  "canonicalWord":  "gem",
+                                                  "word":  "gem",
+                                                  "phonetic":  "dʒem",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 宝石；珍品",
+                                                  "meanings":  [
+                                                                   "宝石",
+                                                                   "珍品"
+                                                               ],
+                                                  "englishContext":  "Jewellery is an eternal ornament: jewels shine, jade is warm, and gem-like ornaments can always adorn an elegant look.",
+                                                  "chineseContext":  "装饰为美锦上添花。珠宝（jewellery）是永恒的点缀：宝石（jewel）闪耀，翡翠（jade）温润，珍品（gem）般的饰品（ornament）总能装扮（adorn）出优雅（elegant）。精致的（exquisite）刺绣（embroider）为衣物添彩，得体的（decent）妆容（cosmetics）提升气色，这些细节让整体形象（appearance）更显魅力（charming）。优雅（grace）的举止配上合宜的服饰，便有了难以言说的美感。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-022-jade",
+                                                  "canonicalWord":  "jade",
+                                                  "word":  "jade",
+                                                  "phonetic":  "dʒeɪd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 玉石，翡翠",
+                                                  "meanings":  [
+                                                                   "玉石，翡翠"
+                                                               ],
+                                                  "englishContext":  "Jewellery is an eternal ornament: jewels shine, jade is warm, and gem-like ornaments can always adorn an elegant look.",
+                                                  "chineseContext":  "装饰为美锦上添花。珠宝（jewellery）是永恒的点缀：宝石（jewel）闪耀，翡翠（jade）温润，珍品（gem）般的饰品（ornament）总能装扮（adorn）出优雅（elegant）。精致的（exquisite）刺绣（embroider）为衣物添彩，得体的（decent）妆容（cosmetics）提升气色，这些细节让整体形象（appearance）更显魅力（charming）。优雅（grace）的举止配上合宜的服饰，便有了难以言说的美感。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-023-adorn",
+                                                  "canonicalWord":  "adorn",
+                                                  "word":  "adorn",
+                                                  "phonetic":  "əˈdɔː n",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 装饰，装扮",
+                                                  "meanings":  [
+                                                                   "装饰，装扮"
+                                                               ],
+                                                  "englishContext":  "Jewellery is an eternal ornament: jewels shine, jade is warm, and gem-like ornaments can always adorn an elegant look.",
+                                                  "chineseContext":  "装饰为美锦上添花。珠宝（jewellery）是永恒的点缀：宝石（jewel）闪耀，翡翠（jade）温润，珍品（gem）般的饰品（ornament）总能装扮（adorn）出优雅（elegant）。精致的（exquisite）刺绣（embroider）为衣物添彩，得体的（decent）妆容（cosmetics）提升气色，这些细节让整体形象（appearance）更显魅力（charming）。优雅（grace）的举止配上合宜的服饰，便有了难以言说的美感。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-024-ornament",
+                                                  "canonicalWord":  "ornament",
+                                                  "word":  "ornament",
+                                                  "phonetic":  "ˈɔː nəmənt",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 装饰品；装饰",
+                                                  "meanings":  [
+                                                                   "装饰品",
+                                                                   "装饰"
+                                                               ],
+                                                  "englishContext":  "Jewellery is an eternal ornament: jewels shine, jade is warm, and gem-like ornaments can always adorn an elegant look.",
+                                                  "chineseContext":  "装饰为美锦上添花。珠宝（jewellery）是永恒的点缀：宝石（jewel）闪耀，翡翠（jade）温润，珍品（gem）般的饰品（ornament）总能装扮（adorn）出优雅（elegant）。精致的（exquisite）刺绣（embroider）为衣物添彩，得体的（decent）妆容（cosmetics）提升气色，这些细节让整体形象（appearance）更显魅力（charming）。优雅（grace）的举止配上合宜的服饰，便有了难以言说的美感。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-025-elegant",
+                                                  "canonicalWord":  "elegant",
+                                                  "word":  "elegant",
+                                                  "phonetic":  "ˈelɪɡənt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 优雅的，完美的",
+                                                  "meanings":  [
+                                                                   "优雅的，完美的"
+                                                               ],
+                                                  "englishContext":  "From popular trends to daily outfits, from exquisite decorations to elegant temperament, every aspect holds a pursuit of beauty.",
+                                                  "chineseContext":  "装饰为美锦上添花。珠宝（jewellery）是永恒的点缀：宝石（jewel）闪耀，翡翠（jade）温润，珍品（gem）般的饰品（ornament）总能装扮（adorn）出优雅（elegant）。精致的（exquisite）刺绣（embroider）为衣物添彩，得体的（decent）妆容（cosmetics）提升气色，这些细节让整体形象（appearance）更显魅力（charming）。优雅（grace）的举止配上合宜的服饰，便有了难以言说的美感。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-026-grace",
+                                                  "canonicalWord":  "grace",
+                                                  "word":  "grace",
+                                                  "phonetic":  "ɡreɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 优美，优雅",
+                                                  "meanings":  [
+                                                                   "优美，优雅"
+                                                               ],
+                                                  "englishContext":  "Graceful manners combined with appropriate clothing create an indescribable beauty.",
+                                                  "chineseContext":  "装饰为美锦上添花。珠宝（jewellery）是永恒的点缀：宝石（jewel）闪耀，翡翠（jade）温润，珍品（gem）般的饰品（ornament）总能装扮（adorn）出优雅（elegant）。精致的（exquisite）刺绣（embroider）为衣物添彩，得体的（decent）妆容（cosmetics）提升气色，这些细节让整体形象（appearance）更显魅力（charming）。优雅（grace）的举止配上合宜的服饰，便有了难以言说的美感。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-027-graceful",
+                                                  "canonicalWord":  "graceful",
+                                                  "word":  "graceful",
+                                                  "phonetic":  "ˈɡreɪsfl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 优雅的",
+                                                  "meanings":  [
+                                                                   "优雅的"
+                                                               ],
+                                                  "englishContext":  "Graceful manners combined with appropriate clothing create an indescribable beauty.",
+                                                  "chineseContext":  "时尚从不是盲目追随，而是在流行中找到自我风格。无论是奢侈（luxury）的珍品，还是朴素的日常款，服饰与装饰最终都服务于人的气质——那份从容的优雅（graceful），才是超越潮流的永恒之美。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-028-clothing",
+                                                  "canonicalWord":  "clothing",
+                                                  "word":  "clothing",
+                                                  "phonetic":  "ˈkləʊðɪŋ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 衣服",
+                                                  "meanings":  [
+                                                                   "衣服"
+                                                               ],
+                                                  "englishContext":  "Fashion is a flowing art, and clothing is a silent language.",
+                                                  "chineseContext":  "服饰是身体的第二层皮肤。日常衣物（clothing）丰富多样：毛衣（sweater）温暖舒适，牛仔裤（jeans）休闲百搭，夹克衫（jacket）利落帅气，裙子（skirt）柔美飘逸。大衣（overcoat）抵御寒风，长袍（robe）适合居家，礼服（gown）则为特殊场合增添光彩。每件衣服（garment）都有其功能，衣柜（wardrobe）里的陈列，藏着主人的生活态度。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-029-garment",
+                                                  "canonicalWord":  "garment",
+                                                  "word":  "garment",
+                                                  "phonetic":  "ˈɡɑː mənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. （一件）衣服",
+                                                  "meanings":  [
+                                                                   "（一件）衣服"
+                                                               ],
+                                                  "englishContext":  "Every garment has its function, and the display in the wardrobe hides the owner\u0027s attitude towards life.",
+                                                  "chineseContext":  "服饰是身体的第二层皮肤。日常衣物（clothing）丰富多样：毛衣（sweater）温暖舒适，牛仔裤（jeans）休闲百搭，夹克衫（jacket）利落帅气，裙子（skirt）柔美飘逸。大衣（overcoat）抵御寒风，长袍（robe）适合居家，礼服（gown）则为特殊场合增添光彩。每件衣服（garment）都有其功能，衣柜（wardrobe）里的陈列，藏着主人的生活态度。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-030-sweater",
+                                                  "canonicalWord":  "sweater",
+                                                  "word":  "sweater",
+                                                  "phonetic":  "ˈswetə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 毛衣，线衣",
+                                                  "meanings":  [
+                                                                   "毛衣，线衣"
+                                                               ],
+                                                  "englishContext":  "Daily clothing is rich and varied: sweaters are warm and comfortable, jeans are casual and versatile, jackets are neat and handsome, and skirts are soft and flowing.",
+                                                  "chineseContext":  "服饰是身体的第二层皮肤。日常衣物（clothing）丰富多样：毛衣（sweater）温暖舒适，牛仔裤（jeans）休闲百搭，夹克衫（jacket）利落帅气，裙子（skirt）柔美飘逸。大衣（overcoat）抵御寒风，长袍（robe）适合居家，礼服（gown）则为特殊场合增添光彩。每件衣服（garment）都有其功能，衣柜（wardrobe）里的陈列，藏着主人的生活态度。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-031-jacket",
+                                                  "canonicalWord":  "jacket",
+                                                  "word":  "jacket",
+                                                  "phonetic":  "ˈdʒækɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 夹克衫",
+                                                  "meanings":  [
+                                                                   "夹克衫"
+                                                               ],
+                                                  "englishContext":  "Daily clothing is rich and varied: sweaters are warm and comfortable, jeans are casual and versatile, jackets are neat and handsome, and skirts are soft and flowing.",
+                                                  "chineseContext":  "服饰是身体的第二层皮肤。日常衣物（clothing）丰富多样：毛衣（sweater）温暖舒适，牛仔裤（jeans）休闲百搭，夹克衫（jacket）利落帅气，裙子（skirt）柔美飘逸。大衣（overcoat）抵御寒风，长袍（robe）适合居家，礼服（gown）则为特殊场合增添光彩。每件衣服（garment）都有其功能，衣柜（wardrobe）里的陈列，藏着主人的生活态度。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-032-skirt",
+                                                  "canonicalWord":  "skirt",
+                                                  "word":  "skirt",
+                                                  "phonetic":  "skɜː t",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 裙子",
+                                                  "meanings":  [
+                                                                   "裙子"
+                                                               ],
+                                                  "englishContext":  "Daily clothing is rich and varied: sweaters are warm and comfortable, jeans are casual and versatile, jackets are neat and handsome, and skirts are soft and flowing.",
+                                                  "chineseContext":  "服饰是身体的第二层皮肤。日常衣物（clothing）丰富多样：毛衣（sweater）温暖舒适，牛仔裤（jeans）休闲百搭，夹克衫（jacket）利落帅气，裙子（skirt）柔美飘逸。大衣（overcoat）抵御寒风，长袍（robe）适合居家，礼服（gown）则为特殊场合增添光彩。每件衣服（garment）都有其功能，衣柜（wardrobe）里的陈列，藏着主人的生活态度。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-033-jeans",
+                                                  "canonicalWord":  "jeans",
+                                                  "word":  "jeans",
+                                                  "phonetic":  "dʒiː nz",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 牛仔裤",
+                                                  "meanings":  [
+                                                                   "牛仔裤"
+                                                               ],
+                                                  "englishContext":  "Daily clothing is rich and varied: sweaters are warm and comfortable, jeans are casual and versatile, jackets are neat and handsome, and skirts are soft and flowing.",
+                                                  "chineseContext":  "服饰是身体的第二层皮肤。日常衣物（clothing）丰富多样：毛衣（sweater）温暖舒适，牛仔裤（jeans）休闲百搭，夹克衫（jacket）利落帅气，裙子（skirt）柔美飘逸。大衣（overcoat）抵御寒风，长袍（robe）适合居家，礼服（gown）则为特殊场合增添光彩。每件衣服（garment）都有其功能，衣柜（wardrobe）里的陈列，藏着主人的生活态度。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-034-overcoat",
+                                                  "canonicalWord":  "overcoat",
+                                                  "word":  "overcoat",
+                                                  "phonetic":  "ˈəʊvəkəʊt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大衣",
+                                                  "meanings":  [
+                                                                   "大衣"
+                                                               ],
+                                                  "englishContext":  "Overcoats resist the cold wind, robes are suitable for home wear, and gowns add brilliance to special occasions.",
+                                                  "chineseContext":  "服饰是身体的第二层皮肤。日常衣物（clothing）丰富多样：毛衣（sweater）温暖舒适，牛仔裤（jeans）休闲百搭，夹克衫（jacket）利落帅气，裙子（skirt）柔美飘逸。大衣（overcoat）抵御寒风，长袍（robe）适合居家，礼服（gown）则为特殊场合增添光彩。每件衣服（garment）都有其功能，衣柜（wardrobe）里的陈列，藏着主人的生活态度。"
+                                              },
+                                              {
+                                                  "id":  "source-day-28-035-wardrobe",
+                                                  "canonicalWord":  "wardrobe",
+                                                  "word":  "wardrobe",
+                                                  "phonetic":  "ˈwɔː drəʊb",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 衣柜；（某人的）全部服装",
+                                                  "meanings":  [
+                                                                   "衣柜",
+                                                                   "（某人的）全部服装"
+                                                               ],
+                                                  "englishContext":  "Every garment has its function, and the display in the wardrobe hides the owner\u0027s attitude towards life.",
+                                                  "chineseContext":  "服饰是身体的第二层皮肤。日常衣物（clothing）丰富多样：毛衣（sweater）温暖舒适，牛仔裤（jeans）休闲百搭，夹克衫（jacket）利落帅气，裙子（skirt）柔美飘逸。大衣（overcoat）抵御寒风，长袍（robe）适合居家，礼服（gown）则为特殊场合增添光彩。每件衣服（garment）都有其功能，衣柜（wardrobe）里的陈列，藏着主人的生活态度。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-29",
+                           "originalDay":  29,
+                           "title":  "衣物",
+                           "category":  "时尚",
+                           "chineseArticle":  [
+                                                  "衣物是生活最亲密的伙伴，从一针一线的缝制到穿戴时的细节，每一处都藏着匠心与温度。",
+                                                  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。",
+                                                  "制作的细节藏着巧思。裁缝（tailor）量体裁衣，用针线（needle and thread）缝制（sew），每一针脚（stitch）都精准。羊毛（wool）纺（spin）成线，织成毛衣；丝绒（velvet）柔软，做成披风；纺织品（textile）多样，各有其用。带子（strap）系住行囊，缎带（ribbon）装饰衣衫，条纹（stripe）图案添彩，补丁（patch）让旧衣重生——这些工艺，让衣物不仅耐穿，更有了故事。",
+                                                  "配饰是点睛之笔。搭扣（clasp）固定披肩，腰带（belt）勾勒腰线，链子（chain）串起珠子 （bead），项链（necklace）、手镯（bracelet）添雅致。鞋带（lace）系紧靴子，帽檐（brim）挡住阳光，钱包（purse, wallet）收纳零钱，这些小物让穿搭更显用心。",
+                                                  "衣物与身形相映成趣。纤细（slender）者穿长裙显飘逸，苗条（slim）者着夹克显利落，曲线优美（curvy）者配腰带更动人。衣物不仅是遮体的布，更是展现个性的语言，而那份从裁剪到缝制的匠心，让每一件衣物都有了独特的灵魂。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Clothes are the closest companions in life. From the stitching of every needle and thread to the details when wearing them, every part holds craftsmanship and warmth.",
+                                                  "Everyday clothes have their own styles. Trousers are paired with buttons, which are unbuttoned or fastened when putting on or taking off; gloves protect hands, scarves warm the neck, and handkerchiefs are tucked in pockets. Vests fit closely to the body, wraps block the wind, and cloaks have a natural sense of ease; collars stand up to look energetic, sleeves are of suitable length, socks and stockings protect ankles, and slippers and boots fit different occasions. These ordinary clothes wrap the daily warmth of life.",
+                                                  "The details of production hide clever ideas. Tailors measure the body to make clothes, sewing with needle and thread, and every stitch is precise. Wool is spun into threads to make sweaters; velvet is soft, made into cloaks; textiles are diverse, each with its own use. Straps tie up luggage, ribbons decorate clothes, stripe patterns add color, and patches give new life to old clothes — these crafts make clothes not only durable but also full of stories.",
+                                                  "Accessories are the finishing touch. Clasps fasten wraps, belts outline the waistline, chains string beads together, and necklaces and bracelets add elegance. Laces tie up boots, brims block the sun, purses and wallets hold change — these small items make the outfit look more thoughtful.",
+                                                  "Clothes and body shapes complement each other. Slender people look graceful in long skirts, slim people look neat in jackets, and curvy people look more attractive with belts. Clothes are not just cloth to cover the body, but also a language to show personality. And the craftsmanship from cutting to sewing gives each piece of clothing a unique soul."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-29-001-trousers",
+                                                  "canonicalWord":  "trousers",
+                                                  "word":  "trousers",
+                                                  "phonetic":  "ˈtraʊzəz",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 裤子",
+                                                  "meanings":  [
+                                                                   "裤子"
+                                                               ],
+                                                  "englishContext":  "Trousers are paired with buttons, which are unbuttoned or fastened when putting on or taking off; gloves protect hands, scarves warm the neck, and handkerchiefs are tucked in pockets.",
+                                                  "chineseContext":  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-002-clasp",
+                                                  "canonicalWord":  "clasp",
+                                                  "word":  "clasp",
+                                                  "phonetic":  "klɑː sp",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 搭扣；扣住",
+                                                  "meanings":  [
+                                                                   "搭扣",
+                                                                   "扣住"
+                                                               ],
+                                                  "englishContext":  "Clasps fasten wraps, belts outline the waistline, chains string beads together, and necklaces and bracelets add elegance.",
+                                                  "chineseContext":  "配饰是点睛之笔。搭扣（clasp）固定披肩，腰带（belt）勾勒腰线，链子（chain）串起珠子 （bead），项链（necklace）、手镯（bracelet）添雅致。鞋带（lace）系紧靴子，帽檐（brim）挡住阳光，钱包（purse, wallet）收纳零钱，这些小物让穿搭更显用心。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-003-button",
+                                                  "canonicalWord":  "button",
+                                                  "word":  "button",
+                                                  "phonetic":  "ˈbʌtn",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 纽扣；扣上",
+                                                  "meanings":  [
+                                                                   "纽扣",
+                                                                   "扣上"
+                                                               ],
+                                                  "englishContext":  "Trousers are paired with buttons, which are unbuttoned or fastened when putting on or taking off; gloves protect hands, scarves warm the neck, and handkerchiefs are tucked in pockets.",
+                                                  "chineseContext":  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-004-unbutton",
+                                                  "canonicalWord":  "unbutton",
+                                                  "word":  "unbutton",
+                                                  "phonetic":  "ʌnˈbʌtn",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 解开",
+                                                  "meanings":  [
+                                                                   "解开"
+                                                               ],
+                                                  "englishContext":  "Trousers are paired with buttons, which are unbuttoned or fastened when putting on or taking off; gloves protect hands, scarves warm the neck, and handkerchiefs are tucked in pockets.",
+                                                  "chineseContext":  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-005-glove",
+                                                  "canonicalWord":  "glove",
+                                                  "word":  "glove",
+                                                  "phonetic":  "ɡlʌv",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 手套",
+                                                  "meanings":  [
+                                                                   "手套"
+                                                               ],
+                                                  "englishContext":  "Trousers are paired with buttons, which are unbuttoned or fastened when putting on or taking off; gloves protect hands, scarves warm the neck, and handkerchiefs are tucked in pockets.",
+                                                  "chineseContext":  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-006-brim",
+                                                  "canonicalWord":  "brim",
+                                                  "word":  "brim",
+                                                  "phonetic":  "brɪm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 边缘；帽檐",
+                                                  "meanings":  [
+                                                                   "边缘",
+                                                                   "帽檐"
+                                                               ],
+                                                  "englishContext":  "Laces tie up boots, brims block the sun, purses and wallets hold change — these small items make the outfit look more thoughtful.",
+                                                  "chineseContext":  "配饰是点睛之笔。搭扣（clasp）固定披肩，腰带（belt）勾勒腰线，链子（chain）串起珠子 （bead），项链（necklace）、手镯（bracelet）添雅致。鞋带（lace）系紧靴子，帽檐（brim）挡住阳光，钱包（purse, wallet）收纳零钱，这些小物让穿搭更显用心。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-007-scarf",
+                                                  "canonicalWord":  "scarf",
+                                                  "word":  "scarf",
+                                                  "phonetic":  "skɑː f",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 围巾，头巾",
+                                                  "meanings":  [
+                                                                   "围巾，头巾"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-008-handkerchief",
+                                                  "canonicalWord":  "handkerchief",
+                                                  "word":  "handkerchief",
+                                                  "phonetic":  "ˈhæŋkətʃɪf",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 手帕",
+                                                  "meanings":  [
+                                                                   "手帕"
+                                                               ],
+                                                  "englishContext":  "Trousers are paired with buttons, which are unbuttoned or fastened when putting on or taking off; gloves protect hands, scarves warm the neck, and handkerchiefs are tucked in pockets.",
+                                                  "chineseContext":  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-009-purse",
+                                                  "canonicalWord":  "purse",
+                                                  "word":  "purse",
+                                                  "phonetic":  "pɜː s",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 钱包，小手提包",
+                                                  "meanings":  [
+                                                                   "钱包，小手提包"
+                                                               ],
+                                                  "englishContext":  "Laces tie up boots, brims block the sun, purses and wallets hold change — these small items make the outfit look more thoughtful.",
+                                                  "chineseContext":  "配饰是点睛之笔。搭扣（clasp）固定披肩，腰带（belt）勾勒腰线，链子（chain）串起珠子 （bead），项链（necklace）、手镯（bracelet）添雅致。鞋带（lace）系紧靴子，帽檐（brim）挡住阳光，钱包（purse, wallet）收纳零钱，这些小物让穿搭更显用心。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-010-wallet",
+                                                  "canonicalWord":  "wallet",
+                                                  "word":  "wallet",
+                                                  "phonetic":  "ˈwɒlɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 钱包，皮夹子",
+                                                  "meanings":  [
+                                                                   "钱包，皮夹子"
+                                                               ],
+                                                  "englishContext":  "Laces tie up boots, brims block the sun, purses and wallets hold change — these small items make the outfit look more thoughtful.",
+                                                  "chineseContext":  "配饰是点睛之笔。搭扣（clasp）固定披肩，腰带（belt）勾勒腰线，链子（chain）串起珠子 （bead），项链（necklace）、手镯（bracelet）添雅致。鞋带（lace）系紧靴子，帽檐（brim）挡住阳光，钱包（purse, wallet）收纳零钱，这些小物让穿搭更显用心。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-011-vest",
+                                                  "canonicalWord":  "vest",
+                                                  "word":  "vest",
+                                                  "phonetic":  "vest",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 汗衫；（美）西装背心",
+                                                  "meanings":  [
+                                                                   "汗衫",
+                                                                   "（美）西装背心"
+                                                               ],
+                                                  "englishContext":  "Vests fit closely to the body, wraps block the wind, and cloaks have a natural sense of ease; collars stand up to look energetic, sleeves are of suitable length, socks and stockings protect ankles, and slippers and boots fit different occasions.",
+                                                  "chineseContext":  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-012-wrap",
+                                                  "canonicalWord":  "wrap",
+                                                  "word":  "wrap",
+                                                  "phonetic":  "ræp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 披肩",
+                                                  "meanings":  [
+                                                                   "披肩"
+                                                               ],
+                                                  "englishContext":  "These ordinary clothes wrap the daily warmth of life.",
+                                                  "chineseContext":  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-013-cloak",
+                                                  "canonicalWord":  "cloak",
+                                                  "word":  "cloak",
+                                                  "phonetic":  "kləʊk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 斗篷；覆盖物",
+                                                  "meanings":  [
+                                                                   "斗篷",
+                                                                   "覆盖物"
+                                                               ],
+                                                  "englishContext":  "Vests fit closely to the body, wraps block the wind, and cloaks have a natural sense of ease; collars stand up to look energetic, sleeves are of suitable length, socks and stockings protect ankles, and slippers and boots fit different occasions.",
+                                                  "chineseContext":  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-014-collar",
+                                                  "canonicalWord":  "collar",
+                                                  "word":  "collar",
+                                                  "phonetic":  "ˈkɒlə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 衣领，项圈",
+                                                  "meanings":  [
+                                                                   "衣领，项圈"
+                                                               ],
+                                                  "englishContext":  "Vests fit closely to the body, wraps block the wind, and cloaks have a natural sense of ease; collars stand up to look energetic, sleeves are of suitable length, socks and stockings protect ankles, and slippers and boots fit different occasions.",
+                                                  "chineseContext":  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-015-sleeve",
+                                                  "canonicalWord":  "sleeve",
+                                                  "word":  "sleeve",
+                                                  "phonetic":  "sliː v",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 袖子",
+                                                  "meanings":  [
+                                                                   "袖子"
+                                                               ],
+                                                  "englishContext":  "Vests fit closely to the body, wraps block the wind, and cloaks have a natural sense of ease; collars stand up to look energetic, sleeves are of suitable length, socks and stockings protect ankles, and slippers and boots fit different occasions.",
+                                                  "chineseContext":  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-016-sock",
+                                                  "canonicalWord":  "sock",
+                                                  "word":  "sock",
+                                                  "phonetic":  "sɒk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 短袜",
+                                                  "meanings":  [
+                                                                   "短袜"
+                                                               ],
+                                                  "englishContext":  "Vests fit closely to the body, wraps block the wind, and cloaks have a natural sense of ease; collars stand up to look energetic, sleeves are of suitable length, socks and stockings protect ankles, and slippers and boots fit different occasions.",
+                                                  "chineseContext":  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-017-stocking",
+                                                  "canonicalWord":  "stocking",
+                                                  "word":  "stocking",
+                                                  "phonetic":  "ˈstɒkɪŋ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 长筒袜",
+                                                  "meanings":  [
+                                                                   "长筒袜"
+                                                               ],
+                                                  "englishContext":  "Vests fit closely to the body, wraps block the wind, and cloaks have a natural sense of ease; collars stand up to look energetic, sleeves are of suitable length, socks and stockings protect ankles, and slippers and boots fit different occasions.",
+                                                  "chineseContext":  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-018-slipper",
+                                                  "canonicalWord":  "slipper",
+                                                  "word":  "slipper",
+                                                  "phonetic":  "ˈslɪpə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 拖鞋",
+                                                  "meanings":  [
+                                                                   "拖鞋"
+                                                               ],
+                                                  "englishContext":  "Vests fit closely to the body, wraps block the wind, and cloaks have a natural sense of ease; collars stand up to look energetic, sleeves are of suitable length, socks and stockings protect ankles, and slippers and boots fit different occasions.",
+                                                  "chineseContext":  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-019-boot",
+                                                  "canonicalWord":  "boot",
+                                                  "word":  "boot",
+                                                  "phonetic":  "buː t",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 靴子",
+                                                  "meanings":  [
+                                                                   "靴子"
+                                                               ],
+                                                  "englishContext":  "Vests fit closely to the body, wraps block the wind, and cloaks have a natural sense of ease; collars stand up to look energetic, sleeves are of suitable length, socks and stockings protect ankles, and slippers and boots fit different occasions.",
+                                                  "chineseContext":  "日常衣物各有姿态。裤子（trousers）配着纽扣（button），穿脱时解开（unbutton）或扣紧；手套（glove）护住双手，围巾（scarf）温暖脖颈，手帕（handkerchief）藏在口袋。背心（vest）贴身，披肩（wrap）挡风，斗篷（cloak）自带潇洒；衣领（collar）立起显精神，袖子（sleeve）长短合宜，短袜（sock）、长筒袜（stocking）护住脚踝，拖鞋（slipper）、靴子（boot）适配不同场景。这些寻常衣物，包裹着日常的烟火气。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-020-lace",
+                                                  "canonicalWord":  "lace",
+                                                  "word":  "lace",
+                                                  "phonetic":  "leɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 鞋带；花边",
+                                                  "meanings":  [
+                                                                   "鞋带",
+                                                                   "花边"
+                                                               ],
+                                                  "englishContext":  "Clasps fasten wraps, belts outline the waistline, chains string beads together, and necklaces and bracelets add elegance.",
+                                                  "chineseContext":  "配饰是点睛之笔。搭扣（clasp）固定披肩，腰带（belt）勾勒腰线，链子（chain）串起珠子 （bead），项链（necklace）、手镯（bracelet）添雅致。鞋带（lace）系紧靴子，帽檐（brim）挡住阳光，钱包（purse, wallet）收纳零钱，这些小物让穿搭更显用心。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-021-tailor",
+                                                  "canonicalWord":  "tailor",
+                                                  "word":  "tailor",
+                                                  "phonetic":  "ˈteɪlə(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 裁缝；专门制作",
+                                                  "meanings":  [
+                                                                   "裁缝",
+                                                                   "专门制作"
+                                                               ],
+                                                  "englishContext":  "Tailors measure the body to make clothes, sewing with needle and thread, and every stitch is precise.",
+                                                  "chineseContext":  "制作的细节藏着巧思。裁缝（tailor）量体裁衣，用针线（needle and thread）缝制（sew），每一针脚（stitch）都精准。羊毛（wool）纺（spin）成线，织成毛衣；丝绒（velvet）柔软，做成披风；纺织品（textile）多样，各有其用。带子（strap）系住行囊，缎带（ribbon）装饰衣衫，条纹（stripe）图案添彩，补丁（patch）让旧衣重生——这些工艺，让衣物不仅耐穿，更有了故事。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-022-sew",
+                                                  "canonicalWord":  "sew",
+                                                  "word":  "sew",
+                                                  "phonetic":  "səʊ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 缝制，缝补",
+                                                  "meanings":  [
+                                                                   "缝制，缝补"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "制作的细节藏着巧思。裁缝（tailor）量体裁衣，用针线（needle and thread）缝制（sew），每一针脚（stitch）都精准。羊毛（wool）纺（spin）成线，织成毛衣；丝绒（velvet）柔软，做成披风；纺织品（textile）多样，各有其用。带子（strap）系住行囊，缎带（ribbon）装饰衣衫，条纹（stripe）图案添彩，补丁（patch）让旧衣重生——这些工艺，让衣物不仅耐穿，更有了故事。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-023-spin",
+                                                  "canonicalWord":  "spin",
+                                                  "word":  "spin",
+                                                  "phonetic":  "spɪn",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 纺；旋转",
+                                                  "meanings":  [
+                                                                   "纺",
+                                                                   "旋转"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "制作的细节藏着巧思。裁缝（tailor）量体裁衣，用针线（needle and thread）缝制（sew），每一针脚（stitch）都精准。羊毛（wool）纺（spin）成线，织成毛衣；丝绒（velvet）柔软，做成披风；纺织品（textile）多样，各有其用。带子（strap）系住行囊，缎带（ribbon）装饰衣衫，条纹（stripe）图案添彩，补丁（patch）让旧衣重生——这些工艺，让衣物不仅耐穿，更有了故事。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-024-stitch",
+                                                  "canonicalWord":  "stitch",
+                                                  "word":  "stitch",
+                                                  "phonetic":  "stɪtʃ",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 针脚；缝",
+                                                  "meanings":  [
+                                                                   "针脚",
+                                                                   "缝"
+                                                               ],
+                                                  "englishContext":  "Tailors measure the body to make clothes, sewing with needle and thread, and every stitch is precise.",
+                                                  "chineseContext":  "制作的细节藏着巧思。裁缝（tailor）量体裁衣，用针线（needle and thread）缝制（sew），每一针脚（stitch）都精准。羊毛（wool）纺（spin）成线，织成毛衣；丝绒（velvet）柔软，做成披风；纺织品（textile）多样，各有其用。带子（strap）系住行囊，缎带（ribbon）装饰衣衫，条纹（stripe）图案添彩，补丁（patch）让旧衣重生——这些工艺，让衣物不仅耐穿，更有了故事。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-025-needle",
+                                                  "canonicalWord":  "needle",
+                                                  "word":  "needle",
+                                                  "phonetic":  "ˈniː dl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 针；thread a needle （穿针）",
+                                                  "meanings":  [
+                                                                   "针",
+                                                                   "thread a needle （穿针）"
+                                                               ],
+                                                  "englishContext":  "From the stitching of every needle and thread to the details when wearing them, every part holds craftsmanship and warmth.",
+                                                  "chineseContext":  "制作的细节藏着巧思。裁缝（tailor）量体裁衣，用针线（needle and thread）缝制（sew），每一针脚（stitch）都精准。羊毛（wool）纺（spin）成线，织成毛衣；丝绒（velvet）柔软，做成披风；纺织品（textile）多样，各有其用。带子（strap）系住行囊，缎带（ribbon）装饰衣衫，条纹（stripe）图案添彩，补丁（patch）让旧衣重生——这些工艺，让衣物不仅耐穿，更有了故事。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-026-thread",
+                                                  "canonicalWord":  "thread",
+                                                  "word":  "thread",
+                                                  "phonetic":  "θred",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 线；螺纹",
+                                                  "meanings":  [
+                                                                   "线",
+                                                                   "螺纹"
+                                                               ],
+                                                  "englishContext":  "From the stitching of every needle and thread to the details when wearing them, every part holds craftsmanship and warmth.",
+                                                  "chineseContext":  "制作的细节藏着巧思。裁缝（tailor）量体裁衣，用针线（needle and thread）缝制（sew），每一针脚（stitch）都精准。羊毛（wool）纺（spin）成线，织成毛衣；丝绒（velvet）柔软，做成披风；纺织品（textile）多样，各有其用。带子（strap）系住行囊，缎带（ribbon）装饰衣衫，条纹（stripe）图案添彩，补丁（patch）让旧衣重生——这些工艺，让衣物不仅耐穿，更有了故事。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-027-strap",
+                                                  "canonicalWord":  "strap",
+                                                  "word":  "strap",
+                                                  "phonetic":  "stræp",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 带子；用带子系",
+                                                  "meanings":  [
+                                                                   "带子",
+                                                                   "用带子系"
+                                                               ],
+                                                  "englishContext":  "Straps tie up luggage, ribbons decorate clothes, stripe patterns add color, and patches give new life to old clothes — these crafts make clothes not only durable but also full of stories.",
+                                                  "chineseContext":  "制作的细节藏着巧思。裁缝（tailor）量体裁衣，用针线（needle and thread）缝制（sew），每一针脚（stitch）都精准。羊毛（wool）纺（spin）成线，织成毛衣；丝绒（velvet）柔软，做成披风；纺织品（textile）多样，各有其用。带子（strap）系住行囊，缎带（ribbon）装饰衣衫，条纹（stripe）图案添彩，补丁（patch）让旧衣重生——这些工艺，让衣物不仅耐穿，更有了故事。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-028-stripe",
+                                                  "canonicalWord":  "stripe",
+                                                  "word":  "stripe",
+                                                  "phonetic":  "straɪp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 条纹",
+                                                  "meanings":  [
+                                                                   "条纹"
+                                                               ],
+                                                  "englishContext":  "Straps tie up luggage, ribbons decorate clothes, stripe patterns add color, and patches give new life to old clothes — these crafts make clothes not only durable but also full of stories.",
+                                                  "chineseContext":  "制作的细节藏着巧思。裁缝（tailor）量体裁衣，用针线（needle and thread）缝制（sew），每一针脚（stitch）都精准。羊毛（wool）纺（spin）成线，织成毛衣；丝绒（velvet）柔软，做成披风；纺织品（textile）多样，各有其用。带子（strap）系住行囊，缎带（ribbon）装饰衣衫，条纹（stripe）图案添彩，补丁（patch）让旧衣重生——这些工艺，让衣物不仅耐穿，更有了故事。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-029-ribbon",
+                                                  "canonicalWord":  "ribbon",
+                                                  "word":  "ribbon",
+                                                  "phonetic":  "ˈrɪbən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 缎带，丝带",
+                                                  "meanings":  [
+                                                                   "缎带，丝带"
+                                                               ],
+                                                  "englishContext":  "Straps tie up luggage, ribbons decorate clothes, stripe patterns add color, and patches give new life to old clothes — these crafts make clothes not only durable but also full of stories.",
+                                                  "chineseContext":  "制作的细节藏着巧思。裁缝（tailor）量体裁衣，用针线（needle and thread）缝制（sew），每一针脚（stitch）都精准。羊毛（wool）纺（spin）成线，织成毛衣；丝绒（velvet）柔软，做成披风；纺织品（textile）多样，各有其用。带子（strap）系住行囊，缎带（ribbon）装饰衣衫，条纹（stripe）图案添彩，补丁（patch）让旧衣重生——这些工艺，让衣物不仅耐穿，更有了故事。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-030-belt",
+                                                  "canonicalWord":  "belt",
+                                                  "word":  "belt",
+                                                  "phonetic":  "belt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 腰带；fasten a belt（扣紧腰带）",
+                                                  "meanings":  [
+                                                                   "腰带",
+                                                                   "fasten a belt（扣紧腰带）"
+                                                               ],
+                                                  "englishContext":  "Clasps fasten wraps, belts outline the waistline, chains string beads together, and necklaces and bracelets add elegance.",
+                                                  "chineseContext":  "配饰是点睛之笔。搭扣（clasp）固定披肩，腰带（belt）勾勒腰线，链子（chain）串起珠子 （bead），项链（necklace）、手镯（bracelet）添雅致。鞋带（lace）系紧靴子，帽檐（brim）挡住阳光，钱包（purse, wallet）收纳零钱，这些小物让穿搭更显用心。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-031-chain",
+                                                  "canonicalWord":  "chain",
+                                                  "word":  "chain",
+                                                  "phonetic":  "tʃeɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 链子，链条",
+                                                  "meanings":  [
+                                                                   "链子，链条"
+                                                               ],
+                                                  "englishContext":  "Clasps fasten wraps, belts outline the waistline, chains string beads together, and necklaces and bracelets add elegance.",
+                                                  "chineseContext":  "配饰是点睛之笔。搭扣（clasp）固定披肩，腰带（belt）勾勒腰线，链子（chain）串起珠子 （bead），项链（necklace）、手镯（bracelet）添雅致。鞋带（lace）系紧靴子，帽檐（brim）挡住阳光，钱包（purse, wallet）收纳零钱，这些小物让穿搭更显用心。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-032-bracelet",
+                                                  "canonicalWord":  "bracelet",
+                                                  "word":  "bracelet",
+                                                  "phonetic":  "ˈbreɪslət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 手镯",
+                                                  "meanings":  [
+                                                                   "手镯"
+                                                               ],
+                                                  "englishContext":  "Clasps fasten wraps, belts outline the waistline, chains string beads together, and necklaces and bracelets add elegance.",
+                                                  "chineseContext":  "配饰是点睛之笔。搭扣（clasp）固定披肩，腰带（belt）勾勒腰线，链子（chain）串起珠子 （bead），项链（necklace）、手镯（bracelet）添雅致。鞋带（lace）系紧靴子，帽檐（brim）挡住阳光，钱包（purse, wallet）收纳零钱，这些小物让穿搭更显用心。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-033-necklace",
+                                                  "canonicalWord":  "necklace",
+                                                  "word":  "necklace",
+                                                  "phonetic":  "ˈnekləs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 项链",
+                                                  "meanings":  [
+                                                                   "项链"
+                                                               ],
+                                                  "englishContext":  "Clasps fasten wraps, belts outline the waistline, chains string beads together, and necklaces and bracelets add elegance.",
+                                                  "chineseContext":  "配饰是点睛之笔。搭扣（clasp）固定披肩，腰带（belt）勾勒腰线，链子（chain）串起珠子 （bead），项链（necklace）、手镯（bracelet）添雅致。鞋带（lace）系紧靴子，帽檐（brim）挡住阳光，钱包（purse, wallet）收纳零钱，这些小物让穿搭更显用心。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-034-bead",
+                                                  "canonicalWord":  "bead",
+                                                  "word":  "bead",
+                                                  "phonetic":  "biː d",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 珠子；形成珠状",
+                                                  "meanings":  [
+                                                                   "珠子",
+                                                                   "形成珠状"
+                                                               ],
+                                                  "englishContext":  "Clasps fasten wraps, belts outline the waistline, chains string beads together, and necklaces and bracelets add elegance.",
+                                                  "chineseContext":  "配饰是点睛之笔。搭扣（clasp）固定披肩，腰带（belt）勾勒腰线，链子（chain）串起珠子 （bead），项链（necklace）、手镯（bracelet）添雅致。鞋带（lace）系紧靴子，帽檐（brim）挡住阳光，钱包（purse, wallet）收纳零钱，这些小物让穿搭更显用心。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-035-textile",
+                                                  "canonicalWord":  "textile",
+                                                  "word":  "textile",
+                                                  "phonetic":  "ˈtekstaɪl",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 纺织品；纺织的",
+                                                  "meanings":  [
+                                                                   "纺织品",
+                                                                   "纺织的"
+                                                               ],
+                                                  "englishContext":  "Wool is spun into threads to make sweaters; velvet is soft, made into cloaks; textiles are diverse, each with its own use.",
+                                                  "chineseContext":  "制作的细节藏着巧思。裁缝（tailor）量体裁衣，用针线（needle and thread）缝制（sew），每一针脚（stitch）都精准。羊毛（wool）纺（spin）成线，织成毛衣；丝绒（velvet）柔软，做成披风；纺织品（textile）多样，各有其用。带子（strap）系住行囊，缎带（ribbon）装饰衣衫，条纹（stripe）图案添彩，补丁（patch）让旧衣重生——这些工艺，让衣物不仅耐穿，更有了故事。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-036-velvet",
+                                                  "canonicalWord":  "velvet",
+                                                  "word":  "velvet",
+                                                  "phonetic":  "ˈvelvɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 丝绒，天鹅绒",
+                                                  "meanings":  [
+                                                                   "丝绒，天鹅绒"
+                                                               ],
+                                                  "englishContext":  "Wool is spun into threads to make sweaters; velvet is soft, made into cloaks; textiles are diverse, each with its own use.",
+                                                  "chineseContext":  "制作的细节藏着巧思。裁缝（tailor）量体裁衣，用针线（needle and thread）缝制（sew），每一针脚（stitch）都精准。羊毛（wool）纺（spin）成线，织成毛衣；丝绒（velvet）柔软，做成披风；纺织品（textile）多样，各有其用。带子（strap）系住行囊，缎带（ribbon）装饰衣衫，条纹（stripe）图案添彩，补丁（patch）让旧衣重生——这些工艺，让衣物不仅耐穿，更有了故事。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-037-wool",
+                                                  "canonicalWord":  "wool",
+                                                  "word":  "wool",
+                                                  "phonetic":  "wʊl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. （羊等的）毛；毛线",
+                                                  "meanings":  [
+                                                                   "（羊等的）毛",
+                                                                   "毛线"
+                                                               ],
+                                                  "englishContext":  "Wool is spun into threads to make sweaters; velvet is soft, made into cloaks; textiles are diverse, each with its own use.",
+                                                  "chineseContext":  "制作的细节藏着巧思。裁缝（tailor）量体裁衣，用针线（needle and thread）缝制（sew），每一针脚（stitch）都精准。羊毛（wool）纺（spin）成线，织成毛衣；丝绒（velvet）柔软，做成披风；纺织品（textile）多样，各有其用。带子（strap）系住行囊，缎带（ribbon）装饰衣衫，条纹（stripe）图案添彩，补丁（patch）让旧衣重生——这些工艺，让衣物不仅耐穿，更有了故事。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-038-slender",
+                                                  "canonicalWord":  "slender",
+                                                  "word":  "slender",
+                                                  "phonetic":  "ˈslendə(r)",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 苗条的；微弱的",
+                                                  "meanings":  [
+                                                                   "苗条的",
+                                                                   "微弱的"
+                                                               ],
+                                                  "englishContext":  "Slender people look graceful in long skirts, slim people look neat in jackets, and curvy people look more attractive with belts.",
+                                                  "chineseContext":  "衣物与身形相映成趣。纤细（slender）者穿长裙显飘逸，苗条（slim）者着夹克显利落，曲线优美（curvy）者配腰带更动人。衣物不仅是遮体的布，更是展现个性的语言，而那份从裁剪到缝制的匠心，让每一件衣物都有了独特的灵魂。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-039-slim",
+                                                  "canonicalWord":  "slim",
+                                                  "word":  "slim",
+                                                  "phonetic":  "slɪm",
+                                                  "partOfSpeech":  "adj/v.",
+                                                  "definition":  "adj/v. 苗条的；减肥",
+                                                  "meanings":  [
+                                                                   "苗条的",
+                                                                   "减肥"
+                                                               ],
+                                                  "englishContext":  "Slender people look graceful in long skirts, slim people look neat in jackets, and curvy people look more attractive with belts.",
+                                                  "chineseContext":  "衣物与身形相映成趣。纤细（slender）者穿长裙显飘逸，苗条（slim）者着夹克显利落，曲线优美（curvy）者配腰带更动人。衣物不仅是遮体的布，更是展现个性的语言，而那份从裁剪到缝制的匠心，让每一件衣物都有了独特的灵魂。"
+                                              },
+                                              {
+                                                  "id":  "source-day-29-040-curvy",
+                                                  "canonicalWord":  "curvy",
+                                                  "word":  "curvy",
+                                                  "phonetic":  "ˈkɜː vi",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 有曲线的；弯曲的",
+                                                  "meanings":  [
+                                                                   "有曲线的",
+                                                                   "弯曲的"
+                                                               ],
+                                                  "englishContext":  "Slender people look graceful in long skirts, slim people look neat in jackets, and curvy people look more attractive with belts.",
+                                                  "chineseContext":  "衣物与身形相映成趣。纤细（slender）者穿长裙显飘逸，苗条（slim）者着夹克显利落，曲线优美（curvy）者配腰带更动人。衣物不仅是遮体的布，更是展现个性的语言，而那份从裁剪到缝制的匠心，让每一件衣物都有了独特的灵魂。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-30",
+                           "originalDay":  30,
+                           "title":  "饮食",
+                           "category":  "饮食",
+                           "chineseArticle":  [
+                                                  "饮食是生活的烟火诗，从日常三餐到盛宴佳肴，从烹饪的烟火到餐具的光影，每一口都藏着生活的滋味。",
+                                                  "日常饮食藏着温度。早餐唤醒食欲（appetite），晚餐（supper）聚拢家人，节食（diet）时也能找到可口的素食（vegetarian）选择。自助餐厅（cafeteria）里，菜品（dish）琳琅满目；小吃（snack）店里，一口热食驱散疲惫；外卖（takeaway）则为忙碌的人送上便捷。这些饮食（dietary）日常，用最朴素的味道连接着平凡的日子。",
+                                                  "不同场合有不同风味。自助餐（buffet）自由随心，烧烤（barbecue）带着烟火气，宴会（banquet）则讲究精致——厨师（chef）循着食谱（recipe），用锅（pot）、炉（stove）、烤箱（oven）烹制出各式菜肴（cuisine），菜单（menu）上的每一道都藏着巧思。开胃菜（appetiser）打开味蕾，茶点（refreshment）点缀午后，这些时刻让饮食不止于饱腹，更成了相聚的理由。",
+                                                  "餐具与烹饪藏着巧思。餐具（cutlery）各有分工：碗（bowl）盛汤，盘（dish）装菜，叉子 （fork）叉起肉块，勺子（spoon）舀起汤汁，茶碟（saucer）托着茶杯。陶瓷（ceramic）碗温润，银（silver）餐具亮泽，这些器物让用餐更显雅致。烹饪时，水壶（kettle）烧开水，平底锅（pan）煎炒，盖子（lid）锁住香味，简单的工具却能变出万千滋味。",
+                                                  "食材与饮品添彩生活。卷心菜（cabbage）、黄瓜（cucumber）、洋葱（onion）是餐桌上的常客，新鲜又可食（edible）；饮品（beverage）多样，或清爽解渴，或温润暖心。美食家 （gourmet）懂食材的妙，普通人爱家常菜的香，这份对食物的热爱，让每一顿都有了意义。",
+                                                  "饮食从不是简单的果腹，而是藏在一粥一饭里的生活热爱。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Eating and drinking are the poetic flavors of life. From daily three meals to feast delicacies, from the smoke of cooking to the light and shadow of tableware, every bite holds the taste of life.",
+                                                  "Daily meals hide warmth. Breakfast awakens the appetite, supper gathers the family, and even when on a diet, one can find delicious vegetarian options. In cafeterias, dishes are varied and eye-catching; in snack bars, a mouthful of hot food drives away tiredness; takeaways bring convenience to busy people. These dietary routines connect ordinary days with the simplest flavors.",
+                                                  "Different occasions have different tastes. Buffets are free and casual, barbecues carry the smell of smoke, and banquets focus on delicacy — chefs follow recipes, using pots, stoves, and ovens to cook various cuisines, with every dish on the menu hiding clever ideas. Appetisers open up the taste buds, and refreshments adorn the afternoon. These moments make eating and drinking more than just filling the stomach, but also reasons for gathering.",
+                                                  "Tableware and cooking hide cleverness. Cutlery has its own roles: bowls hold soup, dishes serve vegetables, forks pick up meat pieces, spoons scoop up soup, and saucers hold teacups. Ceramic bowls are warm, and silver tableware is shiny — these utensils make dining more elegant. When cooking, kettles boil water, pans fry and stir-fry, and lids lock in the aroma. Simple tools can create thousands of flavors.",
+                                                  "Ingredients and beverages add color to life. Cabbage, cucumber, and onion are regulars on the table, fresh and edible; beverages are diverse, some refreshing and thirst-quenching, others warm and comforting. Gourmets understand the wonder of ingredients, and ordinary people love the fragrance of home-cooked dishes. This love for food gives meaning to every meal.",
+                                                  "Eating and drinking are never just about simply satisfying hunger, but about the love for life hidden in every bowl of porridge and every meal."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-30-001-diet",
+                                                  "canonicalWord":  "diet",
+                                                  "word":  "diet",
+                                                  "phonetic":  "ˈdaɪət",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 日常饮食；节食；on a diet（进行节食）",
+                                                  "meanings":  [
+                                                                   "日常饮食",
+                                                                   "节食",
+                                                                   "on a diet（进行节食）"
+                                                               ],
+                                                  "englishContext":  "Breakfast awakens the appetite, supper gathers the family, and even when on a diet, one can find delicious vegetarian options.",
+                                                  "chineseContext":  "日常饮食藏着温度。早餐唤醒食欲（appetite），晚餐（supper）聚拢家人，节食（diet）时也能找到可口的素食（vegetarian）选择。自助餐厅（cafeteria）里，菜品（dish）琳琅满目；小吃（snack）店里，一口热食驱散疲惫；外卖（takeaway）则为忙碌的人送上便捷。这些饮食（dietary）日常，用最朴素的味道连接着平凡的日子。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-002-dietary",
+                                                  "canonicalWord":  "dietary",
+                                                  "word":  "dietary",
+                                                  "phonetic":  "ˈdaɪətəri",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 饮食的",
+                                                  "meanings":  [
+                                                                   "饮食的"
+                                                               ],
+                                                  "englishContext":  "These dietary routines connect ordinary days with the simplest flavors.",
+                                                  "chineseContext":  "日常饮食藏着温度。早餐唤醒食欲（appetite），晚餐（supper）聚拢家人，节食（diet）时也能找到可口的素食（vegetarian）选择。自助餐厅（cafeteria）里，菜品（dish）琳琅满目；小吃（snack）店里，一口热食驱散疲惫；外卖（takeaway）则为忙碌的人送上便捷。这些饮食（dietary）日常，用最朴素的味道连接着平凡的日子。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-003-appetite",
+                                                  "canonicalWord":  "appetite",
+                                                  "word":  "appetite",
+                                                  "phonetic":  "ˈæpɪtaɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 食欲；强烈欲望",
+                                                  "meanings":  [
+                                                                   "食欲",
+                                                                   "强烈欲望"
+                                                               ],
+                                                  "englishContext":  "Breakfast awakens the appetite, supper gathers the family, and even when on a diet, one can find delicious vegetarian options.",
+                                                  "chineseContext":  "日常饮食藏着温度。早餐唤醒食欲（appetite），晚餐（supper）聚拢家人，节食（diet）时也能找到可口的素食（vegetarian）选择。自助餐厅（cafeteria）里，菜品（dish）琳琅满目；小吃（snack）店里，一口热食驱散疲惫；外卖（takeaway）则为忙碌的人送上便捷。这些饮食（dietary）日常，用最朴素的味道连接着平凡的日子。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-004-treat",
+                                                  "canonicalWord":  "treat",
+                                                  "word":  "treat",
+                                                  "phonetic":  "triː t",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 请（客）；对待；款待",
+                                                  "meanings":  [
+                                                                   "请（客）",
+                                                                   "对待",
+                                                                   "款待"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-30-005-cuisine",
+                                                  "canonicalWord":  "cuisine",
+                                                  "word":  "cuisine",
+                                                  "phonetic":  "kwɪˈziː n",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 菜肴；烹饪",
+                                                  "meanings":  [
+                                                                   "菜肴",
+                                                                   "烹饪"
+                                                               ],
+                                                  "englishContext":  "Buffets are free and casual, barbecues carry the smell of smoke, and banquets focus on delicacy — chefs follow recipes, using pots, stoves, and ovens to cook various cuisines, with every dish on the menu hiding clever ideas.",
+                                                  "chineseContext":  "不同场合有不同风味。自助餐（buffet）自由随心，烧烤（barbecue）带着烟火气，宴会（banquet）则讲究精致——厨师（chef）循着食谱（recipe），用锅（pot）、炉（stove）、烤箱（oven）烹制出各式菜肴（cuisine），菜单（menu）上的每一道都藏着巧思。开胃菜（appetiser）打开味蕾，茶点（refreshment）点缀午后，这些时刻让饮食不止于饱腹，更成了相聚的理由。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-006-recipe",
+                                                  "canonicalWord":  "recipe",
+                                                  "word":  "recipe",
+                                                  "phonetic":  "ˈresəpi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 食谱；秘诀",
+                                                  "meanings":  [
+                                                                   "食谱",
+                                                                   "秘诀"
+                                                               ],
+                                                  "englishContext":  "Buffets are free and casual, barbecues carry the smell of smoke, and banquets focus on delicacy — chefs follow recipes, using pots, stoves, and ovens to cook various cuisines, with every dish on the menu hiding clever ideas.",
+                                                  "chineseContext":  "不同场合有不同风味。自助餐（buffet）自由随心，烧烤（barbecue）带着烟火气，宴会（banquet）则讲究精致——厨师（chef）循着食谱（recipe），用锅（pot）、炉（stove）、烤箱（oven）烹制出各式菜肴（cuisine），菜单（menu）上的每一道都藏着巧思。开胃菜（appetiser）打开味蕾，茶点（refreshment）点缀午后，这些时刻让饮食不止于饱腹，更成了相聚的理由。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-007-refectory",
+                                                  "canonicalWord":  "refectory",
+                                                  "word":  "refectory",
+                                                  "phonetic":  "rɪˈfektri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 食堂，餐厅",
+                                                  "meanings":  [
+                                                                   "食堂，餐厅"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-30-008-cafeteria",
+                                                  "canonicalWord":  "cafeteria",
+                                                  "word":  "cafeteria",
+                                                  "phonetic":  "ˌkæfəˈtɪəriə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 自助餐厅",
+                                                  "meanings":  [
+                                                                   "自助餐厅"
+                                                               ],
+                                                  "englishContext":  "In cafeterias, dishes are varied and eye-catching; in snack bars, a mouthful of hot food drives away tiredness; takeaways bring convenience to busy people.",
+                                                  "chineseContext":  "日常饮食藏着温度。早餐唤醒食欲（appetite），晚餐（supper）聚拢家人，节食（diet）时也能找到可口的素食（vegetarian）选择。自助餐厅（cafeteria）里，菜品（dish）琳琅满目；小吃（snack）店里，一口热食驱散疲惫；外卖（takeaway）则为忙碌的人送上便捷。这些饮食（dietary）日常，用最朴素的味道连接着平凡的日子。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-009-buffet",
+                                                  "canonicalWord":  "buffet",
+                                                  "word":  "buffet",
+                                                  "phonetic":  "ˈbʌfeɪ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 自助餐",
+                                                  "meanings":  [
+                                                                   "自助餐"
+                                                               ],
+                                                  "englishContext":  "Buffets are free and casual, barbecues carry the smell of smoke, and banquets focus on delicacy — chefs follow recipes, using pots, stoves, and ovens to cook various cuisines, with every dish on the menu hiding clever ideas.",
+                                                  "chineseContext":  "不同场合有不同风味。自助餐（buffet）自由随心，烧烤（barbecue）带着烟火气，宴会（banquet）则讲究精致——厨师（chef）循着食谱（recipe），用锅（pot）、炉（stove）、烤箱（oven）烹制出各式菜肴（cuisine），菜单（menu）上的每一道都藏着巧思。开胃菜（appetiser）打开味蕾，茶点（refreshment）点缀午后，这些时刻让饮食不止于饱腹，更成了相聚的理由。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-010-barbecue",
+                                                  "canonicalWord":  "barbecue",
+                                                  "word":  "barbecue",
+                                                  "phonetic":  "ˈbɑː bɪkjuː",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 烧烤野餐；烧烤",
+                                                  "meanings":  [
+                                                                   "烧烤野餐",
+                                                                   "烧烤"
+                                                               ],
+                                                  "englishContext":  "Buffets are free and casual, barbecues carry the smell of smoke, and banquets focus on delicacy — chefs follow recipes, using pots, stoves, and ovens to cook various cuisines, with every dish on the menu hiding clever ideas.",
+                                                  "chineseContext":  "不同场合有不同风味。自助餐（buffet）自由随心，烧烤（barbecue）带着烟火气，宴会（banquet）则讲究精致——厨师（chef）循着食谱（recipe），用锅（pot）、炉（stove）、烤箱（oven）烹制出各式菜肴（cuisine），菜单（menu）上的每一道都藏着巧思。开胃菜（appetiser）打开味蕾，茶点（refreshment）点缀午后，这些时刻让饮食不止于饱腹，更成了相聚的理由。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-011-supper",
+                                                  "canonicalWord":  "supper",
+                                                  "word":  "supper",
+                                                  "phonetic":  "ˈsʌpə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 晚餐",
+                                                  "meanings":  [
+                                                                   "晚餐"
+                                                               ],
+                                                  "englishContext":  "Breakfast awakens the appetite, supper gathers the family, and even when on a diet, one can find delicious vegetarian options.",
+                                                  "chineseContext":  "日常饮食藏着温度。早餐唤醒食欲（appetite），晚餐（supper）聚拢家人，节食（diet）时也能找到可口的素食（vegetarian）选择。自助餐厅（cafeteria）里，菜品（dish）琳琅满目；小吃（snack）店里，一口热食驱散疲惫；外卖（takeaway）则为忙碌的人送上便捷。这些饮食（dietary）日常，用最朴素的味道连接着平凡的日子。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-012-banquet",
+                                                  "canonicalWord":  "banquet",
+                                                  "word":  "banquet",
+                                                  "phonetic":  "ˈbæŋkwɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 宴会",
+                                                  "meanings":  [
+                                                                   "宴会"
+                                                               ],
+                                                  "englishContext":  "Buffets are free and casual, barbecues carry the smell of smoke, and banquets focus on delicacy — chefs follow recipes, using pots, stoves, and ovens to cook various cuisines, with every dish on the menu hiding clever ideas.",
+                                                  "chineseContext":  "不同场合有不同风味。自助餐（buffet）自由随心，烧烤（barbecue）带着烟火气，宴会（banquet）则讲究精致——厨师（chef）循着食谱（recipe），用锅（pot）、炉（stove）、烤箱（oven）烹制出各式菜肴（cuisine），菜单（menu）上的每一道都藏着巧思。开胃菜（appetiser）打开味蕾，茶点（refreshment）点缀午后，这些时刻让饮食不止于饱腹，更成了相聚的理由。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-013-refreshment",
+                                                  "canonicalWord":  "refreshment",
+                                                  "word":  "refreshment",
+                                                  "phonetic":  "rɪˈfreʃmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 茶点，点心",
+                                                  "meanings":  [
+                                                                   "茶点，点心"
+                                                               ],
+                                                  "englishContext":  "Appetisers open up the taste buds, and refreshments adorn the afternoon.",
+                                                  "chineseContext":  "不同场合有不同风味。自助餐（buffet）自由随心，烧烤（barbecue）带着烟火气，宴会（banquet）则讲究精致——厨师（chef）循着食谱（recipe），用锅（pot）、炉（stove）、烤箱（oven）烹制出各式菜肴（cuisine），菜单（menu）上的每一道都藏着巧思。开胃菜（appetiser）打开味蕾，茶点（refreshment）点缀午后，这些时刻让饮食不止于饱腹，更成了相聚的理由。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-014-snack",
+                                                  "canonicalWord":  "snack",
+                                                  "word":  "snack",
+                                                  "phonetic":  "snæk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 快餐；小吃；snack bar （小吃店）",
+                                                  "meanings":  [
+                                                                   "快餐",
+                                                                   "小吃",
+                                                                   "snack bar （小吃店）"
+                                                               ],
+                                                  "englishContext":  "In cafeterias, dishes are varied and eye-catching; in snack bars, a mouthful of hot food drives away tiredness; takeaways bring convenience to busy people.",
+                                                  "chineseContext":  "日常饮食藏着温度。早餐唤醒食欲（appetite），晚餐（supper）聚拢家人，节食（diet）时也能找到可口的素食（vegetarian）选择。自助餐厅（cafeteria）里，菜品（dish）琳琅满目；小吃（snack）店里，一口热食驱散疲惫；外卖（takeaway）则为忙碌的人送上便捷。这些饮食（dietary）日常，用最朴素的味道连接着平凡的日子。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-015-appetiser",
+                                                  "canonicalWord":  "appetiser",
+                                                  "word":  "appetiser",
+                                                  "phonetic":  "ˈæpɪtaɪzə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 开胃饮料/小吃（=appetizer）",
+                                                  "meanings":  [
+                                                                   "开胃饮料/小吃（=appetizer）"
+                                                               ],
+                                                  "englishContext":  "Appetisers open up the taste buds, and refreshments adorn the afternoon.",
+                                                  "chineseContext":  "不同场合有不同风味。自助餐（buffet）自由随心，烧烤（barbecue）带着烟火气，宴会（banquet）则讲究精致——厨师（chef）循着食谱（recipe），用锅（pot）、炉（stove）、烤箱（oven）烹制出各式菜肴（cuisine），菜单（menu）上的每一道都藏着巧思。开胃菜（appetiser）打开味蕾，茶点（refreshment）点缀午后，这些时刻让饮食不止于饱腹，更成了相聚的理由。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-016-menu",
+                                                  "canonicalWord":  "menu",
+                                                  "word":  "menu",
+                                                  "phonetic":  "ˈmenjuː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 菜单",
+                                                  "meanings":  [
+                                                                   "菜单"
+                                                               ],
+                                                  "englishContext":  "Buffets are free and casual, barbecues carry the smell of smoke, and banquets focus on delicacy — chefs follow recipes, using pots, stoves, and ovens to cook various cuisines, with every dish on the menu hiding clever ideas.",
+                                                  "chineseContext":  "不同场合有不同风味。自助餐（buffet）自由随心，烧烤（barbecue）带着烟火气，宴会（banquet）则讲究精致——厨师（chef）循着食谱（recipe），用锅（pot）、炉（stove）、烤箱（oven）烹制出各式菜肴（cuisine），菜单（menu）上的每一道都藏着巧思。开胃菜（appetiser）打开味蕾，茶点（refreshment）点缀午后，这些时刻让饮食不止于饱腹，更成了相聚的理由。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-017-order",
+                                                  "canonicalWord":  "order",
+                                                  "word":  "order",
+                                                  "phonetic":  "ˈɔː də(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 订单；点（酒菜等）",
+                                                  "meanings":  [
+                                                                   "订单",
+                                                                   "点（酒菜等）"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-30-018-takeaway",
+                                                  "canonicalWord":  "takeaway",
+                                                  "word":  "takeaway",
+                                                  "phonetic":  "ˈteɪkəweɪ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 外卖餐馆，外卖食物",
+                                                  "meanings":  [
+                                                                   "外卖餐馆，外卖食物"
+                                                               ],
+                                                  "englishContext":  "In cafeterias, dishes are varied and eye-catching; in snack bars, a mouthful of hot food drives away tiredness; takeaways bring convenience to busy people.",
+                                                  "chineseContext":  "日常饮食藏着温度。早餐唤醒食欲（appetite），晚餐（supper）聚拢家人，节食（diet）时也能找到可口的素食（vegetarian）选择。自助餐厅（cafeteria）里，菜品（dish）琳琅满目；小吃（snack）店里，一口热食驱散疲惫；外卖（takeaway）则为忙碌的人送上便捷。这些饮食（dietary）日常，用最朴素的味道连接着平凡的日子。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-019-chef",
+                                                  "canonicalWord":  "chef",
+                                                  "word":  "chef",
+                                                  "phonetic":  "ʃef",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 厨师",
+                                                  "meanings":  [
+                                                                   "厨师"
+                                                               ],
+                                                  "englishContext":  "Buffets are free and casual, barbecues carry the smell of smoke, and banquets focus on delicacy — chefs follow recipes, using pots, stoves, and ovens to cook various cuisines, with every dish on the menu hiding clever ideas.",
+                                                  "chineseContext":  "不同场合有不同风味。自助餐（buffet）自由随心，烧烤（barbecue）带着烟火气，宴会（banquet）则讲究精致——厨师（chef）循着食谱（recipe），用锅（pot）、炉（stove）、烤箱（oven）烹制出各式菜肴（cuisine），菜单（menu）上的每一道都藏着巧思。开胃菜（appetiser）打开味蕾，茶点（refreshment）点缀午后，这些时刻让饮食不止于饱腹，更成了相聚的理由。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-020-gourmet",
+                                                  "canonicalWord":  "gourmet",
+                                                  "word":  "gourmet",
+                                                  "phonetic":  "ˈɡʊəmeɪ",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 美食家；美味佳肴的",
+                                                  "meanings":  [
+                                                                   "美食家",
+                                                                   "美味佳肴的"
+                                                               ],
+                                                  "englishContext":  "Gourmets understand the wonder of ingredients, and ordinary people love the fragrance of home-cooked dishes.",
+                                                  "chineseContext":  "食材与饮品添彩生活。卷心菜（cabbage）、黄瓜（cucumber）、洋葱（onion）是餐桌上的常客，新鲜又可食（edible）；饮品（beverage）多样，或清爽解渴，或温润暖心。美食家 （gourmet）懂食材的妙，普通人爱家常菜的香，这份对食物的热爱，让每一顿都有了意义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-021-vegetarian",
+                                                  "canonicalWord":  "vegetarian",
+                                                  "word":  "vegetarian",
+                                                  "phonetic":  "ˌvedʒəˈteəriən",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 素食者；素食的",
+                                                  "meanings":  [
+                                                                   "素食者",
+                                                                   "素食的"
+                                                               ],
+                                                  "englishContext":  "Breakfast awakens the appetite, supper gathers the family, and even when on a diet, one can find delicious vegetarian options.",
+                                                  "chineseContext":  "日常饮食藏着温度。早餐唤醒食欲（appetite），晚餐（supper）聚拢家人，节食（diet）时也能找到可口的素食（vegetarian）选择。自助餐厅（cafeteria）里，菜品（dish）琳琅满目；小吃（snack）店里，一口热食驱散疲惫；外卖（takeaway）则为忙碌的人送上便捷。这些饮食（dietary）日常，用最朴素的味道连接着平凡的日子。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-022-cutlery",
+                                                  "canonicalWord":  "cutlery",
+                                                  "word":  "cutlery",
+                                                  "phonetic":  "ˈkʌtləri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 餐具；刀具",
+                                                  "meanings":  [
+                                                                   "餐具",
+                                                                   "刀具"
+                                                               ],
+                                                  "englishContext":  "Cutlery has its own roles: bowls hold soup, dishes serve vegetables, forks pick up meat pieces, spoons scoop up soup, and saucers hold teacups.",
+                                                  "chineseContext":  "餐具与烹饪藏着巧思。餐具（cutlery）各有分工：碗（bowl）盛汤，盘（dish）装菜，叉子 （fork）叉起肉块，勺子（spoon）舀起汤汁，茶碟（saucer）托着茶杯。陶瓷（ceramic）碗温润，银（silver）餐具亮泽，这些器物让用餐更显雅致。烹饪时，水壶（kettle）烧开水，平底锅（pan）煎炒，盖子（lid）锁住香味，简单的工具却能变出万千滋味。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-023-silver",
+                                                  "canonicalWord":  "silver",
+                                                  "word":  "silver",
+                                                  "phonetic":  "ˈsɪlvə(r)",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 银；银的",
+                                                  "meanings":  [
+                                                                   "银",
+                                                                   "银的"
+                                                               ],
+                                                  "englishContext":  "Ceramic bowls are warm, and silver tableware is shiny — these utensils make dining more elegant.",
+                                                  "chineseContext":  "餐具与烹饪藏着巧思。餐具（cutlery）各有分工：碗（bowl）盛汤，盘（dish）装菜，叉子 （fork）叉起肉块，勺子（spoon）舀起汤汁，茶碟（saucer）托着茶杯。陶瓷（ceramic）碗温润，银（silver）餐具亮泽，这些器物让用餐更显雅致。烹饪时，水壶（kettle）烧开水，平底锅（pan）煎炒，盖子（lid）锁住香味，简单的工具却能变出万千滋味。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-024-ceramic",
+                                                  "canonicalWord":  "ceramic",
+                                                  "word":  "ceramic",
+                                                  "phonetic":  "səˈræmɪk",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 陶瓷制品；陶瓷的",
+                                                  "meanings":  [
+                                                                   "陶瓷制品",
+                                                                   "陶瓷的"
+                                                               ],
+                                                  "englishContext":  "Ceramic bowls are warm, and silver tableware is shiny — these utensils make dining more elegant.",
+                                                  "chineseContext":  "餐具与烹饪藏着巧思。餐具（cutlery）各有分工：碗（bowl）盛汤，盘（dish）装菜，叉子 （fork）叉起肉块，勺子（spoon）舀起汤汁，茶碟（saucer）托着茶杯。陶瓷（ceramic）碗温润，银（silver）餐具亮泽，这些器物让用餐更显雅致。烹饪时，水壶（kettle）烧开水，平底锅（pan）煎炒，盖子（lid）锁住香味，简单的工具却能变出万千滋味。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-025-bowl",
+                                                  "canonicalWord":  "bowl",
+                                                  "word":  "bowl",
+                                                  "phonetic":  "bəʊl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 碗",
+                                                  "meanings":  [
+                                                                   "碗"
+                                                               ],
+                                                  "englishContext":  "Eating and drinking are never just about simply satisfying hunger, but about the love for life hidden in every bowl of porridge and every meal.",
+                                                  "chineseContext":  "餐具与烹饪藏着巧思。餐具（cutlery）各有分工：碗（bowl）盛汤，盘（dish）装菜，叉子 （fork）叉起肉块，勺子（spoon）舀起汤汁，茶碟（saucer）托着茶杯。陶瓷（ceramic）碗温润，银（silver）餐具亮泽，这些器物让用餐更显雅致。烹饪时，水壶（kettle）烧开水，平底锅（pan）煎炒，盖子（lid）锁住香味，简单的工具却能变出万千滋味。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-026-dish",
+                                                  "canonicalWord":  "dish",
+                                                  "word":  "dish",
+                                                  "phonetic":  "dɪʃ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 碟；菜肴",
+                                                  "meanings":  [
+                                                                   "碟",
+                                                                   "菜肴"
+                                                               ],
+                                                  "englishContext":  "Buffets are free and casual, barbecues carry the smell of smoke, and banquets focus on delicacy — chefs follow recipes, using pots, stoves, and ovens to cook various cuisines, with every dish on the menu hiding clever ideas.",
+                                                  "chineseContext":  "日常饮食藏着温度。早餐唤醒食欲（appetite），晚餐（supper）聚拢家人，节食（diet）时也能找到可口的素食（vegetarian）选择。自助餐厅（cafeteria）里，菜品（dish）琳琅满目；小吃（snack）店里，一口热食驱散疲惫；外卖（takeaway）则为忙碌的人送上便捷。这些饮食（dietary）日常，用最朴素的味道连接着平凡的日子。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-027-saucer",
+                                                  "canonicalWord":  "saucer",
+                                                  "word":  "saucer",
+                                                  "phonetic":  "ˈsɔː sə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 茶托，茶碟",
+                                                  "meanings":  [
+                                                                   "茶托，茶碟"
+                                                               ],
+                                                  "englishContext":  "Cutlery has its own roles: bowls hold soup, dishes serve vegetables, forks pick up meat pieces, spoons scoop up soup, and saucers hold teacups.",
+                                                  "chineseContext":  "餐具与烹饪藏着巧思。餐具（cutlery）各有分工：碗（bowl）盛汤，盘（dish）装菜，叉子 （fork）叉起肉块，勺子（spoon）舀起汤汁，茶碟（saucer）托着茶杯。陶瓷（ceramic）碗温润，银（silver）餐具亮泽，这些器物让用餐更显雅致。烹饪时，水壶（kettle）烧开水，平底锅（pan）煎炒，盖子（lid）锁住香味，简单的工具却能变出万千滋味。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-028-fork",
+                                                  "canonicalWord":  "fork",
+                                                  "word":  "fork",
+                                                  "phonetic":  "fɔː k",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 餐叉；分岔处",
+                                                  "meanings":  [
+                                                                   "餐叉",
+                                                                   "分岔处"
+                                                               ],
+                                                  "englishContext":  "Cutlery has its own roles: bowls hold soup, dishes serve vegetables, forks pick up meat pieces, spoons scoop up soup, and saucers hold teacups.",
+                                                  "chineseContext":  "餐具与烹饪藏着巧思。餐具（cutlery）各有分工：碗（bowl）盛汤，盘（dish）装菜，叉子 （fork）叉起肉块，勺子（spoon）舀起汤汁，茶碟（saucer）托着茶杯。陶瓷（ceramic）碗温润，银（silver）餐具亮泽，这些器物让用餐更显雅致。烹饪时，水壶（kettle）烧开水，平底锅（pan）煎炒，盖子（lid）锁住香味，简单的工具却能变出万千滋味。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-029-spoon",
+                                                  "canonicalWord":  "spoon",
+                                                  "word":  "spoon",
+                                                  "phonetic":  "spuː n",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 匙，调羹",
+                                                  "meanings":  [
+                                                                   "匙，调羹"
+                                                               ],
+                                                  "englishContext":  "Cutlery has its own roles: bowls hold soup, dishes serve vegetables, forks pick up meat pieces, spoons scoop up soup, and saucers hold teacups.",
+                                                  "chineseContext":  "餐具与烹饪藏着巧思。餐具（cutlery）各有分工：碗（bowl）盛汤，盘（dish）装菜，叉子 （fork）叉起肉块，勺子（spoon）舀起汤汁，茶碟（saucer）托着茶杯。陶瓷（ceramic）碗温润，银（silver）餐具亮泽，这些器物让用餐更显雅致。烹饪时，水壶（kettle）烧开水，平底锅（pan）煎炒，盖子（lid）锁住香味，简单的工具却能变出万千滋味。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-030-pot",
+                                                  "canonicalWord":  "pot",
+                                                  "word":  "pot",
+                                                  "phonetic":  "pɒt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 锅；壶",
+                                                  "meanings":  [
+                                                                   "锅",
+                                                                   "壶"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "不同场合有不同风味。自助餐（buffet）自由随心，烧烤（barbecue）带着烟火气，宴会（banquet）则讲究精致——厨师（chef）循着食谱（recipe），用锅（pot）、炉（stove）、烤箱（oven）烹制出各式菜肴（cuisine），菜单（menu）上的每一道都藏着巧思。开胃菜（appetiser）打开味蕾，茶点（refreshment）点缀午后，这些时刻让饮食不止于饱腹，更成了相聚的理由。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-031-stove",
+                                                  "canonicalWord":  "stove",
+                                                  "word":  "stove",
+                                                  "phonetic":  "stəʊv",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 炉子",
+                                                  "meanings":  [
+                                                                   "炉子"
+                                                               ],
+                                                  "englishContext":  "Buffets are free and casual, barbecues carry the smell of smoke, and banquets focus on delicacy — chefs follow recipes, using pots, stoves, and ovens to cook various cuisines, with every dish on the menu hiding clever ideas.",
+                                                  "chineseContext":  "不同场合有不同风味。自助餐（buffet）自由随心，烧烤（barbecue）带着烟火气，宴会（banquet）则讲究精致——厨师（chef）循着食谱（recipe），用锅（pot）、炉（stove）、烤箱（oven）烹制出各式菜肴（cuisine），菜单（menu）上的每一道都藏着巧思。开胃菜（appetiser）打开味蕾，茶点（refreshment）点缀午后，这些时刻让饮食不止于饱腹，更成了相聚的理由。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-032-oven",
+                                                  "canonicalWord":  "oven",
+                                                  "word":  "oven",
+                                                  "phonetic":  "ˈʌvn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 烤炉，烤箱",
+                                                  "meanings":  [
+                                                                   "烤炉，烤箱"
+                                                               ],
+                                                  "englishContext":  "Buffets are free and casual, barbecues carry the smell of smoke, and banquets focus on delicacy — chefs follow recipes, using pots, stoves, and ovens to cook various cuisines, with every dish on the menu hiding clever ideas.",
+                                                  "chineseContext":  "不同场合有不同风味。自助餐（buffet）自由随心，烧烤（barbecue）带着烟火气，宴会（banquet）则讲究精致——厨师（chef）循着食谱（recipe），用锅（pot）、炉（stove）、烤箱（oven）烹制出各式菜肴（cuisine），菜单（menu）上的每一道都藏着巧思。开胃菜（appetiser）打开味蕾，茶点（refreshment）点缀午后，这些时刻让饮食不止于饱腹，更成了相聚的理由。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-033-beverage",
+                                                  "canonicalWord":  "beverage",
+                                                  "word":  "beverage",
+                                                  "phonetic":  "ˈbevərɪdʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. （水以外的）饮料",
+                                                  "meanings":  [
+                                                                   "（水以外的）饮料"
+                                                               ],
+                                                  "englishContext":  "Ingredients and beverages add color to life.",
+                                                  "chineseContext":  "食材与饮品添彩生活。卷心菜（cabbage）、黄瓜（cucumber）、洋葱（onion）是餐桌上的常客，新鲜又可食（edible）；饮品（beverage）多样，或清爽解渴，或温润暖心。美食家 （gourmet）懂食材的妙，普通人爱家常菜的香，这份对食物的热爱，让每一顿都有了意义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-034-cabbage",
+                                                  "canonicalWord":  "cabbage",
+                                                  "word":  "cabbage",
+                                                  "phonetic":  "ˈkæbɪdʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 洋白菜，卷心菜",
+                                                  "meanings":  [
+                                                                   "洋白菜，卷心菜"
+                                                               ],
+                                                  "englishContext":  "Cabbage, cucumber, and onion are regulars on the table, fresh and edible; beverages are diverse, some refreshing and thirst-quenching, others warm and comforting.",
+                                                  "chineseContext":  "食材与饮品添彩生活。卷心菜（cabbage）、黄瓜（cucumber）、洋葱（onion）是餐桌上的常客，新鲜又可食（edible）；饮品（beverage）多样，或清爽解渴，或温润暖心。美食家 （gourmet）懂食材的妙，普通人爱家常菜的香，这份对食物的热爱，让每一顿都有了意义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-035-cucumber",
+                                                  "canonicalWord":  "cucumber",
+                                                  "word":  "cucumber",
+                                                  "phonetic":  "ˈkjuː kʌmbə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 黄瓜",
+                                                  "meanings":  [
+                                                                   "黄瓜"
+                                                               ],
+                                                  "englishContext":  "Cabbage, cucumber, and onion are regulars on the table, fresh and edible; beverages are diverse, some refreshing and thirst-quenching, others warm and comforting.",
+                                                  "chineseContext":  "食材与饮品添彩生活。卷心菜（cabbage）、黄瓜（cucumber）、洋葱（onion）是餐桌上的常客，新鲜又可食（edible）；饮品（beverage）多样，或清爽解渴，或温润暖心。美食家 （gourmet）懂食材的妙，普通人爱家常菜的香，这份对食物的热爱，让每一顿都有了意义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-30-036-onion",
+                                                  "canonicalWord":  "onion",
+                                                  "word":  "onion",
+                                                  "phonetic":  "ˈʌnjən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 洋葱",
+                                                  "meanings":  [
+                                                                   "洋葱"
+                                                               ],
+                                                  "englishContext":  "Cabbage, cucumber, and onion are regulars on the table, fresh and edible; beverages are diverse, some refreshing and thirst-quenching, others warm and comforting.",
+                                                  "chineseContext":  "食材与饮品添彩生活。卷心菜（cabbage）、黄瓜（cucumber）、洋葱（onion）是餐桌上的常客，新鲜又可食（edible）；饮品（beverage）多样，或清爽解渴，或温润暖心。美食家 （gourmet）懂食材的妙，普通人爱家常菜的香，这份对食物的热爱，让每一顿都有了意义。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

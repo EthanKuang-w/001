@@ -1,0 +1,1392 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  5,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-13",
+                           "originalDay":  13,
+                           "title":  "文学与学科",
+                           "category":  "教育",
+                           "chineseArticle":  [
+                                                  "文字构筑的世界浩瀚无垠。文学（literature）如璀璨星河，文章（article）是闪烁的星辰，作者（author）以笔为舟，载着故事（story）与传说（tale）远航。小说（fiction）编织奇幻梦境，诗歌（poetry）凝练生活哲思，日记（diary）记录心底私语，杂志（magazine）与日报（journal）捕捉时代脉搏，纪录片（documentary）则用影像留存真实。",
+                                                  "书架上，百科全书（encyclopedia）包罗万象，传记（biography）讲述人生轨迹，参考书目 （bibliography）指引探索方向。手册（manual）教人实用技能，小册子（brochure）传递精要信息，画框（frame）里的画作与文字相映，索引（index）和目录（catalogue）帮人快速找到所需内容，一卷（volume）卷典籍藏着无数章节（chapter）的智慧。",
+                                                  "知识的疆域不止于文字，学科（subject）是另一片天地。学生们主修（major）心仪专业，辅修（minor）兴趣领域：社会学（sociology）剖析社会肌理，心理学（psychology）洞察人心奥秘，哲学（philosophy）追问存在本质；生物学（biology）探索生命密码，物理学（physics）解密自然规律，化学（chemistry）玩转物质变化，数学（mathematics）用逻辑构建模型，历史学（history）打捞时光碎片，工程学（engineering）将创意化为现实。",
+                                                  "每一份记录（record）、每一份档案（file）都藏着独特价值，人物简介（profile）勾勒个性，连续系列（series）展现变化，内容（content）与语境（context）共同赋予文字意义。无论是白纸黑字的典籍，还是分门别类的学科，都在搭建一座知识的殿堂，让求知者在其中自由徜徉，收获成长。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The world constructed by words is vast and boundless. Literature is like a brilliant galaxy, with articles as twinkling stars. Authors take their pens as boats, carrying stories and tales on a voyage. Fiction weaves fantastic dreams, poetry condenses the philosophy of life, diaries record the whispers of the heart, magazines and journals capture the pulse of the times, and documentaries preserve reality through images.",
+                                                  "On bookshelves, encyclopedias cover everything, biographies tell the tracks of life, and bibliographies guide the direction of exploration. Manuals teach practical skills, brochures convey essential information, paintings in frames complement words, indexes and catalogues help people quickly find what they need, and volumes of classics hold the wisdom of countless chapters.",
+                                                  "The territory of knowledge is not limited to words; subjects are another world. Students major in their favorite specialties and minor in fields of interest: sociology analyzes the texture of society, psychology explores the mysteries of the human heart, philosophy questions the essence of existence; biology searches for the code of life, physics deciphers the laws of nature, chemistry plays with changes of substances, mathematics builds models with logic, history retrieves fragments of time, and engineering turns creativity into reality.",
+                                                  "Every record and every file hides unique value. Profiles outline personalities, series show changes, and content and context together endow words with meaning. Whether it is the classics in black and white, or the classified subjects, they are building a palace of knowledge, allowing seekers to wander freely in it and gain growth."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-13-001-literature",
+                                                  "canonicalWord":  "literature",
+                                                  "word":  "literature",
+                                                  "phonetic":  "ˈlɪtrətʃə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 文学",
+                                                  "meanings":  [
+                                                                   "文学"
+                                                               ],
+                                                  "englishContext":  "Literature is like a brilliant galaxy, with articles as twinkling stars.",
+                                                  "chineseContext":  "文字构筑的世界浩瀚无垠。文学（literature）如璀璨星河，文章（article）是闪烁的星辰，作者（author）以笔为舟，载着故事（story）与传说（tale）远航。小说（fiction）编织奇幻梦境，诗歌（poetry）凝练生活哲思，日记（diary）记录心底私语，杂志（magazine）与日报（journal）捕捉时代脉搏，纪录片（documentary）则用影像留存真实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-002-article",
+                                                  "canonicalWord":  "article",
+                                                  "word":  "article",
+                                                  "phonetic":  "ˈɑː tɪkl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 文章",
+                                                  "meanings":  [
+                                                                   "文章"
+                                                               ],
+                                                  "englishContext":  "Literature is like a brilliant galaxy, with articles as twinkling stars.",
+                                                  "chineseContext":  "文字构筑的世界浩瀚无垠。文学（literature）如璀璨星河，文章（article）是闪烁的星辰，作者（author）以笔为舟，载着故事（story）与传说（tale）远航。小说（fiction）编织奇幻梦境，诗歌（poetry）凝练生活哲思，日记（diary）记录心底私语，杂志（magazine）与日报（journal）捕捉时代脉搏，纪录片（documentary）则用影像留存真实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-003-author",
+                                                  "canonicalWord":  "author",
+                                                  "word":  "author",
+                                                  "phonetic":  "ˈɔː θə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 作者",
+                                                  "meanings":  [
+                                                                   "作者"
+                                                               ],
+                                                  "englishContext":  "Authors take their pens as boats, carrying stories and tales on a voyage.",
+                                                  "chineseContext":  "文字构筑的世界浩瀚无垠。文学（literature）如璀璨星河，文章（article）是闪烁的星辰，作者（author）以笔为舟，载着故事（story）与传说（tale）远航。小说（fiction）编织奇幻梦境，诗歌（poetry）凝练生活哲思，日记（diary）记录心底私语，杂志（magazine）与日报（journal）捕捉时代脉搏，纪录片（documentary）则用影像留存真实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-004-tale",
+                                                  "canonicalWord":  "tale",
+                                                  "word":  "tale",
+                                                  "phonetic":  "teɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 故事，传说",
+                                                  "meanings":  [
+                                                                   "故事，传说"
+                                                               ],
+                                                  "englishContext":  "Authors take their pens as boats, carrying stories and tales on a voyage.",
+                                                  "chineseContext":  "文字构筑的世界浩瀚无垠。文学（literature）如璀璨星河，文章（article）是闪烁的星辰，作者（author）以笔为舟，载着故事（story）与传说（tale）远航。小说（fiction）编织奇幻梦境，诗歌（poetry）凝练生活哲思，日记（diary）记录心底私语，杂志（magazine）与日报（journal）捕捉时代脉搏，纪录片（documentary）则用影像留存真实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-005-fiction",
+                                                  "canonicalWord":  "fiction",
+                                                  "word":  "fiction",
+                                                  "phonetic":  "ˈfɪkʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小说",
+                                                  "meanings":  [
+                                                                   "小说"
+                                                               ],
+                                                  "englishContext":  "Fiction weaves fantastic dreams, poetry condenses the philosophy of life, diaries record the whispers of the heart, magazines and journals capture the pulse of the times, and documentaries preserve reality through images.",
+                                                  "chineseContext":  "文字构筑的世界浩瀚无垠。文学（literature）如璀璨星河，文章（article）是闪烁的星辰，作者（author）以笔为舟，载着故事（story）与传说（tale）远航。小说（fiction）编织奇幻梦境，诗歌（poetry）凝练生活哲思，日记（diary）记录心底私语，杂志（magazine）与日报（journal）捕捉时代脉搏，纪录片（documentary）则用影像留存真实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-006-poetry",
+                                                  "canonicalWord":  "poetry",
+                                                  "word":  "poetry",
+                                                  "phonetic":  "ˈpəʊətri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 诗作",
+                                                  "meanings":  [
+                                                                   "诗作"
+                                                               ],
+                                                  "englishContext":  "Fiction weaves fantastic dreams, poetry condenses the philosophy of life, diaries record the whispers of the heart, magazines and journals capture the pulse of the times, and documentaries preserve reality through images.",
+                                                  "chineseContext":  "文字构筑的世界浩瀚无垠。文学（literature）如璀璨星河，文章（article）是闪烁的星辰，作者（author）以笔为舟，载着故事（story）与传说（tale）远航。小说（fiction）编织奇幻梦境，诗歌（poetry）凝练生活哲思，日记（diary）记录心底私语，杂志（magazine）与日报（journal）捕捉时代脉搏，纪录片（documentary）则用影像留存真实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-007-magazine",
+                                                  "canonicalWord":  "magazine",
+                                                  "word":  "magazine",
+                                                  "phonetic":  "ˌmæɡəˈziː n",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 杂志",
+                                                  "meanings":  [
+                                                                   "杂志"
+                                                               ],
+                                                  "englishContext":  "Fiction weaves fantastic dreams, poetry condenses the philosophy of life, diaries record the whispers of the heart, magazines and journals capture the pulse of the times, and documentaries preserve reality through images.",
+                                                  "chineseContext":  "文字构筑的世界浩瀚无垠。文学（literature）如璀璨星河，文章（article）是闪烁的星辰，作者（author）以笔为舟，载着故事（story）与传说（tale）远航。小说（fiction）编织奇幻梦境，诗歌（poetry）凝练生活哲思，日记（diary）记录心底私语，杂志（magazine）与日报（journal）捕捉时代脉搏，纪录片（documentary）则用影像留存真实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-008-journal",
+                                                  "canonicalWord":  "journal",
+                                                  "word":  "journal",
+                                                  "phonetic":  "ˈdʒɜː nl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 日报",
+                                                  "meanings":  [
+                                                                   "日报"
+                                                               ],
+                                                  "englishContext":  "Fiction weaves fantastic dreams, poetry condenses the philosophy of life, diaries record the whispers of the heart, magazines and journals capture the pulse of the times, and documentaries preserve reality through images.",
+                                                  "chineseContext":  "文字构筑的世界浩瀚无垠。文学（literature）如璀璨星河，文章（article）是闪烁的星辰，作者（author）以笔为舟，载着故事（story）与传说（tale）远航。小说（fiction）编织奇幻梦境，诗歌（poetry）凝练生活哲思，日记（diary）记录心底私语，杂志（magazine）与日报（journal）捕捉时代脉搏，纪录片（documentary）则用影像留存真实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-009-encyclopedia",
+                                                  "canonicalWord":  "encyclopedia",
+                                                  "word":  "encyclopedia",
+                                                  "phonetic":  "ɪnˌsaɪkləˈpiː diə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 百科全书",
+                                                  "meanings":  [
+                                                                   "百科全书"
+                                                               ],
+                                                  "englishContext":  "On bookshelves, encyclopedias cover everything, biographies tell the tracks of life, and bibliographies guide the direction of exploration.",
+                                                  "chineseContext":  "书架上，百科全书（encyclopedia）包罗万象，传记（biography）讲述人生轨迹，参考书目 （bibliography）指引探索方向。手册（manual）教人实用技能，小册子（brochure）传递精要信息，画框（frame）里的画作与文字相映，索引（index）和目录（catalogue）帮人快速找到所需内容，一卷（volume）卷典籍藏着无数章节（chapter）的智慧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-010-biography",
+                                                  "canonicalWord":  "biography",
+                                                  "word":  "biography",
+                                                  "phonetic":  "baɪˈɒɡrəfi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 传记",
+                                                  "meanings":  [
+                                                                   "传记"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "书架上，百科全书（encyclopedia）包罗万象，传记（biography）讲述人生轨迹，参考书目 （bibliography）指引探索方向。手册（manual）教人实用技能，小册子（brochure）传递精要信息，画框（frame）里的画作与文字相映，索引（index）和目录（catalogue）帮人快速找到所需内容，一卷（volume）卷典籍藏着无数章节（chapter）的智慧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-011-documentary",
+                                                  "canonicalWord":  "documentary",
+                                                  "word":  "documentary",
+                                                  "phonetic":  "ˌdɒkjuˈmentri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 纪录片",
+                                                  "meanings":  [
+                                                                   "纪录片"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "文字构筑的世界浩瀚无垠。文学（literature）如璀璨星河，文章（article）是闪烁的星辰，作者（author）以笔为舟，载着故事（story）与传说（tale）远航。小说（fiction）编织奇幻梦境，诗歌（poetry）凝练生活哲思，日记（diary）记录心底私语，杂志（magazine）与日报（journal）捕捉时代脉搏，纪录片（documentary）则用影像留存真实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-012-subject",
+                                                  "canonicalWord":  "subject",
+                                                  "word":  "subject",
+                                                  "phonetic":  "ˈsʌbdʒɪkt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 科目",
+                                                  "meanings":  [
+                                                                   "科目"
+                                                               ],
+                                                  "englishContext":  "The territory of knowledge is not limited to words; subjects are another world.",
+                                                  "chineseContext":  "知识的疆域不止于文字，学科（subject）是另一片天地。学生们主修（major）心仪专业，辅修（minor）兴趣领域：社会学（sociology）剖析社会肌理，心理学（psychology）洞察人心奥秘，哲学（philosophy）追问存在本质；生物学（biology）探索生命密码，物理学（physics）解密自然规律，化学（chemistry）玩转物质变化，数学（mathematics）用逻辑构建模型，历史学（history）打捞时光碎片，工程学（engineering）将创意化为现实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-013-major",
+                                                  "canonicalWord":  "major",
+                                                  "word":  "major",
+                                                  "phonetic":  "ˈmeɪdʒə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 专业，主修",
+                                                  "meanings":  [
+                                                                   "专业，主修"
+                                                               ],
+                                                  "englishContext":  "Students major in their favorite specialties and minor in fields of interest: sociology analyzes the texture of society, psychology explores the mysteries of the human heart, philosophy questions the essence of existence; biology searches for the code of life, physics deciphers the laws of nature, chemistry plays with changes of substances, mathematics builds models with logic, history retrieves fragments of time, and engineering turns creativity into reality.",
+                                                  "chineseContext":  "知识的疆域不止于文字，学科（subject）是另一片天地。学生们主修（major）心仪专业，辅修（minor）兴趣领域：社会学（sociology）剖析社会肌理，心理学（psychology）洞察人心奥秘，哲学（philosophy）追问存在本质；生物学（biology）探索生命密码，物理学（physics）解密自然规律，化学（chemistry）玩转物质变化，数学（mathematics）用逻辑构建模型，历史学（history）打捞时光碎片，工程学（engineering）将创意化为现实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-014-minor",
+                                                  "canonicalWord":  "minor",
+                                                  "word":  "minor",
+                                                  "phonetic":  "ˈmaɪnə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 辅修科目",
+                                                  "meanings":  [
+                                                                   "辅修科目"
+                                                               ],
+                                                  "englishContext":  "Students major in their favorite specialties and minor in fields of interest: sociology analyzes the texture of society, psychology explores the mysteries of the human heart, philosophy questions the essence of existence; biology searches for the code of life, physics deciphers the laws of nature, chemistry plays with changes of substances, mathematics builds models with logic, history retrieves fragments of time, and engineering turns creativity into reality.",
+                                                  "chineseContext":  "知识的疆域不止于文字，学科（subject）是另一片天地。学生们主修（major）心仪专业，辅修（minor）兴趣领域：社会学（sociology）剖析社会肌理，心理学（psychology）洞察人心奥秘，哲学（philosophy）追问存在本质；生物学（biology）探索生命密码，物理学（physics）解密自然规律，化学（chemistry）玩转物质变化，数学（mathematics）用逻辑构建模型，历史学（history）打捞时光碎片，工程学（engineering）将创意化为现实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-015-sociology",
+                                                  "canonicalWord":  "sociology",
+                                                  "word":  "sociology",
+                                                  "phonetic":  "ˌsəʊsiˈɒlədʒi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 社会学",
+                                                  "meanings":  [
+                                                                   "社会学"
+                                                               ],
+                                                  "englishContext":  "Students major in their favorite specialties and minor in fields of interest: sociology analyzes the texture of society, psychology explores the mysteries of the human heart, philosophy questions the essence of existence; biology searches for the code of life, physics deciphers the laws of nature, chemistry plays with changes of substances, mathematics builds models with logic, history retrieves fragments of time, and engineering turns creativity into reality.",
+                                                  "chineseContext":  "知识的疆域不止于文字，学科（subject）是另一片天地。学生们主修（major）心仪专业，辅修（minor）兴趣领域：社会学（sociology）剖析社会肌理，心理学（psychology）洞察人心奥秘，哲学（philosophy）追问存在本质；生物学（biology）探索生命密码，物理学（physics）解密自然规律，化学（chemistry）玩转物质变化，数学（mathematics）用逻辑构建模型，历史学（history）打捞时光碎片，工程学（engineering）将创意化为现实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-016-psychology",
+                                                  "canonicalWord":  "psychology",
+                                                  "word":  "psychology",
+                                                  "phonetic":  "saɪˈkɒlədʒi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 心理学",
+                                                  "meanings":  [
+                                                                   "心理学"
+                                                               ],
+                                                  "englishContext":  "Students major in their favorite specialties and minor in fields of interest: sociology analyzes the texture of society, psychology explores the mysteries of the human heart, philosophy questions the essence of existence; biology searches for the code of life, physics deciphers the laws of nature, chemistry plays with changes of substances, mathematics builds models with logic, history retrieves fragments of time, and engineering turns creativity into reality.",
+                                                  "chineseContext":  "知识的疆域不止于文字，学科（subject）是另一片天地。学生们主修（major）心仪专业，辅修（minor）兴趣领域：社会学（sociology）剖析社会肌理，心理学（psychology）洞察人心奥秘，哲学（philosophy）追问存在本质；生物学（biology）探索生命密码，物理学（physics）解密自然规律，化学（chemistry）玩转物质变化，数学（mathematics）用逻辑构建模型，历史学（history）打捞时光碎片，工程学（engineering）将创意化为现实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-017-philosophy",
+                                                  "canonicalWord":  "philosophy",
+                                                  "word":  "philosophy",
+                                                  "phonetic":  "fəˈlɒsəfi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 哲学",
+                                                  "meanings":  [
+                                                                   "哲学"
+                                                               ],
+                                                  "englishContext":  "Fiction weaves fantastic dreams, poetry condenses the philosophy of life, diaries record the whispers of the heart, magazines and journals capture the pulse of the times, and documentaries preserve reality through images.",
+                                                  "chineseContext":  "知识的疆域不止于文字，学科（subject）是另一片天地。学生们主修（major）心仪专业，辅修（minor）兴趣领域：社会学（sociology）剖析社会肌理，心理学（psychology）洞察人心奥秘，哲学（philosophy）追问存在本质；生物学（biology）探索生命密码，物理学（physics）解密自然规律，化学（chemistry）玩转物质变化，数学（mathematics）用逻辑构建模型，历史学（history）打捞时光碎片，工程学（engineering）将创意化为现实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-018-biology",
+                                                  "canonicalWord":  "biology",
+                                                  "word":  "biology",
+                                                  "phonetic":  "baɪˈɒlədʒi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 生物学",
+                                                  "meanings":  [
+                                                                   "生物学"
+                                                               ],
+                                                  "englishContext":  "Students major in their favorite specialties and minor in fields of interest: sociology analyzes the texture of society, psychology explores the mysteries of the human heart, philosophy questions the essence of existence; biology searches for the code of life, physics deciphers the laws of nature, chemistry plays with changes of substances, mathematics builds models with logic, history retrieves fragments of time, and engineering turns creativity into reality.",
+                                                  "chineseContext":  "知识的疆域不止于文字，学科（subject）是另一片天地。学生们主修（major）心仪专业，辅修（minor）兴趣领域：社会学（sociology）剖析社会肌理，心理学（psychology）洞察人心奥秘，哲学（philosophy）追问存在本质；生物学（biology）探索生命密码，物理学（physics）解密自然规律，化学（chemistry）玩转物质变化，数学（mathematics）用逻辑构建模型，历史学（history）打捞时光碎片，工程学（engineering）将创意化为现实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-019-physics",
+                                                  "canonicalWord":  "physics",
+                                                  "word":  "physics",
+                                                  "phonetic":  "ˈfɪzɪks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 物理学",
+                                                  "meanings":  [
+                                                                   "物理学"
+                                                               ],
+                                                  "englishContext":  "Students major in their favorite specialties and minor in fields of interest: sociology analyzes the texture of society, psychology explores the mysteries of the human heart, philosophy questions the essence of existence; biology searches for the code of life, physics deciphers the laws of nature, chemistry plays with changes of substances, mathematics builds models with logic, history retrieves fragments of time, and engineering turns creativity into reality.",
+                                                  "chineseContext":  "知识的疆域不止于文字，学科（subject）是另一片天地。学生们主修（major）心仪专业，辅修（minor）兴趣领域：社会学（sociology）剖析社会肌理，心理学（psychology）洞察人心奥秘，哲学（philosophy）追问存在本质；生物学（biology）探索生命密码，物理学（physics）解密自然规律，化学（chemistry）玩转物质变化，数学（mathematics）用逻辑构建模型，历史学（history）打捞时光碎片，工程学（engineering）将创意化为现实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-020-chemistry",
+                                                  "canonicalWord":  "chemistry",
+                                                  "word":  "chemistry",
+                                                  "phonetic":  "ˈkemɪstri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 化学",
+                                                  "meanings":  [
+                                                                   "化学"
+                                                               ],
+                                                  "englishContext":  "Students major in their favorite specialties and minor in fields of interest: sociology analyzes the texture of society, psychology explores the mysteries of the human heart, philosophy questions the essence of existence; biology searches for the code of life, physics deciphers the laws of nature, chemistry plays with changes of substances, mathematics builds models with logic, history retrieves fragments of time, and engineering turns creativity into reality.",
+                                                  "chineseContext":  "知识的疆域不止于文字，学科（subject）是另一片天地。学生们主修（major）心仪专业，辅修（minor）兴趣领域：社会学（sociology）剖析社会肌理，心理学（psychology）洞察人心奥秘，哲学（philosophy）追问存在本质；生物学（biology）探索生命密码，物理学（physics）解密自然规律，化学（chemistry）玩转物质变化，数学（mathematics）用逻辑构建模型，历史学（history）打捞时光碎片，工程学（engineering）将创意化为现实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-021-mathematics",
+                                                  "canonicalWord":  "mathematics",
+                                                  "word":  "mathematics",
+                                                  "phonetic":  "ˌmæθəˈmætɪks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 数学",
+                                                  "meanings":  [
+                                                                   "数学"
+                                                               ],
+                                                  "englishContext":  "Students major in their favorite specialties and minor in fields of interest: sociology analyzes the texture of society, psychology explores the mysteries of the human heart, philosophy questions the essence of existence; biology searches for the code of life, physics deciphers the laws of nature, chemistry plays with changes of substances, mathematics builds models with logic, history retrieves fragments of time, and engineering turns creativity into reality.",
+                                                  "chineseContext":  "知识的疆域不止于文字，学科（subject）是另一片天地。学生们主修（major）心仪专业，辅修（minor）兴趣领域：社会学（sociology）剖析社会肌理，心理学（psychology）洞察人心奥秘，哲学（philosophy）追问存在本质；生物学（biology）探索生命密码，物理学（physics）解密自然规律，化学（chemistry）玩转物质变化，数学（mathematics）用逻辑构建模型，历史学（history）打捞时光碎片，工程学（engineering）将创意化为现实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-022-history",
+                                                  "canonicalWord":  "history",
+                                                  "word":  "history",
+                                                  "phonetic":  "ˈhɪstri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 历史学",
+                                                  "meanings":  [
+                                                                   "历史学"
+                                                               ],
+                                                  "englishContext":  "Students major in their favorite specialties and minor in fields of interest: sociology analyzes the texture of society, psychology explores the mysteries of the human heart, philosophy questions the essence of existence; biology searches for the code of life, physics deciphers the laws of nature, chemistry plays with changes of substances, mathematics builds models with logic, history retrieves fragments of time, and engineering turns creativity into reality.",
+                                                  "chineseContext":  "知识的疆域不止于文字，学科（subject）是另一片天地。学生们主修（major）心仪专业，辅修（minor）兴趣领域：社会学（sociology）剖析社会肌理，心理学（psychology）洞察人心奥秘，哲学（philosophy）追问存在本质；生物学（biology）探索生命密码，物理学（physics）解密自然规律，化学（chemistry）玩转物质变化，数学（mathematics）用逻辑构建模型，历史学（history）打捞时光碎片，工程学（engineering）将创意化为现实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-023-engineering",
+                                                  "canonicalWord":  "engineering",
+                                                  "word":  "engineering",
+                                                  "phonetic":  "ˌendʒɪˈnɪərɪŋ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 工程学",
+                                                  "meanings":  [
+                                                                   "工程学"
+                                                               ],
+                                                  "englishContext":  "Students major in their favorite specialties and minor in fields of interest: sociology analyzes the texture of society, psychology explores the mysteries of the human heart, philosophy questions the essence of existence; biology searches for the code of life, physics deciphers the laws of nature, chemistry plays with changes of substances, mathematics builds models with logic, history retrieves fragments of time, and engineering turns creativity into reality.",
+                                                  "chineseContext":  "知识的疆域不止于文字，学科（subject）是另一片天地。学生们主修（major）心仪专业，辅修（minor）兴趣领域：社会学（sociology）剖析社会肌理，心理学（psychology）洞察人心奥秘，哲学（philosophy）追问存在本质；生物学（biology）探索生命密码，物理学（physics）解密自然规律，化学（chemistry）玩转物质变化，数学（mathematics）用逻辑构建模型，历史学（history）打捞时光碎片，工程学（engineering）将创意化为现实。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-024-chapter",
+                                                  "canonicalWord":  "chapter",
+                                                  "word":  "chapter",
+                                                  "phonetic":  "ˈtʃæptə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 章",
+                                                  "meanings":  [
+                                                                   "章"
+                                                               ],
+                                                  "englishContext":  "Manuals teach practical skills, brochures convey essential information, paintings in frames complement words, indexes and catalogues help people quickly find what they need, and volumes of classics hold the wisdom of countless chapters.",
+                                                  "chineseContext":  "书架上，百科全书（encyclopedia）包罗万象，传记（biography）讲述人生轨迹，参考书目 （bibliography）指引探索方向。手册（manual）教人实用技能，小册子（brochure）传递精要信息，画框（frame）里的画作与文字相映，索引（index）和目录（catalogue）帮人快速找到所需内容，一卷（volume）卷典籍藏着无数章节（chapter）的智慧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-025-volume",
+                                                  "canonicalWord":  "volume",
+                                                  "word":  "volume",
+                                                  "phonetic":  "ˈvɒljuː m",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 卷",
+                                                  "meanings":  [
+                                                                   "卷"
+                                                               ],
+                                                  "englishContext":  "Manuals teach practical skills, brochures convey essential information, paintings in frames complement words, indexes and catalogues help people quickly find what they need, and volumes of classics hold the wisdom of countless chapters.",
+                                                  "chineseContext":  "书架上，百科全书（encyclopedia）包罗万象，传记（biography）讲述人生轨迹，参考书目 （bibliography）指引探索方向。手册（manual）教人实用技能，小册子（brochure）传递精要信息，画框（frame）里的画作与文字相映，索引（index）和目录（catalogue）帮人快速找到所需内容，一卷（volume）卷典籍藏着无数章节（chapter）的智慧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-026-index",
+                                                  "canonicalWord":  "index",
+                                                  "word":  "index",
+                                                  "phonetic":  "ˈɪndeks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 索引",
+                                                  "meanings":  [
+                                                                   "索引"
+                                                               ],
+                                                  "englishContext":  "Manuals teach practical skills, brochures convey essential information, paintings in frames complement words, indexes and catalogues help people quickly find what they need, and volumes of classics hold the wisdom of countless chapters.",
+                                                  "chineseContext":  "书架上，百科全书（encyclopedia）包罗万象，传记（biography）讲述人生轨迹，参考书目 （bibliography）指引探索方向。手册（manual）教人实用技能，小册子（brochure）传递精要信息，画框（frame）里的画作与文字相映，索引（index）和目录（catalogue）帮人快速找到所需内容，一卷（volume）卷典籍藏着无数章节（chapter）的智慧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-027-catalogue",
+                                                  "canonicalWord":  "catalogue",
+                                                  "word":  "catalogue",
+                                                  "phonetic":  "ˈkætəlɒɡ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 目录",
+                                                  "meanings":  [
+                                                                   "目录"
+                                                               ],
+                                                  "englishContext":  "Manuals teach practical skills, brochures convey essential information, paintings in frames complement words, indexes and catalogues help people quickly find what they need, and volumes of classics hold the wisdom of countless chapters.",
+                                                  "chineseContext":  "书架上，百科全书（encyclopedia）包罗万象，传记（biography）讲述人生轨迹，参考书目 （bibliography）指引探索方向。手册（manual）教人实用技能，小册子（brochure）传递精要信息，画框（frame）里的画作与文字相映，索引（index）和目录（catalogue）帮人快速找到所需内容，一卷（volume）卷典籍藏着无数章节（chapter）的智慧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-028-content",
+                                                  "canonicalWord":  "content",
+                                                  "word":  "content",
+                                                  "phonetic":  "ˈkɒntent",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 内容",
+                                                  "meanings":  [
+                                                                   "内容"
+                                                               ],
+                                                  "englishContext":  "Profiles outline personalities, series show changes, and content and context together endow words with meaning.",
+                                                  "chineseContext":  "每一份记录（record）、每一份档案（file）都藏着独特价值，人物简介（profile）勾勒个性，连续系列（series）展现变化，内容（content）与语境（context）共同赋予文字意义。无论是白纸黑字的典籍，还是分门别类的学科，都在搭建一座知识的殿堂，让求知者在其中自由徜徉，收获成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-029-context",
+                                                  "canonicalWord":  "context",
+                                                  "word":  "context",
+                                                  "phonetic":  "ˈkɒntekst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 语境",
+                                                  "meanings":  [
+                                                                   "语境"
+                                                               ],
+                                                  "englishContext":  "Profiles outline personalities, series show changes, and content and context together endow words with meaning.",
+                                                  "chineseContext":  "每一份记录（record）、每一份档案（file）都藏着独特价值，人物简介（profile）勾勒个性，连续系列（series）展现变化，内容（content）与语境（context）共同赋予文字意义。无论是白纸黑字的典籍，还是分门别类的学科，都在搭建一座知识的殿堂，让求知者在其中自由徜徉，收获成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-030-series",
+                                                  "canonicalWord":  "series",
+                                                  "word":  "series",
+                                                  "phonetic":  "ˈsɪəriː z",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 连续系列",
+                                                  "meanings":  [
+                                                                   "连续系列"
+                                                               ],
+                                                  "englishContext":  "Profiles outline personalities, series show changes, and content and context together endow words with meaning.",
+                                                  "chineseContext":  "每一份记录（record）、每一份档案（file）都藏着独特价值，人物简介（profile）勾勒个性，连续系列（series）展现变化，内容（content）与语境（context）共同赋予文字意义。无论是白纸黑字的典籍，还是分门别类的学科，都在搭建一座知识的殿堂，让求知者在其中自由徜徉，收获成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-031-record",
+                                                  "canonicalWord":  "record",
+                                                  "word":  "record",
+                                                  "phonetic":  "ˈrekɔː d",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 记录",
+                                                  "meanings":  [
+                                                                   "记录"
+                                                               ],
+                                                  "englishContext":  "Fiction weaves fantastic dreams, poetry condenses the philosophy of life, diaries record the whispers of the heart, magazines and journals capture the pulse of the times, and documentaries preserve reality through images.",
+                                                  "chineseContext":  "每一份记录（record）、每一份档案（file）都藏着独特价值，人物简介（profile）勾勒个性，连续系列（series）展现变化，内容（content）与语境（context）共同赋予文字意义。无论是白纸黑字的典籍，还是分门别类的学科，都在搭建一座知识的殿堂，让求知者在其中自由徜徉，收获成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-032-file",
+                                                  "canonicalWord":  "file",
+                                                  "word":  "file",
+                                                  "phonetic":  "faɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 档案",
+                                                  "meanings":  [
+                                                                   "档案"
+                                                               ],
+                                                  "englishContext":  "Every record and every file hides unique value.",
+                                                  "chineseContext":  "每一份记录（record）、每一份档案（file）都藏着独特价值，人物简介（profile）勾勒个性，连续系列（series）展现变化，内容（content）与语境（context）共同赋予文字意义。无论是白纸黑字的典籍，还是分门别类的学科，都在搭建一座知识的殿堂，让求知者在其中自由徜徉，收获成长。"
+                                              },
+                                              {
+                                                  "id":  "source-day-13-033-profile",
+                                                  "canonicalWord":  "profile",
+                                                  "word":  "profile",
+                                                  "phonetic":  "ˈprəʊfaɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 概述，人物简介",
+                                                  "meanings":  [
+                                                                   "概述，人物简介"
+                                                               ],
+                                                  "englishContext":  "Profiles outline personalities, series show changes, and content and context together endow words with meaning.",
+                                                  "chineseContext":  "每一份记录（record）、每一份档案（file）都藏着独特价值，人物简介（profile）勾勒个性，连续系列（series）展现变化，内容（content）与语境（context）共同赋予文字意义。无论是白纸黑字的典籍，还是分门别类的学科，都在搭建一座知识的殿堂，让求知者在其中自由徜徉，收获成长。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-14",
+                           "originalDay":  14,
+                           "title":  "数学世界",
+                           "category":  "教育",
+                           "chineseArticle":  [
+                                                  "数学是一门充满逻辑与美感的学科。基础运算中，“加”（plus）与“减”（minus）是起点，“乘”（multiply）让数量倍增，“除”（divide）则将整体拆分，最终得出总和（sum）与总数（total）。方程（equation）像平衡的天平，变量（variable）与参数（parameter）在其中巧妙互动，有理数（rational）与倍数（multiple）各有规律，偶数（even）与奇数（odd）交替出现，构成运算的基础框架。",
+                                                  "几何（geometry）展现空间之美。长方形（rectangle）方正规整，三角形（triangle）稳定坚固，圆形（circle）圆润流畅，球体（sphere）与圆锥体（cone）勾勒立体轮廓。角度（angle）决定线条走向，长度（length）与宽度（width）丈量物体尺寸，对角线（diagonal）连接图形的对角，这些元素共同构建出几何的奇妙世界。代数（algebra）用符号代表数量，微积分 （calculus）探索变化规律，它们与几何交织，形成数学的重要分支。",
+                                                  "数据与测量让数学更实用。图表（chart）、图形（graph）与示意图（diagram）将抽象数据可视化，表格（table）清晰呈现信息。小数（decimal）与百分数（per cent）精准表达比例 （proportion），比率（ratio）揭示数量关系，最大值（maximum）与最小值（minimum）划定范围，平均值（mean）反映整体水平。翻倍（double）、三倍（triple）的变化，以及密度（density）、伏特（volt）等单位，让数学在现实中发挥作用。",
+                                                  "从简单的点（dot）到复杂的矩阵（matrix），从基础的分数（fraction）到高深的参数，数学渗透在生活的方方面面。它用逻辑串联起数字与图形，用规律解释世界的变化，是一门既严谨又奇妙的学科。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Mathematics is a discipline full of logic and beauty. In basic operations, \"plus\" and \"minus\" are the starting points. \"Multiply\" increases quantities, while \"divide\" splits the whole, eventually leading to the sum and total. Equations are like balanced scales, where variables and parameters interact cleverly. Rational numbers and multiples each have their own rules, and even and odd numbers alternate, forming the basic framework of operations.",
+                                                  "Geometry shows the beauty of space. Rectangles are regular and neat, triangles are stable and firm, circles are smooth and rounded, and spheres and cones outline three-dimensional shapes. Angles determine the direction of lines, length and width measure the size of objects, and diagonals connect opposite corners of figures. These elements together build the wonderful world of geometry. Algebra uses symbols to represent quantities, and calculus explores the laws of change. They interweave with geometry to form important branches of mathematics.",
+                                                  "Data and measurement make mathematics more practical. Charts, graphs and diagrams visualize abstract data, and tables present information clearly. Decimals and percentages accurately express proportions, ratios reveal quantitative relationships, maximum and minimum values define ranges, and the mean reflects the overall level. Changes such as doubling and tripling, as well as units like density and volt, allow mathematics to play a role in reality.",
+                                                  "From simple dots to complex matrices, from basic fractions to advanced parameters, mathematics permeates every aspect of life. It connects numbers and figures with logic, explains the changes of the world with rules, and is a discipline that is both rigorous and wonderful."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-14-001-geometry",
+                                                  "canonicalWord":  "geometry",
+                                                  "word":  "geometry",
+                                                  "phonetic":  "dʒiˈɒmətri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 几何学",
+                                                  "meanings":  [
+                                                                   "几何学"
+                                                               ],
+                                                  "englishContext":  "Geometry shows the beauty of space.",
+                                                  "chineseContext":  "几何（geometry）展现空间之美。长方形（rectangle）方正规整，三角形（triangle）稳定坚固，圆形（circle）圆润流畅，球体（sphere）与圆锥体（cone）勾勒立体轮廓。角度（angle）决定线条走向，长度（length）与宽度（width）丈量物体尺寸，对角线（diagonal）连接图形的对角，这些元素共同构建出几何的奇妙世界。代数（algebra）用符号代表数量，微积分 （calculus）探索变化规律，它们与几何交织，形成数学的重要分支。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-002-algebra",
+                                                  "canonicalWord":  "algebra",
+                                                  "word":  "algebra",
+                                                  "phonetic":  "ˈældʒɪbrə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 代数学",
+                                                  "meanings":  [
+                                                                   "代数学"
+                                                               ],
+                                                  "englishContext":  "Algebra uses symbols to represent quantities, and calculus explores the laws of change.",
+                                                  "chineseContext":  "几何（geometry）展现空间之美。长方形（rectangle）方正规整，三角形（triangle）稳定坚固，圆形（circle）圆润流畅，球体（sphere）与圆锥体（cone）勾勒立体轮廓。角度（angle）决定线条走向，长度（length）与宽度（width）丈量物体尺寸，对角线（diagonal）连接图形的对角，这些元素共同构建出几何的奇妙世界。代数（algebra）用符号代表数量，微积分 （calculus）探索变化规律，它们与几何交织，形成数学的重要分支。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-003-calculus",
+                                                  "canonicalWord":  "calculus",
+                                                  "word":  "calculus",
+                                                  "phonetic":  "ˈkælkjələs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 微积分",
+                                                  "meanings":  [
+                                                                   "微积分"
+                                                               ],
+                                                  "englishContext":  "Algebra uses symbols to represent quantities, and calculus explores the laws of change.",
+                                                  "chineseContext":  "几何（geometry）展现空间之美。长方形（rectangle）方正规整，三角形（triangle）稳定坚固，圆形（circle）圆润流畅，球体（sphere）与圆锥体（cone）勾勒立体轮廓。角度（angle）决定线条走向，长度（length）与宽度（width）丈量物体尺寸，对角线（diagonal）连接图形的对角，这些元素共同构建出几何的奇妙世界。代数（algebra）用符号代表数量，微积分 （calculus）探索变化规律，它们与几何交织，形成数学的重要分支。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-004-plus",
+                                                  "canonicalWord":  "plus",
+                                                  "word":  "plus",
+                                                  "phonetic":  "plʌs",
+                                                  "partOfSpeech":  "prep.",
+                                                  "definition":  "prep. 加上",
+                                                  "meanings":  [
+                                                                   "加上"
+                                                               ],
+                                                  "englishContext":  "In basic operations, \"plus\" and \"minus\" are the starting points.",
+                                                  "chineseContext":  "数学是一门充满逻辑与美感的学科。基础运算中，“加”（plus）与“减”（minus）是起点，“乘”（multiply）让数量倍增，“除”（divide）则将整体拆分，最终得出总和（sum）与总数（total）。方程（equation）像平衡的天平，变量（variable）与参数（parameter）在其中巧妙互动，有理数（rational）与倍数（multiple）各有规律，偶数（even）与奇数（odd）交替出现，构成运算的基础框架。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-005-minus",
+                                                  "canonicalWord":  "minus",
+                                                  "word":  "minus",
+                                                  "phonetic":  "ˈmaɪnəs",
+                                                  "partOfSpeech":  "prep.",
+                                                  "definition":  "prep. 减（去）",
+                                                  "meanings":  [
+                                                                   "减（去）"
+                                                               ],
+                                                  "englishContext":  "In basic operations, \"plus\" and \"minus\" are the starting points.",
+                                                  "chineseContext":  "数学是一门充满逻辑与美感的学科。基础运算中，“加”（plus）与“减”（minus）是起点，“乘”（multiply）让数量倍增，“除”（divide）则将整体拆分，最终得出总和（sum）与总数（total）。方程（equation）像平衡的天平，变量（variable）与参数（parameter）在其中巧妙互动，有理数（rational）与倍数（multiple）各有规律，偶数（even）与奇数（odd）交替出现，构成运算的基础框架。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-006-multiply",
+                                                  "canonicalWord":  "multiply",
+                                                  "word":  "multiply",
+                                                  "phonetic":  "ˈmʌltɪplaɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 乘",
+                                                  "meanings":  [
+                                                                   "乘"
+                                                               ],
+                                                  "englishContext":  "\"Multiply\" increases quantities, while \"divide\" splits the whole, eventually leading to the sum and total.",
+                                                  "chineseContext":  "数学是一门充满逻辑与美感的学科。基础运算中，“加”（plus）与“减”（minus）是起点，“乘”（multiply）让数量倍增，“除”（divide）则将整体拆分，最终得出总和（sum）与总数（total）。方程（equation）像平衡的天平，变量（variable）与参数（parameter）在其中巧妙互动，有理数（rational）与倍数（multiple）各有规律，偶数（even）与奇数（odd）交替出现，构成运算的基础框架。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-007-divide",
+                                                  "canonicalWord":  "divide",
+                                                  "word":  "divide",
+                                                  "phonetic":  "dɪˈvaɪd",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 除以",
+                                                  "meanings":  [
+                                                                   "除以"
+                                                               ],
+                                                  "englishContext":  "\"Multiply\" increases quantities, while \"divide\" splits the whole, eventually leading to the sum and total.",
+                                                  "chineseContext":  "数学是一门充满逻辑与美感的学科。基础运算中，“加”（plus）与“减”（minus）是起点，“乘”（multiply）让数量倍增，“除”（divide）则将整体拆分，最终得出总和（sum）与总数（total）。方程（equation）像平衡的天平，变量（variable）与参数（parameter）在其中巧妙互动，有理数（rational）与倍数（multiple）各有规律，偶数（even）与奇数（odd）交替出现，构成运算的基础框架。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-008-sum",
+                                                  "canonicalWord":  "sum",
+                                                  "word":  "sum",
+                                                  "phonetic":  "sʌm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 总数",
+                                                  "meanings":  [
+                                                                   "总数"
+                                                               ],
+                                                  "englishContext":  "\"Multiply\" increases quantities, while \"divide\" splits the whole, eventually leading to the sum and total.",
+                                                  "chineseContext":  "数学是一门充满逻辑与美感的学科。基础运算中，“加”（plus）与“减”（minus）是起点，“乘”（multiply）让数量倍增，“除”（divide）则将整体拆分，最终得出总和（sum）与总数（total）。方程（equation）像平衡的天平，变量（variable）与参数（parameter）在其中巧妙互动，有理数（rational）与倍数（multiple）各有规律，偶数（even）与奇数（odd）交替出现，构成运算的基础框架。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-009-total",
+                                                  "canonicalWord":  "total",
+                                                  "word":  "total",
+                                                  "phonetic":  "ˈtəʊtl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 总数",
+                                                  "meanings":  [
+                                                                   "总数"
+                                                               ],
+                                                  "englishContext":  "\"Multiply\" increases quantities, while \"divide\" splits the whole, eventually leading to the sum and total.",
+                                                  "chineseContext":  "数学是一门充满逻辑与美感的学科。基础运算中，“加”（plus）与“减”（minus）是起点，“乘”（multiply）让数量倍增，“除”（divide）则将整体拆分，最终得出总和（sum）与总数（total）。方程（equation）像平衡的天平，变量（variable）与参数（parameter）在其中巧妙互动，有理数（rational）与倍数（multiple）各有规律，偶数（even）与奇数（odd）交替出现，构成运算的基础框架。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-010-equation",
+                                                  "canonicalWord":  "equation",
+                                                  "word":  "equation",
+                                                  "phonetic":  "ɪˈkweɪʒn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 方程",
+                                                  "meanings":  [
+                                                                   "方程"
+                                                               ],
+                                                  "englishContext":  "Equations are like balanced scales, where variables and parameters interact cleverly.",
+                                                  "chineseContext":  "数学是一门充满逻辑与美感的学科。基础运算中，“加”（plus）与“减”（minus）是起点，“乘”（multiply）让数量倍增，“除”（divide）则将整体拆分，最终得出总和（sum）与总数（total）。方程（equation）像平衡的天平，变量（variable）与参数（parameter）在其中巧妙互动，有理数（rational）与倍数（multiple）各有规律，偶数（even）与奇数（odd）交替出现，构成运算的基础框架。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-011-mean",
+                                                  "canonicalWord":  "mean",
+                                                  "word":  "mean",
+                                                  "phonetic":  "miː n",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 平均数",
+                                                  "meanings":  [
+                                                                   "平均数"
+                                                               ],
+                                                  "englishContext":  "Decimals and percentages accurately express proportions, ratios reveal quantitative relationships, maximum and minimum values define ranges, and the mean reflects the overall level.",
+                                                  "chineseContext":  "数据与测量让数学更实用。图表（chart）、图形（graph）与示意图（diagram）将抽象数据可视化，表格（table）清晰呈现信息。小数（decimal）与百分数（per cent）精准表达比例 （proportion），比率（ratio）揭示数量关系，最大值（maximum）与最小值（minimum）划定范围，平均值（mean）反映整体水平。翻倍（double）、三倍（triple）的变化，以及密度（density）、伏特（volt）等单位，让数学在现实中发挥作用。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-012-double",
+                                                  "canonicalWord":  "double",
+                                                  "word":  "double",
+                                                  "phonetic":  "ˈdʌbl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 加倍",
+                                                  "meanings":  [
+                                                                   "加倍"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "数据与测量让数学更实用。图表（chart）、图形（graph）与示意图（diagram）将抽象数据可视化，表格（table）清晰呈现信息。小数（decimal）与百分数（per cent）精准表达比例 （proportion），比率（ratio）揭示数量关系，最大值（maximum）与最小值（minimum）划定范围，平均值（mean）反映整体水平。翻倍（double）、三倍（triple）的变化，以及密度（density）、伏特（volt）等单位，让数学在现实中发挥作用。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-013-triple",
+                                                  "canonicalWord":  "triple",
+                                                  "word":  "triple",
+                                                  "phonetic":  "ˈtrɪpl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使增至三倍",
+                                                  "meanings":  [
+                                                                   "使增至三倍"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "数据与测量让数学更实用。图表（chart）、图形（graph）与示意图（diagram）将抽象数据可视化，表格（table）清晰呈现信息。小数（decimal）与百分数（per cent）精准表达比例 （proportion），比率（ratio）揭示数量关系，最大值（maximum）与最小值（minimum）划定范围，平均值（mean）反映整体水平。翻倍（double）、三倍（triple）的变化，以及密度（density）、伏特（volt）等单位，让数学在现实中发挥作用。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-014-variable",
+                                                  "canonicalWord":  "variable",
+                                                  "word":  "variable",
+                                                  "phonetic":  "ˈveəriəbl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 变量",
+                                                  "meanings":  [
+                                                                   "变量"
+                                                               ],
+                                                  "englishContext":  "Equations are like balanced scales, where variables and parameters interact cleverly.",
+                                                  "chineseContext":  "数学是一门充满逻辑与美感的学科。基础运算中，“加”（plus）与“减”（minus）是起点，“乘”（multiply）让数量倍增，“除”（divide）则将整体拆分，最终得出总和（sum）与总数（total）。方程（equation）像平衡的天平，变量（variable）与参数（parameter）在其中巧妙互动，有理数（rational）与倍数（multiple）各有规律，偶数（even）与奇数（odd）交替出现，构成运算的基础框架。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-015-parameter",
+                                                  "canonicalWord":  "parameter",
+                                                  "word":  "parameter",
+                                                  "phonetic":  "pəˈræmɪtə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 参数",
+                                                  "meanings":  [
+                                                                   "参数"
+                                                               ],
+                                                  "englishContext":  "Equations are like balanced scales, where variables and parameters interact cleverly.",
+                                                  "chineseContext":  "数学是一门充满逻辑与美感的学科。基础运算中，“加”（plus）与“减”（minus）是起点，“乘”（multiply）让数量倍增，“除”（divide）则将整体拆分，最终得出总和（sum）与总数（total）。方程（equation）像平衡的天平，变量（variable）与参数（parameter）在其中巧妙互动，有理数（rational）与倍数（multiple）各有规律，偶数（even）与奇数（odd）交替出现，构成运算的基础框架。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-016-maximum",
+                                                  "canonicalWord":  "maximum",
+                                                  "word":  "maximum",
+                                                  "phonetic":  "ˈmæksɪməm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 最大值",
+                                                  "meanings":  [
+                                                                   "最大值"
+                                                               ],
+                                                  "englishContext":  "Decimals and percentages accurately express proportions, ratios reveal quantitative relationships, maximum and minimum values define ranges, and the mean reflects the overall level.",
+                                                  "chineseContext":  "数据与测量让数学更实用。图表（chart）、图形（graph）与示意图（diagram）将抽象数据可视化，表格（table）清晰呈现信息。小数（decimal）与百分数（per cent）精准表达比例 （proportion），比率（ratio）揭示数量关系，最大值（maximum）与最小值（minimum）划定范围，平均值（mean）反映整体水平。翻倍（double）、三倍（triple）的变化，以及密度（density）、伏特（volt）等单位，让数学在现实中发挥作用。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-017-minimum",
+                                                  "canonicalWord":  "minimum",
+                                                  "word":  "minimum",
+                                                  "phonetic":  "ˈmɪnɪməm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 最小值",
+                                                  "meanings":  [
+                                                                   "最小值"
+                                                               ],
+                                                  "englishContext":  "Decimals and percentages accurately express proportions, ratios reveal quantitative relationships, maximum and minimum values define ranges, and the mean reflects the overall level.",
+                                                  "chineseContext":  "数据与测量让数学更实用。图表（chart）、图形（graph）与示意图（diagram）将抽象数据可视化，表格（table）清晰呈现信息。小数（decimal）与百分数（per cent）精准表达比例 （proportion），比率（ratio）揭示数量关系，最大值（maximum）与最小值（minimum）划定范围，平均值（mean）反映整体水平。翻倍（double）、三倍（triple）的变化，以及密度（density）、伏特（volt）等单位，让数学在现实中发挥作用。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-018-rectangle",
+                                                  "canonicalWord":  "rectangle",
+                                                  "word":  "rectangle",
+                                                  "phonetic":  "ˈrektæŋɡl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 长方形",
+                                                  "meanings":  [
+                                                                   "长方形"
+                                                               ],
+                                                  "englishContext":  "Rectangles are regular and neat, triangles are stable and firm, circles are smooth and rounded, and spheres and cones outline three-dimensional shapes.",
+                                                  "chineseContext":  "几何（geometry）展现空间之美。长方形（rectangle）方正规整，三角形（triangle）稳定坚固，圆形（circle）圆润流畅，球体（sphere）与圆锥体（cone）勾勒立体轮廓。角度（angle）决定线条走向，长度（length）与宽度（width）丈量物体尺寸，对角线（diagonal）连接图形的对角，这些元素共同构建出几何的奇妙世界。代数（algebra）用符号代表数量，微积分 （calculus）探索变化规律，它们与几何交织，形成数学的重要分支。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-019-triangle",
+                                                  "canonicalWord":  "triangle",
+                                                  "word":  "triangle",
+                                                  "phonetic":  "ˈtraɪæŋɡl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 三角形",
+                                                  "meanings":  [
+                                                                   "三角形"
+                                                               ],
+                                                  "englishContext":  "Rectangles are regular and neat, triangles are stable and firm, circles are smooth and rounded, and spheres and cones outline three-dimensional shapes.",
+                                                  "chineseContext":  "几何（geometry）展现空间之美。长方形（rectangle）方正规整，三角形（triangle）稳定坚固，圆形（circle）圆润流畅，球体（sphere）与圆锥体（cone）勾勒立体轮廓。角度（angle）决定线条走向，长度（length）与宽度（width）丈量物体尺寸，对角线（diagonal）连接图形的对角，这些元素共同构建出几何的奇妙世界。代数（algebra）用符号代表数量，微积分 （calculus）探索变化规律，它们与几何交织，形成数学的重要分支。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-020-circle",
+                                                  "canonicalWord":  "circle",
+                                                  "word":  "circle",
+                                                  "phonetic":  "ˈsɜː kl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 圆",
+                                                  "meanings":  [
+                                                                   "圆"
+                                                               ],
+                                                  "englishContext":  "Rectangles are regular and neat, triangles are stable and firm, circles are smooth and rounded, and spheres and cones outline three-dimensional shapes.",
+                                                  "chineseContext":  "几何（geometry）展现空间之美。长方形（rectangle）方正规整，三角形（triangle）稳定坚固，圆形（circle）圆润流畅，球体（sphere）与圆锥体（cone）勾勒立体轮廓。角度（angle）决定线条走向，长度（length）与宽度（width）丈量物体尺寸，对角线（diagonal）连接图形的对角，这些元素共同构建出几何的奇妙世界。代数（algebra）用符号代表数量，微积分 （calculus）探索变化规律，它们与几何交织，形成数学的重要分支。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-021-sphere",
+                                                  "canonicalWord":  "sphere",
+                                                  "word":  "sphere",
+                                                  "phonetic":  "sfɪə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 球体",
+                                                  "meanings":  [
+                                                                   "球体"
+                                                               ],
+                                                  "englishContext":  "Rectangles are regular and neat, triangles are stable and firm, circles are smooth and rounded, and spheres and cones outline three-dimensional shapes.",
+                                                  "chineseContext":  "几何（geometry）展现空间之美。长方形（rectangle）方正规整，三角形（triangle）稳定坚固，圆形（circle）圆润流畅，球体（sphere）与圆锥体（cone）勾勒立体轮廓。角度（angle）决定线条走向，长度（length）与宽度（width）丈量物体尺寸，对角线（diagonal）连接图形的对角，这些元素共同构建出几何的奇妙世界。代数（algebra）用符号代表数量，微积分 （calculus）探索变化规律，它们与几何交织，形成数学的重要分支。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-022-cone",
+                                                  "canonicalWord":  "cone",
+                                                  "word":  "cone",
+                                                  "phonetic":  "kəʊn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 圆锥体",
+                                                  "meanings":  [
+                                                                   "圆锥体"
+                                                               ],
+                                                  "englishContext":  "Rectangles are regular and neat, triangles are stable and firm, circles are smooth and rounded, and spheres and cones outline three-dimensional shapes.",
+                                                  "chineseContext":  "几何（geometry）展现空间之美。长方形（rectangle）方正规整，三角形（triangle）稳定坚固，圆形（circle）圆润流畅，球体（sphere）与圆锥体（cone）勾勒立体轮廓。角度（angle）决定线条走向，长度（length）与宽度（width）丈量物体尺寸，对角线（diagonal）连接图形的对角，这些元素共同构建出几何的奇妙世界。代数（algebra）用符号代表数量，微积分 （calculus）探索变化规律，它们与几何交织，形成数学的重要分支。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-023-angle",
+                                                  "canonicalWord":  "angle",
+                                                  "word":  "angle",
+                                                  "phonetic":  "ˈæŋɡl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 角",
+                                                  "meanings":  [
+                                                                   "角"
+                                                               ],
+                                                  "englishContext":  "Rectangles are regular and neat, triangles are stable and firm, circles are smooth and rounded, and spheres and cones outline three-dimensional shapes.",
+                                                  "chineseContext":  "几何（geometry）展现空间之美。长方形（rectangle）方正规整，三角形（triangle）稳定坚固，圆形（circle）圆润流畅，球体（sphere）与圆锥体（cone）勾勒立体轮廓。角度（angle）决定线条走向，长度（length）与宽度（width）丈量物体尺寸，对角线（diagonal）连接图形的对角，这些元素共同构建出几何的奇妙世界。代数（algebra）用符号代表数量，微积分 （calculus）探索变化规律，它们与几何交织，形成数学的重要分支。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-024-length",
+                                                  "canonicalWord":  "length",
+                                                  "word":  "length",
+                                                  "phonetic":  "leŋθ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 长度",
+                                                  "meanings":  [
+                                                                   "长度"
+                                                               ],
+                                                  "englishContext":  "Angles determine the direction of lines, length and width measure the size of objects, and diagonals connect opposite corners of figures.",
+                                                  "chineseContext":  "几何（geometry）展现空间之美。长方形（rectangle）方正规整，三角形（triangle）稳定坚固，圆形（circle）圆润流畅，球体（sphere）与圆锥体（cone）勾勒立体轮廓。角度（angle）决定线条走向，长度（length）与宽度（width）丈量物体尺寸，对角线（diagonal）连接图形的对角，这些元素共同构建出几何的奇妙世界。代数（algebra）用符号代表数量，微积分 （calculus）探索变化规律，它们与几何交织，形成数学的重要分支。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-025-width",
+                                                  "canonicalWord":  "width",
+                                                  "word":  "width",
+                                                  "phonetic":  "wɪdθ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 宽度",
+                                                  "meanings":  [
+                                                                   "宽度"
+                                                               ],
+                                                  "englishContext":  "Angles determine the direction of lines, length and width measure the size of objects, and diagonals connect opposite corners of figures.",
+                                                  "chineseContext":  "几何（geometry）展现空间之美。长方形（rectangle）方正规整，三角形（triangle）稳定坚固，圆形（circle）圆润流畅，球体（sphere）与圆锥体（cone）勾勒立体轮廓。角度（angle）决定线条走向，长度（length）与宽度（width）丈量物体尺寸，对角线（diagonal）连接图形的对角，这些元素共同构建出几何的奇妙世界。代数（algebra）用符号代表数量，微积分 （calculus）探索变化规律，它们与几何交织，形成数学的重要分支。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-026-chart",
+                                                  "canonicalWord":  "chart",
+                                                  "word":  "chart",
+                                                  "phonetic":  "tʃɑː t",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 图，图表",
+                                                  "meanings":  [
+                                                                   "图，图表"
+                                                               ],
+                                                  "englishContext":  "Charts, graphs and diagrams visualize abstract data, and tables present information clearly.",
+                                                  "chineseContext":  "数据与测量让数学更实用。图表（chart）、图形（graph）与示意图（diagram）将抽象数据可视化，表格（table）清晰呈现信息。小数（decimal）与百分数（per cent）精准表达比例 （proportion），比率（ratio）揭示数量关系，最大值（maximum）与最小值（minimum）划定范围，平均值（mean）反映整体水平。翻倍（double）、三倍（triple）的变化，以及密度（density）、伏特（volt）等单位，让数学在现实中发挥作用。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-027-graph",
+                                                  "canonicalWord":  "graph",
+                                                  "word":  "graph",
+                                                  "phonetic":  "ɡrɑː f",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 图，图表",
+                                                  "meanings":  [
+                                                                   "图，图表"
+                                                               ],
+                                                  "englishContext":  "Charts, graphs and diagrams visualize abstract data, and tables present information clearly.",
+                                                  "chineseContext":  "数据与测量让数学更实用。图表（chart）、图形（graph）与示意图（diagram）将抽象数据可视化，表格（table）清晰呈现信息。小数（decimal）与百分数（per cent）精准表达比例 （proportion），比率（ratio）揭示数量关系，最大值（maximum）与最小值（minimum）划定范围，平均值（mean）反映整体水平。翻倍（double）、三倍（triple）的变化，以及密度（density）、伏特（volt）等单位，让数学在现实中发挥作用。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-028-diagram",
+                                                  "canonicalWord":  "diagram",
+                                                  "word":  "diagram",
+                                                  "phonetic":  "ˈdaɪəɡræm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 示意图",
+                                                  "meanings":  [
+                                                                   "示意图"
+                                                               ],
+                                                  "englishContext":  "Charts, graphs and diagrams visualize abstract data, and tables present information clearly.",
+                                                  "chineseContext":  "数据与测量让数学更实用。图表（chart）、图形（graph）与示意图（diagram）将抽象数据可视化，表格（table）清晰呈现信息。小数（decimal）与百分数（per cent）精准表达比例 （proportion），比率（ratio）揭示数量关系，最大值（maximum）与最小值（minimum）划定范围，平均值（mean）反映整体水平。翻倍（double）、三倍（triple）的变化，以及密度（density）、伏特（volt）等单位，让数学在现实中发挥作用。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-029-table",
+                                                  "canonicalWord":  "table",
+                                                  "word":  "table",
+                                                  "phonetic":  "ˈteɪbl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 表格",
+                                                  "meanings":  [
+                                                                   "表格"
+                                                               ],
+                                                  "englishContext":  "Rectangles are regular and neat, triangles are stable and firm, circles are smooth and rounded, and spheres and cones outline three-dimensional shapes.",
+                                                  "chineseContext":  "数据与测量让数学更实用。图表（chart）、图形（graph）与示意图（diagram）将抽象数据可视化，表格（table）清晰呈现信息。小数（decimal）与百分数（per cent）精准表达比例 （proportion），比率（ratio）揭示数量关系，最大值（maximum）与最小值（minimum）划定范围，平均值（mean）反映整体水平。翻倍（double）、三倍（triple）的变化，以及密度（density）、伏特（volt）等单位，让数学在现实中发挥作用。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-030-per-cent",
+                                                  "canonicalWord":  "per cent",
+                                                  "word":  "per cent",
+                                                  "phonetic":  "pə ˈsent",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 百分之……",
+                                                  "meanings":  [
+                                                                   "百分之……"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "数据与测量让数学更实用。图表（chart）、图形（graph）与示意图（diagram）将抽象数据可视化，表格（table）清晰呈现信息。小数（decimal）与百分数（per cent）精准表达比例 （proportion），比率（ratio）揭示数量关系，最大值（maximum）与最小值（minimum）划定范围，平均值（mean）反映整体水平。翻倍（double）、三倍（triple）的变化，以及密度（density）、伏特（volt）等单位，让数学在现实中发挥作用。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-031-proportion",
+                                                  "canonicalWord":  "proportion",
+                                                  "word":  "proportion",
+                                                  "phonetic":  "prəˈpɔː ʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 比例",
+                                                  "meanings":  [
+                                                                   "比例"
+                                                               ],
+                                                  "englishContext":  "Decimals and percentages accurately express proportions, ratios reveal quantitative relationships, maximum and minimum values define ranges, and the mean reflects the overall level.",
+                                                  "chineseContext":  "数据与测量让数学更实用。图表（chart）、图形（graph）与示意图（diagram）将抽象数据可视化，表格（table）清晰呈现信息。小数（decimal）与百分数（per cent）精准表达比例 （proportion），比率（ratio）揭示数量关系，最大值（maximum）与最小值（minimum）划定范围，平均值（mean）反映整体水平。翻倍（double）、三倍（triple）的变化，以及密度（density）、伏特（volt）等单位，让数学在现实中发挥作用。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-032-ratio",
+                                                  "canonicalWord":  "ratio",
+                                                  "word":  "ratio",
+                                                  "phonetic":  "ˈreɪʃiəʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 比率",
+                                                  "meanings":  [
+                                                                   "比率"
+                                                               ],
+                                                  "englishContext":  "In basic operations, \"plus\" and \"minus\" are the starting points.",
+                                                  "chineseContext":  "数学是一门充满逻辑与美感的学科。基础运算中，“加”（plus）与“减”（minus）是起点，“乘”（multiply）让数量倍增，“除”（divide）则将整体拆分，最终得出总和（sum）与总数（total）。方程（equation）像平衡的天平，变量（variable）与参数（parameter）在其中巧妙互动，有理数（rational）与倍数（multiple）各有规律，偶数（even）与奇数（odd）交替出现，构成运算的基础框架。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-033-decimal",
+                                                  "canonicalWord":  "decimal",
+                                                  "word":  "decimal",
+                                                  "phonetic":  "ˈdesɪml",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小数",
+                                                  "meanings":  [
+                                                                   "小数"
+                                                               ],
+                                                  "englishContext":  "Decimals and percentages accurately express proportions, ratios reveal quantitative relationships, maximum and minimum values define ranges, and the mean reflects the overall level.",
+                                                  "chineseContext":  "数据与测量让数学更实用。图表（chart）、图形（graph）与示意图（diagram）将抽象数据可视化，表格（table）清晰呈现信息。小数（decimal）与百分数（per cent）精准表达比例 （proportion），比率（ratio）揭示数量关系，最大值（maximum）与最小值（minimum）划定范围，平均值（mean）反映整体水平。翻倍（double）、三倍（triple）的变化，以及密度（density）、伏特（volt）等单位，让数学在现实中发挥作用。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-034-even",
+                                                  "canonicalWord":  "even",
+                                                  "word":  "even",
+                                                  "phonetic":  "ˈiː vn",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 偶数的",
+                                                  "meanings":  [
+                                                                   "偶数的"
+                                                               ],
+                                                  "englishContext":  "Rational numbers and multiples each have their own rules, and even and odd numbers alternate, forming the basic framework of operations.",
+                                                  "chineseContext":  "数学是一门充满逻辑与美感的学科。基础运算中，“加”（plus）与“减”（minus）是起点，“乘”（multiply）让数量倍增，“除”（divide）则将整体拆分，最终得出总和（sum）与总数（total）。方程（equation）像平衡的天平，变量（variable）与参数（parameter）在其中巧妙互动，有理数（rational）与倍数（multiple）各有规律，偶数（even）与奇数（odd）交替出现，构成运算的基础框架。"
+                                              },
+                                              {
+                                                  "id":  "source-day-14-035-odd",
+                                                  "canonicalWord":  "odd",
+                                                  "word":  "odd",
+                                                  "phonetic":  "ɒd",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 奇数的",
+                                                  "meanings":  [
+                                                                   "奇数的"
+                                                               ],
+                                                  "englishContext":  "Rational numbers and multiples each have their own rules, and even and odd numbers alternate, forming the basic framework of operations.",
+                                                  "chineseContext":  "数学是一门充满逻辑与美感的学科。基础运算中，“加”（plus）与“减”（minus）是起点，“乘”（multiply）让数量倍增，“除”（divide）则将整体拆分，最终得出总和（sum）与总数（total）。方程（equation）像平衡的天平，变量（variable）与参数（parameter）在其中巧妙互动，有理数（rational）与倍数（multiple）各有规律，偶数（even）与奇数（odd）交替出现，构成运算的基础框架。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-15",
+                           "originalDay":  15,
+                           "title":  "科学学习",
+                           "category":  "教育",
+                           "chineseArticle":  [
+                                                  "自然界藏着无数科学奥秘。物体辐射（radiate）能量，散发（emit）光与热，臭氧（ozone）层守护地球，重力（gravity）牵引万物，摩擦（friction）阻碍运动。物质变化万千：水沸腾 （boil）成汽，冰融化（melt）成水，盐溶解（dissolve）于水，铁生锈（rust）变质，这些现象都遵循着科学原理（principle）。",
+                                                  "课堂是探索科学的起点。教学大纲（syllabus）规划学习路径，课程（course）与课时（lesson）循序渐进，学期（semester）里，时间表（timetable）与日程（schedule）安排有序，截止日期（deadline）督促着作业（assignment）的完成。学生们预习（preview）新知、复习（review）旧识，提交（submit）成果，在实践（practical）中理解理论（theory）。",
+                                                  "科学学习需扎根基础。基础的（basic）、基本的（elementary）知识是根基，根本的（fundamental）原理（principle）是框架。公式（formula）浓缩规律，成分（component）构成物质，混合物（mixture）与融合（blend）展现多样性。系统（system）的学习让粗浅的（rudimentary）认知深化，从表面（surface）到深刻（profound），逐步揭开科学的面纱。",
+                                                  "无论是透明（transparent）的物质特性，还是中空（hollow）的结构奥秘，科学既包含理论 （theory）的严谨，也离不开实践（practical）的验证。论坛（forum）上的讨论、课程中的探索，让每个学习者都能在科学的世界里稳步前行。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The natural world holds countless scientific mysteries. Objects radiate energy, emitting light and heat. The ozone layer protects the Earth, gravity pulls all things, and friction hinders movement. Matter undergoes countless changes: water boils into vapor, ice melts into water, salt dissolves in water, and iron rusts and deteriorates. All these phenomena follow scientific principles.",
+                                                  "The classroom is the starting point for exploring science. The syllabus plans the learning path, with courses and lessons progressing step by step. During the semester, timetables and schedules are arranged in order, and deadlines urge the completion of assignments. Students preview new knowledge, review old lessons, submit their work, and understand theories through practical experience.",
+                                                  "Science learning needs to be rooted in the basics. Basic and elementary knowledge is the foundation, and fundamental principles form the framework. Formulas condense laws, components make up matter, and mixtures and blends show diversity. Systematic learning deepens rudimentary cognition, moving from the surface to the profound, gradually uncovering the veil of science.",
+                                                  "Whether it is the properties of transparent substances or the mysteries of hollow structures, science includes both the rigor of theory and the verification of practice. Discussions in forums and explorations in courses allow every learner to move forward steadily in the world of science."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-15-001-radiate",
+                                                  "canonicalWord":  "radiate",
+                                                  "word":  "radiate",
+                                                  "phonetic":  "ˈreɪdieɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 辐射，发散",
+                                                  "meanings":  [
+                                                                   "辐射，发散"
+                                                               ],
+                                                  "englishContext":  "Objects radiate energy, emitting light and heat.",
+                                                  "chineseContext":  "自然界藏着无数科学奥秘。物体辐射（radiate）能量，散发（emit）光与热，臭氧（ozone）层守护地球，重力（gravity）牵引万物，摩擦（friction）阻碍运动。物质变化万千：水沸腾 （boil）成汽，冰融化（melt）成水，盐溶解（dissolve）于水，铁生锈（rust）变质，这些现象都遵循着科学原理（principle）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-002-emit",
+                                                  "canonicalWord":  "emit",
+                                                  "word":  "emit",
+                                                  "phonetic":  "iˈmɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 散发（光、热等）",
+                                                  "meanings":  [
+                                                                   "散发（光、热等）"
+                                                               ],
+                                                  "englishContext":  "Objects radiate energy, emitting light and heat.",
+                                                  "chineseContext":  "自然界藏着无数科学奥秘。物体辐射（radiate）能量，散发（emit）光与热，臭氧（ozone）层守护地球，重力（gravity）牵引万物，摩擦（friction）阻碍运动。物质变化万千：水沸腾 （boil）成汽，冰融化（melt）成水，盐溶解（dissolve）于水，铁生锈（rust）变质，这些现象都遵循着科学原理（principle）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-003-ozone",
+                                                  "canonicalWord":  "ozone",
+                                                  "word":  "ozone",
+                                                  "phonetic":  "ˈəʊzəʊn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 臭氧",
+                                                  "meanings":  [
+                                                                   "臭氧"
+                                                               ],
+                                                  "englishContext":  "The ozone layer protects the Earth, gravity pulls all things, and friction hinders movement.",
+                                                  "chineseContext":  "自然界藏着无数科学奥秘。物体辐射（radiate）能量，散发（emit）光与热，臭氧（ozone）层守护地球，重力（gravity）牵引万物，摩擦（friction）阻碍运动。物质变化万千：水沸腾 （boil）成汽，冰融化（melt）成水，盐溶解（dissolve）于水，铁生锈（rust）变质，这些现象都遵循着科学原理（principle）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-004-gravity",
+                                                  "canonicalWord":  "gravity",
+                                                  "word":  "gravity",
+                                                  "phonetic":  "ˈɡrævəti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 重力",
+                                                  "meanings":  [
+                                                                   "重力"
+                                                               ],
+                                                  "englishContext":  "The ozone layer protects the Earth, gravity pulls all things, and friction hinders movement.",
+                                                  "chineseContext":  "自然界藏着无数科学奥秘。物体辐射（radiate）能量，散发（emit）光与热，臭氧（ozone）层守护地球，重力（gravity）牵引万物，摩擦（friction）阻碍运动。物质变化万千：水沸腾 （boil）成汽，冰融化（melt）成水，盐溶解（dissolve）于水，铁生锈（rust）变质，这些现象都遵循着科学原理（principle）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-005-friction",
+                                                  "canonicalWord":  "friction",
+                                                  "word":  "friction",
+                                                  "phonetic":  "ˈfrɪkʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 摩擦（力）",
+                                                  "meanings":  [
+                                                                   "摩擦（力）"
+                                                               ],
+                                                  "englishContext":  "The ozone layer protects the Earth, gravity pulls all things, and friction hinders movement.",
+                                                  "chineseContext":  "自然界藏着无数科学奥秘。物体辐射（radiate）能量，散发（emit）光与热，臭氧（ozone）层守护地球，重力（gravity）牵引万物，摩擦（friction）阻碍运动。物质变化万千：水沸腾 （boil）成汽，冰融化（melt）成水，盐溶解（dissolve）于水，铁生锈（rust）变质，这些现象都遵循着科学原理（principle）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-006-boil",
+                                                  "canonicalWord":  "boil",
+                                                  "word":  "boil",
+                                                  "phonetic":  "bɔɪl",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 煮沸，沸腾",
+                                                  "meanings":  [
+                                                                   "煮沸，沸腾"
+                                                               ],
+                                                  "englishContext":  "Matter undergoes countless changes: water boils into vapor, ice melts into water, salt dissolves in water, and iron rusts and deteriorates.",
+                                                  "chineseContext":  "自然界藏着无数科学奥秘。物体辐射（radiate）能量，散发（emit）光与热，臭氧（ozone）层守护地球，重力（gravity）牵引万物，摩擦（friction）阻碍运动。物质变化万千：水沸腾 （boil）成汽，冰融化（melt）成水，盐溶解（dissolve）于水，铁生锈（rust）变质，这些现象都遵循着科学原理（principle）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-007-melt",
+                                                  "canonicalWord":  "melt",
+                                                  "word":  "melt",
+                                                  "phonetic":  "melt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. （使）融化",
+                                                  "meanings":  [
+                                                                   "（使）融化"
+                                                               ],
+                                                  "englishContext":  "Matter undergoes countless changes: water boils into vapor, ice melts into water, salt dissolves in water, and iron rusts and deteriorates.",
+                                                  "chineseContext":  "自然界藏着无数科学奥秘。物体辐射（radiate）能量，散发（emit）光与热，臭氧（ozone）层守护地球，重力（gravity）牵引万物，摩擦（friction）阻碍运动。物质变化万千：水沸腾 （boil）成汽，冰融化（melt）成水，盐溶解（dissolve）于水，铁生锈（rust）变质，这些现象都遵循着科学原理（principle）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-008-dissolve",
+                                                  "canonicalWord":  "dissolve",
+                                                  "word":  "dissolve",
+                                                  "phonetic":  "dɪˈzɒlv",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 溶解",
+                                                  "meanings":  [
+                                                                   "溶解"
+                                                               ],
+                                                  "englishContext":  "Matter undergoes countless changes: water boils into vapor, ice melts into water, salt dissolves in water, and iron rusts and deteriorates.",
+                                                  "chineseContext":  "自然界藏着无数科学奥秘。物体辐射（radiate）能量，散发（emit）光与热，臭氧（ozone）层守护地球，重力（gravity）牵引万物，摩擦（friction）阻碍运动。物质变化万千：水沸腾 （boil）成汽，冰融化（melt）成水，盐溶解（dissolve）于水，铁生锈（rust）变质，这些现象都遵循着科学原理（principle）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-009-rust",
+                                                  "canonicalWord":  "rust",
+                                                  "word":  "rust",
+                                                  "phonetic":  "rʌst",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. （使）生锈",
+                                                  "meanings":  [
+                                                                   "（使）生锈"
+                                                               ],
+                                                  "englishContext":  "Matter undergoes countless changes: water boils into vapor, ice melts into water, salt dissolves in water, and iron rusts and deteriorates.",
+                                                  "chineseContext":  "自然界藏着无数科学奥秘。物体辐射（radiate）能量，散发（emit）光与热，臭氧（ozone）层守护地球，重力（gravity）牵引万物，摩擦（friction）阻碍运动。物质变化万千：水沸腾 （boil）成汽，冰融化（melt）成水，盐溶解（dissolve）于水，铁生锈（rust）变质，这些现象都遵循着科学原理（principle）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-010-syllabus",
+                                                  "canonicalWord":  "syllabus",
+                                                  "word":  "syllabus",
+                                                  "phonetic":  "ˈsɪləbəs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 教学大纲",
+                                                  "meanings":  [
+                                                                   "教学大纲"
+                                                               ],
+                                                  "englishContext":  "The syllabus plans the learning path, with courses and lessons progressing step by step.",
+                                                  "chineseContext":  "课堂是探索科学的起点。教学大纲（syllabus）规划学习路径，课程（course）与课时（lesson）循序渐进，学期（semester）里，时间表（timetable）与日程（schedule）安排有序，截止日期（deadline）督促着作业（assignment）的完成。学生们预习（preview）新知、复习（review）旧识，提交（submit）成果，在实践（practical）中理解理论（theory）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-011-course",
+                                                  "canonicalWord":  "course",
+                                                  "word":  "course",
+                                                  "phonetic":  "kɔː s",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 课程",
+                                                  "meanings":  [
+                                                                   "课程"
+                                                               ],
+                                                  "englishContext":  "The syllabus plans the learning path, with courses and lessons progressing step by step.",
+                                                  "chineseContext":  "课堂是探索科学的起点。教学大纲（syllabus）规划学习路径，课程（course）与课时（lesson）循序渐进，学期（semester）里，时间表（timetable）与日程（schedule）安排有序，截止日期（deadline）督促着作业（assignment）的完成。学生们预习（preview）新知、复习（review）旧识，提交（submit）成果，在实践（practical）中理解理论（theory）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-012-lesson",
+                                                  "canonicalWord":  "lesson",
+                                                  "word":  "lesson",
+                                                  "phonetic":  "ˈlesn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 堂课，课程",
+                                                  "meanings":  [
+                                                                   "堂课，课程"
+                                                               ],
+                                                  "englishContext":  "The syllabus plans the learning path, with courses and lessons progressing step by step.",
+                                                  "chineseContext":  "课堂是探索科学的起点。教学大纲（syllabus）规划学习路径，课程（course）与课时（lesson）循序渐进，学期（semester）里，时间表（timetable）与日程（schedule）安排有序，截止日期（deadline）督促着作业（assignment）的完成。学生们预习（preview）新知、复习（review）旧识，提交（submit）成果，在实践（practical）中理解理论（theory）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-013-semester",
+                                                  "canonicalWord":  "semester",
+                                                  "word":  "semester",
+                                                  "phonetic":  "sɪˈmestə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 学期",
+                                                  "meanings":  [
+                                                                   "学期"
+                                                               ],
+                                                  "englishContext":  "During the semester, timetables and schedules are arranged in order, and deadlines urge the completion of assignments.",
+                                                  "chineseContext":  "课堂是探索科学的起点。教学大纲（syllabus）规划学习路径，课程（course）与课时（lesson）循序渐进，学期（semester）里，时间表（timetable）与日程（schedule）安排有序，截止日期（deadline）督促着作业（assignment）的完成。学生们预习（preview）新知、复习（review）旧识，提交（submit）成果，在实践（practical）中理解理论（theory）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-014-timetable",
+                                                  "canonicalWord":  "timetable",
+                                                  "word":  "timetable",
+                                                  "phonetic":  "ˈtaɪmteɪbl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 时间表",
+                                                  "meanings":  [
+                                                                   "时间表"
+                                                               ],
+                                                  "englishContext":  "During the semester, timetables and schedules are arranged in order, and deadlines urge the completion of assignments.",
+                                                  "chineseContext":  "课堂是探索科学的起点。教学大纲（syllabus）规划学习路径，课程（course）与课时（lesson）循序渐进，学期（semester）里，时间表（timetable）与日程（schedule）安排有序，截止日期（deadline）督促着作业（assignment）的完成。学生们预习（preview）新知、复习（review）旧识，提交（submit）成果，在实践（practical）中理解理论（theory）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-015-schedule",
+                                                  "canonicalWord":  "schedule",
+                                                  "word":  "schedule",
+                                                  "phonetic":  "ˈʃedjuː l",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 日程安排",
+                                                  "meanings":  [
+                                                                   "日程安排"
+                                                               ],
+                                                  "englishContext":  "During the semester, timetables and schedules are arranged in order, and deadlines urge the completion of assignments.",
+                                                  "chineseContext":  "课堂是探索科学的起点。教学大纲（syllabus）规划学习路径，课程（course）与课时（lesson）循序渐进，学期（semester）里，时间表（timetable）与日程（schedule）安排有序，截止日期（deadline）督促着作业（assignment）的完成。学生们预习（preview）新知、复习（review）旧识，提交（submit）成果，在实践（practical）中理解理论（theory）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-016-deadline",
+                                                  "canonicalWord":  "deadline",
+                                                  "word":  "deadline",
+                                                  "phonetic":  "ˈdedlaɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 截止日期",
+                                                  "meanings":  [
+                                                                   "截止日期"
+                                                               ],
+                                                  "englishContext":  "During the semester, timetables and schedules are arranged in order, and deadlines urge the completion of assignments.",
+                                                  "chineseContext":  "课堂是探索科学的起点。教学大纲（syllabus）规划学习路径，课程（course）与课时（lesson）循序渐进，学期（semester）里，时间表（timetable）与日程（schedule）安排有序，截止日期（deadline）督促着作业（assignment）的完成。学生们预习（preview）新知、复习（review）旧识，提交（submit）成果，在实践（practical）中理解理论（theory）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-017-assignment",
+                                                  "canonicalWord":  "assignment",
+                                                  "word":  "assignment",
+                                                  "phonetic":  "əˈsaɪnmənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 作业",
+                                                  "meanings":  [
+                                                                   "作业"
+                                                               ],
+                                                  "englishContext":  "During the semester, timetables and schedules are arranged in order, and deadlines urge the completion of assignments.",
+                                                  "chineseContext":  "课堂是探索科学的起点。教学大纲（syllabus）规划学习路径，课程（course）与课时（lesson）循序渐进，学期（semester）里，时间表（timetable）与日程（schedule）安排有序，截止日期（deadline）督促着作业（assignment）的完成。学生们预习（preview）新知、复习（review）旧识，提交（submit）成果，在实践（practical）中理解理论（theory）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-018-submit",
+                                                  "canonicalWord":  "submit",
+                                                  "word":  "submit",
+                                                  "phonetic":  "səbˈmɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 提交",
+                                                  "meanings":  [
+                                                                   "提交"
+                                                               ],
+                                                  "englishContext":  "Students preview new knowledge, review old lessons, submit their work, and understand theories through practical experience.",
+                                                  "chineseContext":  "课堂是探索科学的起点。教学大纲（syllabus）规划学习路径，课程（course）与课时（lesson）循序渐进，学期（semester）里，时间表（timetable）与日程（schedule）安排有序，截止日期（deadline）督促着作业（assignment）的完成。学生们预习（preview）新知、复习（review）旧识，提交（submit）成果，在实践（practical）中理解理论（theory）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-019-preview",
+                                                  "canonicalWord":  "preview",
+                                                  "word":  "preview",
+                                                  "phonetic":  "ˈpriː vjuː",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 预习",
+                                                  "meanings":  [
+                                                                   "预习"
+                                                               ],
+                                                  "englishContext":  "Students preview new knowledge, review old lessons, submit their work, and understand theories through practical experience.",
+                                                  "chineseContext":  "课堂是探索科学的起点。教学大纲（syllabus）规划学习路径，课程（course）与课时（lesson）循序渐进，学期（semester）里，时间表（timetable）与日程（schedule）安排有序，截止日期（deadline）督促着作业（assignment）的完成。学生们预习（preview）新知、复习（review）旧识，提交（submit）成果，在实践（practical）中理解理论（theory）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-020-review",
+                                                  "canonicalWord":  "review",
+                                                  "word":  "review",
+                                                  "phonetic":  "rɪˈvjuː",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 复习",
+                                                  "meanings":  [
+                                                                   "复习"
+                                                               ],
+                                                  "englishContext":  "Students preview new knowledge, review old lessons, submit their work, and understand theories through practical experience.",
+                                                  "chineseContext":  "课堂是探索科学的起点。教学大纲（syllabus）规划学习路径，课程（course）与课时（lesson）循序渐进，学期（semester）里，时间表（timetable）与日程（schedule）安排有序，截止日期（deadline）督促着作业（assignment）的完成。学生们预习（preview）新知、复习（review）旧识，提交（submit）成果，在实践（practical）中理解理论（theory）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-021-theory",
+                                                  "canonicalWord":  "theory",
+                                                  "word":  "theory",
+                                                  "phonetic":  "ˈθɪəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 理论",
+                                                  "meanings":  [
+                                                                   "理论"
+                                                               ],
+                                                  "englishContext":  "Whether it is the properties of transparent substances or the mysteries of hollow structures, science includes both the rigor of theory and the verification of practice.",
+                                                  "chineseContext":  "课堂是探索科学的起点。教学大纲（syllabus）规划学习路径，课程（course）与课时（lesson）循序渐进，学期（semester）里，时间表（timetable）与日程（schedule）安排有序，截止日期（deadline）督促着作业（assignment）的完成。学生们预习（preview）新知、复习（review）旧识，提交（submit）成果，在实践（practical）中理解理论（theory）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-022-practical",
+                                                  "canonicalWord":  "practical",
+                                                  "word":  "practical",
+                                                  "phonetic":  "ˈpræktɪkl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 实际的，实践的",
+                                                  "meanings":  [
+                                                                   "实际的，实践的"
+                                                               ],
+                                                  "englishContext":  "Students preview new knowledge, review old lessons, submit their work, and understand theories through practical experience.",
+                                                  "chineseContext":  "课堂是探索科学的起点。教学大纲（syllabus）规划学习路径，课程（course）与课时（lesson）循序渐进，学期（semester）里，时间表（timetable）与日程（schedule）安排有序，截止日期（deadline）督促着作业（assignment）的完成。学生们预习（preview）新知、复习（review）旧识，提交（submit）成果，在实践（practical）中理解理论（theory）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-023-principle",
+                                                  "canonicalWord":  "principle",
+                                                  "word":  "principle",
+                                                  "phonetic":  "ˈprɪnsəpl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 原理",
+                                                  "meanings":  [
+                                                                   "原理"
+                                                               ],
+                                                  "englishContext":  "All these phenomena follow scientific principles.",
+                                                  "chineseContext":  "自然界藏着无数科学奥秘。物体辐射（radiate）能量，散发（emit）光与热，臭氧（ozone）层守护地球，重力（gravity）牵引万物，摩擦（friction）阻碍运动。物质变化万千：水沸腾 （boil）成汽，冰融化（melt）成水，盐溶解（dissolve）于水，铁生锈（rust）变质，这些现象都遵循着科学原理（principle）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-024-formula",
+                                                  "canonicalWord":  "formula",
+                                                  "word":  "formula",
+                                                  "phonetic":  "ˈfɔː mjələ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 公式",
+                                                  "meanings":  [
+                                                                   "公式"
+                                                               ],
+                                                  "englishContext":  "Formulas condense laws, components make up matter, and mixtures and blends show diversity.",
+                                                  "chineseContext":  "科学学习需扎根基础。基础的（basic）、基本的（elementary）知识是根基，根本的（fundamental）原理（principle）是框架。公式（formula）浓缩规律，成分（component）构成物质，混合物（mixture）与融合（blend）展现多样性。系统（system）的学习让粗浅的（rudimentary）认知深化，从表面（surface）到深刻（profound），逐步揭开科学的面纱。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-025-component",
+                                                  "canonicalWord":  "component",
+                                                  "word":  "component",
+                                                  "phonetic":  "kəmˈpəʊnənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 成分",
+                                                  "meanings":  [
+                                                                   "成分"
+                                                               ],
+                                                  "englishContext":  "Formulas condense laws, components make up matter, and mixtures and blends show diversity.",
+                                                  "chineseContext":  "科学学习需扎根基础。基础的（basic）、基本的（elementary）知识是根基，根本的（fundamental）原理（principle）是框架。公式（formula）浓缩规律，成分（component）构成物质，混合物（mixture）与融合（blend）展现多样性。系统（system）的学习让粗浅的（rudimentary）认知深化，从表面（surface）到深刻（profound），逐步揭开科学的面纱。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-026-mixture",
+                                                  "canonicalWord":  "mixture",
+                                                  "word":  "mixture",
+                                                  "phonetic":  "ˈmɪkstʃə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 混合物",
+                                                  "meanings":  [
+                                                                   "混合物"
+                                                               ],
+                                                  "englishContext":  "Formulas condense laws, components make up matter, and mixtures and blends show diversity.",
+                                                  "chineseContext":  "科学学习需扎根基础。基础的（basic）、基本的（elementary）知识是根基，根本的（fundamental）原理（principle）是框架。公式（formula）浓缩规律，成分（component）构成物质，混合物（mixture）与融合（blend）展现多样性。系统（system）的学习让粗浅的（rudimentary）认知深化，从表面（surface）到深刻（profound），逐步揭开科学的面纱。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-027-blend",
+                                                  "canonicalWord":  "blend",
+                                                  "word":  "blend",
+                                                  "phonetic":  "blend",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 混合",
+                                                  "meanings":  [
+                                                                   "混合"
+                                                               ],
+                                                  "englishContext":  "Formulas condense laws, components make up matter, and mixtures and blends show diversity.",
+                                                  "chineseContext":  "科学学习需扎根基础。基础的（basic）、基本的（elementary）知识是根基，根本的（fundamental）原理（principle）是框架。公式（formula）浓缩规律，成分（component）构成物质，混合物（mixture）与融合（blend）展现多样性。系统（system）的学习让粗浅的（rudimentary）认知深化，从表面（surface）到深刻（profound），逐步揭开科学的面纱。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-028-system",
+                                                  "canonicalWord":  "system",
+                                                  "word":  "system",
+                                                  "phonetic":  "ˈsɪstəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 系统",
+                                                  "meanings":  [
+                                                                   "系统"
+                                                               ],
+                                                  "englishContext":  "Systematic learning deepens rudimentary cognition, moving from the surface to the profound, gradually uncovering the veil of science.",
+                                                  "chineseContext":  "科学学习需扎根基础。基础的（basic）、基本的（elementary）知识是根基，根本的（fundamental）原理（principle）是框架。公式（formula）浓缩规律，成分（component）构成物质，混合物（mixture）与融合（blend）展现多样性。系统（system）的学习让粗浅的（rudimentary）认知深化，从表面（surface）到深刻（profound），逐步揭开科学的面纱。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-029-basic",
+                                                  "canonicalWord":  "basic",
+                                                  "word":  "basic",
+                                                  "phonetic":  "ˈbeɪsɪk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 基础的",
+                                                  "meanings":  [
+                                                                   "基础的"
+                                                               ],
+                                                  "englishContext":  "Basic and elementary knowledge is the foundation, and fundamental principles form the framework.",
+                                                  "chineseContext":  "科学学习需扎根基础。基础的（basic）、基本的（elementary）知识是根基，根本的（fundamental）原理（principle）是框架。公式（formula）浓缩规律，成分（component）构成物质，混合物（mixture）与融合（blend）展现多样性。系统（system）的学习让粗浅的（rudimentary）认知深化，从表面（surface）到深刻（profound），逐步揭开科学的面纱。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-030-elementary",
+                                                  "canonicalWord":  "elementary",
+                                                  "word":  "elementary",
+                                                  "phonetic":  "ˌelɪˈmentri",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 基本的",
+                                                  "meanings":  [
+                                                                   "基本的"
+                                                               ],
+                                                  "englishContext":  "Basic and elementary knowledge is the foundation, and fundamental principles form the framework.",
+                                                  "chineseContext":  "科学学习需扎根基础。基础的（basic）、基本的（elementary）知识是根基，根本的（fundamental）原理（principle）是框架。公式（formula）浓缩规律，成分（component）构成物质，混合物（mixture）与融合（blend）展现多样性。系统（system）的学习让粗浅的（rudimentary）认知深化，从表面（surface）到深刻（profound），逐步揭开科学的面纱。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-031-fundamental",
+                                                  "canonicalWord":  "fundamental",
+                                                  "word":  "fundamental",
+                                                  "phonetic":  "ˌ fʌndəˈmentl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 根本的",
+                                                  "meanings":  [
+                                                                   "根本的"
+                                                               ],
+                                                  "englishContext":  "Basic and elementary knowledge is the foundation, and fundamental principles form the framework.",
+                                                  "chineseContext":  "科学学习需扎根基础。基础的（basic）、基本的（elementary）知识是根基，根本的（fundamental）原理（principle）是框架。公式（formula）浓缩规律，成分（component）构成物质，混合物（mixture）与融合（blend）展现多样性。系统（system）的学习让粗浅的（rudimentary）认知深化，从表面（surface）到深刻（profound），逐步揭开科学的面纱。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-032-surface",
+                                                  "canonicalWord":  "surface",
+                                                  "word":  "surface",
+                                                  "phonetic":  "ˈsɜː fɪs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 表面",
+                                                  "meanings":  [
+                                                                   "表面"
+                                                               ],
+                                                  "englishContext":  "Systematic learning deepens rudimentary cognition, moving from the surface to the profound, gradually uncovering the veil of science.",
+                                                  "chineseContext":  "科学学习需扎根基础。基础的（basic）、基本的（elementary）知识是根基，根本的（fundamental）原理（principle）是框架。公式（formula）浓缩规律，成分（component）构成物质，混合物（mixture）与融合（blend）展现多样性。系统（system）的学习让粗浅的（rudimentary）认知深化，从表面（surface）到深刻（profound），逐步揭开科学的面纱。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-033-profound",
+                                                  "canonicalWord":  "profound",
+                                                  "word":  "profound",
+                                                  "phonetic":  "prəˈfaʊnd",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 深刻的",
+                                                  "meanings":  [
+                                                                   "深刻的"
+                                                               ],
+                                                  "englishContext":  "Systematic learning deepens rudimentary cognition, moving from the surface to the profound, gradually uncovering the veil of science.",
+                                                  "chineseContext":  "科学学习需扎根基础。基础的（basic）、基本的（elementary）知识是根基，根本的（fundamental）原理（principle）是框架。公式（formula）浓缩规律，成分（component）构成物质，混合物（mixture）与融合（blend）展现多样性。系统（system）的学习让粗浅的（rudimentary）认知深化，从表面（surface）到深刻（profound），逐步揭开科学的面纱。"
+                                              },
+                                              {
+                                                  "id":  "source-day-15-034-transparent",
+                                                  "canonicalWord":  "transparent",
+                                                  "word":  "transparent",
+                                                  "phonetic":  "trænsˈpærənt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 透明的",
+                                                  "meanings":  [
+                                                                   "透明的"
+                                                               ],
+                                                  "englishContext":  "Whether it is the properties of transparent substances or the mysteries of hollow structures, science includes both the rigor of theory and the verification of practice.",
+                                                  "chineseContext":  "无论是透明（transparent）的物质特性，还是中空（hollow）的结构奥秘，科学既包含理论 （theory）的严谨，也离不开实践（practical）的验证。论坛（forum）上的讨论、课程中的探索，让每个学习者都能在科学的世界里稳步前行。"
+                                              }
+                                          ]
+                       }
+                   ]
+}

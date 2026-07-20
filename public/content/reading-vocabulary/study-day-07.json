@@ -1,0 +1,1687 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  7,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-19",
+                           "originalDay":  19,
+                           "title":  "数字科技",
+                           "category":  "科技",
+                           "chineseArticle":  [
+                                                  "数字时代的日常，离不开各种科技设备的支撑。微型计算机（microcomputer）与笔记本电脑（laptop）早已走进生活，它们的核心在于软件（software）与硬件（hardware）的配合：键盘（keyboard）输入指令，屏幕（screen）呈现内容，扬声器（loudspeaker）传递声音， 麦克风（microphone）捕捉语音，这些设备共同构成了人与机器对话的桥梁。早期的磁带（tape）和磁带盒（cassette）虽已少见，却见证了数据存储的早期形态。",
+                                                  "网络（network）是数字世界的血脉。通过浏览器（browser），我们能畅游信息海洋；无线 （wireless）技术让连接摆脱线缆束缚，WiFi 信号如同无形的网，将设备连为一体。数字（digital）技术的进步，让高分辨率（high-definition）画面、清晰的音频（audio）和流畅的视觉（vision）体验成为常态，二进制（binary）代码则是这一切的底层语言。",
+                                                  "设备的高效运行，依赖精准的操作（operate）与灵活的转换（transform）。我们可以调整 （adjust）设备模式（mode），将数据压缩（compress）或精简（simplify），也能把一种格式转换（convert）为另一种，让信息在不同场景中自如流动。有时需要改变（alter）参数，有时需要切换（shift）功能，这些操作都在帮助我们更好地适应（adapt）需求。",
+                                                  "精准性是数字科技的生命线。准确（accurate）的数据、精确（precise）的指令，能减少错误（error）和缺陷（flaw）。从原型（prototype）设计到框架（framework）搭建，每一步都需精确定位（pinpoint）问题，修正（correct）偏差。就像过滤器（filter）净化杂质，精炼（refine）和提纯（purify）技术，才能让数字工具真正为生活提供便利（facilitate）。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Everyday life in the digital age relies on the support of various technological devices. Microcomputers and laptops have long entered our lives, with their core lying in the cooperation between software and hardware: keyboards input commands, screens display content, loudspeakers transmit sound, and microphones capture voices. These devices together form a bridge for communication between humans and machines. Early tapes and cassettes, though rarely seen now, witnessed the early form of data storage.",
+                                                  "Networks are the lifeblood of the digital world. Through browsers, we can navigate the ocean of information; wireless technology frees connections from the constraints of cables, and WiFi signals, like an invisible net, link devices together. Advances in digital technology have made high-definition images, clear audio, and smooth visual experiences the norm, while binary code is the underlying language of all this.",
+                                                  "The efficient operation of devices depends on precise operation and flexible transformation. We can adjust device modes, compress or simplify data, and convert one format to another, allowing information to flow freely in different scenarios. Sometimes we need to alter parameters, sometimes shift functions — these operations all help us better adapt to needs.",
+                                                  "Accuracy is the lifeline of digital technology. Accurate data and precise commands can reduce errors and flaws. From prototype design to framework construction, every step requires pinpointing problems and correcting deviations. Just as filters purify impurities, refining and purifying technology can make digital tools truly facilitate life."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-19-001-network",
+                                                  "canonicalWord":  "network",
+                                                  "word":  "network",
+                                                  "phonetic":  "ˈnetwɜː k",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 网络；广播网",
+                                                  "meanings":  [
+                                                                   "网络",
+                                                                   "广播网"
+                                                               ],
+                                                  "englishContext":  "Networks are the lifeblood of the digital world.",
+                                                  "chineseContext":  "网络（network）是数字世界的血脉。通过浏览器（browser），我们能畅游信息海洋；无线 （wireless）技术让连接摆脱线缆束缚，WiFi 信号如同无形的网，将设备连为一体。数字（digital）技术的进步，让高分辨率（high-definition）画面、清晰的音频（audio）和流畅的视觉（vision）体验成为常态，二进制（binary）代码则是这一切的底层语言。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-002-browser",
+                                                  "canonicalWord":  "browser",
+                                                  "word":  "browser",
+                                                  "phonetic":  "ˈbraʊzə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 浏览器",
+                                                  "meanings":  [
+                                                                   "浏览器"
+                                                               ],
+                                                  "englishContext":  "Through browsers, we can navigate the ocean of information; wireless technology frees connections from the constraints of cables, and WiFi signals, like an invisible net, link devices together.",
+                                                  "chineseContext":  "网络（network）是数字世界的血脉。通过浏览器（browser），我们能畅游信息海洋；无线 （wireless）技术让连接摆脱线缆束缚，WiFi 信号如同无形的网，将设备连为一体。数字（digital）技术的进步，让高分辨率（high-definition）画面、清晰的音频（audio）和流畅的视觉（vision）体验成为常态，二进制（binary）代码则是这一切的底层语言。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-003-microcomputer",
+                                                  "canonicalWord":  "microcomputer",
+                                                  "word":  "microcomputer",
+                                                  "phonetic":  "ˌ maɪkrəʊkəm ˈ pju ː tə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 微型计算机",
+                                                  "meanings":  [
+                                                                   "微型计算机"
+                                                               ],
+                                                  "englishContext":  "Microcomputers and laptops have long entered our lives, with their core lying in the cooperation between software and hardware: keyboards input commands, screens display content, loudspeakers transmit sound, and microphones capture voices.",
+                                                  "chineseContext":  "数字时代的日常，离不开各种科技设备的支撑。微型计算机（microcomputer）与笔记本电脑（laptop）早已走进生活，它们的核心在于软件（software）与硬件（hardware）的配合：键盘（keyboard）输入指令，屏幕（screen）呈现内容，扬声器（loudspeaker）传递声音， 麦克风（microphone）捕捉语音，这些设备共同构成了人与机器对话的桥梁。早期的磁带（tape）和磁带盒（cassette）虽已少见，却见证了数据存储的早期形态。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-004-laptop",
+                                                  "canonicalWord":  "laptop",
+                                                  "word":  "laptop",
+                                                  "phonetic":  "ˈlæptɒp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 笔记本电脑",
+                                                  "meanings":  [
+                                                                   "笔记本电脑"
+                                                               ],
+                                                  "englishContext":  "Microcomputers and laptops have long entered our lives, with their core lying in the cooperation between software and hardware: keyboards input commands, screens display content, loudspeakers transmit sound, and microphones capture voices.",
+                                                  "chineseContext":  "数字时代的日常，离不开各种科技设备的支撑。微型计算机（microcomputer）与笔记本电脑（laptop）早已走进生活，它们的核心在于软件（software）与硬件（hardware）的配合：键盘（keyboard）输入指令，屏幕（screen）呈现内容，扬声器（loudspeaker）传递声音， 麦克风（microphone）捕捉语音，这些设备共同构成了人与机器对话的桥梁。早期的磁带（tape）和磁带盒（cassette）虽已少见，却见证了数据存储的早期形态。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-005-software",
+                                                  "canonicalWord":  "software",
+                                                  "word":  "software",
+                                                  "phonetic":  "ˈsɒftweə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 软件",
+                                                  "meanings":  [
+                                                                   "软件"
+                                                               ],
+                                                  "englishContext":  "Microcomputers and laptops have long entered our lives, with their core lying in the cooperation between software and hardware: keyboards input commands, screens display content, loudspeakers transmit sound, and microphones capture voices.",
+                                                  "chineseContext":  "数字时代的日常，离不开各种科技设备的支撑。微型计算机（microcomputer）与笔记本电脑（laptop）早已走进生活，它们的核心在于软件（software）与硬件（hardware）的配合：键盘（keyboard）输入指令，屏幕（screen）呈现内容，扬声器（loudspeaker）传递声音， 麦克风（microphone）捕捉语音，这些设备共同构成了人与机器对话的桥梁。早期的磁带（tape）和磁带盒（cassette）虽已少见，却见证了数据存储的早期形态。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-006-hardware",
+                                                  "canonicalWord":  "hardware",
+                                                  "word":  "hardware",
+                                                  "phonetic":  "ˈhɑː dweə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 硬件，五金器具",
+                                                  "meanings":  [
+                                                                   "硬件，五金器具"
+                                                               ],
+                                                  "englishContext":  "Microcomputers and laptops have long entered our lives, with their core lying in the cooperation between software and hardware: keyboards input commands, screens display content, loudspeakers transmit sound, and microphones capture voices.",
+                                                  "chineseContext":  "数字时代的日常，离不开各种科技设备的支撑。微型计算机（microcomputer）与笔记本电脑（laptop）早已走进生活，它们的核心在于软件（software）与硬件（hardware）的配合：键盘（keyboard）输入指令，屏幕（screen）呈现内容，扬声器（loudspeaker）传递声音， 麦克风（microphone）捕捉语音，这些设备共同构成了人与机器对话的桥梁。早期的磁带（tape）和磁带盒（cassette）虽已少见，却见证了数据存储的早期形态。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-007-keyboard",
+                                                  "canonicalWord":  "keyboard",
+                                                  "word":  "keyboard",
+                                                  "phonetic":  "ˈkiː bɔː d",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 键盘",
+                                                  "meanings":  [
+                                                                   "键盘"
+                                                               ],
+                                                  "englishContext":  "Microcomputers and laptops have long entered our lives, with their core lying in the cooperation between software and hardware: keyboards input commands, screens display content, loudspeakers transmit sound, and microphones capture voices.",
+                                                  "chineseContext":  "数字时代的日常，离不开各种科技设备的支撑。微型计算机（microcomputer）与笔记本电脑（laptop）早已走进生活，它们的核心在于软件（software）与硬件（hardware）的配合：键盘（keyboard）输入指令，屏幕（screen）呈现内容，扬声器（loudspeaker）传递声音， 麦克风（microphone）捕捉语音，这些设备共同构成了人与机器对话的桥梁。早期的磁带（tape）和磁带盒（cassette）虽已少见，却见证了数据存储的早期形态。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-008-screen",
+                                                  "canonicalWord":  "screen",
+                                                  "word":  "screen",
+                                                  "phonetic":  "skriː n",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 屏幕；v. 遮蔽",
+                                                  "meanings":  [
+                                                                   "屏幕",
+                                                                   "v. 遮蔽"
+                                                               ],
+                                                  "englishContext":  "Microcomputers and laptops have long entered our lives, with their core lying in the cooperation between software and hardware: keyboards input commands, screens display content, loudspeakers transmit sound, and microphones capture voices.",
+                                                  "chineseContext":  "数字时代的日常，离不开各种科技设备的支撑。微型计算机（microcomputer）与笔记本电脑（laptop）早已走进生活，它们的核心在于软件（software）与硬件（hardware）的配合：键盘（keyboard）输入指令，屏幕（screen）呈现内容，扬声器（loudspeaker）传递声音， 麦克风（microphone）捕捉语音，这些设备共同构成了人与机器对话的桥梁。早期的磁带（tape）和磁带盒（cassette）虽已少见，却见证了数据存储的早期形态。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-009-loudspeaker",
+                                                  "canonicalWord":  "loudspeaker",
+                                                  "word":  "loudspeaker",
+                                                  "phonetic":  "ˌlaʊdˈspiː kə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 扬声器，喇叭",
+                                                  "meanings":  [
+                                                                   "扬声器，喇叭"
+                                                               ],
+                                                  "englishContext":  "Microcomputers and laptops have long entered our lives, with their core lying in the cooperation between software and hardware: keyboards input commands, screens display content, loudspeakers transmit sound, and microphones capture voices.",
+                                                  "chineseContext":  "数字时代的日常，离不开各种科技设备的支撑。微型计算机（microcomputer）与笔记本电脑（laptop）早已走进生活，它们的核心在于软件（software）与硬件（hardware）的配合：键盘（keyboard）输入指令，屏幕（screen）呈现内容，扬声器（loudspeaker）传递声音， 麦克风（microphone）捕捉语音，这些设备共同构成了人与机器对话的桥梁。早期的磁带（tape）和磁带盒（cassette）虽已少见，却见证了数据存储的早期形态。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-010-microphone",
+                                                  "canonicalWord":  "microphone",
+                                                  "word":  "microphone",
+                                                  "phonetic":  "ˈmaɪkrəfəʊn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 话筒，麦克风",
+                                                  "meanings":  [
+                                                                   "话筒，麦克风"
+                                                               ],
+                                                  "englishContext":  "Microcomputers and laptops have long entered our lives, with their core lying in the cooperation between software and hardware: keyboards input commands, screens display content, loudspeakers transmit sound, and microphones capture voices.",
+                                                  "chineseContext":  "数字时代的日常，离不开各种科技设备的支撑。微型计算机（microcomputer）与笔记本电脑（laptop）早已走进生活，它们的核心在于软件（software）与硬件（hardware）的配合：键盘（keyboard）输入指令，屏幕（screen）呈现内容，扬声器（loudspeaker）传递声音， 麦克风（microphone）捕捉语音，这些设备共同构成了人与机器对话的桥梁。早期的磁带（tape）和磁带盒（cassette）虽已少见，却见证了数据存储的早期形态。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-011-cassette",
+                                                  "canonicalWord":  "cassette",
+                                                  "word":  "cassette",
+                                                  "phonetic":  "kəˈset",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 磁带，底片盒",
+                                                  "meanings":  [
+                                                                   "磁带，底片盒"
+                                                               ],
+                                                  "englishContext":  "Early tapes and cassettes, though rarely seen now, witnessed the early form of data storage.",
+                                                  "chineseContext":  "数字时代的日常，离不开各种科技设备的支撑。微型计算机（microcomputer）与笔记本电脑（laptop）早已走进生活，它们的核心在于软件（software）与硬件（hardware）的配合：键盘（keyboard）输入指令，屏幕（screen）呈现内容，扬声器（loudspeaker）传递声音， 麦克风（microphone）捕捉语音，这些设备共同构成了人与机器对话的桥梁。早期的磁带（tape）和磁带盒（cassette）虽已少见，却见证了数据存储的早期形态。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-012-tape",
+                                                  "canonicalWord":  "tape",
+                                                  "word":  "tape",
+                                                  "phonetic":  "teɪp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 磁带，录音带；胶带",
+                                                  "meanings":  [
+                                                                   "磁带，录音带",
+                                                                   "胶带"
+                                                               ],
+                                                  "englishContext":  "Early tapes and cassettes, though rarely seen now, witnessed the early form of data storage.",
+                                                  "chineseContext":  "数字时代的日常，离不开各种科技设备的支撑。微型计算机（microcomputer）与笔记本电脑（laptop）早已走进生活，它们的核心在于软件（software）与硬件（hardware）的配合：键盘（keyboard）输入指令，屏幕（screen）呈现内容，扬声器（loudspeaker）传递声音， 麦克风（microphone）捕捉语音，这些设备共同构成了人与机器对话的桥梁。早期的磁带（tape）和磁带盒（cassette）虽已少见，却见证了数据存储的早期形态。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-013-binary",
+                                                  "canonicalWord":  "binary",
+                                                  "word":  "binary",
+                                                  "phonetic":  "ˈbaɪnəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 二进制；adj. 二元的",
+                                                  "meanings":  [
+                                                                   "二进制",
+                                                                   "adj. 二元的"
+                                                               ],
+                                                  "englishContext":  "Advances in digital technology have made high-definition images, clear audio, and smooth visual experiences the norm, while binary code is the underlying language of all this.",
+                                                  "chineseContext":  "网络（network）是数字世界的血脉。通过浏览器（browser），我们能畅游信息海洋；无线 （wireless）技术让连接摆脱线缆束缚，WiFi 信号如同无形的网，将设备连为一体。数字（digital）技术的进步，让高分辨率（high-definition）画面、清晰的音频（audio）和流畅的视觉（vision）体验成为常态，二进制（binary）代码则是这一切的底层语言。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-014-digital",
+                                                  "canonicalWord":  "digital",
+                                                  "word":  "digital",
+                                                  "phonetic":  "ˈdɪdʒɪtl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 数码的，数字的",
+                                                  "meanings":  [
+                                                                   "数码的，数字的"
+                                                               ],
+                                                  "englishContext":  "Everyday life in the digital age relies on the support of various technological devices.",
+                                                  "chineseContext":  "网络（network）是数字世界的血脉。通过浏览器（browser），我们能畅游信息海洋；无线 （wireless）技术让连接摆脱线缆束缚，WiFi 信号如同无形的网，将设备连为一体。数字（digital）技术的进步，让高分辨率（high-definition）画面、清晰的音频（audio）和流畅的视觉（vision）体验成为常态，二进制（binary）代码则是这一切的底层语言。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-015-wireless",
+                                                  "canonicalWord":  "wireless",
+                                                  "word":  "wireless",
+                                                  "phonetic":  "ˈwaɪələs",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 无线的",
+                                                  "meanings":  [
+                                                                   "无线的"
+                                                               ],
+                                                  "englishContext":  "Through browsers, we can navigate the ocean of information; wireless technology frees connections from the constraints of cables, and WiFi signals, like an invisible net, link devices together.",
+                                                  "chineseContext":  "网络（network）是数字世界的血脉。通过浏览器（browser），我们能畅游信息海洋；无线 （wireless）技术让连接摆脱线缆束缚，WiFi 信号如同无形的网，将设备连为一体。数字（digital）技术的进步，让高分辨率（high-definition）画面、清晰的音频（audio）和流畅的视觉（vision）体验成为常态，二进制（binary）代码则是这一切的底层语言。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-016-high-definition",
+                                                  "canonicalWord":  "high-definition",
+                                                  "word":  "high-definition",
+                                                  "phonetic":  "ˌhaɪ ˌdefɪˈnɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 高分辨率",
+                                                  "meanings":  [
+                                                                   "高分辨率"
+                                                               ],
+                                                  "englishContext":  "Advances in digital technology have made high-definition images, clear audio, and smooth visual experiences the norm, while binary code is the underlying language of all this.",
+                                                  "chineseContext":  "网络（network）是数字世界的血脉。通过浏览器（browser），我们能畅游信息海洋；无线 （wireless）技术让连接摆脱线缆束缚，WiFi 信号如同无形的网，将设备连为一体。数字（digital）技术的进步，让高分辨率（high-definition）画面、清晰的音频（audio）和流畅的视觉（vision）体验成为常态，二进制（binary）代码则是这一切的底层语言。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-017-audio",
+                                                  "canonicalWord":  "audio",
+                                                  "word":  "audio",
+                                                  "phonetic":  "ˈɔː diəʊ",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 声音的，音频的",
+                                                  "meanings":  [
+                                                                   "声音的，音频的"
+                                                               ],
+                                                  "englishContext":  "Advances in digital technology have made high-definition images, clear audio, and smooth visual experiences the norm, while binary code is the underlying language of all this.",
+                                                  "chineseContext":  "网络（network）是数字世界的血脉。通过浏览器（browser），我们能畅游信息海洋；无线 （wireless）技术让连接摆脱线缆束缚，WiFi 信号如同无形的网，将设备连为一体。数字（digital）技术的进步，让高分辨率（high-definition）画面、清晰的音频（audio）和流畅的视觉（vision）体验成为常态，二进制（binary）代码则是这一切的底层语言。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-018-vision",
+                                                  "canonicalWord":  "vision",
+                                                  "word":  "vision",
+                                                  "phonetic":  "ˈvɪʒn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 视觉，视力",
+                                                  "meanings":  [
+                                                                   "视觉，视力"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "网络（network）是数字世界的血脉。通过浏览器（browser），我们能畅游信息海洋；无线 （wireless）技术让连接摆脱线缆束缚，WiFi 信号如同无形的网，将设备连为一体。数字（digital）技术的进步，让高分辨率（high-definition）画面、清晰的音频（audio）和流畅的视觉（vision）体验成为常态，二进制（binary）代码则是这一切的底层语言。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-019-operate",
+                                                  "canonicalWord":  "operate",
+                                                  "word":  "operate",
+                                                  "phonetic":  "ˈɒpəreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 操作；运营",
+                                                  "meanings":  [
+                                                                   "操作",
+                                                                   "运营"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "设备的高效运行，依赖精准的操作（operate）与灵活的转换（transform）。我们可以调整 （adjust）设备模式（mode），将数据压缩（compress）或精简（simplify），也能把一种格式转换（convert）为另一种，让信息在不同场景中自如流动。有时需要改变（alter）参数，有时需要切换（shift）功能，这些操作都在帮助我们更好地适应（adapt）需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-020-transform",
+                                                  "canonicalWord":  "transform",
+                                                  "word":  "transform",
+                                                  "phonetic":  "trænsˈfɔː m",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使改变形态；改观",
+                                                  "meanings":  [
+                                                                   "使改变形态",
+                                                                   "改观"
+                                                               ],
+                                                  "englishContext":  "The efficient operation of devices depends on precise operation and flexible transformation.",
+                                                  "chineseContext":  "设备的高效运行，依赖精准的操作（operate）与灵活的转换（transform）。我们可以调整 （adjust）设备模式（mode），将数据压缩（compress）或精简（simplify），也能把一种格式转换（convert）为另一种，让信息在不同场景中自如流动。有时需要改变（alter）参数，有时需要切换（shift）功能，这些操作都在帮助我们更好地适应（adapt）需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-021-convert",
+                                                  "canonicalWord":  "convert",
+                                                  "word":  "convert",
+                                                  "phonetic":  "kənˈvɜː t",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 转变，转换",
+                                                  "meanings":  [
+                                                                   "转变，转换"
+                                                               ],
+                                                  "englishContext":  "We can adjust device modes, compress or simplify data, and convert one format to another, allowing information to flow freely in different scenarios.",
+                                                  "chineseContext":  "设备的高效运行，依赖精准的操作（operate）与灵活的转换（transform）。我们可以调整 （adjust）设备模式（mode），将数据压缩（compress）或精简（simplify），也能把一种格式转换（convert）为另一种，让信息在不同场景中自如流动。有时需要改变（alter）参数，有时需要切换（shift）功能，这些操作都在帮助我们更好地适应（adapt）需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-022-alter",
+                                                  "canonicalWord":  "alter",
+                                                  "word":  "alter",
+                                                  "phonetic":  "ˈɔː ltə(r)",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 改变，变更",
+                                                  "meanings":  [
+                                                                   "改变，变更"
+                                                               ],
+                                                  "englishContext":  "Sometimes we need to alter parameters, sometimes shift functions — these operations all help us better adapt to needs.",
+                                                  "chineseContext":  "设备的高效运行，依赖精准的操作（operate）与灵活的转换（transform）。我们可以调整 （adjust）设备模式（mode），将数据压缩（compress）或精简（simplify），也能把一种格式转换（convert）为另一种，让信息在不同场景中自如流动。有时需要改变（alter）参数，有时需要切换（shift）功能，这些操作都在帮助我们更好地适应（adapt）需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-023-shift",
+                                                  "canonicalWord":  "shift",
+                                                  "word":  "shift",
+                                                  "phonetic":  "ʃɪft",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 转移，变换",
+                                                  "meanings":  [
+                                                                   "转移，变换"
+                                                               ],
+                                                  "englishContext":  "Sometimes we need to alter parameters, sometimes shift functions — these operations all help us better adapt to needs.",
+                                                  "chineseContext":  "设备的高效运行，依赖精准的操作（operate）与灵活的转换（transform）。我们可以调整 （adjust）设备模式（mode），将数据压缩（compress）或精简（simplify），也能把一种格式转换（convert）为另一种，让信息在不同场景中自如流动。有时需要改变（alter）参数，有时需要切换（shift）功能，这些操作都在帮助我们更好地适应（adapt）需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-024-adapt",
+                                                  "canonicalWord":  "adapt",
+                                                  "word":  "adapt",
+                                                  "phonetic":  "əˈdæpt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 适应；改编",
+                                                  "meanings":  [
+                                                                   "适应",
+                                                                   "改编"
+                                                               ],
+                                                  "englishContext":  "Sometimes we need to alter parameters, sometimes shift functions — these operations all help us better adapt to needs.",
+                                                  "chineseContext":  "设备的高效运行，依赖精准的操作（operate）与灵活的转换（transform）。我们可以调整 （adjust）设备模式（mode），将数据压缩（compress）或精简（simplify），也能把一种格式转换（convert）为另一种，让信息在不同场景中自如流动。有时需要改变（alter）参数，有时需要切换（shift）功能，这些操作都在帮助我们更好地适应（adapt）需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-025-adjust",
+                                                  "canonicalWord":  "adjust",
+                                                  "word":  "adjust",
+                                                  "phonetic":  "əˈdʒʌst",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 调节，改变以适应",
+                                                  "meanings":  [
+                                                                   "调节，改变以适应"
+                                                               ],
+                                                  "englishContext":  "We can adjust device modes, compress or simplify data, and convert one format to another, allowing information to flow freely in different scenarios.",
+                                                  "chineseContext":  "设备的高效运行，依赖精准的操作（operate）与灵活的转换（transform）。我们可以调整 （adjust）设备模式（mode），将数据压缩（compress）或精简（simplify），也能把一种格式转换（convert）为另一种，让信息在不同场景中自如流动。有时需要改变（alter）参数，有时需要切换（shift）功能，这些操作都在帮助我们更好地适应（adapt）需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-026-pinpoint",
+                                                  "canonicalWord":  "pinpoint",
+                                                  "word":  "pinpoint",
+                                                  "phonetic":  "ˈpɪnpɔɪnt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 精确指明；n. 针尖",
+                                                  "meanings":  [
+                                                                   "精确指明",
+                                                                   "n. 针尖"
+                                                               ],
+                                                  "englishContext":  "From prototype design to framework construction, every step requires pinpointing problems and correcting deviations.",
+                                                  "chineseContext":  "精准性是数字科技的生命线。准确（accurate）的数据、精确（precise）的指令，能减少错误（error）和缺陷（flaw）。从原型（prototype）设计到框架（framework）搭建，每一步都需精确定位（pinpoint）问题，修正（correct）偏差。就像过滤器（filter）净化杂质，精炼（refine）和提纯（purify）技术，才能让数字工具真正为生活提供便利（facilitate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-027-accurate",
+                                                  "canonicalWord":  "accurate",
+                                                  "word":  "accurate",
+                                                  "phonetic":  "ˈækjərət",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 准确的",
+                                                  "meanings":  [
+                                                                   "准确的"
+                                                               ],
+                                                  "englishContext":  "Accurate data and precise commands can reduce errors and flaws.",
+                                                  "chineseContext":  "精准性是数字科技的生命线。准确（accurate）的数据、精确（precise）的指令，能减少错误（error）和缺陷（flaw）。从原型（prototype）设计到框架（framework）搭建，每一步都需精确定位（pinpoint）问题，修正（correct）偏差。就像过滤器（filter）净化杂质，精炼（refine）和提纯（purify）技术，才能让数字工具真正为生活提供便利（facilitate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-028-precise",
+                                                  "canonicalWord":  "precise",
+                                                  "word":  "precise",
+                                                  "phonetic":  "prɪˈsaɪs",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 精确的",
+                                                  "meanings":  [
+                                                                   "精确的"
+                                                               ],
+                                                  "englishContext":  "The efficient operation of devices depends on precise operation and flexible transformation.",
+                                                  "chineseContext":  "精准性是数字科技的生命线。准确（accurate）的数据、精确（precise）的指令，能减少错误（error）和缺陷（flaw）。从原型（prototype）设计到框架（framework）搭建，每一步都需精确定位（pinpoint）问题，修正（correct）偏差。就像过滤器（filter）净化杂质，精炼（refine）和提纯（purify）技术，才能让数字工具真正为生活提供便利（facilitate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-029-correct",
+                                                  "canonicalWord":  "correct",
+                                                  "word":  "correct",
+                                                  "phonetic":  "kəˈrekt",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 正确的；v. 改正",
+                                                  "meanings":  [
+                                                                   "正确的",
+                                                                   "v. 改正"
+                                                               ],
+                                                  "englishContext":  "From prototype design to framework construction, every step requires pinpointing problems and correcting deviations.",
+                                                  "chineseContext":  "精准性是数字科技的生命线。准确（accurate）的数据、精确（precise）的指令，能减少错误（error）和缺陷（flaw）。从原型（prototype）设计到框架（framework）搭建，每一步都需精确定位（pinpoint）问题，修正（correct）偏差。就像过滤器（filter）净化杂质，精炼（refine）和提纯（purify）技术，才能让数字工具真正为生活提供便利（facilitate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-030-error",
+                                                  "canonicalWord":  "error",
+                                                  "word":  "error",
+                                                  "phonetic":  "ˈerə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 错误，过失",
+                                                  "meanings":  [
+                                                                   "错误，过失"
+                                                               ],
+                                                  "englishContext":  "Accurate data and precise commands can reduce errors and flaws.",
+                                                  "chineseContext":  "精准性是数字科技的生命线。准确（accurate）的数据、精确（precise）的指令，能减少错误（error）和缺陷（flaw）。从原型（prototype）设计到框架（framework）搭建，每一步都需精确定位（pinpoint）问题，修正（correct）偏差。就像过滤器（filter）净化杂质，精炼（refine）和提纯（purify）技术，才能让数字工具真正为生活提供便利（facilitate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-031-flaw",
+                                                  "canonicalWord":  "flaw",
+                                                  "word":  "flaw",
+                                                  "phonetic":  "flɔː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 缺陷，错误",
+                                                  "meanings":  [
+                                                                   "缺陷，错误"
+                                                               ],
+                                                  "englishContext":  "Accurate data and precise commands can reduce errors and flaws.",
+                                                  "chineseContext":  "精准性是数字科技的生命线。准确（accurate）的数据、精确（precise）的指令，能减少错误（error）和缺陷（flaw）。从原型（prototype）设计到框架（framework）搭建，每一步都需精确定位（pinpoint）问题，修正（correct）偏差。就像过滤器（filter）净化杂质，精炼（refine）和提纯（purify）技术，才能让数字工具真正为生活提供便利（facilitate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-032-prototype",
+                                                  "canonicalWord":  "prototype",
+                                                  "word":  "prototype",
+                                                  "phonetic":  "ˈprəʊtətaɪp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 原型，雏形",
+                                                  "meanings":  [
+                                                                   "原型，雏形"
+                                                               ],
+                                                  "englishContext":  "From prototype design to framework construction, every step requires pinpointing problems and correcting deviations.",
+                                                  "chineseContext":  "精准性是数字科技的生命线。准确（accurate）的数据、精确（precise）的指令，能减少错误（error）和缺陷（flaw）。从原型（prototype）设计到框架（framework）搭建，每一步都需精确定位（pinpoint）问题，修正（correct）偏差。就像过滤器（filter）净化杂质，精炼（refine）和提纯（purify）技术，才能让数字工具真正为生活提供便利（facilitate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-033-framework",
+                                                  "canonicalWord":  "framework",
+                                                  "word":  "framework",
+                                                  "phonetic":  "ˈfreɪmwɜː k",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 框架，结构",
+                                                  "meanings":  [
+                                                                   "框架，结构"
+                                                               ],
+                                                  "englishContext":  "From prototype design to framework construction, every step requires pinpointing problems and correcting deviations.",
+                                                  "chineseContext":  "精准性是数字科技的生命线。准确（accurate）的数据、精确（precise）的指令，能减少错误（error）和缺陷（flaw）。从原型（prototype）设计到框架（framework）搭建，每一步都需精确定位（pinpoint）问题，修正（correct）偏差。就像过滤器（filter）净化杂质，精炼（refine）和提纯（purify）技术，才能让数字工具真正为生活提供便利（facilitate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-034-filter",
+                                                  "canonicalWord":  "filter",
+                                                  "word":  "filter",
+                                                  "phonetic":  "ˈfɪltə(r)",
+                                                  "partOfSpeech":  "v./n.",
+                                                  "definition":  "v./n. 过滤；过滤器",
+                                                  "meanings":  [
+                                                                   "过滤",
+                                                                   "过滤器"
+                                                               ],
+                                                  "englishContext":  "Just as filters purify impurities, refining and purifying technology can make digital tools truly facilitate life.",
+                                                  "chineseContext":  "精准性是数字科技的生命线。准确（accurate）的数据、精确（precise）的指令，能减少错误（error）和缺陷（flaw）。从原型（prototype）设计到框架（framework）搭建，每一步都需精确定位（pinpoint）问题，修正（correct）偏差。就像过滤器（filter）净化杂质，精炼（refine）和提纯（purify）技术，才能让数字工具真正为生活提供便利（facilitate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-035-refine",
+                                                  "canonicalWord":  "refine",
+                                                  "word":  "refine",
+                                                  "phonetic":  "rɪˈfaɪn",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 精炼，提纯",
+                                                  "meanings":  [
+                                                                   "精炼，提纯"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "精准性是数字科技的生命线。准确（accurate）的数据、精确（precise）的指令，能减少错误（error）和缺陷（flaw）。从原型（prototype）设计到框架（framework）搭建，每一步都需精确定位（pinpoint）问题，修正（correct）偏差。就像过滤器（filter）净化杂质，精炼（refine）和提纯（purify）技术，才能让数字工具真正为生活提供便利（facilitate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-036-purify",
+                                                  "canonicalWord":  "purify",
+                                                  "word":  "purify",
+                                                  "phonetic":  "ˈpjʊərɪfaɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 净化，使纯净",
+                                                  "meanings":  [
+                                                                   "净化，使纯净"
+                                                               ],
+                                                  "englishContext":  "Just as filters purify impurities, refining and purifying technology can make digital tools truly facilitate life.",
+                                                  "chineseContext":  "精准性是数字科技的生命线。准确（accurate）的数据、精确（precise）的指令，能减少错误（error）和缺陷（flaw）。从原型（prototype）设计到框架（framework）搭建，每一步都需精确定位（pinpoint）问题，修正（correct）偏差。就像过滤器（filter）净化杂质，精炼（refine）和提纯（purify）技术，才能让数字工具真正为生活提供便利（facilitate）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-037-simplify",
+                                                  "canonicalWord":  "simplify",
+                                                  "word":  "simplify",
+                                                  "phonetic":  "ˈsɪmplɪfaɪ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 简化，精简",
+                                                  "meanings":  [
+                                                                   "简化，精简"
+                                                               ],
+                                                  "englishContext":  "We can adjust device modes, compress or simplify data, and convert one format to another, allowing information to flow freely in different scenarios.",
+                                                  "chineseContext":  "设备的高效运行，依赖精准的操作（operate）与灵活的转换（transform）。我们可以调整 （adjust）设备模式（mode），将数据压缩（compress）或精简（simplify），也能把一种格式转换（convert）为另一种，让信息在不同场景中自如流动。有时需要改变（alter）参数，有时需要切换（shift）功能，这些操作都在帮助我们更好地适应（adapt）需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-038-compress",
+                                                  "canonicalWord":  "compress",
+                                                  "word":  "compress",
+                                                  "phonetic":  "kəmˈpres",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 压紧，压缩",
+                                                  "meanings":  [
+                                                                   "压紧，压缩"
+                                                               ],
+                                                  "englishContext":  "We can adjust device modes, compress or simplify data, and convert one format to another, allowing information to flow freely in different scenarios.",
+                                                  "chineseContext":  "设备的高效运行，依赖精准的操作（operate）与灵活的转换（transform）。我们可以调整 （adjust）设备模式（mode），将数据压缩（compress）或精简（simplify），也能把一种格式转换（convert）为另一种，让信息在不同场景中自如流动。有时需要改变（alter）参数，有时需要切换（shift）功能，这些操作都在帮助我们更好地适应（adapt）需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-039-mode",
+                                                  "canonicalWord":  "mode",
+                                                  "word":  "mode",
+                                                  "phonetic":  "məʊd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 模式，方式",
+                                                  "meanings":  [
+                                                                   "模式，方式"
+                                                               ],
+                                                  "englishContext":  "We can adjust device modes, compress or simplify data, and convert one format to another, allowing information to flow freely in different scenarios.",
+                                                  "chineseContext":  "设备的高效运行，依赖精准的操作（operate）与灵活的转换（transform）。我们可以调整 （adjust）设备模式（mode），将数据压缩（compress）或精简（simplify），也能把一种格式转换（convert）为另一种，让信息在不同场景中自如流动。有时需要改变（alter）参数，有时需要切换（shift）功能，这些操作都在帮助我们更好地适应（adapt）需求。"
+                                              },
+                                              {
+                                                  "id":  "source-day-19-040-facilitate",
+                                                  "canonicalWord":  "facilitate",
+                                                  "word":  "facilitate",
+                                                  "phonetic":  "fəˈsɪlɪteɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使便利，促进",
+                                                  "meanings":  [
+                                                                   "使便利，促进"
+                                                               ],
+                                                  "englishContext":  "Just as filters purify impurities, refining and purifying technology can make digital tools truly facilitate life.",
+                                                  "chineseContext":  "精准性是数字科技的生命线。准确（accurate）的数据、精确（precise）的指令，能减少错误（error）和缺陷（flaw）。从原型（prototype）设计到框架（framework）搭建，每一步都需精确定位（pinpoint）问题，修正（correct）偏差。就像过滤器（filter）净化杂质，精炼（refine）和提纯（purify）技术，才能让数字工具真正为生活提供便利（facilitate）。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-20",
+                           "originalDay":  20,
+                           "title":  "人类文明",
+                           "category":  "文化",
+                           "chineseArticle":  [
+                                                  "人类文明（civilisation）的长河中，文化（culture）是流淌的血脉。从部落（tribe）的篝火仪式到帝国（empire）的盛大庆典，从古老的习俗（custom）到延续至今的传统（tradition），每一步都刻着独特的印记。文艺复兴（renaissance）时期的史诗（epic），封建主义（feudalism）下的伦理（ethical）规范，奴隶制（slavery）的消亡与人道主义（humanitarian）的兴起，这些都在诉说文明的变迁。",
+                                                  "文化的传承，藏在具体的事物里。本土（native）居民（inhabitant）用陶器（pottery）承载生活，在器物上雕刻（engrave）符号；古董（antique）店里的旧物，博物馆（museum）中的展品，都是历史的见证。考古学（archaeology）家通过挖掘（excavate）遗址，拼凑出古人的生活图景——他们如何装饰（decorate）居所，遵循怎样的礼仪（etiquette），这些发现让 heritage（遗产）不再遥远。",
+                                                  "宗教（religion）是文明的重要维度。神圣的（sacred）庙宇（temple）、庄严的教堂（church）、宏伟的大教堂（cathedral），承载着人们的信仰（belief）。僧侣（monk）的修行，唱诗班 （choir）的歌声，传教士（missionary）的足迹，让精神（spirit）与灵魂（soul）的追求跨越时空。《圣经》（Bible）的教义，佛塔（pagoda）的禅意，共同构成宗教文化的丰富图景。",
+                                                  "不同文明的相遇，碰撞出奇妙的火花。外来的（exotic）文化元素融入本地（local）传统，外国人（foreigner）带来的新观念与本土意识形态（ideology）交织。人类学家（anthropologist）研究这种融合，发现无论是皇家（royal）的庆典还是民间的惯例（convention），都在诉说着“和而不同”的智慧。",
+                                                  "从朝代（dynasty）更迭的年表（chronology），到皇帝（emperor）与国王（king）的统治印记，文明的故事始终在延续。保护这份遗产，就是守护人类共同的记忆。"
+                                              ],
+                           "englishArticle":  [
+                                                  "In the long river of human civilisation, culture is the flowing blood. From the bonfire rituals of tribes to the grand celebrations of empires, from ancient customs to traditions that continue to this day, every step bears a unique mark. The epics of the Renaissance, the ethical norms under feudalism, the end of slavery and the rise of humanitarianism — all these tell the story of civilisational changes.",
+                                                  "The inheritance of culture lies in specific things. Native inhabitants use pottery to carry their daily lives, engraving symbols on the utensils; old objects in antique shops and exhibits in museums are all witnesses of history. Archaeologists piece together pictures of ancient people\u0027s lives by excavating ruins — how they decorated their dwellings and what etiquette they followed. These discoveries make heritage no longer distant.",
+                                                  "Religion is an important dimension of civilisation. Sacred temples, solemn churches and magnificent cathedrals carry people\u0027s beliefs. The practices of monks, the singing of choirs and the footprints of missionaries allow the pursuit of spirit and soul to transcend time and space. The teachings of the Bible and the Zen of pagodas together form a rich picture of religious culture.",
+                                                  "The encounter of different civilisations sparks wonderful sparks. Exotic cultural elements are integrated into local traditions, and new ideas brought by foreigners interweave with local ideology. Anthropologists study this integration and find that both royal celebrations and folk conventions tell the wisdom of \"harmony without uniformity\".",
+                                                  "From the chronology of dynasty changes to the ruling marks of emperors and kings, the story of civilisation continues. Protecting this heritage is to guard the common memory of mankind."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-20-001-culture",
+                                                  "canonicalWord":  "culture",
+                                                  "word":  "culture",
+                                                  "phonetic":  "ˈkʌltʃə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 文化，文明；教养",
+                                                  "meanings":  [
+                                                                   "文化，文明",
+                                                                   "教养"
+                                                               ],
+                                                  "englishContext":  "In the long river of human civilisation, culture is the flowing blood.",
+                                                  "chineseContext":  "人类文明（civilisation）的长河中，文化（culture）是流淌的血脉。从部落（tribe）的篝火仪式到帝国（empire）的盛大庆典，从古老的习俗（custom）到延续至今的传统（tradition），每一步都刻着独特的印记。文艺复兴（renaissance）时期的史诗（epic），封建主义（feudalism）下的伦理（ethical）规范，奴隶制（slavery）的消亡与人道主义（humanitarian）的兴起，这些都在诉说文明的变迁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-002-civilisation",
+                                                  "canonicalWord":  "civilisation",
+                                                  "word":  "civilisation",
+                                                  "phonetic":  "ˌsɪvɪlaɪˈzeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 文明；文明社会",
+                                                  "meanings":  [
+                                                                   "文明",
+                                                                   "文明社会"
+                                                               ],
+                                                  "englishContext":  "In the long river of human civilisation, culture is the flowing blood.",
+                                                  "chineseContext":  "人类文明（civilisation）的长河中，文化（culture）是流淌的血脉。从部落（tribe）的篝火仪式到帝国（empire）的盛大庆典，从古老的习俗（custom）到延续至今的传统（tradition），每一步都刻着独特的印记。文艺复兴（renaissance）时期的史诗（epic），封建主义（feudalism）下的伦理（ethical）规范，奴隶制（slavery）的消亡与人道主义（humanitarian）的兴起，这些都在诉说文明的变迁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-003-renaissance",
+                                                  "canonicalWord":  "renaissance",
+                                                  "word":  "renaissance",
+                                                  "phonetic":  "rɪˈneɪsns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 文艺复兴时期",
+                                                  "meanings":  [
+                                                                   "文艺复兴时期"
+                                                               ],
+                                                  "englishContext":  "The epics of the Renaissance, the ethical norms under feudalism, the end of slavery and the rise of humanitarianism — all these tell the story of civilisational changes.",
+                                                  "chineseContext":  "人类文明（civilisation）的长河中，文化（culture）是流淌的血脉。从部落（tribe）的篝火仪式到帝国（empire）的盛大庆典，从古老的习俗（custom）到延续至今的传统（tradition），每一步都刻着独特的印记。文艺复兴（renaissance）时期的史诗（epic），封建主义（feudalism）下的伦理（ethical）规范，奴隶制（slavery）的消亡与人道主义（humanitarian）的兴起，这些都在诉说文明的变迁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-004-epic",
+                                                  "canonicalWord":  "epic",
+                                                  "word":  "epic",
+                                                  "phonetic":  "ˈepɪk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 史诗；adj. 宏大的",
+                                                  "meanings":  [
+                                                                   "史诗",
+                                                                   "adj. 宏大的"
+                                                               ],
+                                                  "englishContext":  "The epics of the Renaissance, the ethical norms under feudalism, the end of slavery and the rise of humanitarianism — all these tell the story of civilisational changes.",
+                                                  "chineseContext":  "人类文明（civilisation）的长河中，文化（culture）是流淌的血脉。从部落（tribe）的篝火仪式到帝国（empire）的盛大庆典，从古老的习俗（custom）到延续至今的传统（tradition），每一步都刻着独特的印记。文艺复兴（renaissance）时期的史诗（epic），封建主义（feudalism）下的伦理（ethical）规范，奴隶制（slavery）的消亡与人道主义（humanitarian）的兴起，这些都在诉说文明的变迁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-005-ideology",
+                                                  "canonicalWord":  "ideology",
+                                                  "word":  "ideology",
+                                                  "phonetic":  "ˌaɪdiˈɒlədʒi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 意识形态，思想体系",
+                                                  "meanings":  [
+                                                                   "意识形态，思想体系"
+                                                               ],
+                                                  "englishContext":  "Exotic cultural elements are integrated into local traditions, and new ideas brought by foreigners interweave with local ideology.",
+                                                  "chineseContext":  "不同文明的相遇，碰撞出奇妙的火花。外来的（exotic）文化元素融入本地（local）传统，外国人（foreigner）带来的新观念与本土意识形态（ideology）交织。人类学家（anthropologist）研究这种融合，发现无论是皇家（royal）的庆典还是民间的惯例（convention），都在诉说着“和而不同”的智慧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-006-tradition",
+                                                  "canonicalWord":  "tradition",
+                                                  "word":  "tradition",
+                                                  "phonetic":  "trəˈdɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 传统，惯例",
+                                                  "meanings":  [
+                                                                   "传统，惯例"
+                                                               ],
+                                                  "englishContext":  "From the bonfire rituals of tribes to the grand celebrations of empires, from ancient customs to traditions that continue to this day, every step bears a unique mark.",
+                                                  "chineseContext":  "人类文明（civilisation）的长河中，文化（culture）是流淌的血脉。从部落（tribe）的篝火仪式到帝国（empire）的盛大庆典，从古老的习俗（custom）到延续至今的传统（tradition），每一步都刻着独特的印记。文艺复兴（renaissance）时期的史诗（epic），封建主义（feudalism）下的伦理（ethical）规范，奴隶制（slavery）的消亡与人道主义（humanitarian）的兴起，这些都在诉说文明的变迁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-007-convention",
+                                                  "canonicalWord":  "convention",
+                                                  "word":  "convention",
+                                                  "phonetic":  "kənˈvenʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 惯例；大会",
+                                                  "meanings":  [
+                                                                   "惯例",
+                                                                   "大会"
+                                                               ],
+                                                  "englishContext":  "Anthropologists study this integration and find that both royal celebrations and folk conventions tell the wisdom of \"harmony without uniformity\".",
+                                                  "chineseContext":  "不同文明的相遇，碰撞出奇妙的火花。外来的（exotic）文化元素融入本地（local）传统，外国人（foreigner）带来的新观念与本土意识形态（ideology）交织。人类学家（anthropologist）研究这种融合，发现无论是皇家（royal）的庆典还是民间的惯例（convention），都在诉说着“和而不同”的智慧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-008-custom",
+                                                  "canonicalWord":  "custom",
+                                                  "word":  "custom",
+                                                  "phonetic":  "ˈkʌstəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 习俗；习惯",
+                                                  "meanings":  [
+                                                                   "习俗",
+                                                                   "习惯"
+                                                               ],
+                                                  "englishContext":  "From the bonfire rituals of tribes to the grand celebrations of empires, from ancient customs to traditions that continue to this day, every step bears a unique mark.",
+                                                  "chineseContext":  "人类文明（civilisation）的长河中，文化（culture）是流淌的血脉。从部落（tribe）的篝火仪式到帝国（empire）的盛大庆典，从古老的习俗（custom）到延续至今的传统（tradition），每一步都刻着独特的印记。文艺复兴（renaissance）时期的史诗（epic），封建主义（feudalism）下的伦理（ethical）规范，奴隶制（slavery）的消亡与人道主义（humanitarian）的兴起，这些都在诉说文明的变迁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-009-feudalism",
+                                                  "canonicalWord":  "feudalism",
+                                                  "word":  "feudalism",
+                                                  "phonetic":  "ˈfjuː dəlɪzəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 封建主义",
+                                                  "meanings":  [
+                                                                   "封建主义"
+                                                               ],
+                                                  "englishContext":  "The epics of the Renaissance, the ethical norms under feudalism, the end of slavery and the rise of humanitarianism — all these tell the story of civilisational changes.",
+                                                  "chineseContext":  "人类文明（civilisation）的长河中，文化（culture）是流淌的血脉。从部落（tribe）的篝火仪式到帝国（empire）的盛大庆典，从古老的习俗（custom）到延续至今的传统（tradition），每一步都刻着独特的印记。文艺复兴（renaissance）时期的史诗（epic），封建主义（feudalism）下的伦理（ethical）规范，奴隶制（slavery）的消亡与人道主义（humanitarian）的兴起，这些都在诉说文明的变迁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-010-slavery",
+                                                  "canonicalWord":  "slavery",
+                                                  "word":  "slavery",
+                                                  "phonetic":  "ˈsleɪvəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 奴隶制",
+                                                  "meanings":  [
+                                                                   "奴隶制"
+                                                               ],
+                                                  "englishContext":  "The epics of the Renaissance, the ethical norms under feudalism, the end of slavery and the rise of humanitarianism — all these tell the story of civilisational changes.",
+                                                  "chineseContext":  "人类文明（civilisation）的长河中，文化（culture）是流淌的血脉。从部落（tribe）的篝火仪式到帝国（empire）的盛大庆典，从古老的习俗（custom）到延续至今的传统（tradition），每一步都刻着独特的印记。文艺复兴（renaissance）时期的史诗（epic），封建主义（feudalism）下的伦理（ethical）规范，奴隶制（slavery）的消亡与人道主义（humanitarian）的兴起，这些都在诉说文明的变迁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-011-ethical",
+                                                  "canonicalWord":  "ethical",
+                                                  "word":  "ethical",
+                                                  "phonetic":  "ˈeθɪkl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 伦理的，道德的",
+                                                  "meanings":  [
+                                                                   "伦理的，道德的"
+                                                               ],
+                                                  "englishContext":  "The epics of the Renaissance, the ethical norms under feudalism, the end of slavery and the rise of humanitarianism — all these tell the story of civilisational changes.",
+                                                  "chineseContext":  "人类文明（civilisation）的长河中，文化（culture）是流淌的血脉。从部落（tribe）的篝火仪式到帝国（empire）的盛大庆典，从古老的习俗（custom）到延续至今的传统（tradition），每一步都刻着独特的印记。文艺复兴（renaissance）时期的史诗（epic），封建主义（feudalism）下的伦理（ethical）规范，奴隶制（slavery）的消亡与人道主义（humanitarian）的兴起，这些都在诉说文明的变迁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-012-tribe",
+                                                  "canonicalWord":  "tribe",
+                                                  "word":  "tribe",
+                                                  "phonetic":  "traɪb",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 部落，部族",
+                                                  "meanings":  [
+                                                                   "部落，部族"
+                                                               ],
+                                                  "englishContext":  "From the bonfire rituals of tribes to the grand celebrations of empires, from ancient customs to traditions that continue to this day, every step bears a unique mark.",
+                                                  "chineseContext":  "人类文明（civilisation）的长河中，文化（culture）是流淌的血脉。从部落（tribe）的篝火仪式到帝国（empire）的盛大庆典，从古老的习俗（custom）到延续至今的传统（tradition），每一步都刻着独特的印记。文艺复兴（renaissance）时期的史诗（epic），封建主义（feudalism）下的伦理（ethical）规范，奴隶制（slavery）的消亡与人道主义（humanitarian）的兴起，这些都在诉说文明的变迁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-013-aboriginal",
+                                                  "canonicalWord":  "aboriginal",
+                                                  "word":  "aboriginal",
+                                                  "phonetic":  "ˌæbəˈrɪdʒənl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 本土原有的；n. 土著居民",
+                                                  "meanings":  [
+                                                                   "本土原有的",
+                                                                   "n. 土著居民"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-20-014-inhabitant",
+                                                  "canonicalWord":  "inhabitant",
+                                                  "word":  "inhabitant",
+                                                  "phonetic":  "ɪnˈhæbɪtənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 居民，住户",
+                                                  "meanings":  [
+                                                                   "居民，住户"
+                                                               ],
+                                                  "englishContext":  "Native inhabitants use pottery to carry their daily lives, engraving symbols on the utensils; old objects in antique shops and exhibits in museums are all witnesses of history.",
+                                                  "chineseContext":  "文化的传承，藏在具体的事物里。本土（native）居民（inhabitant）用陶器（pottery）承载生活，在器物上雕刻（engrave）符号；古董（antique）店里的旧物，博物馆（museum）中的展品，都是历史的见证。考古学（archaeology）家通过挖掘（excavate）遗址，拼凑出古人的生活图景——他们如何装饰（decorate）居所，遵循怎样的礼仪（etiquette），这些发现让 heritage（遗产）不再遥远。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-015-native",
+                                                  "canonicalWord":  "native",
+                                                  "word":  "native",
+                                                  "phonetic":  "ˈneɪtɪv",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 本土的；n. 本地人",
+                                                  "meanings":  [
+                                                                   "本土的",
+                                                                   "n. 本地人"
+                                                               ],
+                                                  "englishContext":  "Native inhabitants use pottery to carry their daily lives, engraving symbols on the utensils; old objects in antique shops and exhibits in museums are all witnesses of history.",
+                                                  "chineseContext":  "文化的传承，藏在具体的事物里。本土（native）居民（inhabitant）用陶器（pottery）承载生活，在器物上雕刻（engrave）符号；古董（antique）店里的旧物，博物馆（museum）中的展品，都是历史的见证。考古学（archaeology）家通过挖掘（excavate）遗址，拼凑出古人的生活图景——他们如何装饰（decorate）居所，遵循怎样的礼仪（etiquette），这些发现让 heritage（遗产）不再遥远。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-016-local",
+                                                  "canonicalWord":  "local",
+                                                  "word":  "local",
+                                                  "phonetic":  "ˈləʊkl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 当地的；n. 当地人",
+                                                  "meanings":  [
+                                                                   "当地的",
+                                                                   "n. 当地人"
+                                                               ],
+                                                  "englishContext":  "Exotic cultural elements are integrated into local traditions, and new ideas brought by foreigners interweave with local ideology.",
+                                                  "chineseContext":  "不同文明的相遇，碰撞出奇妙的火花。外来的（exotic）文化元素融入本地（local）传统，外国人（foreigner）带来的新观念与本土意识形态（ideology）交织。人类学家（anthropologist）研究这种融合，发现无论是皇家（royal）的庆典还是民间的惯例（convention），都在诉说着“和而不同”的智慧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-017-exotic",
+                                                  "canonicalWord":  "exotic",
+                                                  "word":  "exotic",
+                                                  "phonetic":  "ɪɡˈzɒtɪk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 外来的；异国情调的",
+                                                  "meanings":  [
+                                                                   "外来的",
+                                                                   "异国情调的"
+                                                               ],
+                                                  "englishContext":  "Exotic cultural elements are integrated into local traditions, and new ideas brought by foreigners interweave with local ideology.",
+                                                  "chineseContext":  "不同文明的相遇，碰撞出奇妙的火花。外来的（exotic）文化元素融入本地（local）传统，外国人（foreigner）带来的新观念与本土意识形态（ideology）交织。人类学家（anthropologist）研究这种融合，发现无论是皇家（royal）的庆典还是民间的惯例（convention），都在诉说着“和而不同”的智慧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-018-foreigner",
+                                                  "canonicalWord":  "foreigner",
+                                                  "word":  "foreigner",
+                                                  "phonetic":  "ˈfɒrənə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 外国人",
+                                                  "meanings":  [
+                                                                   "外国人"
+                                                               ],
+                                                  "englishContext":  "Exotic cultural elements are integrated into local traditions, and new ideas brought by foreigners interweave with local ideology.",
+                                                  "chineseContext":  "不同文明的相遇，碰撞出奇妙的火花。外来的（exotic）文化元素融入本地（local）传统，外国人（foreigner）带来的新观念与本土意识形态（ideology）交织。人类学家（anthropologist）研究这种融合，发现无论是皇家（royal）的庆典还是民间的惯例（convention），都在诉说着“和而不同”的智慧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-019-anthropologist",
+                                                  "canonicalWord":  "anthropologist",
+                                                  "word":  "anthropologist",
+                                                  "phonetic":  "ˌ æn θ rə ˈ pɒlədʒɪst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 人类学家",
+                                                  "meanings":  [
+                                                                   "人类学家"
+                                                               ],
+                                                  "englishContext":  "Anthropologists study this integration and find that both royal celebrations and folk conventions tell the wisdom of \"harmony without uniformity\".",
+                                                  "chineseContext":  "不同文明的相遇，碰撞出奇妙的火花。外来的（exotic）文化元素融入本地（local）传统，外国人（foreigner）带来的新观念与本土意识形态（ideology）交织。人类学家（anthropologist）研究这种融合，发现无论是皇家（royal）的庆典还是民间的惯例（convention），都在诉说着“和而不同”的智慧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-020-humanitarian",
+                                                  "canonicalWord":  "humanitarian",
+                                                  "word":  "humanitarian",
+                                                  "phonetic":  "hju ː ˌ mænɪ ˈ teəriən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 人道主义者；adj. 人道主义的",
+                                                  "meanings":  [
+                                                                   "人道主义者",
+                                                                   "adj. 人道主义的"
+                                                               ],
+                                                  "englishContext":  "The epics of the Renaissance, the ethical norms under feudalism, the end of slavery and the rise of humanitarianism — all these tell the story of civilisational changes.",
+                                                  "chineseContext":  "人类文明（civilisation）的长河中，文化（culture）是流淌的血脉。从部落（tribe）的篝火仪式到帝国（empire）的盛大庆典，从古老的习俗（custom）到延续至今的传统（tradition），每一步都刻着独特的印记。文艺复兴（renaissance）时期的史诗（epic），封建主义（feudalism）下的伦理（ethical）规范，奴隶制（slavery）的消亡与人道主义（humanitarian）的兴起，这些都在诉说文明的变迁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-021-heritage",
+                                                  "canonicalWord":  "heritage",
+                                                  "word":  "heritage",
+                                                  "phonetic":  "ˈherɪtɪdʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. （国家的）遗产，传统",
+                                                  "meanings":  [
+                                                                   "（国家的）遗产，传统"
+                                                               ],
+                                                  "englishContext":  "These discoveries make heritage no longer distant.",
+                                                  "chineseContext":  "文化的传承，藏在具体的事物里。本土（native）居民（inhabitant）用陶器（pottery）承载生活，在器物上雕刻（engrave）符号；古董（antique）店里的旧物，博物馆（museum）中的展品，都是历史的见证。考古学（archaeology）家通过挖掘（excavate）遗址，拼凑出古人的生活图景——他们如何装饰（decorate）居所，遵循怎样的礼仪（etiquette），这些发现让 heritage（遗产）不再遥远。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-022-antique",
+                                                  "canonicalWord":  "antique",
+                                                  "word":  "antique",
+                                                  "phonetic":  "ænˈtiː k",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 古董；adj. 古老的",
+                                                  "meanings":  [
+                                                                   "古董",
+                                                                   "adj. 古老的"
+                                                               ],
+                                                  "englishContext":  "Native inhabitants use pottery to carry their daily lives, engraving symbols on the utensils; old objects in antique shops and exhibits in museums are all witnesses of history.",
+                                                  "chineseContext":  "文化的传承，藏在具体的事物里。本土（native）居民（inhabitant）用陶器（pottery）承载生活，在器物上雕刻（engrave）符号；古董（antique）店里的旧物，博物馆（museum）中的展品，都是历史的见证。考古学（archaeology）家通过挖掘（excavate）遗址，拼凑出古人的生活图景——他们如何装饰（decorate）居所，遵循怎样的礼仪（etiquette），这些发现让 heritage（遗产）不再遥远。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-023-archaeology",
+                                                  "canonicalWord":  "archaeology",
+                                                  "word":  "archaeology",
+                                                  "phonetic":  "ˌɑː kiˈɒlədʒi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 考古学",
+                                                  "meanings":  [
+                                                                   "考古学"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "文化的传承，藏在具体的事物里。本土（native）居民（inhabitant）用陶器（pottery）承载生活，在器物上雕刻（engrave）符号；古董（antique）店里的旧物，博物馆（museum）中的展品，都是历史的见证。考古学（archaeology）家通过挖掘（excavate）遗址，拼凑出古人的生活图景——他们如何装饰（decorate）居所，遵循怎样的礼仪（etiquette），这些发现让 heritage（遗产）不再遥远。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-024-excavate",
+                                                  "canonicalWord":  "excavate",
+                                                  "word":  "excavate",
+                                                  "phonetic":  "ˈekskəveɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 挖掘，发掘",
+                                                  "meanings":  [
+                                                                   "挖掘，发掘"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "文化的传承，藏在具体的事物里。本土（native）居民（inhabitant）用陶器（pottery）承载生活，在器物上雕刻（engrave）符号；古董（antique）店里的旧物，博物馆（museum）中的展品，都是历史的见证。考古学（archaeology）家通过挖掘（excavate）遗址，拼凑出古人的生活图景——他们如何装饰（decorate）居所，遵循怎样的礼仪（etiquette），这些发现让 heritage（遗产）不再遥远。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-025-museum",
+                                                  "canonicalWord":  "museum",
+                                                  "word":  "museum",
+                                                  "phonetic":  "mjuˈziː əm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 博物馆",
+                                                  "meanings":  [
+                                                                   "博物馆"
+                                                               ],
+                                                  "englishContext":  "Native inhabitants use pottery to carry their daily lives, engraving symbols on the utensils; old objects in antique shops and exhibits in museums are all witnesses of history.",
+                                                  "chineseContext":  "文化的传承，藏在具体的事物里。本土（native）居民（inhabitant）用陶器（pottery）承载生活，在器物上雕刻（engrave）符号；古董（antique）店里的旧物，博物馆（museum）中的展品，都是历史的见证。考古学（archaeology）家通过挖掘（excavate）遗址，拼凑出古人的生活图景——他们如何装饰（decorate）居所，遵循怎样的礼仪（etiquette），这些发现让 heritage（遗产）不再遥远。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-026-pottery",
+                                                  "canonicalWord":  "pottery",
+                                                  "word":  "pottery",
+                                                  "phonetic":  "ˈpɒtəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 陶器",
+                                                  "meanings":  [
+                                                                   "陶器"
+                                                               ],
+                                                  "englishContext":  "Native inhabitants use pottery to carry their daily lives, engraving symbols on the utensils; old objects in antique shops and exhibits in museums are all witnesses of history.",
+                                                  "chineseContext":  "文化的传承，藏在具体的事物里。本土（native）居民（inhabitant）用陶器（pottery）承载生活，在器物上雕刻（engrave）符号；古董（antique）店里的旧物，博物馆（museum）中的展品，都是历史的见证。考古学（archaeology）家通过挖掘（excavate）遗址，拼凑出古人的生活图景——他们如何装饰（decorate）居所，遵循怎样的礼仪（etiquette），这些发现让 heritage（遗产）不再遥远。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-027-engrave",
+                                                  "canonicalWord":  "engrave",
+                                                  "word":  "engrave",
+                                                  "phonetic":  "ɪnˈɡreɪv",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 在……上雕刻",
+                                                  "meanings":  [
+                                                                   "在……上雕刻"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "文化的传承，藏在具体的事物里。本土（native）居民（inhabitant）用陶器（pottery）承载生活，在器物上雕刻（engrave）符号；古董（antique）店里的旧物，博物馆（museum）中的展品，都是历史的见证。考古学（archaeology）家通过挖掘（excavate）遗址，拼凑出古人的生活图景——他们如何装饰（decorate）居所，遵循怎样的礼仪（etiquette），这些发现让 heritage（遗产）不再遥远。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-028-decorate",
+                                                  "canonicalWord":  "decorate",
+                                                  "word":  "decorate",
+                                                  "phonetic":  "ˈdekəreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 装饰，装潢",
+                                                  "meanings":  [
+                                                                   "装饰，装潢"
+                                                               ],
+                                                  "englishContext":  "Archaeologists piece together pictures of ancient people\u0027s lives by excavating ruins — how they decorated their dwellings and what etiquette they followed.",
+                                                  "chineseContext":  "文化的传承，藏在具体的事物里。本土（native）居民（inhabitant）用陶器（pottery）承载生活，在器物上雕刻（engrave）符号；古董（antique）店里的旧物，博物馆（museum）中的展品，都是历史的见证。考古学（archaeology）家通过挖掘（excavate）遗址，拼凑出古人的生活图景——他们如何装饰（decorate）居所，遵循怎样的礼仪（etiquette），这些发现让 heritage（遗产）不再遥远。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-029-religion",
+                                                  "canonicalWord":  "religion",
+                                                  "word":  "religion",
+                                                  "phonetic":  "rɪˈlɪdʒən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 宗教信仰",
+                                                  "meanings":  [
+                                                                   "宗教信仰"
+                                                               ],
+                                                  "englishContext":  "Religion is an important dimension of civilisation.",
+                                                  "chineseContext":  "宗教（religion）是文明的重要维度。神圣的（sacred）庙宇（temple）、庄严的教堂（church）、宏伟的大教堂（cathedral），承载着人们的信仰（belief）。僧侣（monk）的修行，唱诗班 （choir）的歌声，传教士（missionary）的足迹，让精神（spirit）与灵魂（soul）的追求跨越时空。《圣经》（Bible）的教义，佛塔（pagoda）的禅意，共同构成宗教文化的丰富图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-030-ritual",
+                                                  "canonicalWord":  "ritual",
+                                                  "word":  "ritual",
+                                                  "phonetic":  "ˈrɪtʃuəl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 仪式，典礼",
+                                                  "meanings":  [
+                                                                   "仪式，典礼"
+                                                               ],
+                                                  "englishContext":  "From the bonfire rituals of tribes to the grand celebrations of empires, from ancient customs to traditions that continue to this day, every step bears a unique mark.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-20-031-etiquette",
+                                                  "canonicalWord":  "etiquette",
+                                                  "word":  "etiquette",
+                                                  "phonetic":  "ˈetɪket",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 礼仪，礼节",
+                                                  "meanings":  [
+                                                                   "礼仪，礼节"
+                                                               ],
+                                                  "englishContext":  "Archaeologists piece together pictures of ancient people\u0027s lives by excavating ruins — how they decorated their dwellings and what etiquette they followed.",
+                                                  "chineseContext":  "文化的传承，藏在具体的事物里。本土（native）居民（inhabitant）用陶器（pottery）承载生活，在器物上雕刻（engrave）符号；古董（antique）店里的旧物，博物馆（museum）中的展品，都是历史的见证。考古学（archaeology）家通过挖掘（excavate）遗址，拼凑出古人的生活图景——他们如何装饰（decorate）居所，遵循怎样的礼仪（etiquette），这些发现让 heritage（遗产）不再遥远。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-032-belief",
+                                                  "canonicalWord":  "belief",
+                                                  "word":  "belief",
+                                                  "phonetic":  "bɪˈliː f",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 信仰，信念",
+                                                  "meanings":  [
+                                                                   "信仰，信念"
+                                                               ],
+                                                  "englishContext":  "Sacred temples, solemn churches and magnificent cathedrals carry people\u0027s beliefs.",
+                                                  "chineseContext":  "宗教（religion）是文明的重要维度。神圣的（sacred）庙宇（temple）、庄严的教堂（church）、宏伟的大教堂（cathedral），承载着人们的信仰（belief）。僧侣（monk）的修行，唱诗班 （choir）的歌声，传教士（missionary）的足迹，让精神（spirit）与灵魂（soul）的追求跨越时空。《圣经》（Bible）的教义，佛塔（pagoda）的禅意，共同构成宗教文化的丰富图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-033-soul",
+                                                  "canonicalWord":  "soul",
+                                                  "word":  "soul",
+                                                  "phonetic":  "səʊl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 灵魂；心灵",
+                                                  "meanings":  [
+                                                                   "灵魂",
+                                                                   "心灵"
+                                                               ],
+                                                  "englishContext":  "The practices of monks, the singing of choirs and the footprints of missionaries allow the pursuit of spirit and soul to transcend time and space.",
+                                                  "chineseContext":  "宗教（religion）是文明的重要维度。神圣的（sacred）庙宇（temple）、庄严的教堂（church）、宏伟的大教堂（cathedral），承载着人们的信仰（belief）。僧侣（monk）的修行，唱诗班 （choir）的歌声，传教士（missionary）的足迹，让精神（spirit）与灵魂（soul）的追求跨越时空。《圣经》（Bible）的教义，佛塔（pagoda）的禅意，共同构成宗教文化的丰富图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-034-spirit",
+                                                  "canonicalWord":  "spirit",
+                                                  "word":  "spirit",
+                                                  "phonetic":  "ˈspɪrɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 精神；心灵",
+                                                  "meanings":  [
+                                                                   "精神",
+                                                                   "心灵"
+                                                               ],
+                                                  "englishContext":  "The practices of monks, the singing of choirs and the footprints of missionaries allow the pursuit of spirit and soul to transcend time and space.",
+                                                  "chineseContext":  "宗教（religion）是文明的重要维度。神圣的（sacred）庙宇（temple）、庄严的教堂（church）、宏伟的大教堂（cathedral），承载着人们的信仰（belief）。僧侣（monk）的修行，唱诗班 （choir）的歌声，传教士（missionary）的足迹，让精神（spirit）与灵魂（soul）的追求跨越时空。《圣经》（Bible）的教义，佛塔（pagoda）的禅意，共同构成宗教文化的丰富图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-035-sacred",
+                                                  "canonicalWord":  "sacred",
+                                                  "word":  "sacred",
+                                                  "phonetic":  "ˈseɪkrɪd",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 神圣的；宗教的",
+                                                  "meanings":  [
+                                                                   "神圣的",
+                                                                   "宗教的"
+                                                               ],
+                                                  "englishContext":  "Sacred temples, solemn churches and magnificent cathedrals carry people\u0027s beliefs.",
+                                                  "chineseContext":  "宗教（religion）是文明的重要维度。神圣的（sacred）庙宇（temple）、庄严的教堂（church）、宏伟的大教堂（cathedral），承载着人们的信仰（belief）。僧侣（monk）的修行，唱诗班 （choir）的歌声，传教士（missionary）的足迹，让精神（spirit）与灵魂（soul）的追求跨越时空。《圣经》（Bible）的教义，佛塔（pagoda）的禅意，共同构成宗教文化的丰富图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-036-temple",
+                                                  "canonicalWord":  "temple",
+                                                  "word":  "temple",
+                                                  "phonetic":  "ˈtempl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 庙宇，寺院",
+                                                  "meanings":  [
+                                                                   "庙宇，寺院"
+                                                               ],
+                                                  "englishContext":  "Sacred temples, solemn churches and magnificent cathedrals carry people\u0027s beliefs.",
+                                                  "chineseContext":  "宗教（religion）是文明的重要维度。神圣的（sacred）庙宇（temple）、庄严的教堂（church）、宏伟的大教堂（cathedral），承载着人们的信仰（belief）。僧侣（monk）的修行，唱诗班 （choir）的歌声，传教士（missionary）的足迹，让精神（spirit）与灵魂（soul）的追求跨越时空。《圣经》（Bible）的教义，佛塔（pagoda）的禅意，共同构成宗教文化的丰富图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-037-church",
+                                                  "canonicalWord":  "church",
+                                                  "word":  "church",
+                                                  "phonetic":  "tʃɜː tʃ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 教堂，礼拜堂",
+                                                  "meanings":  [
+                                                                   "教堂，礼拜堂"
+                                                               ],
+                                                  "englishContext":  "Sacred temples, solemn churches and magnificent cathedrals carry people\u0027s beliefs.",
+                                                  "chineseContext":  "宗教（religion）是文明的重要维度。神圣的（sacred）庙宇（temple）、庄严的教堂（church）、宏伟的大教堂（cathedral），承载着人们的信仰（belief）。僧侣（monk）的修行，唱诗班 （choir）的歌声，传教士（missionary）的足迹，让精神（spirit）与灵魂（soul）的追求跨越时空。《圣经》（Bible）的教义，佛塔（pagoda）的禅意，共同构成宗教文化的丰富图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-038-cathedral",
+                                                  "canonicalWord":  "cathedral",
+                                                  "word":  "cathedral",
+                                                  "phonetic":  "kəˈθiː drəl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大教堂",
+                                                  "meanings":  [
+                                                                   "大教堂"
+                                                               ],
+                                                  "englishContext":  "Sacred temples, solemn churches and magnificent cathedrals carry people\u0027s beliefs.",
+                                                  "chineseContext":  "宗教（religion）是文明的重要维度。神圣的（sacred）庙宇（temple）、庄严的教堂（church）、宏伟的大教堂（cathedral），承载着人们的信仰（belief）。僧侣（monk）的修行，唱诗班 （choir）的歌声，传教士（missionary）的足迹，让精神（spirit）与灵魂（soul）的追求跨越时空。《圣经》（Bible）的教义，佛塔（pagoda）的禅意，共同构成宗教文化的丰富图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-039-choir",
+                                                  "canonicalWord":  "choir",
+                                                  "word":  "choir",
+                                                  "phonetic":  "ˈkwaɪə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 唱诗班，合唱团",
+                                                  "meanings":  [
+                                                                   "唱诗班，合唱团"
+                                                               ],
+                                                  "englishContext":  "The practices of monks, the singing of choirs and the footprints of missionaries allow the pursuit of spirit and soul to transcend time and space.",
+                                                  "chineseContext":  "宗教（religion）是文明的重要维度。神圣的（sacred）庙宇（temple）、庄严的教堂（church）、宏伟的大教堂（cathedral），承载着人们的信仰（belief）。僧侣（monk）的修行，唱诗班 （choir）的歌声，传教士（missionary）的足迹，让精神（spirit）与灵魂（soul）的追求跨越时空。《圣经》（Bible）的教义，佛塔（pagoda）的禅意，共同构成宗教文化的丰富图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-040-monk",
+                                                  "canonicalWord":  "monk",
+                                                  "word":  "monk",
+                                                  "phonetic":  "mʌŋk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 僧侣，修道士",
+                                                  "meanings":  [
+                                                                   "僧侣，修道士"
+                                                               ],
+                                                  "englishContext":  "The practices of monks, the singing of choirs and the footprints of missionaries allow the pursuit of spirit and soul to transcend time and space.",
+                                                  "chineseContext":  "宗教（religion）是文明的重要维度。神圣的（sacred）庙宇（temple）、庄严的教堂（church）、宏伟的大教堂（cathedral），承载着人们的信仰（belief）。僧侣（monk）的修行，唱诗班 （choir）的歌声，传教士（missionary）的足迹，让精神（spirit）与灵魂（soul）的追求跨越时空。《圣经》（Bible）的教义，佛塔（pagoda）的禅意，共同构成宗教文化的丰富图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-041-pagoda",
+                                                  "canonicalWord":  "pagoda",
+                                                  "word":  "pagoda",
+                                                  "phonetic":  "pəˈɡəʊdə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 佛塔",
+                                                  "meanings":  [
+                                                                   "佛塔"
+                                                               ],
+                                                  "englishContext":  "The teachings of the Bible and the Zen of pagodas together form a rich picture of religious culture.",
+                                                  "chineseContext":  "宗教（religion）是文明的重要维度。神圣的（sacred）庙宇（temple）、庄严的教堂（church）、宏伟的大教堂（cathedral），承载着人们的信仰（belief）。僧侣（monk）的修行，唱诗班 （choir）的歌声，传教士（missionary）的足迹，让精神（spirit）与灵魂（soul）的追求跨越时空。《圣经》（Bible）的教义，佛塔（pagoda）的禅意，共同构成宗教文化的丰富图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-042-empire",
+                                                  "canonicalWord":  "empire",
+                                                  "word":  "empire",
+                                                  "phonetic":  "ˈempaɪə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 帝国",
+                                                  "meanings":  [
+                                                                   "帝国"
+                                                               ],
+                                                  "englishContext":  "From the bonfire rituals of tribes to the grand celebrations of empires, from ancient customs to traditions that continue to this day, every step bears a unique mark.",
+                                                  "chineseContext":  "人类文明（civilisation）的长河中，文化（culture）是流淌的血脉。从部落（tribe）的篝火仪式到帝国（empire）的盛大庆典，从古老的习俗（custom）到延续至今的传统（tradition），每一步都刻着独特的印记。文艺复兴（renaissance）时期的史诗（epic），封建主义（feudalism）下的伦理（ethical）规范，奴隶制（slavery）的消亡与人道主义（humanitarian）的兴起，这些都在诉说文明的变迁。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-043-royal",
+                                                  "canonicalWord":  "royal",
+                                                  "word":  "royal",
+                                                  "phonetic":  "ˈrɔɪəl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 皇家的；高贵的",
+                                                  "meanings":  [
+                                                                   "皇家的",
+                                                                   "高贵的"
+                                                               ],
+                                                  "englishContext":  "Anthropologists study this integration and find that both royal celebrations and folk conventions tell the wisdom of \"harmony without uniformity\".",
+                                                  "chineseContext":  "不同文明的相遇，碰撞出奇妙的火花。外来的（exotic）文化元素融入本地（local）传统，外国人（foreigner）带来的新观念与本土意识形态（ideology）交织。人类学家（anthropologist）研究这种融合，发现无论是皇家（royal）的庆典还是民间的惯例（convention），都在诉说着“和而不同”的智慧。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-044-dynasty",
+                                                  "canonicalWord":  "dynasty",
+                                                  "word":  "dynasty",
+                                                  "phonetic":  "ˈdɪnəsti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 朝代，王朝",
+                                                  "meanings":  [
+                                                                   "朝代，王朝"
+                                                               ],
+                                                  "englishContext":  "From the chronology of dynasty changes to the ruling marks of emperors and kings, the story of civilisation continues.",
+                                                  "chineseContext":  "从朝代（dynasty）更迭的年表（chronology），到皇帝（emperor）与国王（king）的统治印记，文明的故事始终在延续。保护这份遗产，就是守护人类共同的记忆。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-045-chronology",
+                                                  "canonicalWord":  "chronology",
+                                                  "word":  "chronology",
+                                                  "phonetic":  "krəˈnɒlədʒi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 年表；年代学",
+                                                  "meanings":  [
+                                                                   "年表",
+                                                                   "年代学"
+                                                               ],
+                                                  "englishContext":  "From the chronology of dynasty changes to the ruling marks of emperors and kings, the story of civilisation continues.",
+                                                  "chineseContext":  "从朝代（dynasty）更迭的年表（chronology），到皇帝（emperor）与国王（king）的统治印记，文明的故事始终在延续。保护这份遗产，就是守护人类共同的记忆。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-046-emperor",
+                                                  "canonicalWord":  "emperor",
+                                                  "word":  "emperor",
+                                                  "phonetic":  "ˈemprə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 皇帝，君主",
+                                                  "meanings":  [
+                                                                   "皇帝，君主"
+                                                               ],
+                                                  "englishContext":  "From the chronology of dynasty changes to the ruling marks of emperors and kings, the story of civilisation continues.",
+                                                  "chineseContext":  "从朝代（dynasty）更迭的年表（chronology），到皇帝（emperor）与国王（king）的统治印记，文明的故事始终在延续。保护这份遗产，就是守护人类共同的记忆。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-047-king",
+                                                  "canonicalWord":  "king",
+                                                  "word":  "king",
+                                                  "phonetic":  "kɪŋ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 国王，君主",
+                                                  "meanings":  [
+                                                                   "国王，君主"
+                                                               ],
+                                                  "englishContext":  "From the chronology of dynasty changes to the ruling marks of emperors and kings, the story of civilisation continues.",
+                                                  "chineseContext":  "从朝代（dynasty）更迭的年表（chronology），到皇帝（emperor）与国王（king）的统治印记，文明的故事始终在延续。保护这份遗产，就是守护人类共同的记忆。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-048-bible",
+                                                  "canonicalWord":  "bible",
+                                                  "word":  "Bible",
+                                                  "phonetic":  "ˈbaɪbl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 基督教《圣经》",
+                                                  "meanings":  [
+                                                                   "基督教《圣经》"
+                                                               ],
+                                                  "englishContext":  "The teachings of the Bible and the Zen of pagodas together form a rich picture of religious culture.",
+                                                  "chineseContext":  "宗教（religion）是文明的重要维度。神圣的（sacred）庙宇（temple）、庄严的教堂（church）、宏伟的大教堂（cathedral），承载着人们的信仰（belief）。僧侣（monk）的修行，唱诗班 （choir）的歌声，传教士（missionary）的足迹，让精神（spirit）与灵魂（soul）的追求跨越时空。《圣经》（Bible）的教义，佛塔（pagoda）的禅意，共同构成宗教文化的丰富图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-049-missionary",
+                                                  "canonicalWord":  "missionary",
+                                                  "word":  "missionary",
+                                                  "phonetic":  "ˈmɪʃənri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 传教士",
+                                                  "meanings":  [
+                                                                   "传教士"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "宗教（religion）是文明的重要维度。神圣的（sacred）庙宇（temple）、庄严的教堂（church）、宏伟的大教堂（cathedral），承载着人们的信仰（belief）。僧侣（monk）的修行，唱诗班 （choir）的歌声，传教士（missionary）的足迹，让精神（spirit）与灵魂（soul）的追求跨越时空。《圣经》（Bible）的教义，佛塔（pagoda）的禅意，共同构成宗教文化的丰富图景。"
+                                              },
+                                              {
+                                                  "id":  "source-day-20-050-priest",
+                                                  "canonicalWord":  "priest",
+                                                  "word":  "priest",
+                                                  "phonetic":  "priː st",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 牧师，神父",
+                                                  "meanings":  [
+                                                                   "牧师，神父"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-21",
+                           "originalDay":  21,
+                           "title":  "语言",
+                           "category":  "语言",
+                           "chineseArticle":  [
+                                                  "语言是人类最奇妙的创造，藏着无数待解的密码。从最基础的声音开始，音位（phoneme）是语音的最小单位，如同搭建声音的积木。其中，元音（vowel）圆润流畅，辅音（consonant）清晰有力，两者交织出万千发音。语音学（phonetics）便研究这些声音的规律，教我们如何准确发音（pronounce）每个词语。",
+                                                  "当声音化为文字，书写系统随之诞生。古老的象形文字（pictograph）用图形记录意义，而字母表（alphabet）则以字母组合承载语音，按字母表顺序（alphabetical）排列的词典便是其应用。但语言不止于书写，口头的（oral）交流中，语调（intonation）和语调变化（inflection）传递着情绪，言语的（verbal）表达往往比文字更生动，一句简单的话语（utterance）可能藏着多层含义。",
+                                                  "语法是语言的骨架。句法（syntax）规定着词语的排列，语法（grammar）则涵盖更全面的规则，确保表达有序。比如名词（noun）如何与其他词搭配，单数（singular）与复数如何转换，从句（clause）如何嵌入短语（phrase），这些都是语法的范畴。",
+                                                  "词汇是语言的血肉。词汇（vocabulary）的积累需要认识词根（root）、前缀（prefix）和后缀（suffix）——“un-” 作为前缀（prefix）表否定，“-ly” 作为后缀（suffix）常构成副词。习语（idiom）是词汇中的特例，像 “快刀斩乱麻” 这类表达，需结合语境理解。此外，同义词（synonym）和反义词（antonym）丰富了表达层次，缩写（abbreviation）则让交流更高效。",
+                                                  "语言学（linguistics）探索这一切的奥秘，而语义的（semantic）研究则揭示词语背后的意义。从简单符号到复杂表达，语言始终是人类思维与情感的象征（symbol）。"
+                                              ],
+                           "englishArticle":  [
+                                                  "Language is humanity\u0027s most wonderful creation, holding countless unsolved codes. Starting from the most basic sounds, the phoneme is the smallest unit of speech, like building blocks for sounds. Among them, vowels are smooth and mellow, while consonants are clear and forceful; together, they weave thousands of pronunciations. Phonetics studies the rules of these sounds, teaching us how to pronounce each word accurately.",
+                                                  "When sounds are turned into written characters, writing systems come into being. Ancient pictographs use figures to record meanings, while the alphabet carries sounds through combinations of letters — dictionaries arranged in alphabetical order are an application of this. But language is more than just writing: in oral communication, intonation and inflection convey emotions, and verbal expressions are often more vivid than written words. A simple utterance may hold multiple layers of meaning.",
+                                                  "Grammar is the skeleton of language. Syntax regulates the arrangement of words, while grammar covers more comprehensive rules to ensure orderly expression. For example, how nouns collocate with other words, how singular and plural forms change, and how clauses are embedded in phrases — all these fall within the scope of grammar.",
+                                                  "Vocabulary is the flesh and blood of language. Building vocabulary requires understanding roots, prefixes, and suffixes — \"un-\" as a prefix denotes negation, and \"-ly\" as a suffix often forms adverbs. Idioms are special cases in vocabulary; expressions like \"cut the knot\" need to be understood in context. In addition, synonyms and antonyms enrich the layers of expression, while abbreviations make communication more efficient.",
+                                                  "Linguistics explores the mysteries of all this, and semantic research reveals the meanings behind words. From simple symbols to complex expressions, language has always been a symbol of human thinking and emotions."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-21-001-phoneme",
+                                                  "canonicalWord":  "phoneme",
+                                                  "word":  "phoneme",
+                                                  "phonetic":  "ˈfəʊniː m",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 音位",
+                                                  "meanings":  [
+                                                                   "音位"
+                                                               ],
+                                                  "englishContext":  "Starting from the most basic sounds, the phoneme is the smallest unit of speech, like building blocks for sounds.",
+                                                  "chineseContext":  "语言是人类最奇妙的创造，藏着无数待解的密码。从最基础的声音开始，音位（phoneme）是语音的最小单位，如同搭建声音的积木。其中，元音（vowel）圆润流畅，辅音（consonant）清晰有力，两者交织出万千发音。语音学（phonetics）便研究这些声音的规律，教我们如何准确发音（pronounce）每个词语。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-002-vowel",
+                                                  "canonicalWord":  "vowel",
+                                                  "word":  "vowel",
+                                                  "phonetic":  "ˈvaʊəl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 元音",
+                                                  "meanings":  [
+                                                                   "元音"
+                                                               ],
+                                                  "englishContext":  "Among them, vowels are smooth and mellow, while consonants are clear and forceful; together, they weave thousands of pronunciations.",
+                                                  "chineseContext":  "语言是人类最奇妙的创造，藏着无数待解的密码。从最基础的声音开始，音位（phoneme）是语音的最小单位，如同搭建声音的积木。其中，元音（vowel）圆润流畅，辅音（consonant）清晰有力，两者交织出万千发音。语音学（phonetics）便研究这些声音的规律，教我们如何准确发音（pronounce）每个词语。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-003-consonant",
+                                                  "canonicalWord":  "consonant",
+                                                  "word":  "consonant",
+                                                  "phonetic":  "ˈkɒnsənənt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 辅音",
+                                                  "meanings":  [
+                                                                   "辅音"
+                                                               ],
+                                                  "englishContext":  "Among them, vowels are smooth and mellow, while consonants are clear and forceful; together, they weave thousands of pronunciations.",
+                                                  "chineseContext":  "语言是人类最奇妙的创造，藏着无数待解的密码。从最基础的声音开始，音位（phoneme）是语音的最小单位，如同搭建声音的积木。其中，元音（vowel）圆润流畅，辅音（consonant）清晰有力，两者交织出万千发音。语音学（phonetics）便研究这些声音的规律，教我们如何准确发音（pronounce）每个词语。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-004-alphabet",
+                                                  "canonicalWord":  "alphabet",
+                                                  "word":  "alphabet",
+                                                  "phonetic":  "ˈælfəbet",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 字母表",
+                                                  "meanings":  [
+                                                                   "字母表"
+                                                               ],
+                                                  "englishContext":  "Ancient pictographs use figures to record meanings, while the alphabet carries sounds through combinations of letters — dictionaries arranged in alphabetical order are an application of this.",
+                                                  "chineseContext":  "当声音化为文字，书写系统随之诞生。古老的象形文字（pictograph）用图形记录意义，而字母表（alphabet）则以字母组合承载语音，按字母表顺序（alphabetical）排列的词典便是其应用。但语言不止于书写，口头的（oral）交流中，语调（intonation）和语调变化（inflection）传递着情绪，言语的（verbal）表达往往比文字更生动，一句简单的话语（utterance）可能藏着多层含义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-005-alphabetical",
+                                                  "canonicalWord":  "alphabetical",
+                                                  "word":  "alphabetical",
+                                                  "phonetic":  "ˌælfəˈbetɪkl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 按字母表顺序的",
+                                                  "meanings":  [
+                                                                   "按字母表顺序的"
+                                                               ],
+                                                  "englishContext":  "Ancient pictographs use figures to record meanings, while the alphabet carries sounds through combinations of letters — dictionaries arranged in alphabetical order are an application of this.",
+                                                  "chineseContext":  "当声音化为文字，书写系统随之诞生。古老的象形文字（pictograph）用图形记录意义，而字母表（alphabet）则以字母组合承载语音，按字母表顺序（alphabetical）排列的词典便是其应用。但语言不止于书写，口头的（oral）交流中，语调（intonation）和语调变化（inflection）传递着情绪，言语的（verbal）表达往往比文字更生动，一句简单的话语（utterance）可能藏着多层含义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-006-phonetics",
+                                                  "canonicalWord":  "phonetics",
+                                                  "word":  "phonetics",
+                                                  "phonetic":  "fəˈnetɪks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 语音学",
+                                                  "meanings":  [
+                                                                   "语音学"
+                                                               ],
+                                                  "englishContext":  "Phonetics studies the rules of these sounds, teaching us how to pronounce each word accurately.",
+                                                  "chineseContext":  "语言是人类最奇妙的创造，藏着无数待解的密码。从最基础的声音开始，音位（phoneme）是语音的最小单位，如同搭建声音的积木。其中，元音（vowel）圆润流畅，辅音（consonant）清晰有力，两者交织出万千发音。语音学（phonetics）便研究这些声音的规律，教我们如何准确发音（pronounce）每个词语。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-007-pronounce",
+                                                  "canonicalWord":  "pronounce",
+                                                  "word":  "pronounce",
+                                                  "phonetic":  "prəˈnaʊns",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 发……的音",
+                                                  "meanings":  [
+                                                                   "发……的音"
+                                                               ],
+                                                  "englishContext":  "Phonetics studies the rules of these sounds, teaching us how to pronounce each word accurately.",
+                                                  "chineseContext":  "语言是人类最奇妙的创造，藏着无数待解的密码。从最基础的声音开始，音位（phoneme）是语音的最小单位，如同搭建声音的积木。其中，元音（vowel）圆润流畅，辅音（consonant）清晰有力，两者交织出万千发音。语音学（phonetics）便研究这些声音的规律，教我们如何准确发音（pronounce）每个词语。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-008-intonation",
+                                                  "canonicalWord":  "intonation",
+                                                  "word":  "intonation",
+                                                  "phonetic":  "ˌɪntəˈneɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 语调",
+                                                  "meanings":  [
+                                                                   "语调"
+                                                               ],
+                                                  "englishContext":  "But language is more than just writing: in oral communication, intonation and inflection convey emotions, and verbal expressions are often more vivid than written words.",
+                                                  "chineseContext":  "当声音化为文字，书写系统随之诞生。古老的象形文字（pictograph）用图形记录意义，而字母表（alphabet）则以字母组合承载语音，按字母表顺序（alphabetical）排列的词典便是其应用。但语言不止于书写，口头的（oral）交流中，语调（intonation）和语调变化（inflection）传递着情绪，言语的（verbal）表达往往比文字更生动，一句简单的话语（utterance）可能藏着多层含义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-009-inflection",
+                                                  "canonicalWord":  "inflection",
+                                                  "word":  "inflection",
+                                                  "phonetic":  "ɪnˈflekʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 语调的抑扬变化",
+                                                  "meanings":  [
+                                                                   "语调的抑扬变化"
+                                                               ],
+                                                  "englishContext":  "But language is more than just writing: in oral communication, intonation and inflection convey emotions, and verbal expressions are often more vivid than written words.",
+                                                  "chineseContext":  "当声音化为文字，书写系统随之诞生。古老的象形文字（pictograph）用图形记录意义，而字母表（alphabet）则以字母组合承载语音，按字母表顺序（alphabetical）排列的词典便是其应用。但语言不止于书写，口头的（oral）交流中，语调（intonation）和语调变化（inflection）传递着情绪，言语的（verbal）表达往往比文字更生动，一句简单的话语（utterance）可能藏着多层含义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-010-oral",
+                                                  "canonicalWord":  "oral",
+                                                  "word":  "oral",
+                                                  "phonetic":  "ˈɔː rəl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 口头的",
+                                                  "meanings":  [
+                                                                   "口头的"
+                                                               ],
+                                                  "englishContext":  "But language is more than just writing: in oral communication, intonation and inflection convey emotions, and verbal expressions are often more vivid than written words.",
+                                                  "chineseContext":  "当声音化为文字，书写系统随之诞生。古老的象形文字（pictograph）用图形记录意义，而字母表（alphabet）则以字母组合承载语音，按字母表顺序（alphabetical）排列的词典便是其应用。但语言不止于书写，口头的（oral）交流中，语调（intonation）和语调变化（inflection）传递着情绪，言语的（verbal）表达往往比文字更生动，一句简单的话语（utterance）可能藏着多层含义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-011-verbal",
+                                                  "canonicalWord":  "verbal",
+                                                  "word":  "verbal",
+                                                  "phonetic":  "ˈvɜː bl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 口头的；言语的",
+                                                  "meanings":  [
+                                                                   "口头的",
+                                                                   "言语的"
+                                                               ],
+                                                  "englishContext":  "But language is more than just writing: in oral communication, intonation and inflection convey emotions, and verbal expressions are often more vivid than written words.",
+                                                  "chineseContext":  "当声音化为文字，书写系统随之诞生。古老的象形文字（pictograph）用图形记录意义，而字母表（alphabet）则以字母组合承载语音，按字母表顺序（alphabetical）排列的词典便是其应用。但语言不止于书写，口头的（oral）交流中，语调（intonation）和语调变化（inflection）传递着情绪，言语的（verbal）表达往往比文字更生动，一句简单的话语（utterance）可能藏着多层含义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-012-utterance",
+                                                  "canonicalWord":  "utterance",
+                                                  "word":  "utterance",
+                                                  "phonetic":  "ˈʌtərəns",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 说话；话语",
+                                                  "meanings":  [
+                                                                   "说话",
+                                                                   "话语"
+                                                               ],
+                                                  "englishContext":  "A simple utterance may hold multiple layers of meaning.",
+                                                  "chineseContext":  "当声音化为文字，书写系统随之诞生。古老的象形文字（pictograph）用图形记录意义，而字母表（alphabet）则以字母组合承载语音，按字母表顺序（alphabetical）排列的词典便是其应用。但语言不止于书写，口头的（oral）交流中，语调（intonation）和语调变化（inflection）传递着情绪，言语的（verbal）表达往往比文字更生动，一句简单的话语（utterance）可能藏着多层含义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-013-syntax",
+                                                  "canonicalWord":  "syntax",
+                                                  "word":  "syntax",
+                                                  "phonetic":  "ˈsɪntæks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 句法",
+                                                  "meanings":  [
+                                                                   "句法"
+                                                               ],
+                                                  "englishContext":  "Syntax regulates the arrangement of words, while grammar covers more comprehensive rules to ensure orderly expression.",
+                                                  "chineseContext":  "语法是语言的骨架。句法（syntax）规定着词语的排列，语法（grammar）则涵盖更全面的规则，确保表达有序。比如名词（noun）如何与其他词搭配，单数（singular）与复数如何转换，从句（clause）如何嵌入短语（phrase），这些都是语法的范畴。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-014-grammar",
+                                                  "canonicalWord":  "grammar",
+                                                  "word":  "grammar",
+                                                  "phonetic":  "ˈɡræmə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 语法",
+                                                  "meanings":  [
+                                                                   "语法"
+                                                               ],
+                                                  "englishContext":  "Grammar is the skeleton of language.",
+                                                  "chineseContext":  "语法是语言的骨架。句法（syntax）规定着词语的排列，语法（grammar）则涵盖更全面的规则，确保表达有序。比如名词（noun）如何与其他词搭配，单数（singular）与复数如何转换，从句（clause）如何嵌入短语（phrase），这些都是语法的范畴。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-015-noun",
+                                                  "canonicalWord":  "noun",
+                                                  "word":  "noun",
+                                                  "phonetic":  "naʊn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 名词",
+                                                  "meanings":  [
+                                                                   "名词"
+                                                               ],
+                                                  "englishContext":  "Phonetics studies the rules of these sounds, teaching us how to pronounce each word accurately.",
+                                                  "chineseContext":  "语言是人类最奇妙的创造，藏着无数待解的密码。从最基础的声音开始，音位（phoneme）是语音的最小单位，如同搭建声音的积木。其中，元音（vowel）圆润流畅，辅音（consonant）清晰有力，两者交织出万千发音。语音学（phonetics）便研究这些声音的规律，教我们如何准确发音（pronounce）每个词语。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-016-singular",
+                                                  "canonicalWord":  "singular",
+                                                  "word":  "singular",
+                                                  "phonetic":  "ˈsɪŋɡjələ(r)",
+                                                  "partOfSpeech":  "n./adj.",
+                                                  "definition":  "n./adj. 单数；单数的",
+                                                  "meanings":  [
+                                                                   "单数",
+                                                                   "单数的"
+                                                               ],
+                                                  "englishContext":  "For example, how nouns collocate with other words, how singular and plural forms change, and how clauses are embedded in phrases — all these fall within the scope of grammar.",
+                                                  "chineseContext":  "语法是语言的骨架。句法（syntax）规定着词语的排列，语法（grammar）则涵盖更全面的规则，确保表达有序。比如名词（noun）如何与其他词搭配，单数（singular）与复数如何转换，从句（clause）如何嵌入短语（phrase），这些都是语法的范畴。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-017-clause",
+                                                  "canonicalWord":  "clause",
+                                                  "word":  "clause",
+                                                  "phonetic":  "klɔː z",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 分句，从句",
+                                                  "meanings":  [
+                                                                   "分句，从句"
+                                                               ],
+                                                  "englishContext":  "For example, how nouns collocate with other words, how singular and plural forms change, and how clauses are embedded in phrases — all these fall within the scope of grammar.",
+                                                  "chineseContext":  "语法是语言的骨架。句法（syntax）规定着词语的排列，语法（grammar）则涵盖更全面的规则，确保表达有序。比如名词（noun）如何与其他词搭配，单数（singular）与复数如何转换，从句（clause）如何嵌入短语（phrase），这些都是语法的范畴。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-018-phrase",
+                                                  "canonicalWord":  "phrase",
+                                                  "word":  "phrase",
+                                                  "phonetic":  "freɪz",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 短语",
+                                                  "meanings":  [
+                                                                   "短语"
+                                                               ],
+                                                  "englishContext":  "For example, how nouns collocate with other words, how singular and plural forms change, and how clauses are embedded in phrases — all these fall within the scope of grammar.",
+                                                  "chineseContext":  "语法是语言的骨架。句法（syntax）规定着词语的排列，语法（grammar）则涵盖更全面的规则，确保表达有序。比如名词（noun）如何与其他词搭配，单数（singular）与复数如何转换，从句（clause）如何嵌入短语（phrase），这些都是语法的范畴。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-019-vocabulary",
+                                                  "canonicalWord":  "vocabulary",
+                                                  "word":  "vocabulary",
+                                                  "phonetic":  "vəˈkæbjələri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 词汇",
+                                                  "meanings":  [
+                                                                   "词汇"
+                                                               ],
+                                                  "englishContext":  "Vocabulary is the flesh and blood of language.",
+                                                  "chineseContext":  "词汇是语言的血肉。词汇（vocabulary）的积累需要认识词根（root）、前缀（prefix）和后缀（suffix）——“un-” 作为前缀（prefix）表否定，“-ly” 作为后缀（suffix）常构成副词。习语（idiom）是词汇中的特例，像 “快刀斩乱麻” 这类表达，需结合语境理解。此外，同义词（synonym）和反义词（antonym）丰富了表达层次，缩写（abbreviation）则让交流更高效。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-020-root",
+                                                  "canonicalWord":  "root",
+                                                  "word":  "root",
+                                                  "phonetic":  "ruː t",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 词根",
+                                                  "meanings":  [
+                                                                   "词根"
+                                                               ],
+                                                  "englishContext":  "Building vocabulary requires understanding roots, prefixes, and suffixes — \"un-\" as a prefix denotes negation, and \"-ly\" as a suffix often forms adverbs.",
+                                                  "chineseContext":  "词汇是语言的血肉。词汇（vocabulary）的积累需要认识词根（root）、前缀（prefix）和后缀（suffix）——“un-” 作为前缀（prefix）表否定，“-ly” 作为后缀（suffix）常构成副词。习语（idiom）是词汇中的特例，像 “快刀斩乱麻” 这类表达，需结合语境理解。此外，同义词（synonym）和反义词（antonym）丰富了表达层次，缩写（abbreviation）则让交流更高效。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-021-prefix",
+                                                  "canonicalWord":  "prefix",
+                                                  "word":  "prefix",
+                                                  "phonetic":  "ˈpriː fɪks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 前缀",
+                                                  "meanings":  [
+                                                                   "前缀"
+                                                               ],
+                                                  "englishContext":  "Building vocabulary requires understanding roots, prefixes, and suffixes — \"un-\" as a prefix denotes negation, and \"-ly\" as a suffix often forms adverbs.",
+                                                  "chineseContext":  "词汇是语言的血肉。词汇（vocabulary）的积累需要认识词根（root）、前缀（prefix）和后缀（suffix）——“un-” 作为前缀（prefix）表否定，“-ly” 作为后缀（suffix）常构成副词。习语（idiom）是词汇中的特例，像 “快刀斩乱麻” 这类表达，需结合语境理解。此外，同义词（synonym）和反义词（antonym）丰富了表达层次，缩写（abbreviation）则让交流更高效。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-022-suffix",
+                                                  "canonicalWord":  "suffix",
+                                                  "word":  "suffix",
+                                                  "phonetic":  "ˈsʌfɪks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 后缀",
+                                                  "meanings":  [
+                                                                   "后缀"
+                                                               ],
+                                                  "englishContext":  "Building vocabulary requires understanding roots, prefixes, and suffixes — \"un-\" as a prefix denotes negation, and \"-ly\" as a suffix often forms adverbs.",
+                                                  "chineseContext":  "词汇是语言的血肉。词汇（vocabulary）的积累需要认识词根（root）、前缀（prefix）和后缀（suffix）——“un-” 作为前缀（prefix）表否定，“-ly” 作为后缀（suffix）常构成副词。习语（idiom）是词汇中的特例，像 “快刀斩乱麻” 这类表达，需结合语境理解。此外，同义词（synonym）和反义词（antonym）丰富了表达层次，缩写（abbreviation）则让交流更高效。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-023-idiom",
+                                                  "canonicalWord":  "idiom",
+                                                  "word":  "idiom",
+                                                  "phonetic":  "ˈɪdiəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 习语",
+                                                  "meanings":  [
+                                                                   "习语"
+                                                               ],
+                                                  "englishContext":  "Idioms are special cases in vocabulary; expressions like \"cut the knot\" need to be understood in context.",
+                                                  "chineseContext":  "词汇是语言的血肉。词汇（vocabulary）的积累需要认识词根（root）、前缀（prefix）和后缀（suffix）——“un-” 作为前缀（prefix）表否定，“-ly” 作为后缀（suffix）常构成副词。习语（idiom）是词汇中的特例，像 “快刀斩乱麻” 这类表达，需结合语境理解。此外，同义词（synonym）和反义词（antonym）丰富了表达层次，缩写（abbreviation）则让交流更高效。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-024-synonym",
+                                                  "canonicalWord":  "synonym",
+                                                  "word":  "synonym",
+                                                  "phonetic":  "ˈsɪnənɪm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 同义词",
+                                                  "meanings":  [
+                                                                   "同义词"
+                                                               ],
+                                                  "englishContext":  "In addition, synonyms and antonyms enrich the layers of expression, while abbreviations make communication more efficient.",
+                                                  "chineseContext":  "词汇是语言的血肉。词汇（vocabulary）的积累需要认识词根（root）、前缀（prefix）和后缀（suffix）——“un-” 作为前缀（prefix）表否定，“-ly” 作为后缀（suffix）常构成副词。习语（idiom）是词汇中的特例，像 “快刀斩乱麻” 这类表达，需结合语境理解。此外，同义词（synonym）和反义词（antonym）丰富了表达层次，缩写（abbreviation）则让交流更高效。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-025-antonym",
+                                                  "canonicalWord":  "antonym",
+                                                  "word":  "antonym",
+                                                  "phonetic":  "ˈæntənɪm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 反义词",
+                                                  "meanings":  [
+                                                                   "反义词"
+                                                               ],
+                                                  "englishContext":  "In addition, synonyms and antonyms enrich the layers of expression, while abbreviations make communication more efficient.",
+                                                  "chineseContext":  "词汇是语言的血肉。词汇（vocabulary）的积累需要认识词根（root）、前缀（prefix）和后缀（suffix）——“un-” 作为前缀（prefix）表否定，“-ly” 作为后缀（suffix）常构成副词。习语（idiom）是词汇中的特例，像 “快刀斩乱麻” 这类表达，需结合语境理解。此外，同义词（synonym）和反义词（antonym）丰富了表达层次，缩写（abbreviation）则让交流更高效。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-026-abbreviation",
+                                                  "canonicalWord":  "abbreviation",
+                                                  "word":  "abbreviation",
+                                                  "phonetic":  "əˌbriː viˈeɪʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 缩写形式",
+                                                  "meanings":  [
+                                                                   "缩写形式"
+                                                               ],
+                                                  "englishContext":  "In addition, synonyms and antonyms enrich the layers of expression, while abbreviations make communication more efficient.",
+                                                  "chineseContext":  "词汇是语言的血肉。词汇（vocabulary）的积累需要认识词根（root）、前缀（prefix）和后缀（suffix）——“un-” 作为前缀（prefix）表否定，“-ly” 作为后缀（suffix）常构成副词。习语（idiom）是词汇中的特例，像 “快刀斩乱麻” 这类表达，需结合语境理解。此外，同义词（synonym）和反义词（antonym）丰富了表达层次，缩写（abbreviation）则让交流更高效。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-027-linguistics",
+                                                  "canonicalWord":  "linguistics",
+                                                  "word":  "linguistics",
+                                                  "phonetic":  "lɪŋˈɡwɪstɪks",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 语言学",
+                                                  "meanings":  [
+                                                                   "语言学"
+                                                               ],
+                                                  "englishContext":  "Linguistics explores the mysteries of all this, and semantic research reveals the meanings behind words.",
+                                                  "chineseContext":  "语言学（linguistics）探索这一切的奥秘，而语义的（semantic）研究则揭示词语背后的意义。从简单符号到复杂表达，语言始终是人类思维与情感的象征（symbol）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-028-semantic",
+                                                  "canonicalWord":  "semantic",
+                                                  "word":  "semantic",
+                                                  "phonetic":  "sɪˈmæntɪk",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 语义的",
+                                                  "meanings":  [
+                                                                   "语义的"
+                                                               ],
+                                                  "englishContext":  "Linguistics explores the mysteries of all this, and semantic research reveals the meanings behind words.",
+                                                  "chineseContext":  "语言学（linguistics）探索这一切的奥秘，而语义的（semantic）研究则揭示词语背后的意义。从简单符号到复杂表达，语言始终是人类思维与情感的象征（symbol）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-029-symbol",
+                                                  "canonicalWord":  "symbol",
+                                                  "word":  "symbol",
+                                                  "phonetic":  "ˈsɪmbl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 象征；符号",
+                                                  "meanings":  [
+                                                                   "象征",
+                                                                   "符号"
+                                                               ],
+                                                  "englishContext":  "From simple symbols to complex expressions, language has always been a symbol of human thinking and emotions.",
+                                                  "chineseContext":  "语言学（linguistics）探索这一切的奥秘，而语义的（semantic）研究则揭示词语背后的意义。从简单符号到复杂表达，语言始终是人类思维与情感的象征（symbol）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-030-language",
+                                                  "canonicalWord":  "language",
+                                                  "word":  "language",
+                                                  "phonetic":  "ˈlæŋɡwɪdʒ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 语言",
+                                                  "meanings":  [
+                                                                   "语言"
+                                                               ],
+                                                  "englishContext":  "Language is humanity\u0027s most wonderful creation, holding countless unsolved codes.",
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-21-031-pictograph",
+                                                  "canonicalWord":  "pictograph",
+                                                  "word":  "pictograph",
+                                                  "phonetic":  "ˈpɪktəɡrɑː f",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 象形文字",
+                                                  "meanings":  [
+                                                                   "象形文字"
+                                                               ],
+                                                  "englishContext":  "Ancient pictographs use figures to record meanings, while the alphabet carries sounds through combinations of letters — dictionaries arranged in alphabetical order are an application of this.",
+                                                  "chineseContext":  "当声音化为文字，书写系统随之诞生。古老的象形文字（pictograph）用图形记录意义，而字母表（alphabet）则以字母组合承载语音，按字母表顺序（alphabetical）排列的词典便是其应用。但语言不止于书写，口头的（oral）交流中，语调（intonation）和语调变化（inflection）传递着情绪，言语的（verbal）表达往往比文字更生动，一句简单的话语（utterance）可能藏着多层含义。"
+                                              },
+                                              {
+                                                  "id":  "source-day-21-032-expression",
+                                                  "canonicalWord":  "expression",
+                                                  "word":  "expression",
+                                                  "phonetic":  "ɪkˈspreʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 词语；表达",
+                                                  "meanings":  [
+                                                                   "词语",
+                                                                   "表达"
+                                                               ],
+                                                  "englishContext":  "Syntax regulates the arrangement of words, while grammar covers more comprehensive rules to ensure orderly expression.",
+                                                  "chineseContext":  null
+                                              }
+                                          ]
+                       }
+                   ]
+}

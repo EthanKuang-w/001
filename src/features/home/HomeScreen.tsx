@@ -2,9 +2,9 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { RingChart } from "@/components/RingChart";
 import { SCHEDULE_META, WEEKDAY_LABELS_CN } from "@/data/content";
-import type { NeedExplainItem, SkillKey, TeacherMessage, TopicMastery, VocabCard } from "@/types";
+import type { NeedExplainItem, SkillKey, TeacherMessage } from "@/types";
+import { useReadingVocabularyStore } from "@/features/vocabulary/useReadingVocabularyStore";
 
 type HomeSummary = {
   greetingLabel: string;
@@ -13,11 +13,9 @@ type HomeSummary = {
   todayIdx: number;
   tasksCompletedToday: number;
   weeklySessions: number;
-  topicsData: TopicMastery[];
   weeklySchedule: SkillKey[];
   messages: TeacherMessage[];
   needExplainItems: NeedExplainItem[];
-  globalVocabMissed: VocabCard[];
   doneToday: Record<Exclude<SkillKey, "rest">, boolean>;
 };
 
@@ -26,6 +24,7 @@ type ApiResponse<T> = { data: T };
 export function HomeScreen() {
   const [home, setHome] = useState<HomeSummary | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
+  const { progress: readingProgress, responses: readingResponses } = useReadingVocabularyStore();
 
   useEffect(() => {
     let cancelled = false;
@@ -66,6 +65,12 @@ export function HomeScreen() {
 
   const latest = latestMessages[0];
   const unreadCount = home.messages.filter((m) => m.unread).length;
+  const completedReadingSessions = Object.values(readingProgress.sessions).filter((session) => session.completed).length;
+  const completedReadingDays = Array.from({ length: 20 }, (_, dayIndex) =>
+    Object.values(readingProgress.sessions).filter((session) => session.studyDay === dayIndex + 1 && session.completed).length === 3
+  ).filter(Boolean).length;
+  const describedWords = readingResponses.filter((response) => response.response === "described").length;
+  const unknownWords = readingResponses.filter((response) => response.response === "unknown").length;
 
   return (
     <div>
@@ -107,16 +112,12 @@ export function HomeScreen() {
       <div className="grid grid-cols-1 xl:grid-cols-[minmax(0,1.4fr)_minmax(260px,1fr)] gap-5 items-start">
         <div className="min-w-0 flex flex-col gap-5">
           <div>
-            <div className="text-base font-black text-ink mb-3.5">Vocabulary Mastery</div>
-            <div className="grid grid-cols-1 min-[520px]:grid-cols-2 md:grid-cols-3 gap-4 pb-1.5">
-              {home.topicsData.map((t) => (
-                <div key={t.name} className="bg-white rounded-[18px] p-5 flex flex-col items-center gap-1.5 shadow-card min-w-0">
-                  <RingChart mastery={t.mastery} color={t.color} />
-                  <div className="-mt-[58px] text-lg font-black text-ink">{t.mastery}%</div>
-                  <div className="mt-10 text-[13px] font-extrabold text-muted2 text-center">{t.name}</div>
-                </div>
-              ))}
-            </div>
+            <div className="text-base font-black text-ink mb-3.5">Reading Vocabulary · 20-Day Course</div>
+            <Link href="/vocabulary" className="block rounded-[22px] bg-white p-5 shadow-card border-2 border-transparent hover:border-[#ded3ff] transition-colors">
+              <div className="flex items-center justify-between gap-3"><div><div className="text-xl font-black text-ink">Day {Math.min(completedReadingDays + 1, 20)} of 20</div><div className="mt-1 text-xs font-bold text-muted1">Three passage-based recognition sessions per day</div></div><div className="rounded-xl bg-[#eee8ff] px-3 py-2 text-sm font-black text-purple">Continue →</div></div>
+              <div className="my-5 h-3 overflow-hidden rounded-full bg-[#e9ecf3]"><div className="h-full rounded-full bg-purple" style={{ width: `${completedReadingSessions / 60 * 100}%` }} /></div>
+              <div className="grid grid-cols-3 gap-3 text-center"><div><div className="text-lg font-black text-ink">{completedReadingSessions}/60</div><div className="text-[11px] font-bold text-muted1">Sessions</div></div><div><div className="text-lg font-black text-green2">{describedWords}</div><div className="text-[11px] font-bold text-muted1">Descriptions</div></div><div><div className="text-lg font-black text-red">{unknownWords}</div><div className="text-[11px] font-bold text-muted1">Unknown</div></div></div>
+            </Link>
           </div>
         </div>
 
@@ -135,17 +136,10 @@ export function HomeScreen() {
             <div className="text-[12.5px] text-muted2 font-bold leading-relaxed">Review scoring dimensions and your target-band gap.</div>
           </Link>
 
-          {home.globalVocabMissed.length > 0 ? (
-            <Link href="/vocabulary?mode=review" className="block bg-white rounded-[18px] p-5 shadow-card border-2 border-transparent hover:border-[#ffd3d8] hover:-translate-y-0.5 transition-all">
-              <div className="text-sm font-black text-ink mb-2">Review deck</div>
-              <div className="text-[12.5px] text-muted2 font-bold">{home.globalVocabMissed.length} words to review</div>
-            </Link>
-          ) : (
-            <div className="bg-white rounded-[18px] p-5 shadow-card opacity-75">
-              <div className="text-sm font-black text-ink mb-2">Review deck</div>
-              <div className="text-[12.5px] text-muted2 font-bold">All mastered for now</div>
-            </div>
-          )}
+          <Link href="/vocabulary" className="block bg-white rounded-[18px] p-5 shadow-card border-2 border-transparent hover:border-[#ded3ff] hover:-translate-y-0.5 transition-all">
+            <div className="text-sm font-black text-ink mb-2">Recognition notes</div>
+            <div className="text-[12.5px] text-muted2 font-bold">{readingResponses.length ? `${readingResponses.length} saved responses` : "Descriptions and unknown words will appear here"}</div>
+          </Link>
         </div>
       </div>
     </div>

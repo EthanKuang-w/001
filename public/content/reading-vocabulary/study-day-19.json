@@ -1,0 +1,1514 @@
+{
+    "schemaVersion":  1,
+    "studyDay":  19,
+    "sourceDays":  [
+                       {
+                           "id":  "source-day-55",
+                           "originalDay":  55,
+                           "title":  "岁月流逝",
+                           "category":  "动作",
+                           "chineseArticle":  [
+                                                  "老相册里的泛黄照片，总在不经意间唤起（remind）回忆。奶奶的额（forehead）上有几道浅纹，那是岁月刻下的痕迹；她笑时眉（brow）头会轻轻扬起，嘴角（lip）弯成温柔的弧 ——这些特征（feature），我总能清晰记起（recollect）。",
+                                                  "童年的夏夜，常围坐在槐树下听她复述（retell）往事。她说，人这一生，就像一本不断续写的书，每个片段都藏着独有的特质（trait）。比如村口的李伯，总爱侧（sideways）身倚 （lean）着门框，脾气（temper）像夏日的雷，来得快去得也快，但帮人时从不含糊——这是他性格（character）里的直爽。而教书的张老师，说话时舌尖（tongue）轻抵牙齿，语调温和，哪怕学生犯错，也会先抚平自己的情绪（emotion），再耐心引导——这是她性情 （personality）里的宽厚。",
+                                                  "我们总在细微处区分（distinguish）彼此。有人习惯用下巴（chin）轻抬示意，有人说话时会轻咬嘴唇（lip）；有人面对困境时眉头（brow）紧锁，有人却能笑着扬起嘴角。这些不经意的举止（manner），像独特的印记，让每个人在人群中显得鲜明。就像爷爷，他思考时总爱用指节轻敲额头（forehead），仿佛大脑（brain）里的思绪需要这样的节奏才能理顺 ——这成了我们辨认他的标志。",
+                                                  "生命里的重要时刻，总离不开温度。儿时生日，全家围坐庆祝（celebrate），妈妈会把蛋糕上的奶油抹在我脸颊（cheek），笑着祝福（bless）：“要像小树一样，带着韧劲长大。”第一次获奖时，爸爸拍拍我的肩，语气里的骄傲漫过喉咙（throat）：“这只是开始。”这些瞬间的感动（emotion），像种子落在心田，慢慢长成性格里的美德（virtue）。",
+                                                  "人到中年，常回头回顾（retrospect）。发现那些曾让自己难堪（mortify）的瞬间，如今竟成了成长的注脚；那些重复（repeat）过无数次的叮嘱，其实是藏在唠叨（jaw）里的牵挂。大脑（brain）像个精密的仓库，不仅存着事件的轮廓（skeleton），更记得当时的体温、声音里的起伏，甚至空气里弥漫（pervade）的味道。",
+                                                  "我们都是时间的参与者（participate）。有人用善良温暖他人，有人用坚持诠释态度（attitude），有人用智慧克服（surmount）困厄。这些特质（trait），不分大小，都在为生命添彩。就像颅骨（skull）支撑着头颅，那些刻在骨子里的坚守，也支撑着我们成为独一无二的自己。",
+                                                  "岁月流转，很多事会被淡忘，但那些印在心上的温度、刻在性格里的特质，永远不会褪色。它们是生命给每个人的独特印记，也是人类（human）共有的温情底色。"
+                                              ],
+                           "englishArticle":  [
+                                                  "The yellowed photos in the old album always remind us of memories inadvertently. Grandma has a few shallow lines on her forehead, marks carved by the years; when she smiles, her brows lift gently, and her lips curve into a soft arc—these features I can always clearly recollect.",
+                                                  "On summer nights in childhood, we often sat under the pagoda tree listening to her retell the past. She said that a person’s life is like a book being continuously written, with each fragment hiding unique traits. For example, Uncle Li at the village entrance always liked to lean sideways against the doorframe; his temper was like summer thunder, coming and going quickly, but he was never vague when helping others—that was the straightforwardness in his character. And Teacher Zhang, who taught at the school, would press the tip of her tongue against her teeth when speaking, with a gentle tone. Even if students made mistakes, she would first calm her emotions before guiding them patiently—that was the kindness in her personality.",
+                                                  "We always distinguish each other in small details. Some are used to lifting their chin slightly to signal, while others bite their lip gently when speaking; some frown when facing difficulties, while others can smile and lift the corners of their mouth. These casual manners are like unique marks, making each person stand out in a crowd. Just like grandpa, when he thinks, he always likes to tap his forehead with his knuckles, as if the thoughts in his brain need such a rhythm to sort out — this has become the sign by which we recognize him.",
+                                                  "Important moments in life are always filled with warmth. On my childhood birthdays, the whole family would sit together to celebrate. Mom would wipe cream from the cake on my cheek and bless me with a smile: \"Grow up with resilience, like a small tree.\" When I won an award for the first time, Dad patted my shoulder, pride in his tone overflowing: \"This is just the beginning.\" The emotions from these moments are like seeds falling in the heart, slowly growing into virtues in one’s character.",
+                                                  "When people reach middle age, they often look back in retrospect. They find that those moments that once mortified them have now become footnotes to growth; those instructions repeated countless times are actually cares hidden in nagging. The brain is like a precise warehouse, storing not only the skeleton of events, but also the temperature at that time, the ups and downs in the voice, and even the pervading smell in the air.",
+                                                  "We are all participants in time. Some warm others with kindness, some show their attitude through persistence, and some surmount difficulties with wisdom. These traits, no matter how big or small, all add color to life. Just as the skull supports the head, those persistences engraved in our bones also help us become unique individuals.",
+                                                  "As time passes, many things will be forgotten, but the warmth printed in the heart and the traits carved in the character will never fade. They are the unique marks life gives to everyone, and also the common warm background of human beings."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-55-001-celebrate",
+                                                  "canonicalWord":  "celebrate",
+                                                  "word":  "celebrate",
+                                                  "phonetic":  "ˈ selɪbreɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v.庆祝 ； celebration n. 庆祝",
+                                                  "meanings":  [
+                                                                   "庆祝",
+                                                                   "celebration n. 庆祝"
+                                                               ],
+                                                  "englishContext":  "On my childhood birthdays, the whole family would sit together to celebrate.",
+                                                  "chineseContext":  "生命里的重要时刻，总离不开温度。儿时生日，全家围坐庆祝（celebrate），妈妈会把蛋糕上的奶油抹在我脸颊（cheek），笑着祝福（bless）：“要像小树一样，带着韧劲长大。”第一次获奖时，爸爸拍拍我的肩，语气里的骄傲漫过喉咙（throat）：“这只是开始。”这些瞬间的感动（emotion），像种子落在心田，慢慢长成性格里的美德（virtue）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-002-congratulate",
+                                                  "canonicalWord":  "congratulate",
+                                                  "word":  "congratulate",
+                                                  "phonetic":  "kənˈɡrætʃuleɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 祝贺， 向……道贺",
+                                                  "meanings":  [
+                                                                   "祝贺， 向……道贺"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-55-003-bless",
+                                                  "canonicalWord":  "bless",
+                                                  "word":  "bless",
+                                                  "phonetic":  "bles",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 祝福，为……祈求上帝保佑",
+                                                  "meanings":  [
+                                                                   "祝福，为……祈求上帝保佑"
+                                                               ],
+                                                  "englishContext":  "Mom would wipe cream from the cake on my cheek and bless me with a smile: \"Grow up with resilience, like a small tree.\" When I won an award for the first time, Dad patted my shoulder, pride in his tone overflowing: \"This is just the beginning.\" The emotions from these moments are like seeds falling in the heart, slowly growing into virtues in one’s character.",
+                                                  "chineseContext":  "生命里的重要时刻，总离不开温度。儿时生日，全家围坐庆祝（celebrate），妈妈会把蛋糕上的奶油抹在我脸颊（cheek），笑着祝福（bless）：“要像小树一样，带着韧劲长大。”第一次获奖时，爸爸拍拍我的肩，语气里的骄傲漫过喉咙（throat）：“这只是开始。”这些瞬间的感动（emotion），像种子落在心田，慢慢长成性格里的美德（virtue）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-004-participate",
+                                                  "canonicalWord":  "participate",
+                                                  "word":  "participate",
+                                                  "phonetic":  "pɑː ˈtɪsɪpeɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 参加，参与",
+                                                  "meanings":  [
+                                                                   "参加，参与"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "我们都是时间的参与者（participate）。有人用善良温暖他人，有人用坚持诠释态度（attitude），有人用智慧克服（surmount）困厄。这些特质（trait），不分大小，都在为生命添彩。就像颅骨（skull）支撑着头颅，那些刻在骨子里的坚守，也支撑着我们成为独一无二的自己。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-005-recall",
+                                                  "canonicalWord":  "recall",
+                                                  "word":  "recall",
+                                                  "phonetic":  "rɪˈkɔː l",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 回忆，回想起",
+                                                  "meanings":  [
+                                                                   "回忆，回想起"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-55-006-recollect",
+                                                  "canonicalWord":  "recollect",
+                                                  "word":  "recollect",
+                                                  "phonetic":  "ˌrekəˈlekt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 记起，想起",
+                                                  "meanings":  [
+                                                                   "记起，想起"
+                                                               ],
+                                                  "englishContext":  "Grandma has a few shallow lines on her forehead, marks carved by the years; when she smiles, her brows lift gently, and her lips curve into a soft arc—these features I can always clearly recollect.",
+                                                  "chineseContext":  "老相册里的泛黄照片，总在不经意间唤起（remind）回忆。奶奶的额（forehead）上有几道浅纹，那是岁月刻下的痕迹；她笑时眉（brow）头会轻轻扬起，嘴角（lip）弯成温柔的弧 ——这些特征（feature），我总能清晰记起（recollect）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-007-remind",
+                                                  "canonicalWord":  "remind",
+                                                  "word":  "remind",
+                                                  "phonetic":  "rɪˈmaɪnd",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 提醒，使想起；~sb. of 使某人想起",
+                                                  "meanings":  [
+                                                                   "提醒，使想起",
+                                                                   "~sb. of 使某人想起"
+                                                               ],
+                                                  "englishContext":  "The yellowed photos in the old album always remind us of memories inadvertently.",
+                                                  "chineseContext":  "老相册里的泛黄照片，总在不经意间唤起（remind）回忆。奶奶的额（forehead）上有几道浅纹，那是岁月刻下的痕迹；她笑时眉（brow）头会轻轻扬起，嘴角（lip）弯成温柔的弧 ——这些特征（feature），我总能清晰记起（recollect）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-008-retell",
+                                                  "canonicalWord":  "retell",
+                                                  "word":  "retell",
+                                                  "phonetic":  "ˌriː ˈtel",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 重新讲述，复述",
+                                                  "meanings":  [
+                                                                   "重新讲述，复述"
+                                                               ],
+                                                  "englishContext":  "On summer nights in childhood, we often sat under the pagoda tree listening to her retell the past.",
+                                                  "chineseContext":  "童年的夏夜，常围坐在槐树下听她复述（retell）往事。她说，人这一生，就像一本不断续写的书，每个片段都藏着独有的特质（trait）。比如村口的李伯，总爱侧（sideways）身倚 （lean）着门框，脾气（temper）像夏日的雷，来得快去得也快，但帮人时从不含糊——这是他性格（character）里的直爽。而教书的张老师，说话时舌尖（tongue）轻抵牙齿，语调温和，哪怕学生犯错，也会先抚平自己的情绪（emotion），再耐心引导——这是她性情 （personality）里的宽厚。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-009-repeat",
+                                                  "canonicalWord":  "repeat",
+                                                  "word":  "repeat",
+                                                  "phonetic":  "rɪˈpiː t",
+                                                  "partOfSpeech":  "v/adj.",
+                                                  "definition":  "v/adj. 重复；再次光顾的",
+                                                  "meanings":  [
+                                                                   "重复",
+                                                                   "再次光顾的"
+                                                               ],
+                                                  "englishContext":  "They find that those moments that once mortified them have now become footnotes to growth; those instructions repeated countless times are actually cares hidden in nagging.",
+                                                  "chineseContext":  "人到中年，常回头回顾（retrospect）。发现那些曾让自己难堪（mortify）的瞬间，如今竟成了成长的注脚；那些重复（repeat）过无数次的叮嘱，其实是藏在唠叨（jaw）里的牵挂。大脑（brain）像个精密的仓库，不仅存着事件的轮廓（skeleton），更记得当时的体温、声音里的起伏，甚至空气里弥漫（pervade）的味道。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-010-retrospect",
+                                                  "canonicalWord":  "retrospect",
+                                                  "word":  "retrospect",
+                                                  "phonetic":  "ˈ retrəspekt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 回顾 ； retrospective 回顾的",
+                                                  "meanings":  [
+                                                                   "回顾",
+                                                                   "retrospective 回顾的"
+                                                               ],
+                                                  "englishContext":  "When people reach middle age, they often look back in retrospect.",
+                                                  "chineseContext":  "人到中年，常回头回顾（retrospect）。发现那些曾让自己难堪（mortify）的瞬间，如今竟成了成长的注脚；那些重复（repeat）过无数次的叮嘱，其实是藏在唠叨（jaw）里的牵挂。大脑（brain）像个精密的仓库，不仅存着事件的轮廓（skeleton），更记得当时的体温、声音里的起伏，甚至空气里弥漫（pervade）的味道。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-011-impress",
+                                                  "canonicalWord":  "impress",
+                                                  "word":  "impress",
+                                                  "phonetic":  "ɪmˈpres",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 给……深刻印象，使铭记",
+                                                  "meanings":  [
+                                                                   "给……深刻印象，使铭记"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-55-012-distinguish",
+                                                  "canonicalWord":  "distinguish",
+                                                  "word":  "distinguish",
+                                                  "phonetic":  "dɪˈstɪŋɡwɪʃ",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 区别，辨别；使出众",
+                                                  "meanings":  [
+                                                                   "区别，辨别",
+                                                                   "使出众"
+                                                               ],
+                                                  "englishContext":  "We always distinguish each other in small details.",
+                                                  "chineseContext":  "我们总在细微处区分（distinguish）彼此。有人习惯用下巴（chin）轻抬示意，有人说话时会轻咬嘴唇（lip）；有人面对困境时眉头（brow）紧锁，有人却能笑着扬起嘴角。这些不经意的举止（manner），像独特的印记，让每个人在人群中显得鲜明。就像爷爷，他思考时总爱用指节轻敲额头（forehead），仿佛大脑（brain）里的思绪需要这样的节奏才能理顺 ——这成了我们辨认他的标志。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-013-differentiate",
+                                                  "canonicalWord":  "differentiate",
+                                                  "word":  "differentiate",
+                                                  "phonetic":  "ˌdɪfəˈrenʃieɪt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 区分，区别，差别对待",
+                                                  "meanings":  [
+                                                                   "区分，区别，差别对待"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-55-014-personality",
+                                                  "canonicalWord":  "personality",
+                                                  "word":  "personality",
+                                                  "phonetic":  "ˌpɜː səˈnæləti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 个性，人格",
+                                                  "meanings":  [
+                                                                   "个性，人格"
+                                                               ],
+                                                  "englishContext":  "Even if students made mistakes, she would first calm her emotions before guiding them patiently—that was the kindness in her personality.",
+                                                  "chineseContext":  "童年的夏夜，常围坐在槐树下听她复述（retell）往事。她说，人这一生，就像一本不断续写的书，每个片段都藏着独有的特质（trait）。比如村口的李伯，总爱侧（sideways）身倚 （lean）着门框，脾气（temper）像夏日的雷，来得快去得也快，但帮人时从不含糊——这是他性格（character）里的直爽。而教书的张老师，说话时舌尖（tongue）轻抵牙齿，语调温和，哪怕学生犯错，也会先抚平自己的情绪（emotion），再耐心引导——这是她性情 （personality）里的宽厚。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-015-character",
+                                                  "canonicalWord":  "character",
+                                                  "word":  "character",
+                                                  "phonetic":  "ˈkærəktə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 性格，特征，人物",
+                                                  "meanings":  [
+                                                                   "性格，特征，人物"
+                                                               ],
+                                                  "englishContext":  "For example, Uncle Li at the village entrance always liked to lean sideways against the doorframe; his temper was like summer thunder, coming and going quickly, but he was never vague when helping others—that was the straightforwardness in his character.",
+                                                  "chineseContext":  "童年的夏夜，常围坐在槐树下听她复述（retell）往事。她说，人这一生，就像一本不断续写的书，每个片段都藏着独有的特质（trait）。比如村口的李伯，总爱侧（sideways）身倚 （lean）着门框，脾气（temper）像夏日的雷，来得快去得也快，但帮人时从不含糊——这是他性格（character）里的直爽。而教书的张老师，说话时舌尖（tongue）轻抵牙齿，语调温和，哪怕学生犯错，也会先抚平自己的情绪（emotion），再耐心引导——这是她性情 （personality）里的宽厚。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-016-trait",
+                                                  "canonicalWord":  "trait",
+                                                  "word":  "trait",
+                                                  "phonetic":  "treɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 特性，特点",
+                                                  "meanings":  [
+                                                                   "特性，特点"
+                                                               ],
+                                                  "englishContext":  "She said that a person’s life is like a book being continuously written, with each fragment hiding unique traits.",
+                                                  "chineseContext":  "童年的夏夜，常围坐在槐树下听她复述（retell）往事。她说，人这一生，就像一本不断续写的书，每个片段都藏着独有的特质（trait）。比如村口的李伯，总爱侧（sideways）身倚 （lean）着门框，脾气（temper）像夏日的雷，来得快去得也快，但帮人时从不含糊——这是他性格（character）里的直爽。而教书的张老师，说话时舌尖（tongue）轻抵牙齿，语调温和，哪怕学生犯错，也会先抚平自己的情绪（emotion），再耐心引导——这是她性情 （personality）里的宽厚。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-017-virtue",
+                                                  "canonicalWord":  "virtue",
+                                                  "word":  "virtue",
+                                                  "phonetic":  "ˈvɜː tʃuː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 美德，德行，优点",
+                                                  "meanings":  [
+                                                                   "美德，德行，优点"
+                                                               ],
+                                                  "englishContext":  "Mom would wipe cream from the cake on my cheek and bless me with a smile: \"Grow up with resilience, like a small tree.\" When I won an award for the first time, Dad patted my shoulder, pride in his tone overflowing: \"This is just the beginning.\" The emotions from these moments are like seeds falling in the heart, slowly growing into virtues in one’s character.",
+                                                  "chineseContext":  "生命里的重要时刻，总离不开温度。儿时生日，全家围坐庆祝（celebrate），妈妈会把蛋糕上的奶油抹在我脸颊（cheek），笑着祝福（bless）：“要像小树一样，带着韧劲长大。”第一次获奖时，爸爸拍拍我的肩，语气里的骄傲漫过喉咙（throat）：“这只是开始。”这些瞬间的感动（emotion），像种子落在心田，慢慢长成性格里的美德（virtue）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-018-feature",
+                                                  "canonicalWord":  "feature",
+                                                  "word":  "feature",
+                                                  "phonetic":  "ˈfiː tʃə(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 特征，面容的一部分；以……为特色",
+                                                  "meanings":  [
+                                                                   "特征，面容的一部分",
+                                                                   "以……为特色"
+                                                               ],
+                                                  "englishContext":  "Grandma has a few shallow lines on her forehead, marks carved by the years; when she smiles, her brows lift gently, and her lips curve into a soft arc—these features I can always clearly recollect.",
+                                                  "chineseContext":  "老相册里的泛黄照片，总在不经意间唤起（remind）回忆。奶奶的额（forehead）上有几道浅纹，那是岁月刻下的痕迹；她笑时眉（brow）头会轻轻扬起，嘴角（lip）弯成温柔的弧 ——这些特征（feature），我总能清晰记起（recollect）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-019-emotion",
+                                                  "canonicalWord":  "emotion",
+                                                  "word":  "emotion",
+                                                  "phonetic":  "ɪˈməʊʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 情绪，情感",
+                                                  "meanings":  [
+                                                                   "情绪，情感"
+                                                               ],
+                                                  "englishContext":  "Even if students made mistakes, she would first calm her emotions before guiding them patiently—that was the kindness in her personality.",
+                                                  "chineseContext":  "童年的夏夜，常围坐在槐树下听她复述（retell）往事。她说，人这一生，就像一本不断续写的书，每个片段都藏着独有的特质（trait）。比如村口的李伯，总爱侧（sideways）身倚 （lean）着门框，脾气（temper）像夏日的雷，来得快去得也快，但帮人时从不含糊——这是他性格（character）里的直爽。而教书的张老师，说话时舌尖（tongue）轻抵牙齿，语调温和，哪怕学生犯错，也会先抚平自己的情绪（emotion），再耐心引导——这是她性情 （personality）里的宽厚。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-020-mood",
+                                                  "canonicalWord":  "mood",
+                                                  "word":  "mood",
+                                                  "phonetic":  "muː d",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 心情，情绪；moody adj. 易怒的",
+                                                  "meanings":  [
+                                                                   "心情，情绪",
+                                                                   "moody adj. 易怒的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-55-021-temper",
+                                                  "canonicalWord":  "temper",
+                                                  "word":  "temper",
+                                                  "phonetic":  "ˈtempə(r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 坏脾气，情绪；使缓和",
+                                                  "meanings":  [
+                                                                   "坏脾气，情绪",
+                                                                   "使缓和"
+                                                               ],
+                                                  "englishContext":  "For example, Uncle Li at the village entrance always liked to lean sideways against the doorframe; his temper was like summer thunder, coming and going quickly, but he was never vague when helping others—that was the straightforwardness in his character.",
+                                                  "chineseContext":  "童年的夏夜，常围坐在槐树下听她复述（retell）往事。她说，人这一生，就像一本不断续写的书，每个片段都藏着独有的特质（trait）。比如村口的李伯，总爱侧（sideways）身倚 （lean）着门框，脾气（temper）像夏日的雷，来得快去得也快，但帮人时从不含糊——这是他性格（character）里的直爽。而教书的张老师，说话时舌尖（tongue）轻抵牙齿，语调温和，哪怕学生犯错，也会先抚平自己的情绪（emotion），再耐心引导——这是她性情 （personality）里的宽厚。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-022-manner",
+                                                  "canonicalWord":  "manner",
+                                                  "word":  "manner",
+                                                  "phonetic":  "ˈmænə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 举止，礼貌，方式，风俗",
+                                                  "meanings":  [
+                                                                   "举止，礼貌，方式，风俗"
+                                                               ],
+                                                  "englishContext":  "These casual manners are like unique marks, making each person stand out in a crowd.",
+                                                  "chineseContext":  "我们总在细微处区分（distinguish）彼此。有人习惯用下巴（chin）轻抬示意，有人说话时会轻咬嘴唇（lip）；有人面对困境时眉头（brow）紧锁，有人却能笑着扬起嘴角。这些不经意的举止（manner），像独特的印记，让每个人在人群中显得鲜明。就像爷爷，他思考时总爱用指节轻敲额头（forehead），仿佛大脑（brain）里的思绪需要这样的节奏才能理顺 ——这成了我们辨认他的标志。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-023-attitude",
+                                                  "canonicalWord":  "attitude",
+                                                  "word":  "attitude",
+                                                  "phonetic":  "ˈætɪtjuː d",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 态度，看法； keep a firm~ 持坚定态度",
+                                                  "meanings":  [
+                                                                   "态度，看法",
+                                                                   "keep a firm~ 持坚定态度"
+                                                               ],
+                                                  "englishContext":  "Some warm others with kindness, some show their attitude through persistence, and some surmount difficulties with wisdom.",
+                                                  "chineseContext":  "我们都是时间的参与者（participate）。有人用善良温暖他人，有人用坚持诠释态度（attitude），有人用智慧克服（surmount）困厄。这些特质（trait），不分大小，都在为生命添彩。就像颅骨（skull）支撑着头颅，那些刻在骨子里的坚守，也支撑着我们成为独一无二的自己。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-024-brain",
+                                                  "canonicalWord":  "brain",
+                                                  "word":  "brain",
+                                                  "phonetic":  "breɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 脑，智慧，智力",
+                                                  "meanings":  [
+                                                                   "脑，智慧，智力"
+                                                               ],
+                                                  "englishContext":  "Just like grandpa, when he thinks, he always likes to tap his forehead with his knuckles, as if the thoughts in his brain need such a rhythm to sort out — this has become the sign by which we recognize him.",
+                                                  "chineseContext":  "我们总在细微处区分（distinguish）彼此。有人习惯用下巴（chin）轻抬示意，有人说话时会轻咬嘴唇（lip）；有人面对困境时眉头（brow）紧锁，有人却能笑着扬起嘴角。这些不经意的举止（manner），像独特的印记，让每个人在人群中显得鲜明。就像爷爷，他思考时总爱用指节轻敲额头（forehead），仿佛大脑（brain）里的思绪需要这样的节奏才能理顺 ——这成了我们辨认他的标志。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-025-skull",
+                                                  "canonicalWord":  "skull",
+                                                  "word":  "skull",
+                                                  "phonetic":  "skʌl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 头脑，头骨",
+                                                  "meanings":  [
+                                                                   "头脑，头骨"
+                                                               ],
+                                                  "englishContext":  "Just as the skull supports the head, those persistences engraved in our bones also help us become unique individuals.",
+                                                  "chineseContext":  "我们都是时间的参与者（participate）。有人用善良温暖他人，有人用坚持诠释态度（attitude），有人用智慧克服（surmount）困厄。这些特质（trait），不分大小，都在为生命添彩。就像颅骨（skull）支撑着头颅，那些刻在骨子里的坚守，也支撑着我们成为独一无二的自己。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-026-forehead",
+                                                  "canonicalWord":  "forehead",
+                                                  "word":  "forehead",
+                                                  "phonetic":  "ˈfɒrɪd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 额",
+                                                  "meanings":  [
+                                                                   "额"
+                                                               ],
+                                                  "englishContext":  "Grandma has a few shallow lines on her forehead, marks carved by the years; when she smiles, her brows lift gently, and her lips curve into a soft arc—these features I can always clearly recollect.",
+                                                  "chineseContext":  "老相册里的泛黄照片，总在不经意间唤起（remind）回忆。奶奶的额（forehead）上有几道浅纹，那是岁月刻下的痕迹；她笑时眉（brow）头会轻轻扬起，嘴角（lip）弯成温柔的弧 ——这些特征（feature），我总能清晰记起（recollect）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-027-brow",
+                                                  "canonicalWord":  "brow",
+                                                  "word":  "brow",
+                                                  "phonetic":  "braʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 眉，眉毛",
+                                                  "meanings":  [
+                                                                   "眉，眉毛"
+                                                               ],
+                                                  "englishContext":  "Grandma has a few shallow lines on her forehead, marks carved by the years; when she smiles, her brows lift gently, and her lips curve into a soft arc—these features I can always clearly recollect.",
+                                                  "chineseContext":  "老相册里的泛黄照片，总在不经意间唤起（remind）回忆。奶奶的额（forehead）上有几道浅纹，那是岁月刻下的痕迹；她笑时眉（brow）头会轻轻扬起，嘴角（lip）弯成温柔的弧 ——这些特征（feature），我总能清晰记起（recollect）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-028-cheek",
+                                                  "canonicalWord":  "cheek",
+                                                  "word":  "cheek",
+                                                  "phonetic":  "tʃiː k",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 面颊；cheek to cheek 脸贴脸",
+                                                  "meanings":  [
+                                                                   "面颊",
+                                                                   "cheek to cheek 脸贴脸"
+                                                               ],
+                                                  "englishContext":  "Mom would wipe cream from the cake on my cheek and bless me with a smile: \"Grow up with resilience, like a small tree.\" When I won an award for the first time, Dad patted my shoulder, pride in his tone overflowing: \"This is just the beginning.\" The emotions from these moments are like seeds falling in the heart, slowly growing into virtues in one’s character.",
+                                                  "chineseContext":  "生命里的重要时刻，总离不开温度。儿时生日，全家围坐庆祝（celebrate），妈妈会把蛋糕上的奶油抹在我脸颊（cheek），笑着祝福（bless）：“要像小树一样，带着韧劲长大。”第一次获奖时，爸爸拍拍我的肩，语气里的骄傲漫过喉咙（throat）：“这只是开始。”这些瞬间的感动（emotion），像种子落在心田，慢慢长成性格里的美德（virtue）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-029-lip",
+                                                  "canonicalWord":  "lip",
+                                                  "word":  "lip",
+                                                  "phonetic":  "lɪp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 嘴唇，（洞口等的）边缘",
+                                                  "meanings":  [
+                                                                   "嘴唇，（洞口等的）边缘"
+                                                               ],
+                                                  "englishContext":  "Some are used to lifting their chin slightly to signal, while others bite their lip gently when speaking; some frown when facing difficulties, while others can smile and lift the corners of their mouth.",
+                                                  "chineseContext":  "老相册里的泛黄照片，总在不经意间唤起（remind）回忆。奶奶的额（forehead）上有几道浅纹，那是岁月刻下的痕迹；她笑时眉（brow）头会轻轻扬起，嘴角（lip）弯成温柔的弧 ——这些特征（feature），我总能清晰记起（recollect）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-030-tongue",
+                                                  "canonicalWord":  "tongue",
+                                                  "word":  "tongue",
+                                                  "phonetic":  "tʌŋ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 舌头，语言；a slip of the~ 口误",
+                                                  "meanings":  [
+                                                                   "舌头，语言",
+                                                                   "a slip of the~ 口误"
+                                                               ],
+                                                  "englishContext":  "And Teacher Zhang, who taught at the school, would press the tip of her tongue against her teeth when speaking, with a gentle tone.",
+                                                  "chineseContext":  "童年的夏夜，常围坐在槐树下听她复述（retell）往事。她说，人这一生，就像一本不断续写的书，每个片段都藏着独有的特质（trait）。比如村口的李伯，总爱侧（sideways）身倚 （lean）着门框，脾气（temper）像夏日的雷，来得快去得也快，但帮人时从不含糊——这是他性格（character）里的直爽。而教书的张老师，说话时舌尖（tongue）轻抵牙齿，语调温和，哪怕学生犯错，也会先抚平自己的情绪（emotion），再耐心引导——这是她性情 （personality）里的宽厚。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-031-throat",
+                                                  "canonicalWord":  "throat",
+                                                  "word":  "throat",
+                                                  "phonetic":  "θrəʊt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 喉咙，嗓子",
+                                                  "meanings":  [
+                                                                   "喉咙，嗓子"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "生命里的重要时刻，总离不开温度。儿时生日，全家围坐庆祝（celebrate），妈妈会把蛋糕上的奶油抹在我脸颊（cheek），笑着祝福（bless）：“要像小树一样，带着韧劲长大。”第一次获奖时，爸爸拍拍我的肩，语气里的骄傲漫过喉咙（throat）：“这只是开始。”这些瞬间的感动（emotion），像种子落在心田，慢慢长成性格里的美德（virtue）。"
+                                              },
+                                              {
+                                                  "id":  "source-day-55-032-chin",
+                                                  "canonicalWord":  "chin",
+                                                  "word":  "chin",
+                                                  "phonetic":  "tʃɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 下巴",
+                                                  "meanings":  [
+                                                                   "下巴"
+                                                               ],
+                                                  "englishContext":  "Some are used to lifting their chin slightly to signal, while others bite their lip gently when speaking; some frown when facing difficulties, while others can smile and lift the corners of their mouth.",
+                                                  "chineseContext":  "我们总在细微处区分（distinguish）彼此。有人习惯用下巴（chin）轻抬示意，有人说话时会轻咬嘴唇（lip）；有人面对困境时眉头（brow）紧锁，有人却能笑着扬起嘴角。这些不经意的举止（manner），像独特的印记，让每个人在人群中显得鲜明。就像爷爷，他思考时总爱用指节轻敲额头（forehead），仿佛大脑（brain）里的思绪需要这样的节奏才能理顺 ——这成了我们辨认他的标志。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-56",
+                           "originalDay":  56,
+                           "title":  "身体",
+                           "category":  "动作",
+                           "chineseArticle":  [
+                                                  "清晨的阳光透过窗帘，落在沉睡（asleep）的人脸上。睫毛轻颤，他打了个呵欠（yawn），慢慢睁开眼——视觉（visual）系统率先苏醒，窗外的树影从模糊（vague）变得清晰（visible），这是眼睛（sight）在调节焦距，也是视力（eyesight）的日常工作。",
+                                                  "坐起身时，腰部（waist）微微发力，脊椎带动肩膀（shoulder）抬起，手肘（elbow）撑在床沿，手腕（wrist）自然弯曲。这些肢体（limb）的联动，全靠关节（joint）的灵活配合：膝盖（knee）在起身时轻弯，脚踝（ankle）稳住重心，脚跟（heel）先着地，脚趾（toe）再顺势撑起——一套动作行云流水，藏着身体千万次磨合的默契。",
+                                                  "洗漱时，手掌（palm）接起温水，拇指（thumb）和手指（finger）配合搓揉脸颊，水流从颈部（neck）滑向胸口（chest），带走睡意。镜子里，能看到肋骨（rib）撑起的胸廓，随着呼吸起伏：吸气时，肺（lung）像张开的气囊，新鲜空气顺着气管涌入；呼气时，腹部 （abdomen）微收，将废气排出。这一呼一吸间，脉搏（pulse）在手腕处轻轻跳动，动脉（artery）里的血液正带着氧气奔向全身。",
+                                                  "早餐的香气刺激着嗅觉，胃（stomach）开始分泌消化液。咀嚼时，牙齿（dental）研磨食物，舌头（tongue）搅拌推送，唾液腺（gland）分泌的液体帮助初步消化。食物进入肠道（intestine）后，营养被吸收，多余的废物会被肝脏（liver）过滤，肾脏（kidney）则负责净化血液——这些内脏器官（organ）默默工作，维持着身体的平衡。",
+                                                  "午后的困倦袭来，趴在桌上小睡（nap）片刻。这时，生物节律（biorhythm）在悄悄调节：呼吸放缓，神经（nerve）放松，荷尔蒙（hormone）分泌趋于平稳。即使打盹（doze），免疫系统（immune system）也没闲着，免疫细胞正抵御着潜在的病菌，就像身体的隐形卫士。",
+                                                  "运动时，身体的协同更令人惊叹。跑步时，大腿（thigh）肌肉带动膝盖（knee）屈伸，脚掌（palm 此处指脚掌）落地时，脚踝（ankle）缓冲震动；挥拳（fist）时，手臂（limb）肌肉收缩，肩关节（joint）旋转，每一个动作都需要神经（nerve）精准控制。出汗时，毛孔 （pore）张开散热，维持体温稳定。",
+                                                  "身体的智慧，藏在每一个细节里：冷时毛孔收缩，热时出汗；累了会打呵欠（yawn），病了会发烧提醒。就连不起眼的习惯（habit），也在塑造着它——久坐会让腰部（waist）酸胀，坚持锻炼能增强心肺功能。懂得倾听身体的信号，养成好的生活方式（lifestyle），便是对这份智慧最好的回应。 The wisdom of the body is hidden in every detail: pores shrink when cold and sweat when hot; you yawn when tired, and fever reminds you when sick. Even the 不起眼 habits are shaping it — sitting for a long time will make the waist sore, and persistent exercise can enhance cardiopulmonary function. Knowing how to listen to the body\u0027s signals and develop a good lifestyle is the best response to this wisdom."
+                                              ],
+                           "englishArticle":  [
+                                                  "The morning sun filters through the curtains, falling on the face of the asleep person. Eyelashes flutter slightly; he yawns and slowly opens his eyes — the visual system wakes up first. The shadow of the tree outside the window changes from vague to visible. This is the sight adjusting the focus, and it is also the daily work of eyesight.",
+                                                  "When sitting up, the waist exerts a little force. The spine drives the shoulders to lift, the elbows prop on the edge of the bed, and the wrists bend naturally. The linkage of these limbs all relies on the flexible cooperation of joints: the knees bend slightly when getting up, the ankles stabilize the center of gravity, the heels touch the ground first, and then the toes prop up smoothly — this set of movements flows like water, hiding the tacit understanding formed by the body\u0027s thousands of times of running-in.",
+                                                  "When washing, the palm catches warm water. The thumb and fingers work together to rub the cheeks, and the water slides from the neck to the chest, taking away drowsiness. In the mirror, you can see the rib cage supported by ribs, rising and falling with breathing: when inhaling, the lungs are like opened airbags, and fresh air pours in along the trachea; when exhaling, the abdomen contracts slightly to expel waste gas. Between this inhalation and exhalation, the pulse beats gently at the wrist, and the blood in the arteries is carrying oxygen to the whole body.",
+                                                  "The aroma of breakfast stimulates the sense of smell, and the stomach begins to secrete digestive juice. When chewing, the teeth grind the food, the tongue stirs and pushes it, and the liquid secreted by the salivary glands helps with initial digestion. After food enters the intestines, nutrients are absorbed, excess waste is filtered by the liver, and the kidneys are responsible for purifying the blood — these internal organs work silently to maintain the body\u0027s balance.",
+                                                  "Sleepiness strikes in the afternoon, so he lies on the desk for a short nap. At this time, the biorhythm is quietly adjusting: breathing slows down, nerves relax, and hormone secretion tends to be stable. Even when dozing, the immune system is not idle; immune cells are resisting potential germs, just like the body\u0027s invisible guards.",
+                                                  "The coordination of the body is even more amazing during exercise. When running, the thigh muscles drive the knees to bend and stretch; when the soles of the feet land, the ankles buffer the vibration; when throwing a fist, the arm muscles contract and the shoulder joints rotate. Every movement requires precise control of the nerves. When sweating, the pores open to dissipate heat and maintain a stable body temperature."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-56-001-neck",
+                                                  "canonicalWord":  "neck",
+                                                  "word":  "neck",
+                                                  "phonetic":  "nek",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 脖子，衣领，海峡",
+                                                  "meanings":  [
+                                                                   "脖子，衣领，海峡"
+                                                               ],
+                                                  "englishContext":  "The thumb and fingers work together to rub the cheeks, and the water slides from the neck to the chest, taking away drowsiness.",
+                                                  "chineseContext":  "洗漱时，手掌（palm）接起温水，拇指（thumb）和手指（finger）配合搓揉脸颊，水流从颈部（neck）滑向胸口（chest），带走睡意。镜子里，能看到肋骨（rib）撑起的胸廓，随着呼吸起伏：吸气时，肺（lung）像张开的气囊，新鲜空气顺着气管涌入；呼气时，腹部 （abdomen）微收，将废气排出。这一呼一吸间，脉搏（pulse）在手腕处轻轻跳动，动脉（artery）里的血液正带着氧气奔向全身。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-002-shoulder",
+                                                  "canonicalWord":  "shoulder",
+                                                  "word":  "shoulder",
+                                                  "phonetic":  "ˈʃəʊldə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 肩，肩膀",
+                                                  "meanings":  [
+                                                                   "肩，肩膀"
+                                                               ],
+                                                  "englishContext":  "When running, the thigh muscles drive the knees to bend and stretch; when the soles of the feet land, the ankles buffer the vibration; when throwing a fist, the arm muscles contract and the shoulder joints rotate.",
+                                                  "chineseContext":  "坐起身时，腰部（waist）微微发力，脊椎带动肩膀（shoulder）抬起，手肘（elbow）撑在床沿，手腕（wrist）自然弯曲。这些肢体（limb）的联动，全靠关节（joint）的灵活配合：膝盖（knee）在起身时轻弯，脚踝（ankle）稳住重心，脚跟（heel）先着地，脚趾（toe）再顺势撑起——一套动作行云流水，藏着身体千万次磨合的默契。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-003-limb",
+                                                  "canonicalWord":  "limb",
+                                                  "word":  "limb",
+                                                  "phonetic":  "lɪm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 肢，树枝；an artificial~假肢",
+                                                  "meanings":  [
+                                                                   "肢，树枝",
+                                                                   "an artificial~假肢"
+                                                               ],
+                                                  "englishContext":  "The linkage of these limbs all relies on the flexible cooperation of joints: the knees bend slightly when getting up, the ankles stabilize the center of gravity, the heels touch the ground first, and then the toes prop up smoothly — this set of movements flows like water, hiding the tacit understanding formed by the body\u0027s thousands of times of running-in.",
+                                                  "chineseContext":  "坐起身时，腰部（waist）微微发力，脊椎带动肩膀（shoulder）抬起，手肘（elbow）撑在床沿，手腕（wrist）自然弯曲。这些肢体（limb）的联动，全靠关节（joint）的灵活配合：膝盖（knee）在起身时轻弯，脚踝（ankle）稳住重心，脚跟（heel）先着地，脚趾（toe）再顺势撑起——一套动作行云流水，藏着身体千万次磨合的默契。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-004-elbow",
+                                                  "canonicalWord":  "elbow",
+                                                  "word":  "elbow",
+                                                  "phonetic":  "ˈelbəʊ",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 肘部；用肘挤",
+                                                  "meanings":  [
+                                                                   "肘部",
+                                                                   "用肘挤"
+                                                               ],
+                                                  "englishContext":  "The spine drives the shoulders to lift, the elbows prop on the edge of the bed, and the wrists bend naturally.",
+                                                  "chineseContext":  "坐起身时，腰部（waist）微微发力，脊椎带动肩膀（shoulder）抬起，手肘（elbow）撑在床沿，手腕（wrist）自然弯曲。这些肢体（limb）的联动，全靠关节（joint）的灵活配合：膝盖（knee）在起身时轻弯，脚踝（ankle）稳住重心，脚跟（heel）先着地，脚趾（toe）再顺势撑起——一套动作行云流水，藏着身体千万次磨合的默契。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-005-wrist",
+                                                  "canonicalWord":  "wrist",
+                                                  "word":  "wrist",
+                                                  "phonetic":  "rɪst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 腕，腕关节",
+                                                  "meanings":  [
+                                                                   "腕，腕关节"
+                                                               ],
+                                                  "englishContext":  "Between this inhalation and exhalation, the pulse beats gently at the wrist, and the blood in the arteries is carrying oxygen to the whole body.",
+                                                  "chineseContext":  "坐起身时，腰部（waist）微微发力，脊椎带动肩膀（shoulder）抬起，手肘（elbow）撑在床沿，手腕（wrist）自然弯曲。这些肢体（limb）的联动，全靠关节（joint）的灵活配合：膝盖（knee）在起身时轻弯，脚踝（ankle）稳住重心，脚跟（heel）先着地，脚趾（toe）再顺势撑起——一套动作行云流水，藏着身体千万次磨合的默契。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-006-thumb",
+                                                  "canonicalWord":  "thumb",
+                                                  "word":  "thumb",
+                                                  "phonetic":  "θʌm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 拇指",
+                                                  "meanings":  [
+                                                                   "拇指"
+                                                               ],
+                                                  "englishContext":  "The thumb and fingers work together to rub the cheeks, and the water slides from the neck to the chest, taking away drowsiness.",
+                                                  "chineseContext":  "洗漱时，手掌（palm）接起温水，拇指（thumb）和手指（finger）配合搓揉脸颊，水流从颈部（neck）滑向胸口（chest），带走睡意。镜子里，能看到肋骨（rib）撑起的胸廓，随着呼吸起伏：吸气时，肺（lung）像张开的气囊，新鲜空气顺着气管涌入；呼气时，腹部 （abdomen）微收，将废气排出。这一呼一吸间，脉搏（pulse）在手腕处轻轻跳动，动脉（artery）里的血液正带着氧气奔向全身。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-007-finger",
+                                                  "canonicalWord":  "finger",
+                                                  "word":  "finger",
+                                                  "phonetic":  "ˈfɪŋɡə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 手指；fingerprint n. 指纹",
+                                                  "meanings":  [
+                                                                   "手指",
+                                                                   "fingerprint n. 指纹"
+                                                               ],
+                                                  "englishContext":  "The thumb and fingers work together to rub the cheeks, and the water slides from the neck to the chest, taking away drowsiness.",
+                                                  "chineseContext":  "洗漱时，手掌（palm）接起温水，拇指（thumb）和手指（finger）配合搓揉脸颊，水流从颈部（neck）滑向胸口（chest），带走睡意。镜子里，能看到肋骨（rib）撑起的胸廓，随着呼吸起伏：吸气时，肺（lung）像张开的气囊，新鲜空气顺着气管涌入；呼气时，腹部 （abdomen）微收，将废气排出。这一呼一吸间，脉搏（pulse）在手腕处轻轻跳动，动脉（artery）里的血液正带着氧气奔向全身。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-008-fist",
+                                                  "canonicalWord":  "fist",
+                                                  "word":  "fist",
+                                                  "phonetic":  "fɪst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 拳头，拳",
+                                                  "meanings":  [
+                                                                   "拳头，拳"
+                                                               ],
+                                                  "englishContext":  "When running, the thigh muscles drive the knees to bend and stretch; when the soles of the feet land, the ankles buffer the vibration; when throwing a fist, the arm muscles contract and the shoulder joints rotate.",
+                                                  "chineseContext":  "运动时，身体的协同更令人惊叹。跑步时，大腿（thigh）肌肉带动膝盖（knee）屈伸，脚掌（palm 此处指脚掌）落地时，脚踝（ankle）缓冲震动；挥拳（fist）时，手臂（limb）肌肉收缩，肩关节（joint）旋转，每一个动作都需要神经（nerve）精准控制。出汗时，毛孔 （pore）张开散热，维持体温稳定。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-009-chest",
+                                                  "canonicalWord":  "chest",
+                                                  "word":  "chest",
+                                                  "phonetic":  "tʃest",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 胸，胸部",
+                                                  "meanings":  [
+                                                                   "胸，胸部"
+                                                               ],
+                                                  "englishContext":  "The thumb and fingers work together to rub the cheeks, and the water slides from the neck to the chest, taking away drowsiness.",
+                                                  "chineseContext":  "洗漱时，手掌（palm）接起温水，拇指（thumb）和手指（finger）配合搓揉脸颊，水流从颈部（neck）滑向胸口（chest），带走睡意。镜子里，能看到肋骨（rib）撑起的胸廓，随着呼吸起伏：吸气时，肺（lung）像张开的气囊，新鲜空气顺着气管涌入；呼气时，腹部 （abdomen）微收，将废气排出。这一呼一吸间，脉搏（pulse）在手腕处轻轻跳动，动脉（artery）里的血液正带着氧气奔向全身。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-010-abdomen",
+                                                  "canonicalWord":  "abdomen",
+                                                  "word":  "abdomen",
+                                                  "phonetic":  "ˈæbdəmən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 腹，腹部",
+                                                  "meanings":  [
+                                                                   "腹，腹部"
+                                                               ],
+                                                  "englishContext":  "In the mirror, you can see the rib cage supported by ribs, rising and falling with breathing: when inhaling, the lungs are like opened airbags, and fresh air pours in along the trachea; when exhaling, the abdomen contracts slightly to expel waste gas.",
+                                                  "chineseContext":  "洗漱时，手掌（palm）接起温水，拇指（thumb）和手指（finger）配合搓揉脸颊，水流从颈部（neck）滑向胸口（chest），带走睡意。镜子里，能看到肋骨（rib）撑起的胸廓，随着呼吸起伏：吸气时，肺（lung）像张开的气囊，新鲜空气顺着气管涌入；呼气时，腹部 （abdomen）微收，将废气排出。这一呼一吸间，脉搏（pulse）在手腕处轻轻跳动，动脉（artery）里的血液正带着氧气奔向全身。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-011-rib",
+                                                  "canonicalWord":  "rib",
+                                                  "word":  "rib",
+                                                  "phonetic":  "rɪb",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 肋骨，排骨",
+                                                  "meanings":  [
+                                                                   "肋骨，排骨"
+                                                               ],
+                                                  "englishContext":  "In the mirror, you can see the rib cage supported by ribs, rising and falling with breathing: when inhaling, the lungs are like opened airbags, and fresh air pours in along the trachea; when exhaling, the abdomen contracts slightly to expel waste gas.",
+                                                  "chineseContext":  "洗漱时，手掌（palm）接起温水，拇指（thumb）和手指（finger）配合搓揉脸颊，水流从颈部（neck）滑向胸口（chest），带走睡意。镜子里，能看到肋骨（rib）撑起的胸廓，随着呼吸起伏：吸气时，肺（lung）像张开的气囊，新鲜空气顺着气管涌入；呼气时，腹部 （abdomen）微收，将废气排出。这一呼一吸间，脉搏（pulse）在手腕处轻轻跳动，动脉（artery）里的血液正带着氧气奔向全身。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-012-waist",
+                                                  "canonicalWord":  "waist",
+                                                  "word":  "waist",
+                                                  "phonetic":  "weɪst",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 腰，腰部",
+                                                  "meanings":  [
+                                                                   "腰，腰部"
+                                                               ],
+                                                  "englishContext":  "When sitting up, the waist exerts a little force.",
+                                                  "chineseContext":  "坐起身时，腰部（waist）微微发力，脊椎带动肩膀（shoulder）抬起，手肘（elbow）撑在床沿，手腕（wrist）自然弯曲。这些肢体（limb）的联动，全靠关节（joint）的灵活配合：膝盖（knee）在起身时轻弯，脚踝（ankle）稳住重心，脚跟（heel）先着地，脚趾（toe）再顺势撑起——一套动作行云流水，藏着身体千万次磨合的默契。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-013-organ",
+                                                  "canonicalWord":  "organ",
+                                                  "word":  "organ",
+                                                  "phonetic":  "ˈɔː ɡən",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 器官，风琴，机构",
+                                                  "meanings":  [
+                                                                   "器官，风琴，机构"
+                                                               ],
+                                                  "englishContext":  "After food enters the intestines, nutrients are absorbed, excess waste is filtered by the liver, and the kidneys are responsible for purifying the blood — these internal organs work silently to maintain the body\u0027s balance.",
+                                                  "chineseContext":  "早餐的香气刺激着嗅觉，胃（stomach）开始分泌消化液。咀嚼时，牙齿（dental）研磨食物，舌头（tongue）搅拌推送，唾液腺（gland）分泌的液体帮助初步消化。食物进入肠道（intestine）后，营养被吸收，多余的废物会被肝脏（liver）过滤，肾脏（kidney）则负责净化血液——这些内脏器官（organ）默默工作，维持着身体的平衡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-014-liver",
+                                                  "canonicalWord":  "liver",
+                                                  "word":  "liver",
+                                                  "phonetic":  "ˈlɪvə(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 肝脏",
+                                                  "meanings":  [
+                                                                   "肝脏"
+                                                               ],
+                                                  "englishContext":  "After food enters the intestines, nutrients are absorbed, excess waste is filtered by the liver, and the kidneys are responsible for purifying the blood — these internal organs work silently to maintain the body\u0027s balance.",
+                                                  "chineseContext":  "早餐的香气刺激着嗅觉，胃（stomach）开始分泌消化液。咀嚼时，牙齿（dental）研磨食物，舌头（tongue）搅拌推送，唾液腺（gland）分泌的液体帮助初步消化。食物进入肠道（intestine）后，营养被吸收，多余的废物会被肝脏（liver）过滤，肾脏（kidney）则负责净化血液——这些内脏器官（organ）默默工作，维持着身体的平衡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-015-stomach",
+                                                  "canonicalWord":  "stomach",
+                                                  "word":  "stomach",
+                                                  "phonetic":  "ˈstʌmək",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 胃口，胃，腹部",
+                                                  "meanings":  [
+                                                                   "胃口，胃，腹部"
+                                                               ],
+                                                  "englishContext":  "The aroma of breakfast stimulates the sense of smell, and the stomach begins to secrete digestive juice.",
+                                                  "chineseContext":  "早餐的香气刺激着嗅觉，胃（stomach）开始分泌消化液。咀嚼时，牙齿（dental）研磨食物，舌头（tongue）搅拌推送，唾液腺（gland）分泌的液体帮助初步消化。食物进入肠道（intestine）后，营养被吸收，多余的废物会被肝脏（liver）过滤，肾脏（kidney）则负责净化血液——这些内脏器官（organ）默默工作，维持着身体的平衡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-016-kidney",
+                                                  "canonicalWord":  "kidney",
+                                                  "word":  "kidney",
+                                                  "phonetic":  "ˈkɪdni",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 肾，肾脏",
+                                                  "meanings":  [
+                                                                   "肾，肾脏"
+                                                               ],
+                                                  "englishContext":  "After food enters the intestines, nutrients are absorbed, excess waste is filtered by the liver, and the kidneys are responsible for purifying the blood — these internal organs work silently to maintain the body\u0027s balance.",
+                                                  "chineseContext":  "早餐的香气刺激着嗅觉，胃（stomach）开始分泌消化液。咀嚼时，牙齿（dental）研磨食物，舌头（tongue）搅拌推送，唾液腺（gland）分泌的液体帮助初步消化。食物进入肠道（intestine）后，营养被吸收，多余的废物会被肝脏（liver）过滤，肾脏（kidney）则负责净化血液——这些内脏器官（organ）默默工作，维持着身体的平衡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-017-lung",
+                                                  "canonicalWord":  "lung",
+                                                  "word":  "lung",
+                                                  "phonetic":  "lʌŋ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 肺",
+                                                  "meanings":  [
+                                                                   "肺"
+                                                               ],
+                                                  "englishContext":  "In the mirror, you can see the rib cage supported by ribs, rising and falling with breathing: when inhaling, the lungs are like opened airbags, and fresh air pours in along the trachea; when exhaling, the abdomen contracts slightly to expel waste gas.",
+                                                  "chineseContext":  "洗漱时，手掌（palm）接起温水，拇指（thumb）和手指（finger）配合搓揉脸颊，水流从颈部（neck）滑向胸口（chest），带走睡意。镜子里，能看到肋骨（rib）撑起的胸廓，随着呼吸起伏：吸气时，肺（lung）像张开的气囊，新鲜空气顺着气管涌入；呼气时，腹部 （abdomen）微收，将废气排出。这一呼一吸间，脉搏（pulse）在手腕处轻轻跳动，动脉（artery）里的血液正带着氧气奔向全身。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-018-gland",
+                                                  "canonicalWord":  "gland",
+                                                  "word":  "gland",
+                                                  "phonetic":  "ɡlænd",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 腺",
+                                                  "meanings":  [
+                                                                   "腺"
+                                                               ],
+                                                  "englishContext":  "When chewing, the teeth grind the food, the tongue stirs and pushes it, and the liquid secreted by the salivary glands helps with initial digestion.",
+                                                  "chineseContext":  "早餐的香气刺激着嗅觉，胃（stomach）开始分泌消化液。咀嚼时，牙齿（dental）研磨食物，舌头（tongue）搅拌推送，唾液腺（gland）分泌的液体帮助初步消化。食物进入肠道（intestine）后，营养被吸收，多余的废物会被肝脏（liver）过滤，肾脏（kidney）则负责净化血液——这些内脏器官（organ）默默工作，维持着身体的平衡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-019-intestine",
+                                                  "canonicalWord":  "intestine",
+                                                  "word":  "intestine",
+                                                  "phonetic":  "ɪnˈtestɪn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 肠",
+                                                  "meanings":  [
+                                                                   "肠"
+                                                               ],
+                                                  "englishContext":  "After food enters the intestines, nutrients are absorbed, excess waste is filtered by the liver, and the kidneys are responsible for purifying the blood — these internal organs work silently to maintain the body\u0027s balance.",
+                                                  "chineseContext":  "早餐的香气刺激着嗅觉，胃（stomach）开始分泌消化液。咀嚼时，牙齿（dental）研磨食物，舌头（tongue）搅拌推送，唾液腺（gland）分泌的液体帮助初步消化。食物进入肠道（intestine）后，营养被吸收，多余的废物会被肝脏（liver）过滤，肾脏（kidney）则负责净化血液——这些内脏器官（organ）默默工作，维持着身体的平衡。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-020-thigh",
+                                                  "canonicalWord":  "thigh",
+                                                  "word":  "thigh",
+                                                  "phonetic":  "θaɪ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 大腿，股",
+                                                  "meanings":  [
+                                                                   "大腿，股"
+                                                               ],
+                                                  "englishContext":  "When running, the thigh muscles drive the knees to bend and stretch; when the soles of the feet land, the ankles buffer the vibration; when throwing a fist, the arm muscles contract and the shoulder joints rotate.",
+                                                  "chineseContext":  "运动时，身体的协同更令人惊叹。跑步时，大腿（thigh）肌肉带动膝盖（knee）屈伸，脚掌（palm 此处指脚掌）落地时，脚踝（ankle）缓冲震动；挥拳（fist）时，手臂（limb）肌肉收缩，肩关节（joint）旋转，每一个动作都需要神经（nerve）精准控制。出汗时，毛孔 （pore）张开散热，维持体温稳定。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-021-joint",
+                                                  "canonicalWord":  "joint",
+                                                  "word":  "joint",
+                                                  "phonetic":  "dʒɔɪnt",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 关节；共同的",
+                                                  "meanings":  [
+                                                                   "关节",
+                                                                   "共同的"
+                                                               ],
+                                                  "englishContext":  "The linkage of these limbs all relies on the flexible cooperation of joints: the knees bend slightly when getting up, the ankles stabilize the center of gravity, the heels touch the ground first, and then the toes prop up smoothly — this set of movements flows like water, hiding the tacit understanding formed by the body\u0027s thousands of times of running-in.",
+                                                  "chineseContext":  "坐起身时，腰部（waist）微微发力，脊椎带动肩膀（shoulder）抬起，手肘（elbow）撑在床沿，手腕（wrist）自然弯曲。这些肢体（limb）的联动，全靠关节（joint）的灵活配合：膝盖（knee）在起身时轻弯，脚踝（ankle）稳住重心，脚跟（heel）先着地，脚趾（toe）再顺势撑起——一套动作行云流水，藏着身体千万次磨合的默契。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-022-knee",
+                                                  "canonicalWord":  "knee",
+                                                  "word":  "knee",
+                                                  "phonetic":  "niː",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 膝盖；a knee bend 屈膝运动",
+                                                  "meanings":  [
+                                                                   "膝盖",
+                                                                   "a knee bend 屈膝运动"
+                                                               ],
+                                                  "englishContext":  "The linkage of these limbs all relies on the flexible cooperation of joints: the knees bend slightly when getting up, the ankles stabilize the center of gravity, the heels touch the ground first, and then the toes prop up smoothly — this set of movements flows like water, hiding the tacit understanding formed by the body\u0027s thousands of times of running-in.",
+                                                  "chineseContext":  "坐起身时，腰部（waist）微微发力，脊椎带动肩膀（shoulder）抬起，手肘（elbow）撑在床沿，手腕（wrist）自然弯曲。这些肢体（limb）的联动，全靠关节（joint）的灵活配合：膝盖（knee）在起身时轻弯，脚踝（ankle）稳住重心，脚跟（heel）先着地，脚趾（toe）再顺势撑起——一套动作行云流水，藏着身体千万次磨合的默契。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-023-ankle",
+                                                  "canonicalWord":  "ankle",
+                                                  "word":  "ankle",
+                                                  "phonetic":  "ˈæŋkl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 踝关节；ankle joint 踝关节",
+                                                  "meanings":  [
+                                                                   "踝关节",
+                                                                   "ankle joint 踝关节"
+                                                               ],
+                                                  "englishContext":  "The linkage of these limbs all relies on the flexible cooperation of joints: the knees bend slightly when getting up, the ankles stabilize the center of gravity, the heels touch the ground first, and then the toes prop up smoothly — this set of movements flows like water, hiding the tacit understanding formed by the body\u0027s thousands of times of running-in.",
+                                                  "chineseContext":  "坐起身时，腰部（waist）微微发力，脊椎带动肩膀（shoulder）抬起，手肘（elbow）撑在床沿，手腕（wrist）自然弯曲。这些肢体（limb）的联动，全靠关节（joint）的灵活配合：膝盖（knee）在起身时轻弯，脚踝（ankle）稳住重心，脚跟（heel）先着地，脚趾（toe）再顺势撑起——一套动作行云流水，藏着身体千万次磨合的默契。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-024-heel",
+                                                  "canonicalWord":  "heel",
+                                                  "word":  "heel",
+                                                  "phonetic":  "hiː l",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 足跟；high-heel 高跟鞋",
+                                                  "meanings":  [
+                                                                   "足跟",
+                                                                   "high-heel 高跟鞋"
+                                                               ],
+                                                  "englishContext":  "The linkage of these limbs all relies on the flexible cooperation of joints: the knees bend slightly when getting up, the ankles stabilize the center of gravity, the heels touch the ground first, and then the toes prop up smoothly — this set of movements flows like water, hiding the tacit understanding formed by the body\u0027s thousands of times of running-in.",
+                                                  "chineseContext":  "坐起身时，腰部（waist）微微发力，脊椎带动肩膀（shoulder）抬起，手肘（elbow）撑在床沿，手腕（wrist）自然弯曲。这些肢体（limb）的联动，全靠关节（joint）的灵活配合：膝盖（knee）在起身时轻弯，脚踝（ankle）稳住重心，脚跟（heel）先着地，脚趾（toe）再顺势撑起——一套动作行云流水，藏着身体千万次磨合的默契。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-025-toe",
+                                                  "canonicalWord":  "toe",
+                                                  "word":  "toe",
+                                                  "phonetic":  "təʊ",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 脚趾，足尖",
+                                                  "meanings":  [
+                                                                   "脚趾，足尖"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "坐起身时，腰部（waist）微微发力，脊椎带动肩膀（shoulder）抬起，手肘（elbow）撑在床沿，手腕（wrist）自然弯曲。这些肢体（limb）的联动，全靠关节（joint）的灵活配合：膝盖（knee）在起身时轻弯，脚踝（ankle）稳住重心，脚跟（heel）先着地，脚趾（toe）再顺势撑起——一套动作行云流水，藏着身体千万次磨合的默契。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-026-pore",
+                                                  "canonicalWord":  "pore",
+                                                  "word":  "pore",
+                                                  "phonetic":  "pɔː (r)",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 毛孔；凝视",
+                                                  "meanings":  [
+                                                                   "毛孔",
+                                                                   "凝视"
+                                                               ],
+                                                  "englishContext":  "When sweating, the pores open to dissipate heat and maintain a stable body temperature.",
+                                                  "chineseContext":  "运动时，身体的协同更令人惊叹。跑步时，大腿（thigh）肌肉带动膝盖（knee）屈伸，脚掌（palm 此处指脚掌）落地时，脚踝（ankle）缓冲震动；挥拳（fist）时，手臂（limb）肌肉收缩，肩关节（joint）旋转，每一个动作都需要神经（nerve）精准控制。出汗时，毛孔 （pore）张开散热，维持体温稳定。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-027-pulse",
+                                                  "canonicalWord":  "pulse",
+                                                  "word":  "pulse",
+                                                  "phonetic":  "pʌls",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 脉搏，脉冲；impulse n. 冲动",
+                                                  "meanings":  [
+                                                                   "脉搏，脉冲",
+                                                                   "impulse n. 冲动"
+                                                               ],
+                                                  "englishContext":  "Between this inhalation and exhalation, the pulse beats gently at the wrist, and the blood in the arteries is carrying oxygen to the whole body.",
+                                                  "chineseContext":  "洗漱时，手掌（palm）接起温水，拇指（thumb）和手指（finger）配合搓揉脸颊，水流从颈部（neck）滑向胸口（chest），带走睡意。镜子里，能看到肋骨（rib）撑起的胸廓，随着呼吸起伏：吸气时，肺（lung）像张开的气囊，新鲜空气顺着气管涌入；呼气时，腹部 （abdomen）微收，将废气排出。这一呼一吸间，脉搏（pulse）在手腕处轻轻跳动，动脉（artery）里的血液正带着氧气奔向全身。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-028-artery",
+                                                  "canonicalWord":  "artery",
+                                                  "word":  "artery",
+                                                  "phonetic":  "ˈɑː təri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 动脉，干线；vein n. 静脉",
+                                                  "meanings":  [
+                                                                   "动脉，干线",
+                                                                   "vein n. 静脉"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "洗漱时，手掌（palm）接起温水，拇指（thumb）和手指（finger）配合搓揉脸颊，水流从颈部（neck）滑向胸口（chest），带走睡意。镜子里，能看到肋骨（rib）撑起的胸廓，随着呼吸起伏：吸气时，肺（lung）像张开的气囊，新鲜空气顺着气管涌入；呼气时，腹部 （abdomen）微收，将废气排出。这一呼一吸间，脉搏（pulse）在手腕处轻轻跳动，动脉（artery）里的血液正带着氧气奔向全身。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-029-nerve",
+                                                  "canonicalWord":  "nerve",
+                                                  "word":  "nerve",
+                                                  "phonetic":  "nɜː v",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 神经，紧张",
+                                                  "meanings":  [
+                                                                   "神经，紧张"
+                                                               ],
+                                                  "englishContext":  "At this time, the biorhythm is quietly adjusting: breathing slows down, nerves relax, and hormone secretion tends to be stable.",
+                                                  "chineseContext":  "午后的困倦袭来，趴在桌上小睡（nap）片刻。这时，生物节律（biorhythm）在悄悄调节：呼吸放缓，神经（nerve）放松，荷尔蒙（hormone）分泌趋于平稳。即使打盹（doze），免疫系统（immune system）也没闲着，免疫细胞正抵御着潜在的病菌，就像身体的隐形卫士。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-030-hormone",
+                                                  "canonicalWord":  "hormone",
+                                                  "word":  "hormone",
+                                                  "phonetic":  "ˈhɔː məʊn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 荷尔蒙，激素",
+                                                  "meanings":  [
+                                                                   "荷尔蒙，激素"
+                                                               ],
+                                                  "englishContext":  "At this time, the biorhythm is quietly adjusting: breathing slows down, nerves relax, and hormone secretion tends to be stable.",
+                                                  "chineseContext":  "午后的困倦袭来，趴在桌上小睡（nap）片刻。这时，生物节律（biorhythm）在悄悄调节：呼吸放缓，神经（nerve）放松，荷尔蒙（hormone）分泌趋于平稳。即使打盹（doze），免疫系统（immune system）也没闲着，免疫细胞正抵御着潜在的病菌，就像身体的隐形卫士。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-031-immune",
+                                                  "canonicalWord":  "immune",
+                                                  "word":  "immune",
+                                                  "phonetic":  "ɪˈmjuː n",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 免疫的；~to 不受…影响的",
+                                                  "meanings":  [
+                                                                   "免疫的",
+                                                                   "~to 不受…影响的"
+                                                               ],
+                                                  "englishContext":  "Even when dozing, the immune system is not idle; immune cells are resisting potential germs, just like the body\u0027s invisible guards.",
+                                                  "chineseContext":  "午后的困倦袭来，趴在桌上小睡（nap）片刻。这时，生物节律（biorhythm）在悄悄调节：呼吸放缓，神经（nerve）放松，荷尔蒙（hormone）分泌趋于平稳。即使打盹（doze），免疫系统（immune system）也没闲着，免疫细胞正抵御着潜在的病菌，就像身体的隐形卫士。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-032-biorhythm",
+                                                  "canonicalWord":  "biorhythm",
+                                                  "word":  "biorhythm",
+                                                  "phonetic":  "ˈbaɪəʊrɪðəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 生物节律",
+                                                  "meanings":  [
+                                                                   "生物节律"
+                                                               ],
+                                                  "englishContext":  "At this time, the biorhythm is quietly adjusting: breathing slows down, nerves relax, and hormone secretion tends to be stable.",
+                                                  "chineseContext":  "午后的困倦袭来，趴在桌上小睡（nap）片刻。这时，生物节律（biorhythm）在悄悄调节：呼吸放缓，神经（nerve）放松，荷尔蒙（hormone）分泌趋于平稳。即使打盹（doze），免疫系统（immune system）也没闲着，免疫细胞正抵御着潜在的病菌，就像身体的隐形卫士。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-033-lifestyle",
+                                                  "canonicalWord":  "lifestyle",
+                                                  "word":  "lifestyle",
+                                                  "phonetic":  "ˈlaɪfstaɪl",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 生活方式",
+                                                  "meanings":  [
+                                                                   "生活方式"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "身体的智慧，藏在每一个细节里：冷时毛孔收缩，热时出汗；累了会打呵欠（yawn），病了会发烧提醒。就连不起眼的习惯（habit），也在塑造着它——久坐会让腰部（waist）酸胀，坚持锻炼能增强心肺功能。懂得倾听身体的信号，养成好的生活方式（lifestyle），便是对这份智慧最好的回应。 The wisdom of the body is hidden in every detail: pores shrink when cold and sweat when hot; you yawn when tired, and fever reminds you when sick. Even the 不起眼 habits are shaping it — sitting for a long time will make the waist sore, and persistent exercise can enhance cardiopulmonary function. Knowing how to listen to the body\u0027s signals and develop a good lifestyle is the best response to this wisdom."
+                                              },
+                                              {
+                                                  "id":  "source-day-56-034-habit",
+                                                  "canonicalWord":  "habit",
+                                                  "word":  "habit",
+                                                  "phonetic":  "ˈhæbɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 习惯；acquire a~of 养成…的习惯",
+                                                  "meanings":  [
+                                                                   "习惯",
+                                                                   "acquire a~of 养成…的习惯"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "身体的智慧，藏在每一个细节里：冷时毛孔收缩，热时出汗；累了会打呵欠（yawn），病了会发烧提醒。就连不起眼的习惯（habit），也在塑造着它——久坐会让腰部（waist）酸胀，坚持锻炼能增强心肺功能。懂得倾听身体的信号，养成好的生活方式（lifestyle），便是对这份智慧最好的回应。 The wisdom of the body is hidden in every detail: pores shrink when cold and sweat when hot; you yawn when tired, and fever reminds you when sick. Even the 不起眼 habits are shaping it — sitting for a long time will make the waist sore, and persistent exercise can enhance cardiopulmonary function. Knowing how to listen to the body\u0027s signals and develop a good lifestyle is the best response to this wisdom."
+                                              },
+                                              {
+                                                  "id":  "source-day-56-035-sight",
+                                                  "canonicalWord":  "sight",
+                                                  "word":  "sight",
+                                                  "phonetic":  "saɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 视力，看见，景物",
+                                                  "meanings":  [
+                                                                   "视力，看见，景物"
+                                                               ],
+                                                  "englishContext":  "This is the sight adjusting the focus, and it is also the daily work of eyesight.",
+                                                  "chineseContext":  "清晨的阳光透过窗帘，落在沉睡（asleep）的人脸上。睫毛轻颤，他打了个呵欠（yawn），慢慢睁开眼——视觉（visual）系统率先苏醒，窗外的树影从模糊（vague）变得清晰（visible），这是眼睛（sight）在调节焦距，也是视力（eyesight）的日常工作。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-036-eyesight",
+                                                  "canonicalWord":  "eyesight",
+                                                  "word":  "eyesight",
+                                                  "phonetic":  "ˈaɪsaɪt",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 视力",
+                                                  "meanings":  [
+                                                                   "视力"
+                                                               ],
+                                                  "englishContext":  "This is the sight adjusting the focus, and it is also the daily work of eyesight.",
+                                                  "chineseContext":  "清晨的阳光透过窗帘，落在沉睡（asleep）的人脸上。睫毛轻颤，他打了个呵欠（yawn），慢慢睁开眼——视觉（visual）系统率先苏醒，窗外的树影从模糊（vague）变得清晰（visible），这是眼睛（sight）在调节焦距，也是视力（eyesight）的日常工作。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-037-visual",
+                                                  "canonicalWord":  "visual",
+                                                  "word":  "visual",
+                                                  "phonetic":  "ˈvɪʒuəl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 视力的，视觉的",
+                                                  "meanings":  [
+                                                                   "视力的，视觉的"
+                                                               ],
+                                                  "englishContext":  "Eyelashes flutter slightly; he yawns and slowly opens his eyes — the visual system wakes up first.",
+                                                  "chineseContext":  "清晨的阳光透过窗帘，落在沉睡（asleep）的人脸上。睫毛轻颤，他打了个呵欠（yawn），慢慢睁开眼——视觉（visual）系统率先苏醒，窗外的树影从模糊（vague）变得清晰（visible），这是眼睛（sight）在调节焦距，也是视力（eyesight）的日常工作。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-038-visible",
+                                                  "canonicalWord":  "visible",
+                                                  "word":  "visible",
+                                                  "phonetic":  "ˈvɪzəbl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 可见的； invisible adj.不可见的",
+                                                  "meanings":  [
+                                                                   "可见的",
+                                                                   "invisible adj.不可见的"
+                                                               ],
+                                                  "englishContext":  "The shadow of the tree outside the window changes from vague to visible.",
+                                                  "chineseContext":  "清晨的阳光透过窗帘，落在沉睡（asleep）的人脸上。睫毛轻颤，他打了个呵欠（yawn），慢慢睁开眼——视觉（visual）系统率先苏醒，窗外的树影从模糊（vague）变得清晰（visible），这是眼睛（sight）在调节焦距，也是视力（eyesight）的日常工作。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-039-vague",
+                                                  "canonicalWord":  "vague",
+                                                  "word":  "vague",
+                                                  "phonetic":  "veɪɡ",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 含糊的，模糊的",
+                                                  "meanings":  [
+                                                                   "含糊的，模糊的"
+                                                               ],
+                                                  "englishContext":  "The shadow of the tree outside the window changes from vague to visible.",
+                                                  "chineseContext":  "清晨的阳光透过窗帘，落在沉睡（asleep）的人脸上。睫毛轻颤，他打了个呵欠（yawn），慢慢睁开眼——视觉（visual）系统率先苏醒，窗外的树影从模糊（vague）变得清晰（visible），这是眼睛（sight）在调节焦距，也是视力（eyesight）的日常工作。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-040-yawn",
+                                                  "canonicalWord":  "yawn",
+                                                  "word":  "yawn",
+                                                  "phonetic":  "jɔː n",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 打呵欠；呵欠",
+                                                  "meanings":  [
+                                                                   "打呵欠",
+                                                                   "呵欠"
+                                                               ],
+                                                  "englishContext":  "Eyelashes flutter slightly; he yawns and slowly opens his eyes — the visual system wakes up first.",
+                                                  "chineseContext":  "清晨的阳光透过窗帘，落在沉睡（asleep）的人脸上。睫毛轻颤，他打了个呵欠（yawn），慢慢睁开眼——视觉（visual）系统率先苏醒，窗外的树影从模糊（vague）变得清晰（visible），这是眼睛（sight）在调节焦距，也是视力（eyesight）的日常工作。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-041-doze",
+                                                  "canonicalWord":  "doze",
+                                                  "word":  "doze",
+                                                  "phonetic":  "dəʊz",
+                                                  "partOfSpeech":  "v/n.",
+                                                  "definition":  "v/n. 打瞌睡；小睡",
+                                                  "meanings":  [
+                                                                   "打瞌睡",
+                                                                   "小睡"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "午后的困倦袭来，趴在桌上小睡（nap）片刻。这时，生物节律（biorhythm）在悄悄调节：呼吸放缓，神经（nerve）放松，荷尔蒙（hormone）分泌趋于平稳。即使打盹（doze），免疫系统（immune system）也没闲着，免疫细胞正抵御着潜在的病菌，就像身体的隐形卫士。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-042-nap",
+                                                  "canonicalWord":  "nap",
+                                                  "word":  "nap",
+                                                  "phonetic":  "næp",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 小睡，绒毛",
+                                                  "meanings":  [
+                                                                   "小睡，绒毛"
+                                                               ],
+                                                  "englishContext":  "Sleepiness strikes in the afternoon, so he lies on the desk for a short nap.",
+                                                  "chineseContext":  "午后的困倦袭来，趴在桌上小睡（nap）片刻。这时，生物节律（biorhythm）在悄悄调节：呼吸放缓，神经（nerve）放松，荷尔蒙（hormone）分泌趋于平稳。即使打盹（doze），免疫系统（immune system）也没闲着，免疫细胞正抵御着潜在的病菌，就像身体的隐形卫士。"
+                                              },
+                                              {
+                                                  "id":  "source-day-56-043-asleep",
+                                                  "canonicalWord":  "asleep",
+                                                  "word":  "asleep",
+                                                  "phonetic":  "əˈsliː p",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 睡着的，不活跃的",
+                                                  "meanings":  [
+                                                                   "睡着的，不活跃的"
+                                                               ],
+                                                  "englishContext":  "The morning sun filters through the curtains, falling on the face of the asleep person.",
+                                                  "chineseContext":  "清晨的阳光透过窗帘，落在沉睡（asleep）的人脸上。睫毛轻颤，他打了个呵欠（yawn），慢慢睁开眼——视觉（visual）系统率先苏醒，窗外的树影从模糊（vague）变得清晰（visible），这是眼睛（sight）在调节焦距，也是视力（eyesight）的日常工作。"
+                                              }
+                                          ]
+                       },
+                       {
+                           "id":  "source-day-57",
+                           "originalDay":  57,
+                           "title":  "生命防线",
+                           "category":  "健康",
+                           "chineseArticle":  [
+                                                  "清晨的诊室里， 护士正给一位老人量血压。屏幕上的数字跳得有些快— — 高血压 （hypertension）是他多年的老毛病，稍不注意就会引发头晕（dizzy）。“最近是不是又熬夜了？”医生指着检查单，上面显示他的血糖也有些波动，“糖尿病（diabetes）可不能大意，这些症状（symptom）都是身体在报警。”",
+                                                  "健康就像一层薄冰，稍不留意就会碎裂。有人因肥胖（obesity）让关节不堪重负，爬两层楼就气喘；有人被失眠（insomnia）缠上，整宿睁着眼，白天头晕脑胀；还有人对花粉过敏（allergy），春天一到就鼻塞流涕，苦不堪言。这些看似不大的问题，其实是身体在提醒：防线正在松动。",
+                                                  "更可怕的是突如其来的打击。一场意外可能导致骨折（broken），伤者疼得呻吟（moan），伤口渗血（bleed），留下难看的疤痕（scar）；突发的心脏病（heart attack）或中风（stroke），短短几分钟就能让人倒下，甚至终身残疾（cripple）。曾见过一位中风患者，半边身体麻痹 （paralyse），说话含糊，从能跑能跳变成需要人搀扶，那份无力感比疼痛（pain）更磨人。",
+                                                  "疾病（disease）从不挑人。年轻人仗着年轻熬夜加班（overwork），直到累得咳血（bleed）才去医院；上班族久坐不动，腰椎出了问题，弯腰都疼（hurt）；就连孩子也可能被传染病 （infection）盯上，发烧（fever）咳嗽，让父母揪心。这些伤害（injury）或许来得悄无声息，但积累到一定程度，就会变成致命（fatal）的一击。",
+                                                  "但生命总有韧性。诊室里的老人听了医生的话，开始坚持散步，少吃甜食，血压慢慢稳了下来；那位中风患者在康复师的帮助下，每天练习抬手、走路，虽然慢，但手指已经能微微活动；还有过敏的姑娘，学会了提前用药预防，春天也能出门赏花了。他们用耐心（patient）和坚持，一点点修补着破损的防线。",
+                                                  "预防永远比治疗更重要。戴避孕套（condom）能降低感染风险；勤洗手可减少传染病（infection）传播；定期体检能及早发现肿块（lump）或异常，避免小问题变成大病。就像农民给庄稼除草，及时清除隐患，才能让生命的田野长得更茂盛。",
+                                                  "从出生（born）到衰老，身体始终在与各种威胁对抗。它会用疼痛（pain）提醒我们避开危险，用症状（symptom）警示我们调整习惯。珍惜这份提醒，守住健康的防线，才能让生命走得更远。"
+                                              ],
+                           "englishArticle":  [
+                                                  "In the clinic early in the morning, a nurse is taking an old man\u0027s blood pressure. The numbers on the screen are jumping a little fast — hypertension has been his old problem for years, and if he\u0027s not careful, it can cause dizziness. \"Have you been staying up late again recently?\" the doctor pointed to the examination form, which showed that his blood sugar also had some fluctuations. \"You can\u0027t be careless with diabetes. These symptoms are the body\u0027s way of sounding the alarm.\"",
+                                                  "Health is like a thin layer of ice, which can crack if you\u0027re not careful. Some people\u0027s joints are overwhelmed by obesity, making them out of breath after climbing two floors; some are troubled by insomnia, staying awake all night and feeling dizzy during the day; others have an allergy to pollen, suffering from stuffy nose and runny nose as soon as spring comes, which is unbearable. These seemingly small problems are actually the body\u0027s reminder that the defense line is loosening.",
+                                                  "What\u0027s more terrifying is the sudden blow. An accident may lead to a broken bone. The injured person moans in pain, the wound bleeds, leaving an ugly scar; a sudden heart attack or stroke can bring a person down in just a few minutes, or even cripple them for life. I once saw a stroke patient whose half body was paralysed, unable to speak clearly. From being able to run and jump to needing help to walk, that sense of powerlessness is more tormenting than pain.",
+                                                  "Disease never chooses people. Young people stay up late to overwork relying on their youth, and only go to the hospital when they are so tired that they cough up blood; office workers sit for a long time, having problems with their lumbar spine, which hurts even when bending down; even children may be targeted by infection, having a fever and cough, making their parents worried. These injuries may come quietly, but when they accumulate to a certain extent, they will become a fatal blow.",
+                                                  "But life always has resilience. The old man in the clinic, after listening to the doctor\u0027s words, began to insist on walking and eat less sweets, and his blood pressure gradually stabilised; the stroke patient, with the help of a rehabilitation therapist, practiced lifting his hands and walking every day. Although slow, his fingers could already move slightly; the girl with allergies learned to take medicine in advance for prevention, and could go out to enjoy flowers in spring. With patience and persistence, they are repairing the broken defense line little by little.",
+                                                  "Prevention is always more important than treatment. Wearing a condom can reduce the risk of infection; frequent handwashing can reduce the spread of infection; regular physical examinations can detect lumps or abnormalities early, preventing small problems from becoming serious diseases. Just like farmers weeding crops, removing hidden dangers in time can make the field of life grow more vigorously.",
+                                                  "From being born to aging, the body is always fighting against various threats. It will use pain to remind us to avoid danger, and use symptoms to warn us to adjust our habits. Cherishing this reminder and keeping the defense line of health can make life go further."
+                                              ],
+                           "vocabulary":  [
+                                              {
+                                                  "id":  "source-day-57-001-cripple",
+                                                  "canonicalWord":  "cripple",
+                                                  "word":  "cripple",
+                                                  "phonetic":  "ˈkrɪpl",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 跛子/残疾人；使跛",
+                                                  "meanings":  [
+                                                                   "跛子/残疾人",
+                                                                   "使跛"
+                                                               ],
+                                                  "englishContext":  "The injured person moans in pain, the wound bleeds, leaving an ugly scar; a sudden heart attack or stroke can bring a person down in just a few minutes, or even cripple them for life.",
+                                                  "chineseContext":  "更可怕的是突如其来的打击。一场意外可能导致骨折（broken），伤者疼得呻吟（moan），伤口渗血（bleed），留下难看的疤痕（scar）；突发的心脏病（heart attack）或中风（stroke），短短几分钟就能让人倒下，甚至终身残疾（cripple）。曾见过一位中风患者，半边身体麻痹 （paralyse），说话含糊，从能跑能跳变成需要人搀扶，那份无力感比疼痛（pain）更磨人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-002-hypertension",
+                                                  "canonicalWord":  "hypertension",
+                                                  "word":  "hypertension",
+                                                  "phonetic":  "ˌhaɪpəˈtenʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 高血压",
+                                                  "meanings":  [
+                                                                   "高血压"
+                                                               ],
+                                                  "englishContext":  "The numbers on the screen are jumping a little fast — hypertension has been his old problem for years, and if he\u0027s not careful, it can cause dizziness.",
+                                                  "chineseContext":  "清晨的诊室里， 护士正给一位老人量血压。屏幕上的数字跳得有些快— — 高血压 （hypertension）是他多年的老毛病，稍不注意就会引发头晕（dizzy）。“最近是不是又熬夜了？”医生指着检查单，上面显示他的血糖也有些波动，“糖尿病（diabetes）可不能大意，这些症状（symptom）都是身体在报警。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-003-diabetes",
+                                                  "canonicalWord":  "diabetes",
+                                                  "word":  "diabetes",
+                                                  "phonetic":  "ˌdaɪəˈbiː tiː z",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 糖尿病",
+                                                  "meanings":  [
+                                                                   "糖尿病"
+                                                               ],
+                                                  "englishContext":  "\"You can\u0027t be careless with diabetes.",
+                                                  "chineseContext":  "清晨的诊室里， 护士正给一位老人量血压。屏幕上的数字跳得有些快— — 高血压 （hypertension）是他多年的老毛病，稍不注意就会引发头晕（dizzy）。“最近是不是又熬夜了？”医生指着检查单，上面显示他的血糖也有些波动，“糖尿病（diabetes）可不能大意，这些症状（symptom）都是身体在报警。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-004-symptom",
+                                                  "canonicalWord":  "symptom",
+                                                  "word":  "symptom",
+                                                  "phonetic":  "ˈsɪmptəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 征兆，症状",
+                                                  "meanings":  [
+                                                                   "征兆，症状"
+                                                               ],
+                                                  "englishContext":  "These symptoms are the body\u0027s way of sounding the alarm.\"",
+                                                  "chineseContext":  "清晨的诊室里， 护士正给一位老人量血压。屏幕上的数字跳得有些快— — 高血压 （hypertension）是他多年的老毛病，稍不注意就会引发头晕（dizzy）。“最近是不是又熬夜了？”医生指着检查单，上面显示他的血糖也有些波动，“糖尿病（diabetes）可不能大意，这些症状（symptom）都是身体在报警。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-005-obesity",
+                                                  "canonicalWord":  "obesity",
+                                                  "word":  "obesity",
+                                                  "phonetic":  "əʊˈbiː səti",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 肥胖，肥胖症； obese 肥胖的",
+                                                  "meanings":  [
+                                                                   "肥胖，肥胖症",
+                                                                   "obese 肥胖的"
+                                                               ],
+                                                  "englishContext":  "Some people\u0027s joints are overwhelmed by obesity, making them out of breath after climbing two floors; some are troubled by insomnia, staying awake all night and feeling dizzy during the day; others have an allergy to pollen, suffering from stuffy nose and runny nose as soon as spring comes, which is unbearable.",
+                                                  "chineseContext":  "健康就像一层薄冰，稍不留意就会碎裂。有人因肥胖（obesity）让关节不堪重负，爬两层楼就气喘；有人被失眠（insomnia）缠上，整宿睁着眼，白天头晕脑胀；还有人对花粉过敏（allergy），春天一到就鼻塞流涕，苦不堪言。这些看似不大的问题，其实是身体在提醒：防线正在松动。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-006-insomnia",
+                                                  "canonicalWord":  "insomnia",
+                                                  "word":  "insomnia",
+                                                  "phonetic":  "ɪnˈsɒmniə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 失眠，失眠症",
+                                                  "meanings":  [
+                                                                   "失眠，失眠症"
+                                                               ],
+                                                  "englishContext":  "Some people\u0027s joints are overwhelmed by obesity, making them out of breath after climbing two floors; some are troubled by insomnia, staying awake all night and feeling dizzy during the day; others have an allergy to pollen, suffering from stuffy nose and runny nose as soon as spring comes, which is unbearable.",
+                                                  "chineseContext":  "健康就像一层薄冰，稍不留意就会碎裂。有人因肥胖（obesity）让关节不堪重负，爬两层楼就气喘；有人被失眠（insomnia）缠上，整宿睁着眼，白天头晕脑胀；还有人对花粉过敏（allergy），春天一到就鼻塞流涕，苦不堪言。这些看似不大的问题，其实是身体在提醒：防线正在松动。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-007-allergy",
+                                                  "canonicalWord":  "allergy",
+                                                  "word":  "allergy",
+                                                  "phonetic":  "ˈælədʒi",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 敏感症，过敏性",
+                                                  "meanings":  [
+                                                                   "敏感症，过敏性"
+                                                               ],
+                                                  "englishContext":  "Some people\u0027s joints are overwhelmed by obesity, making them out of breath after climbing two floors; some are troubled by insomnia, staying awake all night and feeling dizzy during the day; others have an allergy to pollen, suffering from stuffy nose and runny nose as soon as spring comes, which is unbearable.",
+                                                  "chineseContext":  "健康就像一层薄冰，稍不留意就会碎裂。有人因肥胖（obesity）让关节不堪重负，爬两层楼就气喘；有人被失眠（insomnia）缠上，整宿睁着眼，白天头晕脑胀；还有人对花粉过敏（allergy），春天一到就鼻塞流涕，苦不堪言。这些看似不大的问题，其实是身体在提醒：防线正在松动。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-008-dizzy",
+                                                  "canonicalWord":  "dizzy",
+                                                  "word":  "dizzy",
+                                                  "phonetic":  "ˈdɪzi",
+                                                  "partOfSpeech":  "adj/v.",
+                                                  "definition":  "adj/v. 眩晕的；使眩晕",
+                                                  "meanings":  [
+                                                                   "眩晕的",
+                                                                   "使眩晕"
+                                                               ],
+                                                  "englishContext":  "Some people\u0027s joints are overwhelmed by obesity, making them out of breath after climbing two floors; some are troubled by insomnia, staying awake all night and feeling dizzy during the day; others have an allergy to pollen, suffering from stuffy nose and runny nose as soon as spring comes, which is unbearable.",
+                                                  "chineseContext":  "清晨的诊室里， 护士正给一位老人量血压。屏幕上的数字跳得有些快— — 高血压 （hypertension）是他多年的老毛病，稍不注意就会引发头晕（dizzy）。“最近是不是又熬夜了？”医生指着检查单，上面显示他的血糖也有些波动，“糖尿病（diabetes）可不能大意，这些症状（symptom）都是身体在报警。”"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-009-moan",
+                                                  "canonicalWord":  "moan",
+                                                  "word":  "moan",
+                                                  "phonetic":  "məʊn",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 呻吟，哀悼",
+                                                  "meanings":  [
+                                                                   "呻吟，哀悼"
+                                                               ],
+                                                  "englishContext":  "The injured person moans in pain, the wound bleeds, leaving an ugly scar; a sudden heart attack or stroke can bring a person down in just a few minutes, or even cripple them for life.",
+                                                  "chineseContext":  "更可怕的是突如其来的打击。一场意外可能导致骨折（broken），伤者疼得呻吟（moan），伤口渗血（bleed），留下难看的疤痕（scar）；突发的心脏病（heart attack）或中风（stroke），短短几分钟就能让人倒下，甚至终身残疾（cripple）。曾见过一位中风患者，半边身体麻痹 （paralyse），说话含糊，从能跑能跳变成需要人搀扶，那份无力感比疼痛（pain）更磨人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-010-bleed",
+                                                  "canonicalWord":  "bleed",
+                                                  "word":  "bleed",
+                                                  "phonetic":  "bliː d",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 流血，榨取",
+                                                  "meanings":  [
+                                                                   "流血，榨取"
+                                                               ],
+                                                  "englishContext":  "The injured person moans in pain, the wound bleeds, leaving an ugly scar; a sudden heart attack or stroke can bring a person down in just a few minutes, or even cripple them for life.",
+                                                  "chineseContext":  "更可怕的是突如其来的打击。一场意外可能导致骨折（broken），伤者疼得呻吟（moan），伤口渗血（bleed），留下难看的疤痕（scar）；突发的心脏病（heart attack）或中风（stroke），短短几分钟就能让人倒下，甚至终身残疾（cripple）。曾见过一位中风患者，半边身体麻痹 （paralyse），说话含糊，从能跑能跳变成需要人搀扶，那份无力感比疼痛（pain）更磨人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-011-scar",
+                                                  "canonicalWord":  "scar",
+                                                  "word":  "scar",
+                                                  "phonetic":  "skɑː (r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 疤痕，伤疤",
+                                                  "meanings":  [
+                                                                   "疤痕，伤疤"
+                                                               ],
+                                                  "englishContext":  "The injured person moans in pain, the wound bleeds, leaving an ugly scar; a sudden heart attack or stroke can bring a person down in just a few minutes, or even cripple them for life.",
+                                                  "chineseContext":  "更可怕的是突如其来的打击。一场意外可能导致骨折（broken），伤者疼得呻吟（moan），伤口渗血（bleed），留下难看的疤痕（scar）；突发的心脏病（heart attack）或中风（stroke），短短几分钟就能让人倒下，甚至终身残疾（cripple）。曾见过一位中风患者，半边身体麻痹 （paralyse），说话含糊，从能跑能跳变成需要人搀扶，那份无力感比疼痛（pain）更磨人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-012-heart-attack",
+                                                  "canonicalWord":  "heart attack",
+                                                  "word":  "heart attack",
+                                                  "phonetic":  "hɑː t əˈtæk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 心脏病发作",
+                                                  "meanings":  [
+                                                                   "心脏病发作"
+                                                               ],
+                                                  "englishContext":  "The injured person moans in pain, the wound bleeds, leaving an ugly scar; a sudden heart attack or stroke can bring a person down in just a few minutes, or even cripple them for life.",
+                                                  "chineseContext":  "更可怕的是突如其来的打击。一场意外可能导致骨折（broken），伤者疼得呻吟（moan），伤口渗血（bleed），留下难看的疤痕（scar）；突发的心脏病（heart attack）或中风（stroke），短短几分钟就能让人倒下，甚至终身残疾（cripple）。曾见过一位中风患者，半边身体麻痹 （paralyse），说话含糊，从能跑能跳变成需要人搀扶，那份无力感比疼痛（pain）更磨人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-013-stroke",
+                                                  "canonicalWord":  "stroke",
+                                                  "word":  "stroke",
+                                                  "phonetic":  "strəʊk",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 中风，击打",
+                                                  "meanings":  [
+                                                                   "中风，击打"
+                                                               ],
+                                                  "englishContext":  "The injured person moans in pain, the wound bleeds, leaving an ugly scar; a sudden heart attack or stroke can bring a person down in just a few minutes, or even cripple them for life.",
+                                                  "chineseContext":  "更可怕的是突如其来的打击。一场意外可能导致骨折（broken），伤者疼得呻吟（moan），伤口渗血（bleed），留下难看的疤痕（scar）；突发的心脏病（heart attack）或中风（stroke），短短几分钟就能让人倒下，甚至终身残疾（cripple）。曾见过一位中风患者，半边身体麻痹 （paralyse），说话含糊，从能跑能跳变成需要人搀扶，那份无力感比疼痛（pain）更磨人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-014-paralyse",
+                                                  "canonicalWord":  "paralyse",
+                                                  "word":  "paralyse",
+                                                  "phonetic":  "ˈpærəlaɪz",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 使麻痹；paralysis n. 瘫痪",
+                                                  "meanings":  [
+                                                                   "使麻痹",
+                                                                   "paralysis n. 瘫痪"
+                                                               ],
+                                                  "englishContext":  "I once saw a stroke patient whose half body was paralysed, unable to speak clearly.",
+                                                  "chineseContext":  "更可怕的是突如其来的打击。一场意外可能导致骨折（broken），伤者疼得呻吟（moan），伤口渗血（bleed），留下难看的疤痕（scar）；突发的心脏病（heart attack）或中风（stroke），短短几分钟就能让人倒下，甚至终身残疾（cripple）。曾见过一位中风患者，半边身体麻痹 （paralyse），说话含糊，从能跑能跳变成需要人搀扶，那份无力感比疼痛（pain）更磨人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-015-pain",
+                                                  "canonicalWord":  "pain",
+                                                  "word":  "pain",
+                                                  "phonetic":  "peɪn",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 疼痛；使痛苦；painful痛苦的",
+                                                  "meanings":  [
+                                                                   "疼痛",
+                                                                   "使痛苦",
+                                                                   "painful痛苦的"
+                                                               ],
+                                                  "englishContext":  "The injured person moans in pain, the wound bleeds, leaving an ugly scar; a sudden heart attack or stroke can bring a person down in just a few minutes, or even cripple them for life.",
+                                                  "chineseContext":  "更可怕的是突如其来的打击。一场意外可能导致骨折（broken），伤者疼得呻吟（moan），伤口渗血（bleed），留下难看的疤痕（scar）；突发的心脏病（heart attack）或中风（stroke），短短几分钟就能让人倒下，甚至终身残疾（cripple）。曾见过一位中风患者，半边身体麻痹 （paralyse），说话含糊，从能跑能跳变成需要人搀扶，那份无力感比疼痛（pain）更磨人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-016-disease",
+                                                  "canonicalWord":  "disease",
+                                                  "word":  "disease",
+                                                  "phonetic":  "dɪˈziː z",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 疾病；cause a~ 造成疾病",
+                                                  "meanings":  [
+                                                                   "疾病",
+                                                                   "cause a~ 造成疾病"
+                                                               ],
+                                                  "englishContext":  "Disease never chooses people.",
+                                                  "chineseContext":  "疾病（disease）从不挑人。年轻人仗着年轻熬夜加班（overwork），直到累得咳血（bleed）才去医院；上班族久坐不动，腰椎出了问题，弯腰都疼（hurt）；就连孩子也可能被传染病 （infection）盯上，发烧（fever）咳嗽，让父母揪心。这些伤害（injury）或许来得悄无声息，但积累到一定程度，就会变成致命（fatal）的一击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-017-illness",
+                                                  "canonicalWord":  "illness",
+                                                  "word":  "illness",
+                                                  "phonetic":  "ˈɪlnəs",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 病，疾病",
+                                                  "meanings":  [
+                                                                   "病，疾病"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-57-018-overwork",
+                                                  "canonicalWord":  "overwork",
+                                                  "word":  "overwork",
+                                                  "phonetic":  "ˌəʊvəˈwɜː k",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 过度工作； （使）过度工作",
+                                                  "meanings":  [
+                                                                   "过度工作",
+                                                                   "（使）过度工作"
+                                                               ],
+                                                  "englishContext":  "Young people stay up late to overwork relying on their youth, and only go to the hospital when they are so tired that they cough up blood; office workers sit for a long time, having problems with their lumbar spine, which hurts even when bending down; even children may be targeted by infection, having a fever and cough, making their parents worried.",
+                                                  "chineseContext":  "疾病（disease）从不挑人。年轻人仗着年轻熬夜加班（overwork），直到累得咳血（bleed）才去医院；上班族久坐不动，腰椎出了问题，弯腰都疼（hurt）；就连孩子也可能被传染病 （infection）盯上，发烧（fever）咳嗽，让父母揪心。这些伤害（injury）或许来得悄无声息，但积累到一定程度，就会变成致命（fatal）的一击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-019-hurt",
+                                                  "canonicalWord":  "hurt",
+                                                  "word":  "hurt",
+                                                  "phonetic":  "hɜː t",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 损害，伤害，（使）疼痛",
+                                                  "meanings":  [
+                                                                   "损害，伤害，（使）疼痛"
+                                                               ],
+                                                  "englishContext":  "Young people stay up late to overwork relying on their youth, and only go to the hospital when they are so tired that they cough up blood; office workers sit for a long time, having problems with their lumbar spine, which hurts even when bending down; even children may be targeted by infection, having a fever and cough, making their parents worried.",
+                                                  "chineseContext":  "疾病（disease）从不挑人。年轻人仗着年轻熬夜加班（overwork），直到累得咳血（bleed）才去医院；上班族久坐不动，腰椎出了问题，弯腰都疼（hurt）；就连孩子也可能被传染病 （infection）盯上，发烧（fever）咳嗽，让父母揪心。这些伤害（injury）或许来得悄无声息，但积累到一定程度，就会变成致命（fatal）的一击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-020-infection",
+                                                  "canonicalWord":  "infection",
+                                                  "word":  "infection",
+                                                  "phonetic":  "ɪnˈfekʃn",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 传染，传染病， 影响",
+                                                  "meanings":  [
+                                                                   "传染，传染病， 影响"
+                                                               ],
+                                                  "englishContext":  "Young people stay up late to overwork relying on their youth, and only go to the hospital when they are so tired that they cough up blood; office workers sit for a long time, having problems with their lumbar spine, which hurts even when bending down; even children may be targeted by infection, having a fever and cough, making their parents worried.",
+                                                  "chineseContext":  "疾病（disease）从不挑人。年轻人仗着年轻熬夜加班（overwork），直到累得咳血（bleed）才去医院；上班族久坐不动，腰椎出了问题，弯腰都疼（hurt）；就连孩子也可能被传染病 （infection）盯上，发烧（fever）咳嗽，让父母揪心。这些伤害（injury）或许来得悄无声息，但积累到一定程度，就会变成致命（fatal）的一击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-021-infect",
+                                                  "canonicalWord":  "infect",
+                                                  "word":  "infect",
+                                                  "phonetic":  "ɪnˈfekt",
+                                                  "partOfSpeech":  "v.",
+                                                  "definition":  "v. 传染，感染",
+                                                  "meanings":  [
+                                                                   "传染，感染"
+                                                               ],
+                                                  "englishContext":  "Young people stay up late to overwork relying on their youth, and only go to the hospital when they are so tired that they cough up blood; office workers sit for a long time, having problems with their lumbar spine, which hurts even when bending down; even children may be targeted by infection, having a fever and cough, making their parents worried.",
+                                                  "chineseContext":  "疾病（disease）从不挑人。年轻人仗着年轻熬夜加班（overwork），直到累得咳血（bleed）才去医院；上班族久坐不动，腰椎出了问题，弯腰都疼（hurt）；就连孩子也可能被传染病 （infection）盯上，发烧（fever）咳嗽，让父母揪心。这些伤害（injury）或许来得悄无声息，但积累到一定程度，就会变成致命（fatal）的一击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-022-injury",
+                                                  "canonicalWord":  "injury",
+                                                  "word":  "injury",
+                                                  "phonetic":  "ˈɪndʒəri",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 伤害；损害",
+                                                  "meanings":  [
+                                                                   "伤害",
+                                                                   "损害"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  "疾病（disease）从不挑人。年轻人仗着年轻熬夜加班（overwork），直到累得咳血（bleed）才去医院；上班族久坐不动，腰椎出了问题，弯腰都疼（hurt）；就连孩子也可能被传染病 （infection）盯上，发烧（fever）咳嗽，让父母揪心。这些伤害（injury）或许来得悄无声息，但积累到一定程度，就会变成致命（fatal）的一击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-023-fatal",
+                                                  "canonicalWord":  "fatal",
+                                                  "word":  "fatal",
+                                                  "phonetic":  "ˈfeɪtl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 致命的，毁灭性的",
+                                                  "meanings":  [
+                                                                   "致命的，毁灭性的"
+                                                               ],
+                                                  "englishContext":  "These injuries may come quietly, but when they accumulate to a certain extent, they will become a fatal blow.",
+                                                  "chineseContext":  "疾病（disease）从不挑人。年轻人仗着年轻熬夜加班（overwork），直到累得咳血（bleed）才去医院；上班族久坐不动，腰椎出了问题，弯腰都疼（hurt）；就连孩子也可能被传染病 （infection）盯上，发烧（fever）咳嗽，让父母揪心。这些伤害（injury）或许来得悄无声息，但积累到一定程度，就会变成致命（fatal）的一击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-024-lethal",
+                                                  "canonicalWord":  "lethal",
+                                                  "word":  "lethal",
+                                                  "phonetic":  "ˈliː θl",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 致命的",
+                                                  "meanings":  [
+                                                                   "致命的"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-57-025-patient",
+                                                  "canonicalWord":  "patient",
+                                                  "word":  "patient",
+                                                  "phonetic":  "ˈpeɪʃnt",
+                                                  "partOfSpeech":  "n/adj.",
+                                                  "definition":  "n/adj. 病人；有耐心的",
+                                                  "meanings":  [
+                                                                   "病人",
+                                                                   "有耐心的"
+                                                               ],
+                                                  "englishContext":  "I once saw a stroke patient whose half body was paralysed, unable to speak clearly.",
+                                                  "chineseContext":  "但生命总有韧性。诊室里的老人听了医生的话，开始坚持散步，少吃甜食，血压慢慢稳了下来；那位中风患者在康复师的帮助下，每天练习抬手、走路，虽然慢，但手指已经能微微活动；还有过敏的姑娘，学会了提前用药预防，春天也能出门赏花了。他们用耐心（patient）和坚持，一点点修补着破损的防线。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-026-broken",
+                                                  "canonicalWord":  "broken",
+                                                  "word":  "broken",
+                                                  "phonetic":  "ˈbrəʊkən",
+                                                  "partOfSpeech":  "adj.",
+                                                  "definition":  "adj. 弄坏的，破碎的",
+                                                  "meanings":  [
+                                                                   "弄坏的，破碎的"
+                                                               ],
+                                                  "englishContext":  "An accident may lead to a broken bone.",
+                                                  "chineseContext":  "更可怕的是突如其来的打击。一场意外可能导致骨折（broken），伤者疼得呻吟（moan），伤口渗血（bleed），留下难看的疤痕（scar）；突发的心脏病（heart attack）或中风（stroke），短短几分钟就能让人倒下，甚至终身残疾（cripple）。曾见过一位中风患者，半边身体麻痹 （paralyse），说话含糊，从能跑能跳变成需要人搀扶，那份无力感比疼痛（pain）更磨人。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-027-fever",
+                                                  "canonicalWord":  "fever",
+                                                  "word":  "fever",
+                                                  "phonetic":  "ˈfiː və(r)",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 狂热，发烧",
+                                                  "meanings":  [
+                                                                   "狂热，发烧"
+                                                               ],
+                                                  "englishContext":  "Young people stay up late to overwork relying on their youth, and only go to the hospital when they are so tired that they cough up blood; office workers sit for a long time, having problems with their lumbar spine, which hurts even when bending down; even children may be targeted by infection, having a fever and cough, making their parents worried.",
+                                                  "chineseContext":  "疾病（disease）从不挑人。年轻人仗着年轻熬夜加班（overwork），直到累得咳血（bleed）才去医院；上班族久坐不动，腰椎出了问题，弯腰都疼（hurt）；就连孩子也可能被传染病 （infection）盯上，发烧（fever）咳嗽，让父母揪心。这些伤害（injury）或许来得悄无声息，但积累到一定程度，就会变成致命（fatal）的一击。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-028-lump",
+                                                  "canonicalWord":  "lump",
+                                                  "word":  "lump",
+                                                  "phonetic":  "lʌmp",
+                                                  "partOfSpeech":  "n/v.",
+                                                  "definition":  "n/v. 块，肿块；使成块状",
+                                                  "meanings":  [
+                                                                   "块，肿块",
+                                                                   "使成块状"
+                                                               ],
+                                                  "englishContext":  "Wearing a condom can reduce the risk of infection; frequent handwashing can reduce the spread of infection; regular physical examinations can detect lumps or abnormalities early, preventing small problems from becoming serious diseases.",
+                                                  "chineseContext":  "预防永远比治疗更重要。戴避孕套（condom）能降低感染风险；勤洗手可减少传染病（infection）传播；定期体检能及早发现肿块（lump）或异常，避免小问题变成大病。就像农民给庄稼除草，及时清除隐患，才能让生命的田野长得更茂盛。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-029-condom",
+                                                  "canonicalWord":  "condom",
+                                                  "word":  "condom",
+                                                  "phonetic":  "ˈkɒndəm",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 避孕套",
+                                                  "meanings":  [
+                                                                   "避孕套"
+                                                               ],
+                                                  "englishContext":  "Wearing a condom can reduce the risk of infection; frequent handwashing can reduce the spread of infection; regular physical examinations can detect lumps or abnormalities early, preventing small problems from becoming serious diseases.",
+                                                  "chineseContext":  "预防永远比治疗更重要。戴避孕套（condom）能降低感染风险；勤洗手可减少传染病（infection）传播；定期体检能及早发现肿块（lump）或异常，避免小问题变成大病。就像农民给庄稼除草，及时清除隐患，才能让生命的田野长得更茂盛。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-030-born",
+                                                  "canonicalWord":  "born",
+                                                  "word":  "born",
+                                                  "phonetic":  "bɔː n",
+                                                  "partOfSpeech":  "adj/v.",
+                                                  "definition":  "adj/v. 天生的； 出生； be~of 出生于家庭",
+                                                  "meanings":  [
+                                                                   "天生的",
+                                                                   "出生",
+                                                                   "be~of 出生于家庭"
+                                                               ],
+                                                  "englishContext":  "From being born to aging, the body is always fighting against various threats.",
+                                                  "chineseContext":  "从出生（born）到衰老，身体始终在与各种威胁对抗。它会用疼痛（pain）提醒我们避开危险，用症状（symptom）警示我们调整习惯。珍惜这份提醒，守住健康的防线，才能让生命走得更远。"
+                                              },
+                                              {
+                                                  "id":  "source-day-57-031-mortal",
+                                                  "canonicalWord":  "mortal",
+                                                  "word":  "mortal",
+                                                  "phonetic":  "ˈmɔː tl",
+                                                  "partOfSpeech":  "adj/n.",
+                                                  "definition":  "adj/n. 必死的，致命的；凡人，人类",
+                                                  "meanings":  [
+                                                                   "必死的，致命的",
+                                                                   "凡人，人类"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              },
+                                              {
+                                                  "id":  "source-day-57-032-trauma",
+                                                  "canonicalWord":  "trauma",
+                                                  "word":  "trauma",
+                                                  "phonetic":  "ˈtrɔː mə",
+                                                  "partOfSpeech":  "n.",
+                                                  "definition":  "n. 外伤，精神创伤，痛苦经历",
+                                                  "meanings":  [
+                                                                   "外伤，精神创伤，痛苦经历"
+                                                               ],
+                                                  "englishContext":  null,
+                                                  "chineseContext":  null
+                                              }
+                                          ]
+                       }
+                   ]
+}
