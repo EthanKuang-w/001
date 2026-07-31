@@ -17,3 +17,8 @@ export const speakingFeedbackSchema = z.object({
   audioUrl: z.string().min(1),
   durationSec: z.number().int().min(0),
 });
+
+export const stateWriteSchema = z.object({
+  key: z.string().min(1).max(200),
+  value: z.unknown(),
+});

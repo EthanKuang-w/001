@@ -2,6 +2,26 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
+// 优先挑更自然的英式高质量嗓音，避免孤立单词读得机械、飘。
+function pickEnglishVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice | null {
+  let best: SpeechSynthesisVoice | null = null;
+  let bestScore = -1;
+  for (const voice of voices) {
+    const lang = voice.lang.toLowerCase();
+    if (!lang.startsWith("en")) continue;
+    let score = lang === "en-gb" ? 100 : 60;
+    const name = voice.name.toLowerCase();
+    if (/natural|neural|premium|enhanced|online/.test(name)) score += 40;
+    if (name.includes("google")) score += 20;
+    if (!voice.localService) score += 15;
+    if (score > bestScore) {
+      bestScore = score;
+      best = voice;
+    }
+  }
+  return best;
+}
+
 export function useSystemSpeech() {
   const voicesRef = useRef<SpeechSynthesisVoice[]>([]);
   const repeatTimerRef = useRef<number | null>(null);
@@ -42,11 +62,9 @@ export function useSystemSpeech() {
       window.speechSynthesis.cancel();
       const playOnce = (remaining: number) => {
         const utterance = new SpeechSynthesisUtterance(word);
-        utterance.voice =
-          voicesRef.current.find((voice) => voice.lang.toLowerCase() === "en-gb") ??
-          voicesRef.current.find((voice) => voice.lang.toLowerCase().startsWith("en")) ??
-          null;
-        utterance.lang = utterance.voice?.lang ?? "en-GB";
+        const voice = pickEnglishVoice(voicesRef.current);
+        utterance.voice = voice;
+        utterance.lang = voice?.lang ?? "en-GB";
         utterance.rate = rate;
         utterance.onstart = () => {
           setError(null);

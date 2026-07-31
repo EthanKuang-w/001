@@ -6,6 +6,14 @@ import { isSpellingCorrect } from "../daily-vocabulary";
 import type { VocabularyAttempt, VocabularyEntry } from "../types";
 import { useSystemSpeech } from "../useSystemSpeech";
 
+// 自然语速优先：孤立单词读得太慢反而含糊，慢速档留给核对拼写。
+const NORMAL_RATE = 1;
+const SLOW_RATE = 0.75;
+// 把单词放进中性载体句，让合成音有自然的句子韵律。
+function sentenceFor(word: string) {
+  return `The word is ${word}.`;
+}
+
 type Props = {
   word: VocabularyEntry;
   index: number;
@@ -27,7 +35,7 @@ export function DictationExercise({ word, index, total, pendingAttempt, onSubmit
   useEffect(() => {
     inputRef.current?.focus();
     if (pendingAttempt) return;
-    const timer = window.setTimeout(() => speak(word.word, 0.82), 350);
+    const timer = window.setTimeout(() => speak(word.word, NORMAL_RATE), 350);
     return () => window.clearTimeout(timer);
   }, [pendingAttempt, speak, word.word]);
 
@@ -54,9 +62,10 @@ export function DictationExercise({ word, index, total, pendingAttempt, onSubmit
         <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-[#e8f6ff] text-4xl">🔊</div>
         <h1 className="mt-5 text-2xl font-black text-ink">Listen and spell the word</h1>
         <p className="mt-2 text-sm font-bold text-muted1">The word is hidden. Replay it as often as you need.</p>
-        <div className="mt-5 flex justify-center gap-2.5">
-          <button onClick={() => speak(word.word, 0.82)} disabled={!supported} className="rounded-xl bg-blue px-4 py-2.5 text-sm font-black text-white disabled:opacity-40">{isSpeaking ? "■ Replay ×2" : "▶ Play ×2"}</button>
-          <button onClick={() => speak(word.word, 0.62)} disabled={!supported} className="rounded-xl border-2 border-border1 px-4 py-2.5 text-sm font-black text-ink disabled:opacity-40">🐢 Slow ×2</button>
+        <div className="mt-5 flex flex-wrap justify-center gap-2.5">
+          <button onClick={() => speak(word.word, NORMAL_RATE)} disabled={!supported} className="rounded-xl bg-blue px-4 py-2.5 text-sm font-black text-white disabled:opacity-40">{isSpeaking ? "■ Replay ×2" : "▶ Play ×2"}</button>
+          <button onClick={() => speak(word.word, SLOW_RATE)} disabled={!supported} className="rounded-xl border-2 border-border1 px-4 py-2.5 text-sm font-black text-ink disabled:opacity-40">🐢 Slow ×2</button>
+          <button onClick={() => speak(sentenceFor(word.word), NORMAL_RATE, 1)} disabled={!supported} className="rounded-xl border-2 border-border1 px-4 py-2.5 text-sm font-black text-ink disabled:opacity-40">💬 In a sentence</button>
         </div>
         {speechError && <p className="mt-3 text-sm font-bold text-red">{speechError}</p>}
 
