@@ -22,3 +22,19 @@ export const stateWriteSchema = z.object({
   key: z.string().min(1).max(200),
   value: z.unknown(),
 });
+
+export const rewriteJudgeSchema = z.object({
+  seedOpinion: z.string().min(1),
+  seedGloss: z.string().min(1),
+  items: z
+    .array(
+      z.object({
+        structureId: z.string().min(1),
+        structureLabel: z.string().min(1),
+        structureHint: z.string(),
+        structureExample: z.string(),
+        studentAnswer: z.string(),
+      }),
+    )
+    .min(1),
+});

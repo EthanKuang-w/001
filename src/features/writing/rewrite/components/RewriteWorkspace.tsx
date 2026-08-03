@@ -8,7 +8,7 @@ import type { GrammarTaskCard, RewriteSeed } from "../../rewrite-seeds";
 type RewriteWorkspaceProps = {
   seed: RewriteSeed;
   cards: GrammarTaskCard[];
-  onComplete: (result: { attempted: number; total: number }) => void;
+  onComplete: (result: { attempted: number; total: number; answers: string[] }) => void;
 };
 
 function normalise(text: string): string {
@@ -48,7 +48,7 @@ export function RewriteWorkspace({ seed, cards, onComplete }: RewriteWorkspacePr
       const n = normalise(a);
       return n !== "" && n !== baseline;
     }).length;
-    onComplete({ attempted, total });
+    onComplete({ attempted, total, answers });
   }
 
   const progressPct = Math.round((index / total) * 100);
