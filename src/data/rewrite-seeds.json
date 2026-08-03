@@ -1,0 +1,34 @@
+[
+  {
+    "id": "b19t1-competition",
+    "topic": "竞争 vs 合作",
+    "opinion": "Competition at school and work brings more benefits than cooperation.",
+    "gloss": "在学校和职场，竞争带来的好处比合作更多。",
+    "difficulty": 1,
+    "taskCards": ["concession", "passive", "relative-clause", "conditional"]
+  },
+  {
+    "id": "b19t2-working-week",
+    "topic": "更短的工作周",
+    "opinion": "The working week should be shorter so that people have more time to rest.",
+    "gloss": "工作周应该更短，好让人们有更多时间休息。",
+    "difficulty": 2,
+    "taskCards": ["conditional", "comparative", "nominalisation", "concession"]
+  },
+  {
+    "id": "b19t3-saving-money",
+    "topic": "为未来存钱",
+    "opinion": "Everyone, including young people, should save money for the future.",
+    "gloss": "每个人，包括年轻人，都应该为未来存钱。",
+    "difficulty": 2,
+    "taskCards": ["passive", "concession", "cleft-emphasis", "conditional"]
+  },
+  {
+    "id": "b19t4-global-food",
+    "topic": "全球化的食物供应",
+    "opinion": "Being able to buy food from all over the world is a positive development.",
+    "gloss": "能买到来自世界各地的食物是件好事。",
+    "difficulty": 3,
+    "taskCards": ["concession", "relative-clause", "comparative", "nominalisation"]
+  }
+]

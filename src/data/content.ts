@@ -41,12 +41,6 @@ export const READING_OPTIONS = [
   { label: "Not Given", value: "not given" },
 ] as const;
 
-export const WRITING_PROMPT_TASK1 =
-  "Task 1: The chart below shows the percentage of households with internet access in three countries between 2000 and 2020. Summarise the information by selecting and reporting the main features. Write at least 150 words.";
-export const WRITING_PROMPT_TASK2 =
-  "Task 2: Some people think that governments should invest more in public transport rather than building new roads. To what extent do you agree or disagree? Write at least 250 words.";
-export const WRITING_TARGET_WORDS_TASK1 = 150;
-export const WRITING_TARGET_WORDS_TASK2 = 250;
 
 export const SPEAKING_TOPICS: Record<number, string[]> = {
   1: ["家乡 Hometown", "工作 / 学习 Work & Study", "兴趣爱好 Hobbies", "家庭与朋友 Family & Friends", "科技 Technology", "旅行 Travel"],
@@ -152,11 +146,4 @@ export const READING_CATEGORIES: CategoryDrill[] = [
   { title: "段落信息匹配型", subtitle: "将信息定位到对应段落", accent: "#8b5cf6" },
   { title: "标题匹配型", subtitle: "为段落匹配合适的标题", accent: "#22c55e" },
   { title: "细节理解 / 单选题型", subtitle: "定位细节，理解具体信息", accent: "#f59e0b" },
-];
-
-export const WRITING_CATEGORIES: (CategoryDrill & { taskNum: 1 | 2 })[] = [
-  { title: "图表报告型（Task 1）", subtitle: "折线图、柱状图、饼图数据描述", accent: "#3b82f6", taskNum: 1 },
-  { title: "地图流程型（Task 1）", subtitle: "地图变化与工艺流程描述", accent: "#22c55e", taskNum: 1 },
-  { title: "观点论证型（Task 2）", subtitle: "议论文，陈述并论证立场", accent: "#8b5cf6", taskNum: 2 },
-  { title: "利弊 / 问题解决型（Task 2）", subtitle: "分析利弊或提出解决方案", accent: "#f59e0b", taskNum: 2 },
 ];

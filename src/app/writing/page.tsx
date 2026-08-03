@@ -1,5 +1,5 @@
-import { WritingPractice } from "@/features/writing/WritingPractice";
+import { RewriteTrainer } from "@/features/writing/rewrite/RewriteTrainer";
 
 export default function WritingPage() {
-  return <WritingPractice />;
+  return <RewriteTrainer />;
 }

@@ -2,11 +2,12 @@
 
 import { useState } from "react";
 import { SessionTopBar } from "@/components/SessionTopBar";
-import { getTaskCard } from "../../rewrite-seeds";
-import type { RewriteSeed } from "../../rewrite-seeds";
+import { countWords } from "@/lib/scoring";
+import type { GrammarTaskCard, RewriteSeed } from "../../rewrite-seeds";
 
 type RewriteWorkspaceProps = {
   seed: RewriteSeed;
+  cards: GrammarTaskCard[];
   onComplete: (result: { attempted: number; total: number }) => void;
 };
 
@@ -15,13 +16,13 @@ function normalise(text: string): string {
 }
 
 // 一次一张句式卡（Duolingo 式），配进度条。原观点一直摆在上面当参照。
-export function RewriteWorkspace({ seed, onComplete }: RewriteWorkspaceProps) {
+export function RewriteWorkspace({ seed, cards, onComplete }: RewriteWorkspaceProps) {
   const total = seed.taskCards.length;
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<string[]>(() => seed.taskCards.map(() => ""));
   const [showExample, setShowExample] = useState(false);
 
-  const card = getTaskCard(seed.taskCards[index]);
+  const card = cards.find((c) => c.id === seed.taskCards[index]);
   const current = answers[index];
   const isLast = index === total - 1;
   const baseline = normalise(seed.opinion);
@@ -51,6 +52,10 @@ export function RewriteWorkspace({ seed, onComplete }: RewriteWorkspaceProps) {
   }
 
   const progressPct = Math.round((index / total) * 100);
+
+  if (!card) {
+    return <div className="max-w-[720px] mx-auto text-center text-text2 font-semibold py-10">这道题引用的句式卡不见了，去 /admin/rewrite 检查一下。</div>;
+  }
 
   return (
     <div className="max-w-[720px] mx-auto">
@@ -95,7 +100,7 @@ export function RewriteWorkspace({ seed, onComplete }: RewriteWorkspaceProps) {
 
         <div className="flex items-center gap-2.5">
           <span className="text-[12px] font-extrabold" style={{ color: looksRewritten ? "#16a34a" : "#8b93a7" }}>
-            {looksRewritten ? "✓ 已写" : "还没写"}
+            {countWords(current)} words
           </span>
           {isLast ? (
             <button onClick={finish} className="bg-ink text-white py-3.5 px-7 rounded-2xl font-black text-[15px] shadow-elevated hover:bg-[#1c2b4a]">

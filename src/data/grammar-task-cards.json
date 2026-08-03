@@ -1,0 +1,44 @@
+[
+  {
+    "id": "passive",
+    "label": "让结果当主角（被动）",
+    "hint": "把「谁做的」往后放或干脆省略，先说被影响的东西。句型：主语 + is/are + 动词过去分词（+ by …）。",
+    "example": "Competition is encouraged in most schools."
+  },
+  {
+    "id": "concession",
+    "label": "先退一步，再反驳（让步）",
+    "hint": "先承认对方有点道理，再说你真正的看法。开头用 Although / Even though / While。",
+    "example": "Although competition can be stressful, it pushes people to improve."
+  },
+  {
+    "id": "relative-clause",
+    "label": "把两句话粘成一句（定语从句）",
+    "hint": "用 which / who / that 把一句补充说明塞进主句里，不用另起一句。",
+    "example": "Competition, which many students fear, actually builds resilience."
+  },
+  {
+    "id": "conditional",
+    "label": "假设一种情况（条件句）",
+    "hint": "先给一个 If 情况，再说会发生什么结果。If + 一般现在时, … will/would …。",
+    "example": "If schools removed all competition, many students would lose motivation."
+  },
+  {
+    "id": "cleft-emphasis",
+    "label": "给重点打聚光灯（强调句）",
+    "hint": "把最想强调的部分拎到前面。句型：It is … that … 或 What … is …。",
+    "example": "What competition really teaches is how to handle failure."
+  },
+  {
+    "id": "nominalisation",
+    "label": "把动作变成名词（更书面）",
+    "hint": "把动词换成名词，句子会更正式。encourage → the encouragement of …。",
+    "example": "The encouragement of competition benefits students."
+  },
+  {
+    "id": "comparative",
+    "label": "做个比较（比较级）",
+    "hint": "用 -er / more … than，或「the more …, the more …」把两样东西比一比。",
+    "example": "The more people compete, the more resilient they tend to become."
+  }
+]

@@ -55,6 +55,13 @@ export function Sidebar() {
         })}
       </nav>
 
+      <Link
+        href="/admin/rewrite"
+        className="hidden lg:block text-[11px] font-bold text-white/40 hover:text-white/70 px-3 mt-2"
+      >
+        ⚙️ 内容管理
+      </Link>
+
       <div className="hidden lg:block flex-1" />
 
       <Link

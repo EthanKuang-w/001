@@ -1,9 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ResultsPanel } from "@/components/ResultsPanel";
 import { useAppStore } from "@/store/app-store";
-import { getRewriteSeed, getRewriteSeeds } from "../rewrite-seeds";
+import { loadGrammarTaskCards, loadRewriteSeeds } from "./content-store";
+import type { GrammarTaskCard, RewriteSeed } from "../rewrite-seeds";
 import { RewritePicker } from "./components/RewritePicker";
 import { RewriteWorkspace } from "./components/RewriteWorkspace";
 
@@ -14,11 +15,18 @@ export function RewriteTrainer() {
   const addXP = useAppStore((s) => s.addXP);
   const markDoneToday = useAppStore((s) => s.markDoneToday);
 
+  const [seeds, setSeeds] = useState<RewriteSeed[] | null>(null);
+  const [cards, setCards] = useState<GrammarTaskCard[] | null>(null);
   const [stage, setStage] = useState<Stage>("picker");
   const [seedId, setSeedId] = useState<string | null>(null);
   const [results, setResults] = useState({ xp: 0, attempted: 0 });
 
-  const seed = seedId ? getRewriteSeed(seedId) : undefined;
+  useEffect(() => {
+    loadRewriteSeeds().then(setSeeds);
+    loadGrammarTaskCards().then(setCards);
+  }, []);
+
+  const seed = seedId ? seeds?.find((s) => s.id === seedId) : undefined;
 
   function start(id: string) {
     setSeedId(id);
@@ -32,6 +40,10 @@ export function RewriteTrainer() {
     markDoneToday("writing");
     setResults({ xp, attempted });
     setStage("results");
+  }
+
+  if (!seeds || !cards) {
+    return <div className="max-w-[720px] mx-auto text-center text-text2 font-semibold py-10">加载中…</div>;
   }
 
   if (stage === "results") {
@@ -49,8 +61,8 @@ export function RewriteTrainer() {
   }
 
   if (stage === "session" && seed) {
-    return <RewriteWorkspace seed={seed} onComplete={(r) => finish(r.attempted)} />;
+    return <RewriteWorkspace seed={seed} cards={cards} onComplete={(r) => finish(r.attempted)} />;
   }
 
-  return <RewritePicker seeds={getRewriteSeeds()} onSelect={start} />;
+  return <RewritePicker seeds={seeds} onSelect={start} />;
 }
