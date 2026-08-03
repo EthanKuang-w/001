@@ -13,6 +13,7 @@ interface SelectedTest {
 
 interface TestPickerScreenProps<T extends CategoryDrill> {
   title: string;
+  headerSlot?: ReactNode;
   selectedBook: number;
   onSelectBook: (book: number) => void;
   selectedTest: SelectedTest | null;
@@ -36,6 +37,7 @@ interface TestPickerScreenProps<T extends CategoryDrill> {
 // without a cast at the call site.
 export function TestPickerScreen<T extends CategoryDrill>({
   title,
+  headerSlot,
   selectedBook,
   onSelectBook,
   selectedTest,
@@ -50,6 +52,8 @@ export function TestPickerScreen<T extends CategoryDrill>({
   return (
     <div className="max-w-[900px] mx-auto">
       <CloseHeader title={title} />
+
+      {headerSlot}
 
       <BookTestGrid
         selectedBook={selectedBook}

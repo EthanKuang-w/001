@@ -12,13 +12,14 @@ interface ResultsPanelProps {
   correct: number;
   wrongItems: WrongItem[];
   isWriting?: boolean;
+  metricLabel?: string;
   onRetry: () => void;
 }
 
 // Shared "Results" screen, reused across Vocabulary/Typing/Listening/
 // Reading/Writing. Speaking has its own inline feedback panel instead
 // (see the speaking page) and doesn't route through here.
-export function ResultsPanel({ headline, xp, correct, wrongItems, isWriting, onRetry }: ResultsPanelProps) {
+export function ResultsPanel({ headline, xp, correct, wrongItems, isWriting, metricLabel, onRetry }: ResultsPanelProps) {
   const router = useRouter();
   const [reviewAdded, setReviewAdded] = useState(false);
   const isNeedExplainFlagged = useAppStore((s) => s.isNeedExplainFlagged);
@@ -51,7 +52,7 @@ export function ResultsPanel({ headline, xp, correct, wrongItems, isWriting, onR
       ) : (
         <div className="my-6 relative z-10 bg-[#f3ecff] rounded-2xl p-4.5 text-center">
           <div className="text-[28px] font-black text-purple">{correct}</div>
-          <div className="text-xs font-extrabold text-[#6d3fc7]">words written</div>
+          <div className="text-xs font-extrabold text-[#6d3fc7]">{metricLabel ?? "words written"}</div>
         </div>
       )}
 

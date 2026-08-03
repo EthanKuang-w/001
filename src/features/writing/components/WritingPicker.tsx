@@ -1,5 +1,6 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { TestPickerScreen } from "@/components/TestPickerScreen";
 import { WRITING_CATEGORIES } from "@/data/content";
 import { useAppStore } from "@/store/app-store";
@@ -14,11 +15,25 @@ type WritingPickerProps = {
 };
 
 export function WritingPicker({ selectedBook, selectedTest, onSelectBook, onToggleTest, onStartSession }: WritingPickerProps) {
+  const router = useRouter();
   const isTestCompleted = useAppStore((state) => state.isTestCompleted);
 
   return (
     <TestPickerScreen
       title="剑雅真题库 · 写作"
+      headerSlot={
+        <button
+          onClick={() => router.push("/writing/rewrite")}
+          className="w-full text-left bg-gradient-to-r from-[#8b5cf6] to-[#6d3fc7] text-white rounded-2xl p-4.5 mb-5 shadow-elevated flex items-center gap-3.5"
+        >
+          <span className="text-[26px]">✍️</span>
+          <span className="flex-1">
+            <span className="block font-black text-[15px]">改写训练 · 一个观点，多种表达</span>
+            <span className="block text-[12.5px] font-semibold opacity-90 mt-0.5">练句式多样性，不用背语法术语</span>
+          </span>
+          <span className="text-[20px]">→</span>
+        </button>
+      }
       selectedBook={selectedBook}
       onSelectBook={onSelectBook}
       selectedTest={selectedTest}
