@@ -23,6 +23,16 @@ export const stateWriteSchema = z.object({
   value: z.unknown(),
 });
 
+export const signupSchema = z.object({
+  email: z.string().trim().email().max(200),
+  password: z.string().min(6).max(100),
+});
+
+export const loginSchema = z.object({
+  email: z.string().trim().email().max(200),
+  password: z.string().min(1).max(100),
+});
+
 export const rewriteJudgeSchema = z.object({
   seedOpinion: z.string().min(1),
   seedGloss: z.string().min(1),

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useAppStore } from "@/store/app-store";
 import { getTodayDateStr } from "@/lib/date";
+import { useAuth } from "@/features/auth/useAuth";
 
 const NAV_ITEMS = [
   { href: "/", icon: "🏠", label: "Home" },
@@ -17,6 +18,7 @@ const NAV_ITEMS = [
 
 export function Sidebar() {
   const pathname = usePathname();
+  const { user, loading, logout } = useAuth();
   const doneToday = useAppStore((s) => s.doneToday);
   const tasksCompletedToday = Object.values(doneToday).filter(Boolean).length;
   const totalTasksToday = 6;
@@ -61,6 +63,26 @@ export function Sidebar() {
       >
         ⚙️ 内容管理
       </Link>
+
+      {!loading && (
+        <div className="hidden lg:flex items-center gap-2 px-3 mt-2">
+          {user ? (
+            <>
+              <span className="text-[11px] font-bold text-white/50 truncate">{user.email}</span>
+              <button
+                onClick={() => logout()}
+                className="text-[11px] font-bold text-white/40 hover:text-white/70 shrink-0"
+              >
+                退出
+              </button>
+            </>
+          ) : (
+            <Link href="/login" className="text-[11px] font-bold text-white/40 hover:text-white/70">
+              👤 登录 / 注册
+            </Link>
+          )}
+        </div>
+      )}
 
       <div className="hidden lg:block flex-1" />
 
