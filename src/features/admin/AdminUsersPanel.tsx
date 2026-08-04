@@ -40,21 +40,97 @@ function UserList({ users, selectedId, onSelect }: { readonly users: AdminUser[]
   );
 }
 
+type WritingSubmissionItem = {
+  structureLabel: string;
+  studentAnswer: string;
+  verdict: "pass" | "partial" | "fail";
+  structureNote: string;
+  grammarErrors: { quote: string; fix: string }[];
+  meaningNote: string;
+  band9Gap: { estimatedBand: string; gapNote: string };
+};
+
+type WritingSubmission = {
+  submittedAt: string;
+  seedOpinion: string;
+  seedGloss: string;
+  items: WritingSubmissionItem[];
+};
+
+const VERDICT_LABEL: Record<WritingSubmissionItem["verdict"], string> = {
+  pass: "✅ 通过",
+  partial: "⚠️ 部分通过",
+  fail: "❌ 未通过",
+};
+
+// 写作训练提交记录：学生答案 + AI 判卷回复，专门渲染成可读格式。
+function WritingSubmissionList({ submissions }: { readonly submissions: WritingSubmission[] }) {
+  return (
+    <div className="space-y-3">
+      {submissions.map((sub) => (
+        <div key={sub.submittedAt} className="bg-white rounded-2xl p-4 shadow-card">
+          <div className="flex items-center gap-2 mb-2">
+            <div className="font-extrabold text-ink text-sm">{sub.seedOpinion}</div>
+            <div className="flex-1" />
+            <div className="text-xs text-muted3 font-bold">{new Date(sub.submittedAt).toLocaleString()}</div>
+          </div>
+          <div className="space-y-2">
+            {sub.items.map((item) => (
+              <div key={item.structureLabel} className="bg-page rounded-xl p-3">
+                <div className="flex items-center gap-2 mb-1">
+                  <span className="text-xs font-extrabold text-muted2">{item.structureLabel}</span>
+                  <span className="text-xs font-bold">{VERDICT_LABEL[item.verdict]}</span>
+                </div>
+                <div className="text-[13px] font-semibold text-ink mb-1">{item.studentAnswer || "（未作答）"}</div>
+                <div className="text-[12px] text-text2 space-y-0.5">
+                  <div>结构：{item.structureNote}</div>
+                  <div>语义：{item.meaningNote}</div>
+                  {item.grammarErrors.length > 0 && (
+                    <div>
+                      语法：
+                      {item.grammarErrors.map((g) => (
+                        <span key={g.quote}>
+                          「{g.quote}」→「{g.fix}」；
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                  <div>
+                    9分差距：{item.band9Gap.estimatedBand}（{item.band9Gap.gapNote}）
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 function StateEntryList({ entries }: { readonly entries: StateEntry[] }) {
   if (!entries.length) return <div className="text-sm text-muted3 font-semibold">这个用户还没有云端进度数据。</div>;
 
   return (
     <div className="space-y-3">
       {entries.map((entry) => (
-        <div key={entry.key} className="bg-white rounded-2xl p-4 shadow-card">
-          <div className="flex items-center gap-2 mb-2">
-            <div className="font-extrabold text-ink text-sm">{entry.key}</div>
+        <div key={entry.key}>
+          <div className="flex items-center gap-2 mb-1 px-1">
+            <div className="font-extrabold text-ink text-sm">
+              {entry.key === "progress:writing-submissions" ? "✍️ 写作训练提交记录（学生答案 + AI 回复）" : entry.key}
+            </div>
             <div className="flex-1" />
             <div className="text-xs text-muted3 font-bold">{new Date(entry.updatedAt).toLocaleString()}</div>
           </div>
-          <pre className="text-[12px] text-text2 font-semibold whitespace-pre-wrap break-all bg-page rounded-xl p-3 max-h-64 overflow-y-auto">
-            {JSON.stringify(entry.value, null, 2)}
-          </pre>
+          {entry.key === "progress:writing-submissions" ? (
+            <WritingSubmissionList submissions={entry.value as WritingSubmission[]} />
+          ) : (
+            <div className="bg-white rounded-2xl p-4 shadow-card">
+              <pre className="text-[12px] text-text2 font-semibold whitespace-pre-wrap break-all bg-page rounded-xl p-3 max-h-64 overflow-y-auto">
+                {JSON.stringify(entry.value, null, 2)}
+              </pre>
+            </div>
+          )}
         </div>
       ))}
     </div>

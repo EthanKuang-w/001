@@ -48,16 +48,16 @@ export function AuthScreen() {
       <form onSubmit={handleSubmit} className="bg-white rounded-2xl p-6 shadow-card space-y-4">
         <div>
           <label htmlFor="auth-email" className="text-xs font-extrabold text-muted2 mb-1 block">
-            邮箱
+            {mode === "login" ? "邮箱 / 用户名" : "邮箱"}
           </label>
           <input
             id="auth-email"
-            type="email"
+            type={mode === "login" ? "text" : "email"}
             required
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             className="w-full rounded-xl border border-black/10 px-3.5 py-2.5 text-sm font-semibold text-ink outline-none focus:border-blue"
-            placeholder="you@example.com"
+            placeholder={mode === "login" ? "you@example.com / admin" : "you@example.com"}
           />
         </div>
         <div>
