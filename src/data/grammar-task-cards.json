@@ -47,5 +47,26 @@
     "concept": "比较级：用来比较两个事物在某个方面的程度差异，比如「越……就越……」这种说法。",
     "hint": "用 -er / more … than，或「the more …, the more …」把两样东西比一比。",
     "example": "The more people compete, the more resilient they tend to become."
+  },
+  {
+    "id": "inversion",
+    "label": "把强调的部分倒装到最前面（倒装）",
+    "concept": "倒装：把本该放在后面的部分（通常是否定词或状语）挪到句首，主谓语序也跟着颠倒，让语气更强、更书面化。",
+    "hint": "用 Not only / Rarely / Only by … 这类词开头，后面的助动词/be动词要提到主语前面。",
+    "example": "Not only does social media connect people, but it also creates new forms of miscommunication."
+  },
+  {
+    "id": "participle-clause",
+    "label": "用一个动词-ing/-ed短语补充说明（分词结构）",
+    "concept": "分词结构：用现在分词(-ing)或过去分词(-ed)开头的短语来补充说明主句的动作或背景，不用重新写一个完整的从句。",
+    "hint": "把一个动作改写成 -ing 或 -ed 开头的短语，放在句首或句尾补充说明主句。",
+    "example": "Rising steadily between 1995 and 2015, tourist numbers in France far outpaced those in Germany."
+  },
+  {
+    "id": "absolute-construction",
+    "label": "用「名词+分词」独立说明背景（独立主格）",
+    "concept": "独立主格：用「名词 + 分词」组成一个独立的小结构，说明伴随的情况或原因，不需要连接词就能挂在主句旁边。",
+    "hint": "写「名词 + 现在分词/过去分词」，中间不加连接词，直接补充说明背景信息。",
+    "example": "With tourist numbers in Italy remaining stable, the other two countries saw sharp fluctuations."
   }
 ]

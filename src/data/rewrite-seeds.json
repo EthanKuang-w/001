@@ -30,5 +30,85 @@
     "gloss": "能买到来自世界各地的食物是件好事。",
     "difficulty": 3,
     "taskCards": ["concession", "relative-clause", "comparative", "nominalisation"]
+  },
+  {
+    "id": "task1-line-graph-tourists",
+    "topic": "Task1 折线图开头",
+    "opinion": "The line graph illustrates the changes in the number of tourists visiting three European countries between 1995 and 2015.",
+    "gloss": "折线图展示了1995年到2015年间三个欧洲国家旅游人数的变化情况。",
+    "difficulty": 1,
+    "taskCards": ["passive", "participle-clause", "absolute-construction"]
+  },
+  {
+    "id": "task1-flowchart-coffee",
+    "topic": "Task1 流程图开头",
+    "opinion": "The flow chart shows the process of how coffee beans are processed before they are sold in shops.",
+    "gloss": "流程图展示了咖啡豆在进入商店销售之前的加工过程。",
+    "difficulty": 2,
+    "taskCards": ["passive", "participle-clause", "absolute-construction"]
+  },
+  {
+    "id": "task1-maps-town-center",
+    "topic": "Task1 地图对比开头",
+    "opinion": "The maps compare the layout of a town center in 1990 and how it has changed by the present day.",
+    "gloss": "这两幅地图对比了1990年一个镇中心的布局以及它到现在为止发生的变化。",
+    "difficulty": 2,
+    "taskCards": ["passive", "participle-clause", "absolute-construction"]
+  },
+  {
+    "id": "task2-education-classroom",
+    "topic": "教育：课堂教学 vs 自主学习",
+    "opinion": "Children learn more effectively through structured classroom teaching than through independent, self-directed learning.",
+    "gloss": "孩子通过有组织的课堂教学比通过独立自主学习更有效地学习。",
+    "difficulty": 2,
+    "taskCards": ["passive", "concession", "relative-clause", "comparative", "nominalisation", "inversion"]
+  },
+  {
+    "id": "task2-technology-ai-risk",
+    "topic": "科技：人工智能的利弊",
+    "opinion": "The increasing reliance on artificial intelligence in daily life poses a greater threat than benefit to human society.",
+    "gloss": "日常生活中对人工智能日益增长的依赖，对人类社会造成的威胁大于益处。",
+    "difficulty": 3,
+    "taskCards": ["passive", "concession", "relative-clause", "comparative", "nominalisation", "inversion"]
+  },
+  {
+    "id": "task2-environment-responsibility",
+    "topic": "环境：治理污染的责任",
+    "opinion": "Governments bear more responsibility than individuals for tackling the problem of environmental pollution.",
+    "gloss": "在治理环境污染问题上，政府比个人承担更多责任。",
+    "difficulty": 2,
+    "taskCards": ["passive", "concession", "relative-clause", "comparative", "nominalisation", "inversion"]
+  },
+  {
+    "id": "task2-work-from-home",
+    "topic": "职场：居家办公的影响",
+    "opinion": "Working from home has a more negative impact on employee productivity than working in a traditional office.",
+    "gloss": "居家办公对员工生产力的负面影响比在传统办公室工作更大。",
+    "difficulty": 2,
+    "taskCards": ["passive", "concession", "relative-clause", "comparative", "nominalisation", "inversion"]
+  },
+  {
+    "id": "task2-city-life-opportunities",
+    "topic": "城市生活：机会与成本",
+    "opinion": "Living in a big city offers more opportunities than living in a small town, despite the higher cost of living.",
+    "gloss": "尽管生活成本更高，住在大城市比住在小镇提供更多机会。",
+    "difficulty": 2,
+    "taskCards": ["passive", "concession", "relative-clause", "comparative", "nominalisation", "inversion"]
+  },
+  {
+    "id": "task2-media-social-communication",
+    "topic": "媒体：社交媒体对交流的影响",
+    "opinion": "Social media has done more harm than good to the way young people communicate with each other.",
+    "gloss": "社交媒体对年轻人彼此交流方式造成的伤害，多于带来的益处。",
+    "difficulty": 3,
+    "taskCards": ["passive", "concession", "relative-clause", "comparative", "nominalisation", "inversion"]
+  },
+  {
+    "id": "task2-health-exercise-diet",
+    "topic": "健康：运动 vs 饮食",
+    "opinion": "Regular exercise plays a more important role in maintaining good health than following a strict diet.",
+    "gloss": "在保持健康方面，规律运动比严格饮食扮演更重要的角色。",
+    "difficulty": 1,
+    "taskCards": ["passive", "concession", "relative-clause", "comparative", "nominalisation", "inversion"]
   }
 ]
