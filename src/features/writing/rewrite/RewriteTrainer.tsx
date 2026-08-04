@@ -86,7 +86,7 @@ export function RewriteTrainer() {
   }
 
   if (stage === "grading") {
-    return <div className="max-w-[720px] mx-auto text-center text-text2 font-semibold py-10">AI 判卷中…</div>;
+    return <div className="max-w-[720px] mx-auto text-center text-text2 font-semibold py-10">正在提取答案并交给 DeepSeek 检查…</div>;
   }
 
   if (stage === "results") {

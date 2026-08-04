@@ -21,6 +21,7 @@ export function RewriteWorkspace({ seed, cards, onComplete }: RewriteWorkspacePr
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<string[]>(() => seed.taskCards.map(() => ""));
   const [showExample, setShowExample] = useState(false);
+  const [showConcept, setShowConcept] = useState(false);
 
   const card = cards.find((c) => c.id === seed.taskCards[index]);
   const current = answers[index];
@@ -40,6 +41,7 @@ export function RewriteWorkspace({ seed, cards, onComplete }: RewriteWorkspacePr
 
   function go(nextIndex: number) {
     setShowExample(false);
+    setShowConcept(false);
     setIndex(nextIndex);
   }
 
@@ -70,7 +72,17 @@ export function RewriteWorkspace({ seed, cards, onComplete }: RewriteWorkspacePr
       </div>
 
       <div className="bg-[#f7f3ff] rounded-2xl p-4.5 mb-3 border-2 border-[#e7dcff]">
-        <div className="text-[15px] font-black text-purple mb-1.5">{card.label}</div>
+        <div className="flex items-center justify-between gap-2 mb-1.5">
+          <div className="text-[15px] font-black text-purple">{card.label}</div>
+          <button onClick={() => setShowConcept((v) => !v)} className="text-[11px] font-extrabold text-purple shrink-0">
+            {showConcept ? "收起" : "这是什么？"}
+          </button>
+        </div>
+        {showConcept && (
+          <div className="mb-2.5 text-[13px] text-[#6d3fc7] font-semibold leading-relaxed bg-white rounded-xl px-3.5 py-2.5 border border-[#e7dcff]">
+            {card.concept}
+          </div>
+        )}
         <div className="text-[13.5px] text-text2 font-semibold leading-relaxed">{card.hint}</div>
         {showExample && (
           <div className="mt-2.5 text-[13.5px] text-ink font-bold bg-white rounded-xl px-3.5 py-2.5 border border-[#e7dcff]">
@@ -104,7 +116,7 @@ export function RewriteWorkspace({ seed, cards, onComplete }: RewriteWorkspacePr
           </span>
           {isLast ? (
             <button onClick={finish} className="bg-ink text-white py-3.5 px-7 rounded-2xl font-black text-[15px] shadow-elevated hover:bg-[#1c2b4a]">
-              完成
+              检查
             </button>
           ) : (
             <button onClick={() => go(index + 1)} className="bg-purple text-white py-3.5 px-7 rounded-2xl font-black text-[15px] shadow-elevated">

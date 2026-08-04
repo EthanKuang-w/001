@@ -10,7 +10,7 @@ function emptySeed(): RewriteSeed {
 }
 
 function emptyCard(): GrammarTaskCard {
-  return { id: `structure-${Date.now()}`, label: "", hint: "", example: "" };
+  return { id: `structure-${Date.now()}`, label: "", concept: "", hint: "", example: "" };
 }
 
 // 改写训练内容的管理后台：直接改这里就存进 Neon（云优先，见 content-store.ts），不用碰代码。
@@ -112,6 +112,12 @@ export function RewriteContentAdmin() {
                 onChange={(e) => updateCard(index, { label: e.target.value })}
                 placeholder="友好标题"
                 className="w-full mb-2 text-[14px] font-bold text-ink border-2 border-border1 rounded-lg px-3 py-2 outline-none focus:border-purple"
+              />
+              <textarea
+                value={card.concept}
+                onChange={(e) => updateCard(index, { concept: e.target.value })}
+                placeholder="这个语法概念本身是什么（给不懂术语的学生看）"
+                className="w-full mb-2 text-[13px] text-text2 border-2 border-border1 rounded-lg px-3 py-2 outline-none resize-y focus:border-purple"
               />
               <textarea
                 value={card.hint}

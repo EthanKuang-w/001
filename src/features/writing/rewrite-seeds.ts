@@ -11,6 +11,7 @@ import rawTaskCards from "@/data/grammar-task-cards.json";
 export type GrammarTaskCard = {
   id: string;
   label: string; // 友好标题（不吓人）
+  concept: string; // 大白话解释这个语法概念本身是什么（给不知道术语的学生看）
   hint: string; // 大白话怎么写
   example: string; // 一个具体英文例句
 };
