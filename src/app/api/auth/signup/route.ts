@@ -20,9 +20,9 @@ export async function POST(request: Request) {
 
     const passwordHash = await hashPassword(password);
     const user = await createUser(email, passwordHash);
-    const token = createSessionToken(user.id);
+    const token = createSessionToken(user.id, user.role);
 
-    const res = apiOk({ id: user.id, email: user.email });
+    const res = apiOk({ id: user.id, email: user.email, role: user.role });
     res.cookies.set(SESSION_COOKIE, token, {
       httpOnly: true,
       secure: process.env.NODE_ENV === "production",

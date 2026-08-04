@@ -28,8 +28,9 @@ export const signupSchema = z.object({
   password: z.string().min(6).max(100),
 });
 
+// 登录标识不强制邮箱格式：管理员用固定用户名 "admin" 登录，学生用注册时的邮箱。
 export const loginSchema = z.object({
-  email: z.string().trim().email().max(200),
+  email: z.string().trim().min(1).max(200),
   password: z.string().min(1).max(100),
 });
 

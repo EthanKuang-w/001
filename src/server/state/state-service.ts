@@ -25,3 +25,17 @@ export async function writeState(key: string, value: unknown, userId: string = G
     DO UPDATE SET value = EXCLUDED.value, updated_at = now();
   `;
 }
+
+export type StateEntry = { key: string; value: unknown; updatedAt: string };
+
+// 列出某个用户名下的全部状态记录，供管理员查看该用户进度用。
+export async function listStateForUser(userId: string): Promise<StateEntry[]> {
+  const sql = getSql();
+  await ensureSchema(sql);
+  const rows = await sql`
+    SELECT key, value, updated_at FROM app_state
+    WHERE user_id = ${userId}
+    ORDER BY updated_at DESC;
+  `;
+  return rows.map((row) => ({ key: row.key, value: row.value, updatedAt: row.updated_at }));
+}

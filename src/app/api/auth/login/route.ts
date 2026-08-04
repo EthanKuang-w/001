@@ -22,8 +22,8 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: "邮箱或密码不正确" }, { status: 401 });
     }
 
-    const token = createSessionToken(user.id);
-    const res = apiOk({ id: user.id, email: user.email });
+    const token = createSessionToken(user.id, user.role);
+    const res = apiOk({ id: user.id, email: user.email, role: user.role });
     res.cookies.set(SESSION_COOKIE, token, {
       httpOnly: true,
       secure: process.env.NODE_ENV === "production",

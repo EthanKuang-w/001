@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 
-export type AuthUser = { id: string; email: string };
+export type AuthUser = { id: string; email: string; role: "admin" | "student" };
 
 type AuthState = {
   user: AuthUser | null;

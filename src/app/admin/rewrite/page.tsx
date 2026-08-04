@@ -1,5 +1,10 @@
 import { RewriteContentAdmin } from "@/features/writing/rewrite/admin/RewriteContentAdmin";
+import { RequireAdmin } from "@/features/auth/RequireAdmin";
 
 export default function AdminRewritePage() {
-  return <RewriteContentAdmin />;
+  return (
+    <RequireAdmin>
+      <RewriteContentAdmin />
+    </RequireAdmin>
+  );
 }

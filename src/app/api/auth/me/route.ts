@@ -9,13 +9,13 @@ import { findUserById } from "@/server/auth/user-repo";
 export async function GET() {
   try {
     const token = cookies().get(SESSION_COOKIE)?.value;
-    const uid = verifySessionToken(token);
-    if (!uid) return NextResponse.json({ error: "未登录" }, { status: 401 });
+    const session = verifySessionToken(token);
+    if (!session) return NextResponse.json({ error: "未登录" }, { status: 401 });
 
-    const user = await findUserById(uid);
+    const user = await findUserById(session.uid);
     if (!user) return NextResponse.json({ error: "未登录" }, { status: 401 });
 
-    return apiOk({ id: user.id, email: user.email });
+    return apiOk({ id: user.id, email: user.email, role: user.role });
   } catch (error) {
     return apiError(error);
   }

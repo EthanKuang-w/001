@@ -57,12 +57,22 @@ export function Sidebar() {
         })}
       </nav>
 
-      <Link
-        href="/admin/rewrite"
-        className="hidden lg:block text-[11px] font-bold text-white/40 hover:text-white/70 px-3 mt-2"
-      >
-        ⚙️ 内容管理
-      </Link>
+      {user?.role === "admin" && (
+        <>
+          <Link
+            href="/admin/rewrite"
+            className="hidden lg:block text-[11px] font-bold text-white/40 hover:text-white/70 px-3 mt-2"
+          >
+            ⚙️ 内容管理
+          </Link>
+          <Link
+            href="/admin/users"
+            className="hidden lg:block text-[11px] font-bold text-white/40 hover:text-white/70 px-3 mt-1"
+          >
+            👥 用户进度
+          </Link>
+        </>
+      )}
 
       {!loading && (
         <div className="hidden lg:flex items-center gap-2 px-3 mt-2">
