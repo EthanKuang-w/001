@@ -1,7 +1,9 @@
+import { getProgressStore } from "@/store/persistence";
 import type { ReadingProgressState, ReadingResponse, SessionProgress } from "./types";
 
-export const READING_PROGRESS_KEY = "ielts-reading-vocabulary-progress-v1";
-export const READING_RESPONSES_KEY = "ielts-reading-vocabulary-responses-v1";
+// 云优先 + 本地兜底：与改写训练走同一条 CloudFirstStore 管道（/api/state -> Neon）。
+export const READING_PROGRESS_KEY = "progress:reading-vocabulary";
+export const READING_RESPONSES_KEY = "progress:reading-vocabulary-responses";
 export const READING_STORAGE_EVENT = "ielts-reading-vocabulary-storage";
 
 export const emptyProgress = (): ReadingProgressState => ({ schemaVersion: 1, sessions: {} });
@@ -10,56 +12,49 @@ export function sessionKey(studyDay: number, sourceDayId: string) {
   return `${studyDay}:${sourceDayId}`;
 }
 
-export function readProgress(): ReadingProgressState {
-  if (typeof window === "undefined") return emptyProgress();
-  try {
-    const value = JSON.parse(localStorage.getItem(READING_PROGRESS_KEY) || "null");
-    if (value?.schemaVersion === 1 && value.sessions && typeof value.sessions === "object") return value;
-  } catch {}
+export async function readProgress(): Promise<ReadingProgressState> {
+  const { value } = await getProgressStore().read<ReadingProgressState>(READING_PROGRESS_KEY, emptyProgress());
+  if (value?.schemaVersion === 1 && value.sessions && typeof value.sessions === "object") return value;
   return emptyProgress();
 }
 
-export function readResponses(): ReadingResponse[] {
-  if (typeof window === "undefined") return [];
-  try {
-    const value = JSON.parse(localStorage.getItem(READING_RESPONSES_KEY) || "[]");
-    if (!Array.isArray(value)) return [];
-    return value.filter((item): item is ReadingResponse =>
-      item && typeof item.id === "string" && typeof item.wordId === "string" &&
-      (item.response === "described" || item.response === "unknown")
-    );
-  } catch {}
-  return [];
+export async function readResponses(): Promise<ReadingResponse[]> {
+  const { value } = await getProgressStore().read<ReadingResponse[]>(READING_RESPONSES_KEY, []);
+  if (!Array.isArray(value)) return [];
+  return value.filter((item): item is ReadingResponse =>
+    item && typeof item.id === "string" && typeof item.wordId === "string" &&
+    (item.response === "described" || item.response === "unknown")
+  );
 }
 
 function signalStorageChange() {
   window.dispatchEvent(new Event(READING_STORAGE_EVENT));
 }
 
-export function saveSession(next: SessionProgress) {
-  const state = readProgress();
+export async function saveSession(next: SessionProgress) {
+  const state = await readProgress();
   state.sessions[sessionKey(next.studyDay, next.sourceDayId)] = next;
-  localStorage.setItem(READING_PROGRESS_KEY, JSON.stringify(state));
+  await getProgressStore().write(READING_PROGRESS_KEY, state);
   signalStorageChange();
 }
 
-export function restartSession(studyDay: number, sourceDayId: string) {
-  const state = readProgress();
+export async function restartSession(studyDay: number, sourceDayId: string) {
+  const state = await readProgress();
   delete state.sessions[sessionKey(studyDay, sourceDayId)];
-  localStorage.setItem(READING_PROGRESS_KEY, JSON.stringify(state));
+  await getProgressStore().write(READING_PROGRESS_KEY, state);
   signalStorageChange();
 }
 
-export function appendResponse(response: ReadingResponse) {
-  const responses = readResponses();
+export async function appendResponse(response: ReadingResponse) {
+  const responses = await readResponses();
   if (!responses.some((item) => item.id === response.id)) responses.push(response);
-  localStorage.setItem(READING_RESPONSES_KEY, JSON.stringify(responses));
+  await getProgressStore().write(READING_RESPONSES_KEY, responses);
   signalStorageChange();
 }
 
-export function getReadingStats() {
-  const progress = readProgress();
-  const responses = readResponses();
+export async function getReadingStats() {
+  const progress = await readProgress();
+  const responses = await readResponses();
   const sessions = Object.values(progress.sessions);
   return {
     completedSessions: sessions.filter((session) => session.completed).length,

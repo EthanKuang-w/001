@@ -111,24 +111,24 @@ function Recognition({ studyDay, source, back, finish }: { studyDay: number; sou
   const busy = useRef(false);
   const card = source.vocabulary[index];
 
-  function persist(cardIndex: number, completed: boolean, pendingUnknownWordId: string | null) {
-    saveSession({ studyDay, sourceDayId: source.id, cardIndex, completed, pendingUnknownWordId, updatedAt: new Date().toISOString() });
+  async function persist(cardIndex: number, completed: boolean, pendingUnknownWordId: string | null) {
+    await saveSession({ studyDay, sourceDayId: source.id, cardIndex, completed, pendingUnknownWordId, updatedAt: new Date().toISOString() });
     refresh();
   }
-  function record(response: "described" | "unknown", description: string | null) {
-    appendResponse({ id: `${card.id}-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`, studyDay, sourceDayId: source.id, wordId: card.id, canonicalWord: card.canonicalWord, word: card.word, response, description, createdAt: new Date().toISOString() });
+  async function record(response: "described" | "unknown", description: string | null) {
+    await appendResponse({ id: `${card.id}-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`, studyDay, sourceDayId: source.id, wordId: card.id, canonicalWord: card.canonicalWord, word: card.word, response, description, createdAt: new Date().toISOString() });
   }
-  function advance() {
-    if (index + 1 >= source.vocabulary.length) { persist(source.vocabulary.length, true, null); finish(); return; }
-    const next = index + 1; persist(next, false, null); setIndex(next); setRevealed(false); busy.current = false;
+  async function advance() {
+    if (index + 1 >= source.vocabulary.length) { await persist(source.vocabulary.length, true, null); finish(); return; }
+    const next = index + 1; await persist(next, false, null); setIndex(next); setRevealed(false); busy.current = false;
   }
-  function describe(description: string) {
-    if (busy.current) return; busy.current = true; record("described", description); advance();
+  async function describe(description: string) {
+    if (busy.current) return; busy.current = true; await record("described", description); await advance();
   }
-  function dontKnow() {
-    if (busy.current || revealed) return; busy.current = true; record("unknown", null); persist(index, false, card.id); setRevealed(true); busy.current = false;
+  async function dontKnow() {
+    if (busy.current || revealed) return; busy.current = true; await record("unknown", null); await persist(index, false, card.id); setRevealed(true); busy.current = false;
   }
-  function continueAfterReveal() { if (busy.current) return; busy.current = true; advance(); }
+  async function continueAfterReveal() { if (busy.current) return; busy.current = true; await advance(); }
 
   return <ReadingRecognitionCard card={card} index={index} total={source.vocabulary.length} sourceTitle={source.title} revealed={revealed} onBack={back} onDescribe={describe} onDontKnow={dontKnow} onContinue={continueAfterReveal} />;
 }
@@ -164,7 +164,7 @@ function VocabularyInner() {
   if (!session) return <DayView data={data!} goHome={() => go()} openArticle={(value) => go(`?studyDay=${studyDay}&session=${value}&stage=article`)} />;
   if (!source) return <ErrorMessage message="This reading session does not exist." />;
   if (stage === "article") return <ArticleView studyDay={studyDay} source={source} session={session} back={() => go(`?studyDay=${studyDay}`)} begin={() => go(`?studyDay=${studyDay}&session=${session}&stage=recognition`)} />;
-  if (stage === "results") return <Results studyDay={studyDay} source={source} backToDay={() => go(`?studyDay=${studyDay}`)} restart={() => { restartSession(studyDay, source.id); go(`?studyDay=${studyDay}&session=${session}&stage=recognition`); }} />;
+  if (stage === "results") return <Results studyDay={studyDay} source={source} backToDay={() => go(`?studyDay=${studyDay}`)} restart={async () => { await restartSession(studyDay, source.id); go(`?studyDay=${studyDay}&session=${session}&stage=recognition`); }} />;
   return <Recognition studyDay={studyDay} source={source} back={() => go(`?studyDay=${studyDay}&session=${session}&stage=article`)} finish={() => go(`?studyDay=${studyDay}&session=${session}&stage=results`)} />;
 }
 

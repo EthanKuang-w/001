@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { getProgressStore } from "@/store/persistence";
 import {
   getDailyVocabulary,
   getLocalDateKey,
@@ -14,8 +15,11 @@ import type {
   VocabularyAttempt,
 } from "./types";
 
-const STORAGE_PREFIX = "ielts-daily-vocabulary-v2";
-const LEGACY_STORAGE_PREFIX = "ielts-daily-vocabulary-v1";
+// 云优先 + 本地兜底：与改写训练走同一条 CloudFirstStore 管道（/api/state -> Neon）。
+const CLOUD_KEY_PREFIX = "progress:daily-vocabulary";
+// 旧版纯本地存储的 key，只在云端/本地缓存都没有当天数据时读一次做迁移。
+const LEGACY_STORAGE_PREFIX = "ielts-daily-vocabulary-v2";
+const LEGACY_STORAGE_PREFIX_V1 = "ielts-daily-vocabulary-v1";
 
 function emptyMode(): ModeProgress {
   return { index: 0, attempts: [], completed: false };
@@ -106,46 +110,41 @@ export function useDailyVocabulary() {
   const dateKey = useLocalDateKey();
   const words = useMemo(() => getDailyVocabulary(dateKey), [dateKey]);
   const meaningWords = useMemo(() => getMeaningVocabulary(words), [words]);
-  const storageKey = `${STORAGE_PREFIX}:${dateKey}`;
+  const cloudKey = `${CLOUD_KEY_PREFIX}:${dateKey}`;
   const legacyStorageKey = `${LEGACY_STORAGE_PREFIX}:${dateKey}`;
+  const legacyStorageKeyV1 = `${LEGACY_STORAGE_PREFIX_V1}:${dateKey}`;
   const [hydrated, setHydrated] = useState(false);
   const [progress, setProgress] = useState<DailyVocabularyProgress>(() => createProgress(dateKey));
 
   function persist(next: DailyVocabularyProgress) {
-    try {
-      window.localStorage.setItem(storageKey, JSON.stringify(next));
-    } catch {
-      // Training remains usable in memory when storage is disabled or full.
-    }
+    void getProgressStore().write(cloudKey, next);
   }
 
   useEffect(() => {
+    let cancelled = false;
     setHydrated(false);
-    let next = createProgress(dateKey);
-    try {
-      const currentRaw = window.localStorage.getItem(storageKey);
-      const legacyRaw = currentRaw ? null : window.localStorage.getItem(legacyStorageKey);
-      next =
-        parseStoredProgress(currentRaw ?? legacyRaw, dateKey, words.length, meaningWords.length) ??
-        createProgress(dateKey);
-      window.localStorage.setItem(storageKey, JSON.stringify(next));
-      if (legacyRaw) window.localStorage.removeItem(legacyStorageKey);
-    } catch {
-      next = createProgress(dateKey);
-    }
-    setProgress(next);
-    setHydrated(true);
-  }, [dateKey, legacyStorageKey, meaningWords.length, storageKey, words.length]);
-
-  useEffect(() => {
-    const syncFromOtherTab = (event: StorageEvent) => {
-      if (event.key !== storageKey || !event.newValue) return;
-      const synced = parseStoredProgress(event.newValue, dateKey, words.length, meaningWords.length);
-      if (synced) setProgress(synced);
+    (async () => {
+      const { value: cloudValue } = await getProgressStore().read<DailyVocabularyProgress | null>(cloudKey, null);
+      let next = cloudValue?.date === dateKey
+        ? { date: dateKey, dictation: sanitizeMode(cloudValue.dictation, words.length), meaning: sanitizeMode(cloudValue.meaning, meaningWords.length) }
+        : null;
+      if (!next) {
+        // 云端/本地缓存都没有当天数据时，尝试从旧版纯 localStorage 迁移一次。
+        let legacyRaw: string | null = null;
+        try {
+          legacyRaw = window.localStorage.getItem(legacyStorageKey) ?? window.localStorage.getItem(legacyStorageKeyV1);
+        } catch {}
+        next = parseStoredProgress(legacyRaw, dateKey, words.length, meaningWords.length) ?? createProgress(dateKey);
+        await getProgressStore().write(cloudKey, next);
+      }
+      if (cancelled) return;
+      setProgress(next);
+      setHydrated(true);
+    })();
+    return () => {
+      cancelled = true;
     };
-    window.addEventListener("storage", syncFromOtherTab);
-    return () => window.removeEventListener("storage", syncFromOtherTab);
-  }, [dateKey, meaningWords.length, storageKey, words.length]);
+  }, [dateKey, cloudKey, legacyStorageKey, legacyStorageKeyV1, meaningWords.length, words.length]);
 
   function savePendingAttempt(mode: TrainingMode, attempt: VocabularyAttempt) {
     setProgress((current) => {
