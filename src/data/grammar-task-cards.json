@@ -8,9 +8,9 @@
   },
   {
     "id": "concession",
-    "label": "先退一步，再反驳（让步）",
-    "concept": "让步：先承认对方的观点也有点道理，然后再说出你真正的看法，让论证显得更有说服力、不偏激。",
-    "hint": "先承认对方有点道理，再说你真正的看法。开头用 Although / Even though / While。",
+    "label": "Concession",
+    "concept": "Concession: first acknowledge that the opposing view has some merit, then state your real opinion — this makes the argument sound more balanced and persuasive.",
+    "hint": "Acknowledge a fair point from the other side first, then give your actual view. Start with Although / Even though / While.",
     "example": "Although competition can be stressful, it pushes people to improve."
   },
   {
@@ -22,9 +22,9 @@
   },
   {
     "id": "conditional",
-    "label": "假设一种情况（条件句）",
-    "concept": "条件句：描述「如果……就……」这种假设情况，先给条件，再说这个条件会带来什么结果。",
-    "hint": "先给一个 If 情况，再说会发生什么结果。If + 一般现在时, … will/would …。",
+    "label": "Conditional",
+    "concept": "Conditional: describes an \"if ... then ...\" hypothetical situation — give the condition first, then say what result it would bring.",
+    "hint": "Give an If clause first, then say what would happen. If + present tense, ... will/would ...",
     "example": "If schools removed all competition, many students would lose motivation."
   },
   {
@@ -36,16 +36,16 @@
   },
   {
     "id": "nominalisation",
-    "label": "把动作变成名词（更书面）",
-    "concept": "名词化：把原本的动词或形容词改写成名词形式，句子读起来会更正式、更像书面语。",
-    "hint": "把动词换成名词，句子会更正式。encourage → the encouragement of …。",
+    "label": "Nominalisation",
+    "concept": "Nominalisation: rewrite a verb or adjective as a noun form so the sentence reads more formal and academic.",
+    "hint": "Turn the verb into a noun to sound more formal. encourage → the encouragement of ...",
     "example": "The encouragement of competition benefits students."
   },
   {
     "id": "comparative",
-    "label": "做个比较（比较级）",
-    "concept": "比较级：用来比较两个事物在某个方面的程度差异，比如「越……就越……」这种说法。",
-    "hint": "用 -er / more … than，或「the more …, the more …」把两样东西比一比。",
+    "label": "Comparative",
+    "concept": "Comparative: used to compare the degree of difference between two things in some respect, such as \"the more ... the more ...\".",
+    "hint": "Use -er / more ... than, or \"the more ..., the more ...\" to compare two things.",
     "example": "The more people compete, the more resilient they tend to become."
   },
   {
